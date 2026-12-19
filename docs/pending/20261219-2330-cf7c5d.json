@@ -1,0 +1,68 @@
+{
+ "id": "20261219-2330-cf7c5d",
+ "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
+ "category": "World",
+ "score": 83,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 1.2h old",
+  "Google News world: 5+ outlets, 1.2h old"
+ ],
+ "caption": "France deployed around 70,000 police officers and gendarmes nationwide as demonstrators planned mass rallies against the rising cost of living.\n\nThe massive security operation comes on the final shopping weekend before Christmas, leading authorities to ban several gatherings and board up storefronts to avoid disruptions and property damage in city centres.\n\nWith living costs biting across major global economies, do heavy restrictions calm public anger or fuel it further?\n\nSources: France 24, Al Jazeera, DW\n\n#france #paris #worldnews #costofliving #europe #globalnews #trendwala",
+ "image": "docs/cards/20261219-2330-cf7c5d.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "19 Dec 2026",
+  "sticker_label": "Police deployed",
+  "sticker_value": "70,000",
+  "headline": "France deploys [70,000 police] over living cost rallies",
+  "context": "Authorities placed major cities on high alert and restricted rallies on the final busy shopping weekend before Christmas.",
+  "take": "Managing street unrest while protecting holiday retail is a delicate balance for Paris.",
+  "sources": "France 24, Al Jazeera, DW",
+  "caption": "France deployed around 70,000 police officers and gendarmes nationwide as demonstrators planned mass rallies against the rising cost of living.\n\nThe massive security operation comes on the final shopping weekend before Christmas, leading authorities to ban several gatherings and board up storefronts to avoid disruptions and property damage in city centres.\n\nWith living costs biting across major global economies, do heavy restrictions calm public anger or fuel it further?\n\nSources: France 24, Al Jazeera, DW\n\n#france #paris #worldnews #costofliving #europe #globalnews #trendwala",
+  "image_prompt": "Cinematic wide-angle view of an empty Parisian boulevard at twilight, wet cobblestones reflecting glowing street lamps and soft blue emergency vehicle beacons in the distance, closed boutique storefronts lined with subtle holiday decor, atmospheric winter fog, moody and dramatic urban atmosphere, photorealistic, no people, no faces, no text",
+  "focus_y": 0.45,
+  "mood": "news",
+  "facts_checked": [
+   {
+    "fact": "France deployed 70,000 police and security personnel nationwide ahead of demonstrations.",
+    "outlets": [
+     "France 24",
+     "Al Jazeera",
+     "DW"
+    ]
+   },
+   {
+    "fact": "The security clampdown and restrictions target protests over living costs during the pre-Christmas weekend.",
+    "outlets": [
+     "DW",
+     "Hindustan Times",
+     "WION"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261219-2330-cf7c5d.mp4",
+ "own_photo": false,
+ "facts_checked": [
+  {
+   "fact": "France deployed 70,000 police and security personnel nationwide ahead of demonstrations.",
+   "outlets": [
+    "France 24",
+    "Al Jazeera",
+    "DW"
+   ]
+  },
+  {
+   "fact": "The security clampdown and restrictions target protests over living costs during the pre-Christmas weekend.",
+   "outlets": [
+    "DW",
+    "Hindustan Times",
+    "WION"
+   ]
+  }
+ ],
+ "created": "2026-12-19T23:30:43.562199+05:30"
+}
