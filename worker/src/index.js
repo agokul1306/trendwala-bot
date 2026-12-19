@@ -1,7 +1,7 @@
 // Trendwala approval + publishing worker (Cloudflare Workers free plan).
 // Telegram button tap -> Instagram Graph API publish. Weekly cron refreshes the Instagram token.
 
-const IG = "https://graph.instagram.com";
+const igHost = (env) => env.IG_HOST || "https://graph.facebook.com";
 
 async function tg(env, method, body) {
   const r = await fetch(`https://api.telegram.org/bot${env.TG_BOT_TOKEN}/${method}`, {
@@ -16,14 +16,14 @@ async function igToken(env) {
 
 async function igPost(env, path, params) {
   const body = new URLSearchParams({ ...params, access_token: await igToken(env) });
-  const r = await fetch(`${IG}/${env.IG_API_VERSION}/${path}`, { method: "POST", body });
+  const r = await fetch(`${igHost(env)}/${env.IG_API_VERSION}/${path}`, { method: "POST", body });
   const j = await r.json();
   if (!r.ok || j.error) throw new Error(`${path}: ${JSON.stringify(j.error || j)}`);
   return j;
 }
 
 async function igGet(env, path, fields) {
-  const r = await fetch(`${IG}/${env.IG_API_VERSION}/${path}?fields=${fields}&access_token=${await igToken(env)}`);
+  const r = await fetch(`${igHost(env)}/${env.IG_API_VERSION}/${path}?fields=${fields}&access_token=${await igToken(env)}`);
   return r.json();
 }
 
@@ -86,9 +86,10 @@ export default {
     return new Response("Trendwala worker is running");
   },
 
-  // Instagram long-lived tokens last 60 days; refresh weekly.
+  // Instagram-login tokens last 60 days; refresh weekly. System-user tokens need no refresh.
   async scheduled(event, env) {
-    const r = await fetch(`${IG}/refresh_access_token?grant_type=ig_refresh_token&access_token=${await igToken(env)}`);
+    if (igHost(env).includes("graph.facebook.com")) return;  // system-user tokens never expire
+    const r = await fetch(`${igHost(env)}/refresh_access_token?grant_type=ig_refresh_token&access_token=${await igToken(env)}`);
     const j = await r.json();
     if (j.access_token) {
       await env.KV.put("ig_token", j.access_token);

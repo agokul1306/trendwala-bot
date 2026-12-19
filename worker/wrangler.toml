@@ -11,6 +11,7 @@ id = "PASTE_KV_NAMESPACE_ID"
 
 [vars]
 IG_API_VERSION = "v23.0"
+IG_HOST = "https://graph.facebook.com"
 RAW_BASE = "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/trendwala-bot/main"
 # Secrets (set with `npx wrangler secret put NAME`, never written here):
 # TG_BOT_TOKEN, TG_ADMIN_CHAT_ID, TG_WEBHOOK_SECRET, IG_TOKEN, IG_USER_ID
