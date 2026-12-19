@@ -3,8 +3,8 @@ import base64, os
 import requests
 
 MODEL = os.environ.get("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-1-schnell")
-STYLE = (", cinematic editorial illustration, photorealistic, dramatic lighting, rich colour, "
-         "deep indigo and saffron tones, high detail, no text, no letters, no logos, no watermark")
+STYLE = (", professional press photograph, photorealistic, 35mm lens, shallow depth of field, natural "
+         "dramatic light, rich colour, high detail, no readable text, no logos, no watermark, no close-up faces")
 
 def generate(prompt):
     acct, token = os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]

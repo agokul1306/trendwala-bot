@@ -109,66 +109,204 @@ def icon(x, y, s):
 <polygon points="102,4 78,13 98,32" fill="#FFF"/>
 </g>'''
 
-def layout(card):
-    width = X1 - X0
-    for size in (118, 106, 96, 86, 78, 70):
-        head = wrap(card["headline"].upper(), HEAD, size, width)
-        if len(head) <= 4 and size * 0.98 * len(head) <= 400: break
-    ctx = wrap(card["context"], "Inter-Medium.otf", 31, width)[:2]
-    take = wrap(card["take"], "Inter-SemiBold.otf", 30, width - 70)[:2]
+TEAM = {  # team colours for the scoreboard (fallback: brand colours)
+    "india": "#1C4FD0", "sri lanka": "#0B2A6F", "australia": "#F6C700", "england": "#C8102E", "pakistan": "#0B6E3A",
+    "south africa": "#007A4D", "new zealand": "#111111", "bangladesh": "#006A4E", "west indies": "#7B1E3A",
+    "afghanistan": "#1554A3", "csk": "#FDB913", "chennai super kings": "#FDB913", "mi": "#004BA0",
+    "mumbai indians": "#004BA0", "rcb": "#D11D27", "kkr": "#3A225D", "srh": "#F26522", "dc": "#17449B",
+    "pbks": "#DD1F2D", "rr": "#EA1A85", "gt": "#1B2133", "lsg": "#0057E2", "chennaiyin": "#1F4FA0",
+}
+
+
+def team_colour(name, i):
+    return TEAM.get((name or "").strip().lower(), [SAFF, MAG][i % 2])
+
+
+def take_block(card, bottom):
+    take = wrap(card["take"], "Inter-SemiBold.otf", 30, X1 - X0 - 70)[:2]
+    h = 54 + 42 * len(take)
+    top = bottom - h
+    svg = (f'{icon(X0, top + 4, 0.44)}'
+           f'<text x="{X0 + 62}" y="{top + 36}" font-family="Inter" font-weight="800" font-size="25" fill="{SAFF}">Trendwala take</text>'
+           + "".join(f'<text x="{X0 + 62}" y="{top + 82 + 42 * i}" font-family="Inter" font-weight="600" font-size="30" '
+                     f'fill="{CREAM}">{esc(l)}</text>' for i, l in enumerate(take)))
+    return svg, top
+
+
+def headline_block(text, bottom, sizes=(118, 106, 96, 86, 78, 70), max_lines=4, max_h=400):
+    for size in sizes:
+        head = wrap(text.upper(), HEAD, size, X1 - X0)
+        if len(head) <= max_lines and size * 0.98 * len(head) <= max_h: break
+    lh = round(size * 0.98)
+    svg = "".join(f'<text x="{X0}" y="{bottom - lh * (len(head) - 1 - i):.0f}" font-family="Anton" font-size="{size}" '
+                  f'letter-spacing="0.5">{rich(l)}</text>' for i, l in enumerate(head))
+    return svg, bottom - lh * (len(head) - 1) - size * 0.82
+
+
+def ctx_lines(text):
+    return wrap(text, "Inter-Medium.otf", 31, X1 - X0)[:2]
+
+
+def ctx_block(text, top):
+    svg = "".join(f'<text x="{X0}" y="{top + 32 + 42 * i}" font-family="Inter" font-weight="500" font-size="31" '
+                  f'fill="{CREAM}" fill-opacity="0.88">{esc(l)}</text>' for i, l in enumerate(ctx_lines(text)))
+    return svg
+
+
+# ---------- middle sections: each returns (svg, top_y_of_text_area) ----------
+
+def mid_standard(card, bottom):
     sv = (card.get("sticker_value") or "").strip().replace("-", "–")
-    stat = sv if any(ch.isdigit() for ch in sv) else ""
-    return dict(size=size, head=head, ctx=ctx, take=take, stat=stat)
+    parts, y = [], bottom
+    if any(ch.isdigit() for ch in sv):
+        sh = 112
+        y -= sh
+        nw = tw(sv, HEAD, 96) + 8
+        parts.append(
+            f'<rect x="{X0}" y="{y}" width="{X1 - X0}" height="{sh}" rx="20" fill="#FFFFFF" fill-opacity="0.06"/>'
+            f'<rect x="{X0}" y="{y}" width="8" height="{sh}" rx="4" fill="{SAFF}"/>'
+            f'<text x="{X0 + 34}" y="{y + 92}" font-family="Anton" font-size="96" fill="{SAFF}">{esc(sv)}</text>'
+            f'<text x="{X0 + 34 + nw + 22}" y="{y + 66}" font-family="Inter" font-weight="700" font-size="30" '
+            f'fill="{CREAM}">{esc(card.get("sticker_label", ""))}</text>')
+        y -= 26
+    y -= 42 * len(ctx_lines(card["context"]))
+    parts.append(ctx_block(card["context"], y))
+    h, top = headline_block(card["headline"], y - 34)
+    parts.append(h)
+    return "\n".join(parts), top
+
+
+def mid_score(card, bottom):
+    """Sports scoreboard: two teams, scores, result, top performers."""
+    sc = card.get("score") or {}
+    a, b = sc.get("team_a", ""), sc.get("team_b", "")
+    if not (a and b): raise ValueError("no teams")
+    sa, sb = sc.get("score_a", ""), sc.get("score_b", "")
+    stars = list(sc.get("stars") or [])[:3]
+    parts, y = [], bottom
+    if stars:
+        y -= 56
+        x = X0
+        for st in stars:
+            w = tw(st, "Inter-Bold.otf", 27) + 44
+            if x + w > X1: break
+            parts.append(f'<rect x="{x}" y="{y}" width="{w}" height="56" rx="28" fill="#FFFFFF" fill-opacity="0.1"/>'
+                         f'<text x="{x + 22}" y="{y + 38}" font-family="Inter" font-weight="700" font-size="27" '
+                         f'fill="{CREAM}">{esc(st)}</text>')
+            x += w + 14
+        y -= 24
+    res = sc.get("result", "")
+    if res:
+        y -= 40
+        parts.append(f'<text x="{X0}" y="{y + 32}" font-family="Inter" font-weight="800" font-size="32" fill="{SAFF}">{esc(res)}</text>')
+        y -= 22
+    ph = 230
+    y -= ph
+    mid = (X0 + X1) / 2
+    parts.append(f'<rect x="{X0}" y="{y}" width="{X1 - X0}" height="{ph}" rx="26" fill="#0B0820" fill-opacity="0.72"/>')
+    for i, (team, score) in enumerate(((a, sa), (b, sb))):
+        x = X0 + 44 if i == 0 else X1 - 44
+        anchor = "start" if i == 0 else "end"
+        bar_x = X0 if i == 0 else X1 - 10
+        parts.append(f'<rect x="{bar_x}" y="{y}" width="10" height="{ph}" rx="5" fill="{team_colour(team, i)}"/>')
+        tsize = 40 if tw(team.upper(), HEAD, 40) < 360 else 30
+        parts.append(f'<text x="{x}" y="{y + 66}" font-family="Anton" font-size="{tsize}" letter-spacing="1" '
+                     f'text-anchor="{anchor}" fill="{CREAM}">{esc(team.upper())}</text>')
+        ssize = 92 if tw(score, HEAD, 92) < 370 else 64
+        parts.append(f'<text x="{x}" y="{y + 180}" font-family="Anton" font-size="{ssize}" text-anchor="{anchor}" '
+                     f'fill="#FFFFFF">{esc(score)}</text>')
+    parts.append(f'<circle cx="{mid}" cy="{y + ph / 2}" r="34" fill="{SAFF}"/>'
+                 f'<text x="{mid}" y="{y + ph / 2 + 12}" text-anchor="middle" font-family="Anton" font-size="34" fill="{IND}">VS</text>')
+    h, top = headline_block(card["headline"], y - 30, sizes=(96, 86, 78, 70, 62), max_lines=3, max_h=290)
+    parts.append(h)
+    return "\n".join(parts), top
+
+
+def mid_poster(card, bottom):
+    """Cinema: big figure (box office, rating, release date), film title, context."""
+    po = card.get("poster") or {}
+    fig, label, title = po.get("figure", ""), po.get("label", ""), po.get("title", "")
+    if not fig: raise ValueError("no figure")
+    parts, y = [], bottom
+    y -= 42 * len(ctx_lines(card["context"]))
+    parts.append(ctx_block(card["context"], y))
+    y -= 30
+    fsize = 150 if tw(fig, HEAD, 150) < X1 - X0 else 110
+    parts.append(f'<text x="{X0}" y="{y}" font-family="Anton" font-size="{fsize}" fill="{SAFF}">{esc(fig)}</text>')
+    parts.append(f'<text x="{X0 + 4}" y="{y - fsize * 0.86 - 14:.0f}" font-family="Inter" font-weight="800" font-size="28" '
+                 f'letter-spacing="3" fill="{MAG}">{esc(label.upper())}</text>')
+    y -= fsize * 0.86 + 66
+    h, top = headline_block(card["headline"], y, sizes=(96, 86, 78, 70, 62), max_lines=3, max_h=300)
+    parts.append(h)
+    if title:
+        parts.append(f'<text x="{X0}" y="{top - 22:.0f}" font-family="Inter" font-weight="800" font-size="30" '
+                     f'letter-spacing="2" fill="{CREAM}" fill-opacity="0.85">{esc(title.upper())}</text>')
+        top -= 56
+    return "\n".join(parts), top
+
+
+def mid_statement(card, bottom):
+    """Politics: one big key point (a summary, never a made-up quote), who it is about, context."""
+    st = card.get("statement") or {}
+    who, point = st.get("who", ""), st.get("point", "")
+    if not point: raise ValueError("no point")
+    parts, y = [], bottom
+    y -= 42 * len(ctx_lines(card["context"]))
+    parts.append(ctx_block(card["context"], y))
+    y -= 40
+    ps = 54
+    lines = wrap(point, "Inter-ExtraBold.otf", ps, X1 - X0 - 40)
+    if len(lines) > 3:
+        ps = 46
+        lines = wrap(point, "Inter-ExtraBold.otf", ps, X1 - X0 - 40)[:4]
+    lh = ps * 1.22
+    blk = lh * len(lines) + 24
+    y -= blk
+    parts.append(f'<rect x="{X0}" y="{y:.0f}" width="8" height="{blk:.0f}" rx="4" fill="{SAFF}"/>')
+    for i, l in enumerate(lines):
+        parts.append(f'<text x="{X0 + 34}" y="{y + ps + i * lh:.0f}" font-family="Inter" font-weight="800" '
+                     f'font-size="{ps}">{rich(l, base="#FFFFFF")}</text>')
+    if who:
+        y -= 26
+        parts.append(f'<text x="{X0}" y="{y:.0f}" font-family="Inter" font-weight="800" font-size="28" letter-spacing="2" '
+                     f'fill="{SAFF}">{esc(who.upper())}</text>')
+        y -= 44
+    h, top = headline_block(card["headline"], y - 6, sizes=(86, 78, 70, 62), max_lines=2, max_h=170)
+    parts.append(h)
+    return "\n".join(parts), top
+
+
+MIDDLES = {"standard": mid_standard, "score": mid_score, "poster": mid_poster, "statement": mid_statement}
+
 
 def render(card, img_bytes, out_png, focus=(0.5, 0.4), breaking=False, credit="AI illustration", part="all"):
-    """part: "all" = finished card, "bg" = photo + fades only, "fg" = text layer on transparent background."""
-    p = layout(card)
-    size, lh = p["size"], round(p["size"] * 0.98)
+    """part: "all" = finished card, "bg" = photo + fades only, "fg" = text layer on transparent background.
+    card["template"] picks the middle section: standard | score | poster | statement."""
     tag_bg, tag_fg = CAT.get(card["category"], (MAG, "#FFFFFF"))
-
-    # ---- build from the bottom up ----
     y = 1238                                    # footer divider
-    take_h = 54 + 42 * len(p["take"])
-    take_top = y - 30 - take_h
-    stat_h = 112 if p["stat"] else 0
-    stat_top = take_top - (26 + stat_h if stat_h else 0)
-    ctx_top = stat_top - 26 - 42 * len(p["ctx"])
-    head_base_last = ctx_top - 34
-    head_top = head_base_last - lh * (len(p["head"]) - 1) - size * 0.82
-    if head_top < 330:
-        raise ValueError(f"card text too long (headline starts at {head_top:.0f}px)")
-    fade_from = max(160, head_top - 330)
-
+    take, take_top = take_block(card, y - 30)
+    try:
+        mid, top = MIDDLES.get(card.get("template", "standard"), mid_standard)(card, take_top - 30)
+        if top < 300: raise ValueError("too tall")
+    except (ValueError, KeyError, TypeError) as e:
+        print(f"[render] template fallback to standard: {e}")
+        mid, top = mid_standard(card, take_top - 30)
+    if top < 300:
+        raise ValueError(f"card text too long (starts at {top:.0f}px)")
+    fade_from = max(140, top - 330)
     data = cover(img_bytes, H, focus[0], min(0.5, focus[1]))
-    head = "".join(
-        f'<text x="{X0}" y="{head_base_last - lh * (len(p["head"]) - 1 - i):.0f}" font-family="Anton" '
-        f'font-size="{size}" letter-spacing="0.5">{rich(l)}</text>' for i, l in enumerate(p["head"]))
-    ctx = "".join(f'<text x="{X0}" y="{ctx_top + 32 + 42 * i}" font-family="Inter" font-weight="500" font-size="31" '
-                  f'fill="{CREAM}" fill-opacity="0.88">{esc(l)}</text>' for i, l in enumerate(p["ctx"]))
-
-    stat = ""
-    if p["stat"]:
-        nw = tw(p["stat"], HEAD, 96) + 8
-        stat = f'''<rect x="{X0}" y="{stat_top}" width="{X1 - X0}" height="{stat_h}" rx="20" fill="#FFFFFF" fill-opacity="0.06"/>
-<rect x="{X0}" y="{stat_top}" width="8" height="{stat_h}" rx="4" fill="{SAFF}"/>
-<text x="{X0 + 34}" y="{stat_top + 92}" font-family="Anton" font-size="96" fill="{SAFF}">{esc(p["stat"])}</text>
-<text x="{X0 + 34 + nw + 22}" y="{stat_top + 66}" font-family="Inter" font-weight="700" font-size="30" fill="{CREAM}">{esc(card.get("sticker_label", ""))}</text>'''
-
-    take = (f'{icon(X0, take_top + 4, 0.44)}'
-            f'<text x="{X0 + 62}" y="{take_top + 36}" font-family="Inter" font-weight="800" font-size="25" fill="{SAFF}">Trendwala take</text>'
-            + "".join(f'<text x="{X0 + 62}" y="{take_top + 82 + 42 * i}" font-family="Inter" font-weight="600" font-size="30" '
-                      f'fill="{CREAM}">{esc(l)}</text>' for i, l in enumerate(p["take"])))
 
     cat = card["category"]
     cat_w = int(tw(cat, "Inter-ExtraBold.otf", 25) + 40)
-    tags = f'''<rect x="{X1 - cat_w}" y="58" width="{cat_w}" height="48" rx="10" fill="{tag_bg}"/>
-<text x="{X1 - cat_w / 2}" y="91" text-anchor="middle" font-family="Inter" font-weight="800" font-size="25" fill="{tag_fg}">{esc(cat)}</text>'''
+    tags = (f'<rect x="{X1 - cat_w}" y="58" width="{cat_w}" height="48" rx="10" fill="{tag_bg}"/>'
+            f'<text x="{X1 - cat_w / 2}" y="91" text-anchor="middle" font-family="Inter" font-weight="800" font-size="25" '
+            f'fill="{tag_fg}">{esc(cat)}</text>')
     if breaking:
         bw = 196
         bx = X1 - cat_w - 12 - bw
-        tags += f'''<rect x="{bx}" y="58" width="{bw}" height="48" rx="10" fill="#E11D2E"/>
-<circle cx="{bx + 26}" cy="82" r="8" fill="#FFFFFF"/>
-<text x="{bx + 44}" y="91" font-family="Inter" font-weight="800" font-size="25" fill="#FFFFFF">BREAKING</text>'''
+        tags += (f'<rect x="{bx}" y="58" width="{bw}" height="48" rx="10" fill="#E11D2E"/>'
+                 f'<circle cx="{bx + 26}" cy="82" r="8" fill="#FFFFFF"/>'
+                 f'<text x="{bx + 44}" y="91" font-family="Inter" font-weight="800" font-size="25" fill="#FFFFFF">BREAKING</text>')
 
     defs = f'''<defs>
  <linearGradient id="tile" x1="0.05" y1="0" x2="0.95" y2="1"><stop offset="0" stop-color="{SAFF}"/><stop offset="0.6" stop-color="{MAG}"/><stop offset="1" stop-color="{VIO}"/></linearGradient>
@@ -187,9 +325,7 @@ def render(card, img_bytes, out_png, focus=(0.5, 0.4), breaking=False, credit="A
 <text x="{X0 + 66}" y="94" font-family="Unbounded" font-weight="900" font-size="30" letter-spacing="-1" fill="#FFFFFF">trendwala</text>
 <text x="{X0 + 66}" y="124" font-family="Inter" font-weight="600" font-size="20" fill="#FFFFFF" fill-opacity="0.75">{esc(card["date"])}</text>
 {tags}
-{head}
-{ctx}
-{stat}
+{mid}
 {take}
 <line x1="{X0}" y1="{y}" x2="{X1}" y2="{y}" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
 <text x="{X0}" y="{y + 44}" font-family="Inter" font-weight="500" font-size="21" fill="{QUIET}">{esc("Source: " + card["sources"])}</text>

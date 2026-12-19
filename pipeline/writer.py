@@ -174,9 +174,22 @@ CARD FIELDS (keep within limits)
 - date: the date of the event, like "16 Dec 2026".
 - caption: Instagram caption, 3 short paragraphs: the news, why it matters, a question to the
   reader. Then "Sources: ..." line, then 8-12 relevant hashtags including #trendwala. Max 1500 chars.
-- image_prompt: a cinematic, photorealistic illustration of the THEME (objects, places, symbols).
-  No real people, no faces, no logos, no text, no flags of political parties. Vertical-friendly
-  composition, subject in the upper-middle, dramatic lighting, vivid colours.
+- image_prompt: a realistic, news-photo-style SCENE of where/what the story is about: the stadium under
+  lights, the film premiere stage, the Chennai street, the assembly building, the factory floor, the
+  phone on a desk. Shot like a press photographer: natural light or floodlights, shallow depth of field,
+  35mm look. People only as distant silhouettes or from behind; no recognisable faces, no logos, no text,
+  no party flags. Main subject in the upper-middle of the frame.
+- template: pick ONE:
+    "score"     sports results. Fill "score": {"team_a","score_a","team_b","score_b","result",
+                "stars": up to 3 short chips like "Gill 112*"}. Every score and figure must be confirmed by
+                two outlets; if not, use "standard".
+    "poster"    cinema / OTT / box office. Fill "poster": {"title": film name, "figure": the key number
+                (e.g. "₹230 Cr", "4.5/5", "Jan 14"), "label": what the figure is (e.g. "India gross, 2 days")}.
+                Figure must be confirmed by two outlets; if outlets differ, give the range or use "standard".
+    "statement" politics / government decisions. Fill "statement": {"who": the person, party or body,
+                "point": the decision or claim summarised in your own words (max 110 characters)}. This is
+                a summary, NEVER a quotation.
+    "standard"  everything else (uses sticker_value / sticker_label).
 - focus_y: 0.3-0.6, where the main subject sits vertically in the image.
 - mood: background music for the Reel: "energetic" (sport, big wins, breaking), "news" (serious,
   politics, policy, tragedy), or "upbeat" (cinema, tech, viral, celebrations).
@@ -185,7 +198,7 @@ Return JSON only:
 {{"category": {json.dumps(pick['category']) if pick.get('category') else 'one of ["Tamil Nadu","Politics","Sports","Cinema","Tech","Business","Events","Viral","India","World"]'},
 "sensitive": bool (politics, religion, death, crime, disaster), "date": str, "sticker_label": str, "sticker_value": str,
 "headline": str, "context": str, "take": str, "sources": str, "caption": str,
-"image_prompt": str, "focus_y": float, "mood": str, "facts_checked": [{{"fact": str, "outlets": [str]}}]}}"""
+"image_prompt": str, "focus_y": float, "mood": str, "template": str, "score": {{}}, "poster": {{}}, "statement": {{}}, "facts_checked": [{{"fact": str, "outlets": [str]}}]}}"""
     try:
         return _call_json(prompt, search=USE_SEARCH)
     except requests.HTTPError as e:
