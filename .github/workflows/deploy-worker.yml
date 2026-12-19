@@ -38,8 +38,9 @@ jobs:
           TG_WEBHOOK_SECRET: ${{ secrets.TG_WEBHOOK_SECRET }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
         run: |
-          for k in TG_BOT_TOKEN TG_ADMIN_CHAT_ID TG_WEBHOOK_SECRET IG_TOKEN IG_USER_ID; do
+          for k in TG_BOT_TOKEN TG_ADMIN_CHAT_ID TG_WEBHOOK_SECRET IG_TOKEN IG_USER_ID GH_DISPATCH_TOKEN; do
             v="${!k}"
             if [ -n "$v" ]; then printf '%s' "$v" | npx -y wrangler@4 secret put "$k"; else echo "skip $k (not set yet)"; fi
           done

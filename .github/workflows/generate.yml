@@ -1,9 +1,8 @@
 name: Generate Trendwala cards
 
 on:
-  schedule:
-    # 07:37, 11:37, 15:37 and 19:37 IST (cron is in UTC)
-    - cron: "7 2,6,10,14 * * *"
+  # Started 4x a day (07:37, 11:37, 15:37, 19:37 IST) by the Cloudflare Worker's cron,
+  # because GitHub's own schedule skips runs. Can also be run by hand.
   workflow_dispatch:
     inputs:
       posts:

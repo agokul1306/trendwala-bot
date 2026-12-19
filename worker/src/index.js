@@ -88,6 +88,19 @@ export default {
 
   // Instagram-login tokens last 60 days; refresh weekly. System-user tokens need no refresh.
   async scheduled(event, env) {
+    if (event.cron !== env.TOKEN_REFRESH_CRON) {
+      // Card-making schedule: start the GitHub workflow (GitHub's own cron is unreliable).
+      const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/actions/workflows/generate.yml/dispatches`, {
+        method: "POST",
+        headers: { Authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`, Accept: "application/vnd.github+json",
+                   "User-Agent": "trendwala-worker", "content-type": "application/json" },
+        body: JSON.stringify({ ref: "main", inputs: { posts: "1" } }),
+      });
+      if (r.status !== 204) {
+        await tg(env, "sendMessage", { chat_id: env.TG_ADMIN_CHAT_ID, text: `Could not start card run: ${r.status} ${await r.text()}` });
+      }
+      return;
+    }
     if (igHost(env).includes("graph.facebook.com")) return;  // system-user tokens never expire
     const r = await fetch(`${igHost(env)}/refresh_access_token?grant_type=ig_refresh_token&access_token=${await igToken(env)}`);
     const j = await r.json();
