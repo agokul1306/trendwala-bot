@@ -96,17 +96,28 @@ def next_steps(summary):
         prompt = ("You are the growth strategist for @trendwala_in, an Instagram news page focused on Tamil Nadu, "
                   "then sports, cinema, tech, politics, events and viral stories. It posts automatically as Reels "
                   "with voiceover. From the stats below, give exactly 3 specific, practical next steps for the "
-                  "next 24 hours (what to post more or less of, when, which format, what to try). Each under 140 "
-                  "characters. If data is thin, say what to test. Return JSON {\"steps\": [str, str, str]}.\n\n"
+                  "next 24 hours (what to post more or less of, when, which format, what to try). Each step is one full "
+                  "sentence of 70-150 characters that says what to do AND why, e.g. 'Post 2 extra Tamil Nadu politics "
+                  "Reels between 7 and 10 PM: that window and topic got the most shares this week.' If reach is near "
+                  "zero, the page is not being discovered yet: focus on discovery (hashtags, Reels consistency, local "
+                  "Chennai/Tamil Nadu stories, collaborations) rather than comparing tiny numbers. "
+                  "Return JSON {\"steps\": [str, str, str]}.\n\n"
                   + json.dumps(summary, ensure_ascii=False)[:6000])
-        steps = writer._call_json(prompt).get("steps") or []
-        if steps: return [str(s)[:200] for s in steps[:3]]
+        steps = [str(x).strip() for x in (writer._call_json(prompt).get("steps") or [])]
+        if len(steps) >= 3 and all(len(x) >= 40 for x in steps[:3]):
+            return [x[:220] for x in steps[:3]]
+        print(f"[analytics] next steps too thin, using fallback: {steps}")
     except Exception as e:
         print(f"[analytics] next steps fallback: {e}")
     steps = []
-    if summary.get("best_category"): steps.append(f"Lean into {summary['best_category']}: it gets the best response so far.")
-    if summary.get("best_hours"): steps.append(f"Your strongest window so far is {summary['best_hours']} IST.")
-    steps.append("Keep posting 6-10 Reels a day; reach on a new page grows with consistency.")
+    if (summary.get("avg_reach_7d") or 0) < 20:
+        steps.append("Reach is near zero, so the page isn't being discovered yet: keep 6-10 Reels a day going for a full week.")
+        steps.append("Share today's best Reel to your own Story and WhatsApp groups; early views help Instagram test it wider.")
+    if summary.get("best_category"):
+        steps.append(f"Post more {summary['best_category']} stories: they have the best response so far.")
+    if summary.get("best_hours"):
+        steps.append(f"Your strongest posting window so far is {summary['best_hours']} IST; make sure big stories land there.")
+    steps.append("Keep Tamil Nadu stories first in line: local news gets shared more inside local networks.")
     return steps[:3]
 
 
