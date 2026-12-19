@@ -1,0 +1,63 @@
+{
+ "id": "20261219-1808-61d6af",
+ "title": "Trump Threatens to Pull US Troops from South Korea",
+ "category": "World",
+ "score": 90,
+ "sensitive": true,
+ "caption": "US President Donald Trump has threatened to withdraw American military forces from South Korea unless a new agreement on trade deficits and defence costs is reached.\n\nSouth Korea has long relied on the US military presence for regional security, making this ultimatum a major potential shift for East Asian geopolitics and economic relations.\n\nDo you think trade balances should influence long-standing military alliances?\n\nSources: Reuters, The Guardian, Al Jazeera\n\n#trendwala #SouthKorea #US #Geopolitics #Trump #WorldNews #Military #Trade #EastAsia #InternationalNews",
+ "image": "docs/cards/20261219-1808-61d6af.png",
+ "card": {
+  "category": "World",
+  "date": "19 Dec 2026",
+  "sticker_label": "Trade & Defence",
+  "sticker_value": "Troops",
+  "headline": "Trump threatens to [pull US troops] from South Korea",
+  "context": "Trump linked the presence of American forces to trade deal negotiations and defence cost-sharing agreements between the two nations.",
+  "take": "Global security alliances are increasingly being weighed strictly on trade balance sheets.",
+  "sources": "Reuters, The Guardian, Al Jazeera",
+  "caption": "US President Donald Trump has threatened to withdraw American military forces from South Korea unless a new agreement on trade deficits and defence costs is reached.\n\nSouth Korea has long relied on the US military presence for regional security, making this ultimatum a major potential shift for East Asian geopolitics and economic relations.\n\nDo you think trade balances should influence long-standing military alliances?\n\nSources: Reuters, The Guardian, Al Jazeera\n\n#trendwala #SouthKorea #US #Geopolitics #Trump #WorldNews #Military #Trade #EastAsia #InternationalNews",
+  "image_prompt": "A dramatic cinematic view of an empty military watchtower overlooking a misty ocean coastline at dawn. Silhouettes of naval vessels on the horizon under a stormy gray and golden sky. Photorealistic texture, dramatic lighting, high tension, no people, no faces, no logos, no flags, no text.",
+  "focus_y": 0.4,
+  "facts_checked": [
+   {
+    "fact": "Trump threatened to withdraw US troops from South Korea.",
+    "outlets": [
+     "Reuters",
+     "The Guardian",
+     "Al Jazeera",
+     "Euronews"
+    ]
+   },
+   {
+    "fact": "The troop pullout threat is conditioned on reaching a deal regarding trade deficit and defence costs.",
+    "outlets": [
+     "The Hindu",
+     "PBS",
+     "Euronews",
+     "The Japan Times"
+    ]
+   }
+  ]
+ },
+ "facts_checked": [
+  {
+   "fact": "Trump threatened to withdraw US troops from South Korea.",
+   "outlets": [
+    "Reuters",
+    "The Guardian",
+    "Al Jazeera",
+    "Euronews"
+   ]
+  },
+  {
+   "fact": "The troop pullout threat is conditioned on reaching a deal regarding trade deficit and defence costs.",
+   "outlets": [
+    "The Hindu",
+    "PBS",
+    "Euronews",
+    "The Japan Times"
+   ]
+  }
+ ],
+ "created": "2026-12-19T18:08:52.890936+05:30"
+}
