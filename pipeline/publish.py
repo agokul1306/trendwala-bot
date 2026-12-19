@@ -12,8 +12,12 @@ def _raw_base():
 
 def publish(meta):
     tok, ig = os.environ["IG_TOKEN"], os.environ["IG_USER_ID"]
+    url = f"{_raw_base()}/{meta['image']}"
+    for _ in range(20):                     # wait until GitHub serves the freshly pushed image
+        if requests.head(url, timeout=20).status_code == 200: break
+        time.sleep(3)
     r = requests.post(f"{GRAPH}/{ig}/media", timeout=60, data={
-        "image_url": f"{_raw_base()}/{meta['image']}", "caption": meta["caption"], "access_token": tok})
+        "image_url": url, "caption": meta["caption"], "access_token": tok})
     r.raise_for_status()
     cid = r.json()["id"]
     for _ in range(15):

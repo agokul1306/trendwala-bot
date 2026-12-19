@@ -30,6 +30,7 @@ THRESHOLD = int(os.environ.get("BREAKING_SCORE", "70"))
 QUIET_DAY_THRESHOLD = int(os.environ.get("QUIET_DAY_SCORE", "55"))
 QUIET_DAY_HOURS = float(os.environ.get("QUIET_DAY_HOURS", "4"))
 MIN_GAP_MIN = int(os.environ.get("MIN_GAP_MIN", "40"))
+PRIORITY_BOOST = int(os.environ.get("TN_BOOST", "18"))    # Tamil Nadu is the page's main focus
 MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "10"))
 QUIET_START, QUIET_END = int(os.environ.get("QUIET_START", "0")), int(os.environ.get("QUIET_END", "7"))
 
@@ -121,8 +122,9 @@ def collect(now, memory):
         print(f"[radar] trends failed: {ex}")
 
     # 2. Google News sections: how widely covered and how fresh
-    section_cat = {"india_top": None, "world": "World", "business": "Business", "sports": "Sports",
-                   "entertainment": "Entertainment", "tech": "Tech"}
+    section_cat = {"tamil_nadu": "Tamil Nadu", "chennai": "Tamil Nadu", "tn_hindu": "Tamil Nadu",
+                   "india_top": None, "kollywood": "Cinema", "entertainment": "Cinema", "sports": "Sports",
+                   "tech": "Tech", "business": "Business", "viral": "Viral", "world": "World"}
     for feed, cat in section_cat.items():
         try:
             r = requests.get(trends.FEEDS[feed], headers=trends.UA, timeout=20)
@@ -138,8 +140,13 @@ def collect(now, memory):
             if age < 1: pts += 15
             elif age < 3: pts += 8
             if feed == "india_top": pts += 5            # top of India front page
+            ecat = cat
+            if cat == "Tamil Nadu" or re.search(r"tamil nadu|chennai|madurai|coimbatore|trichy|salem|"
+                                                 r"tirunelveli|kollywood|stalin|vijay|tvk|dmk|aiadmk", title.lower()):
+                pts += PRIORITY_BOOST; ecat = ecat or "Tamil Nadu"
+            if feed == "tn_hindu" and n_out == 1: pts += 15   # single-outlet feed: judge by freshness
             add(title, " ".join(list(words(title))[:6]) or title, pts,
-                f"Google News {feed}: {n_out}+ outlets, {age:.1f}h old", cat)
+                f"Google News {feed}: {n_out}+ outlets, {age:.1f}h old", ecat)
 
     # combine: best single signal + bonus for being confirmed by several signals
     out = []

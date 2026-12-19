@@ -7,8 +7,10 @@ MODELS = [m.strip() for m in os.environ.get(
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 USE_SEARCH = os.environ.get("GEMINI_GROUNDING", "1") == "1"
 
-BRAND = """You are the editor of Trendwala (@trendwala_in), an Instagram news page for young Indians
-covering India and world news, trends and viral moments. Voice: plain English, punchy, factual,
+BRAND = """You are the editor of Trendwala (@trendwala_in), an Instagram news page for young people in
+Tamil Nadu and across India. Priority order: 1) Tamil Nadu news (Chennai, state politics, Kollywood,
+TN sport and events), 2) sports, 3) cinema, 4) tech, 5) national politics, 6) big events,
+7) viral moments, 8) major world news. Voice: plain English, punchy, factual,
 no clickbait lies, no hate, no defamation. Fact first, then a short smart take."""
 
 CF_TEXT_MODEL = os.environ.get("CF_TEXT_MODEL", "@cf/meta/llama-3.3-70b-instruct-fp8-fast")
@@ -125,7 +127,7 @@ a clear concrete number or fact for the sticker, and visual potential.
 Skip: stories we already covered (list below), pure speculation or rumours, graphic crime,
 celebrity personal tragedies, anything only one outlet reports, and stories that need a real
 person's photo to make sense.
-Prefer a mix of categories.
+Prefer Tamil Nadu stories when they are genuinely big; otherwise keep a mix of categories.
 
 Already covered recently:
 {json.dumps(recent_titles[-60:], ensure_ascii=False)}
@@ -134,7 +136,7 @@ Candidates:
 {json.dumps(cands, ensure_ascii=False)}
 
 Return JSON: {{"picks": [{{"title": str, "search_query": "3-6 word news search query",
-"category": one of ["India","World","Business","Tech","Cricket","Sports","Entertainment","Trends"],
+"category": one of ["Tamil Nadu","Politics","Sports","Cinema","Tech","Business","Events","Viral","India","World"],
 "score": int, "sensitive": bool (politics, religion, death, crime, disaster), "why": str}}]}}"""
     return _call_json(prompt)["picks"]
 
@@ -177,7 +179,7 @@ CARD FIELDS (keep within limits)
 - focus_y: 0.3-0.6, where the main subject sits vertically in the image.
 
 Return JSON only:
-{{"category": {json.dumps(pick['category']) if pick.get('category') else 'one of ["India","World","Business","Tech","Cricket","Sports","Entertainment","Trends"]'},
+{{"category": {json.dumps(pick['category']) if pick.get('category') else 'one of ["Tamil Nadu","Politics","Sports","Cinema","Tech","Business","Events","Viral","India","World"]'},
 "sensitive": bool (politics, religion, death, crime, disaster), "date": str, "sticker_label": str, "sticker_value": str,
 "headline": str, "context": str, "take": str, "sources": str, "caption": str,
 "image_prompt": str, "focus_y": float, "facts_checked": [{{"fact": str, "outlets": [str]}}]}}"""

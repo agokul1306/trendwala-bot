@@ -4,8 +4,16 @@ import feedparser, requests
 
 UA = {"User-Agent": "Mozilla/5.0 (TrendwalaBot; +https://instagram.com/trendwala_in)"}
 GN = "hl=en-IN&gl=IN&ceid=IN:en"
+def _search(q):
+    return f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:1d')}&{GN}"
+
 FEEDS = {
     "google_trends_in": "https://trends.google.com/trending/rss?geo=IN",
+    "tamil_nadu": _search("Tamil Nadu"),
+    "chennai": _search("Chennai"),
+    "tn_hindu": "https://www.thehindu.com/news/national/tamil-nadu/feeder/default.rss",
+    "kollywood": _search("Tamil cinema OR Kollywood"),
+    "viral": _search("viral video India"),
     "india_top": f"https://news.google.com/rss?{GN}",
     "world": f"https://news.google.com/rss/headlines/section/topic/WORLD?{GN}",
     "business": f"https://news.google.com/rss/headlines/section/topic/BUSINESS?{GN}",

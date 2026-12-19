@@ -34,7 +34,7 @@ jobs:
       TOPIC: ${{ github.event.inputs.topic }}
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
-      AUTO_POST: ${{ vars.AUTO_POST || 'off' }}
+      AUTO_POST: ${{ vars.AUTO_POST || 'all' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

@@ -57,7 +57,7 @@ def make_card(p, now, hist):
     img = imagegen.generate(card["image_prompt"])
     pid = now.strftime("%Y%m%d-%H%M") + "-" + hashlib.md5(p["title"].encode()).hexdigest()[:6]
     png = os.path.join(CARDS, pid + ".png")
-    render.render(card, img, png, focus=(0.5, float(card.get("focus_y", 0.45))))
+    render.render(card, img, png, focus=(0.5, float(card.get("focus_y", 0.4))), breaking=bool(p.get("breaking")))
     sensitive = bool(p.get("sensitive") or card.get("sensitive"))
     meta = {"id": pid, "title": p["title"], "category": card["category"], "score": p.get("score"),
             "sensitive": sensitive, "breaking": bool(p.get("breaking")), "signals": p.get("signals"),
