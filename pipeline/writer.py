@@ -96,9 +96,27 @@ def _call_json(prompt, **kw):
         print(f"[writer] reply was not valid JSON ({e}); retrying once")
         return _json(_call(prompt + "\n\nReturn ONLY one valid JSON object. Escape newlines inside strings as \\n.", **kw))
 
+def learnings():
+    """What the analytics loop has learned (state/learning.json), as a short prompt section."""
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "state", "learning.json")
+    try:
+        L = json.load(open(p))
+    except Exception:
+        return ""
+    lines = []
+    if L.get("category_rank"):
+        lines.append("Categories by audience response (best first): " + ", ".join(L["category_rank"]))
+    if L.get("top_headlines"):
+        lines.append("Headlines that performed best: " + " | ".join(L["top_headlines"][:5]))
+    if L.get("weak_headlines"):
+        lines.append("Headlines that performed worst (avoid this style): " + " | ".join(L["weak_headlines"][:3]))
+    if L.get("notes"):
+        lines.append("Notes: " + " ".join(L["notes"][:4]))
+    return ("\nWHAT OUR AUDIENCE RESPONDS TO (from our own Instagram insights):\n" + "\n".join(lines) + "\n") if lines else ""
+
 def pick(cands, recent_titles, n=3):
     prompt = f"""{BRAND}
-
+{learnings()}
 Below are today's trending candidates (Google Trends India + Google News India/world sections).
 Pick the {n} best stories for an Instagram news card right now.
 
@@ -123,7 +141,10 @@ Return JSON: {{"picks": [{{"title": str, "search_query": "3-6 word news search q
 def write(pick, evidence, today):
     prompt = f"""{BRAND}
 
+{learnings()}
 Write one Trendwala news card about: {pick['title']}
+First decide if this is worth a post: skip pure rumours, graphic crime, celebrity personal
+tragedies, and anything you cannot confirm. Return {{"skip": "reason"}} in that case.
 Today's date: {today}
 
 EVIDENCE (headlines and snippets from different outlets):
@@ -156,7 +177,8 @@ CARD FIELDS (keep within limits)
 - focus_y: 0.3-0.6, where the main subject sits vertically in the image.
 
 Return JSON only:
-{{"category": "{pick['category']}", "date": str, "sticker_label": str, "sticker_value": str,
+{{"category": {json.dumps(pick['category']) if pick.get('category') else 'one of ["India","World","Business","Tech","Cricket","Sports","Entertainment","Trends"]'},
+"sensitive": bool (politics, religion, death, crime, disaster), "date": str, "sticker_label": str, "sticker_value": str,
 "headline": str, "context": str, "take": str, "sources": str, "caption": str,
 "image_prompt": str, "focus_y": float, "facts_checked": [{{"fact": str, "outlets": [str]}}]}}"""
     try:

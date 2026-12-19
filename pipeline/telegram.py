@@ -10,7 +10,9 @@ def _api(method, **kw):
 def send_for_approval(post_id, png_path, caption, meta):
     chat = os.environ["TG_ADMIN_CHAT_ID"]
     flag = "⚠️ SENSITIVE: check carefully\n" if meta.get("sensitive") else ""
-    head = f"{flag}🆕 {meta['category']} · score {meta.get('score','?')}\n{meta['title']}\n\n"
+    tag = "⚡ BREAKING" if meta.get("breaking") else "🆕"
+    why = ("\nWhy now: " + "; ".join(meta.get("signals") or [])[:300]) if meta.get("signals") else ""
+    head = f"{flag}{tag} {meta['category']} · score {meta.get('score','?')}\n{meta['title']}{why}\n\n"
     buttons = {"inline_keyboard": [[
         {"text": "✅ Approve & post", "callback_data": f"ok:{post_id}"},
         {"text": "❌ Reject", "callback_data": f"no:{post_id}"}]]}

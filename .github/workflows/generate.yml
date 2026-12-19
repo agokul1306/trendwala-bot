@@ -1,19 +1,22 @@
 name: Generate Trendwala cards
 
+# Manual run: make a card now, either on a topic you type or the editor's best pick.
+# (Normal posting is driven by the viral radar.)
 on:
-  # Started 4x a day (07:37, 11:37, 15:37, 19:37 IST) by the Cloudflare Worker's cron,
-  # because GitHub's own schedule skips runs. Can also be run by hand.
   workflow_dispatch:
     inputs:
       posts:
         description: "Cards to make this run"
         default: "1"
+      topic:
+        description: "Optional: a specific story to cover"
+        default: ""
 
 permissions:
   contents: write
 
 concurrency:
-  group: generate
+  group: pipeline
   cancel-in-progress: false
 
 jobs:
@@ -28,6 +31,10 @@ jobs:
       TG_ADMIN_CHAT_ID: ${{ secrets.TG_ADMIN_CHAT_ID }}
       POSTS_PER_RUN: ${{ github.event.inputs.posts || '1' }}
       PYTHONUNBUFFERED: "1"
+      TOPIC: ${{ github.event.inputs.topic }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      AUTO_POST: ${{ vars.AUTO_POST || 'off' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -45,7 +52,7 @@ jobs:
         run: |
           git config user.name "trendwala-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add docs state
-          git diff --cached --quiet || (git commit -m "cards $(date -u +%FT%H%M)" && git push)
+          git add docs state/history.json state/new_this_run.json
+          git diff --cached --quiet || (git commit -m "cards $(date -u +%FT%H%M)" && git pull -q --rebase && git push)
       - name: Send cards to Telegram for approval
         run: python pipeline/main.py notify

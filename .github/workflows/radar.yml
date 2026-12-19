@@ -1,0 +1,73 @@
+name: Viral radar
+
+# Started every 15 minutes by the Cloudflare Worker. Checks what is blowing up right now
+# and, when a story breaks out, makes its card immediately and sends it to Telegram.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUNBUFFERED: "1"
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+      TG_ADMIN_CHAT_ID: ${{ secrets.TG_ADMIN_CHAT_ID }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      AUTO_POST: ${{ vars.AUTO_POST || 'off' }}
+      BREAKING_SCORE: ${{ vars.BREAKING_SCORE || '70' }}
+      MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '10' }}
+      POSTS_PER_RUN: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Restore radar memory
+        uses: actions/cache/restore@v4
+        with:
+          path: state/radar.json
+          key: radar-${{ github.run_id }}
+          restore-keys: radar-
+      - name: Scan for breakouts
+        id: radar
+        run: python pipeline/radar.py
+      - name: Save radar memory
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: state/radar.json
+          key: radar-${{ github.run_id }}
+      - name: Install card tools
+        if: steps.radar.outputs.topic != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin fonts-dejavu-core
+          mkdir -p ~/.fonts && cp fonts/* ~/.fonts/ && fc-cache -f
+      - name: Make the breaking card
+        if: steps.radar.outputs.topic != ''
+        env:
+          TOPIC: ${{ steps.radar.outputs.topic }}
+        run: python pipeline/main.py generate
+      - name: Save card to the repo
+        if: steps.radar.outputs.topic != ''
+        run: |
+          git config user.name "trendwala-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs state/history.json state/new_this_run.json
+          git diff --cached --quiet || (git commit -m "breaking card $(date -u +%FT%H%M)" && git pull -q --rebase && git push)
+      - name: Send to Telegram (or auto-post)
+        if: steps.radar.outputs.topic != ''
+        run: python pipeline/main.py notify

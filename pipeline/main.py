@@ -1,6 +1,6 @@
 """Trendwala pipeline.
 
-  python pipeline/main.py generate   find trends, write, illustrate and render cards
+  python pipeline/main.py generate   find trends (or TOPIC env), write, illustrate and render cards
   python pipeline/main.py notify     send newly generated cards to Telegram (run after git push)
 """
 import datetime as dt, hashlib, json, os, sys, traceback
@@ -36,64 +36,92 @@ def valid(card):
         return "fewer than two sources"
     return None
 
-def generate():
-    now = dt.datetime.now(IST)
+def recent_history(now, days=7):
     hist = load(HIST, [])
-    cutoff = (now - dt.timedelta(days=7)).isoformat()
-    hist = [h for h in hist if h["created"] >= cutoff]
-    recent = [h["title"] for h in hist]
+    cutoff = (now - dt.timedelta(days=days)).isoformat()
+    return [h for h in hist if h["created"] >= cutoff]
 
-    cands = trends.candidates()
-    print(f"[main] {len(cands)} candidates")
-    picks = writer.pick(cands, recent, n=POSTS_PER_RUN + 2)
-    picks.sort(key=lambda p: -p.get("score", 0))
+def make_card(p, now, hist):
+    """Research, write, illustrate and render one story. Returns the card id, or None if skipped."""
+    ev = trends.evidence(p["search_query"])
+    outlets = {e["source"] for e in ev}
+    if len(outlets) < 2:
+        print(f"[skip] {p['title']}: only {len(outlets)} outlet(s)"); return None
+    card = writer.write(p, ev, now.strftime("%d %b %Y"))
+    if "skip" in card:
+        print(f"[skip] {p['title']}: {card['skip']}"); return None
+    card["category"] = p.get("category") or card.get("category") or "Trends"
+    err = valid(card)
+    if err:
+        print(f"[skip] {p['title']}: {err}"); return None
+    img = imagegen.generate(card["image_prompt"])
+    pid = now.strftime("%Y%m%d-%H%M") + "-" + hashlib.md5(p["title"].encode()).hexdigest()[:6]
+    png = os.path.join(CARDS, pid + ".png")
+    render.render(card, img, png, focus=(0.5, float(card.get("focus_y", 0.45))))
+    sensitive = bool(p.get("sensitive") or card.get("sensitive"))
+    meta = {"id": pid, "title": p["title"], "category": card["category"], "score": p.get("score"),
+            "sensitive": sensitive, "breaking": bool(p.get("breaking")), "signals": p.get("signals"),
+            "caption": card["caption"], "image": f"docs/cards/{pid}.png", "card": card,
+            "facts_checked": card.get("facts_checked", []), "created": now.isoformat()}
+    save(os.path.join(PENDING, pid + ".json"), meta)
+    hist.append({"id": pid, "title": p["title"], "query": p["search_query"], "created": now.isoformat()})
+    print(f"[made] {pid} {p['title']}")
+    return pid
 
+def generate(topic=None):
+    """Make cards. With a topic, make one card about it; otherwise let the editor pick."""
+    now = dt.datetime.now(IST)
+    hist = recent_history(now)
+    if topic:
+        if topic.startswith("{"):            # full payload from the radar
+            picks = [json.loads(topic)]
+        else:                                # a plain topic typed by hand
+            picks = [{"title": topic, "search_query": topic, "category": None, "score": None}]
+    else:
+        cands = trends.candidates()
+        print(f"[main] {len(cands)} candidates")
+        picks = writer.pick(cands, [h["title"] for h in hist], n=POSTS_PER_RUN + 2)
+        picks.sort(key=lambda p: -p.get("score", 0))
     made = []
     for p in picks:
         if len(made) >= POSTS_PER_RUN: break
         try:
-            ev = trends.evidence(p["search_query"])
-            outlets = {e["source"] for e in ev}
-            if len(outlets) < 2:
-                print(f"[skip] {p['title']}: only {len(outlets)} outlet(s)"); continue
-            card = writer.write(p, ev, now.strftime("%d %b %Y"))
-            if "skip" in card:
-                print(f"[skip] {p['title']}: {card['skip']}"); continue
-            card["category"] = p["category"]
-            err = valid(card)
-            if err:
-                print(f"[skip] {p['title']}: {err}"); continue
-            img = imagegen.generate(card["image_prompt"])
-            pid = now.strftime("%Y%m%d-%H%M") + "-" + hashlib.md5(p["title"].encode()).hexdigest()[:6]
-            png = os.path.join(CARDS, pid + ".png")
-            render.render(card, img, png, focus=(0.5, float(card.get("focus_y", 0.45))))
-            meta = {"id": pid, "title": p["title"], "category": p["category"], "score": p.get("score"),
-                    "sensitive": p.get("sensitive", False), "caption": card["caption"],
-                    "image": f"docs/cards/{pid}.png", "card": card,
-                    "facts_checked": card.get("facts_checked", []), "created": now.isoformat()}
-            save(os.path.join(PENDING, pid + ".json"), meta)
-            hist.append({"id": pid, "title": p["title"], "created": now.isoformat()})
-            made.append(pid)
-            print(f"[made] {pid} {p['title']}")
+            pid = make_card(p, now, hist)
+            if pid: made.append(pid)
         except Exception:
             print(f"[error] {p.get('title')}"); traceback.print_exc()
-
     save(HIST, hist)
-    save(NEW, made)
+    save(NEW, load(NEW, []) + made)
     if not made:
         print("[main] nothing made this run")
+    return made
 
 def notify():
+    """Send new cards to Telegram, or post them straight away when auto-post allows it."""
+    import publish
+    auto = os.environ.get("AUTO_POST", "off").lower()
     for pid in load(NEW, []):
         meta = load(os.path.join(PENDING, pid + ".json"), None)
-        if meta:
-            telegram.send_for_approval(pid, os.path.join(ROOT, meta["image"]), meta["caption"], meta)
+        if not meta:
+            continue
+        can_auto = (auto == "all") or (auto == "safe" and not meta.get("sensitive")
+                                         and len(meta.get("facts_checked", [])) >= 1)
+        if can_auto:
+            try:
+                link = publish.publish(meta)
+                telegram.notify(f"⚡ Auto-posted: {meta['title']}\n{link}")
+                continue
+            except Exception as e:
+                telegram.notify(f"Auto-post failed for {pid} ({e}); sending for approval instead.")
+        telegram.send_for_approval(pid, os.path.join(ROOT, meta["image"]), meta["caption"], meta)
     save(NEW, [])
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "generate"
+    topic = os.environ.get("TOPIC", "").strip() or None
     try:
-        {"generate": generate, "notify": notify}[cmd]()
+        if cmd == "generate": generate(topic)
+        else: {"notify": notify}[cmd]()
     except Exception as e:
         if os.environ.get("TG_BOT_TOKEN"):
             telegram.notify(f"Trendwala pipeline error in '{cmd}': {e}")
