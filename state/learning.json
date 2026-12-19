@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:09:41.326357+05:30",
+ "updated": "2026-12-20T00:23:16.384398+05:30",
  "posts_analysed": 3,
  "category_rank": [
   "World (2 posts)",
@@ -13,8 +13,8 @@
   {
    "name": "Reel",
    "posts": 1,
-   "avg_reach": 0,
-   "avg_value": 0,
+   "avg_reach": 7,
+   "avg_value": 7,
    "shares": 0,
    "saves": 0
   },
@@ -31,8 +31,8 @@
   {
    "name": "standard",
    "posts": 3,
-   "avg_reach": 0,
-   "avg_value": 0,
+   "avg_reach": 2,
+   "avg_value": 2,
    "shares": 0,
    "saves": 0
   }
@@ -41,8 +41,8 @@
   {
    "name": "World",
    "posts": 2,
-   "avg_reach": 0,
-   "avg_value": 0,
+   "avg_reach": 4,
+   "avg_value": 4,
    "shares": 0,
    "saves": 0
   },
@@ -59,8 +59,8 @@
   {
    "name": "21-24",
    "posts": 2,
-   "avg_reach": 0,
-   "avg_value": 0,
+   "avg_reach": 4,
+   "avg_value": 4,
    "shares": 0,
    "saves": 0
   },
@@ -82,13 +82,8 @@
  "notes": [
   "Still collecting data: insights become useful after about 15-20 posts."
  ],
- "competitor_lessons": [
-  "Focus scripts on emotionally charged TN pop culture and cricket narratives like Bigg Boss and Kohli instead of detached global politics.",
-  "Schedule automated Reels during peak Tamil viewer windows at 06:00-09:00 IST morning commute and 21:00-24:00 IST late-night wind down.",
-  "Structure AI voiceovers with intense curiosity hooks and emotional drama rather than neutral, formal newsreader commentary.",
-  "Scale automated output to at least 4 to 6 Reels daily, prioritizing breaking Tamil cinema buzz and viral sports moments to build reach."
- ],
- "caption_style": "Ultra-short, emoji-heavy reaction hooks and curiosity-inducing spoiler prompts that trigger immediate comment debates outperform dense text.",
+ "competitor_lessons": [],
+ "caption_style": "",
  "post_review_changes": [],
  "next_steps": [
   "Switch exclusively to Reels with local Tamil Nadu viral news and regional hashtags to kickstart discovery on the Explore feed.",

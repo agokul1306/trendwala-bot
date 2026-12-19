@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T00:09:37.816068+05:30",
+ "updated": "2026-12-20T00:23:12.517180+05:30",
  "account": {
   "followers": 11,
   "media_count": 6,
-  "reach": 1,
-  "views": 3,
+  "reach": 8,
+  "views": 10,
   "profile_views": 0,
   "accounts_engaged": 0,
   "total_interactions": 0
@@ -14,15 +14,15 @@
   "followers_change_7d": 0,
   "posts_24h": 3,
   "posts_7d": 3,
-  "avg_reach_7d": 0,
+  "avg_reach_7d": 2,
   "best_category": "World",
   "best_hours": "21-24",
   "formats": [
    {
     "name": "Reel",
     "posts": 1,
-    "avg_reach": 0,
-    "avg_value": 0,
+    "avg_reach": 7,
+    "avg_value": 7,
     "shares": 0,
     "saves": 0
    },
@@ -39,8 +39,8 @@
    {
     "name": "World",
     "posts": 2,
-    "avg_reach": 0,
-    "avg_value": 0,
+    "avg_reach": 4,
+    "avg_value": 4,
     "shares": 0,
     "saves": 0
    },
@@ -57,8 +57,8 @@
    {
     "name": "standard",
     "posts": 3,
-    "avg_reach": 0,
-    "avg_value": 0,
+    "avg_reach": 2,
+    "avg_value": 2,
     "shares": 0,
     "saves": 0
    }
@@ -71,12 +71,7 @@
   "notes": [
    "Still collecting data: insights become useful after about 15-20 posts."
   ],
-  "competitor_lessons": [
-   "Focus scripts on emotionally charged TN pop culture and cricket narratives like Bigg Boss and Kohli instead of detached global politics.",
-   "Schedule automated Reels during peak Tamil viewer windows at 06:00-09:00 IST morning commute and 21:00-24:00 IST late-night wind down.",
-   "Structure AI voiceovers with intense curiosity hooks and emotional drama rather than neutral, formal newsreader commentary.",
-   "Scale automated output to at least 4 to 6 Reels daily, prioritizing breaking Tamil cinema buzz and viral sports moments to build reach."
-  ]
+  "competitor_lessons": []
  },
  "days": [
   {
@@ -93,8 +88,8 @@
    "date": "2026-12-20",
    "followers": 11,
    "media_count": 6,
-   "reach": 1,
-   "views": 3,
+   "reach": 8,
+   "views": 10,
    "profile_views": 0,
    "accounts_engaged": 0,
    "total_interactions": 0
@@ -106,15 +101,15 @@
    "permalink": "https://www.instagram.com/reel/DhI7NE3wHJ7/",
    "posted": "2026-12-19T23:32:44+05:30",
    "hour": 23,
-   "age_h": 0.6,
+   "age_h": 0.8,
    "format": "Reel",
    "card_id": "20261219-2330-cf7c5d",
    "category": "World",
    "breaking": true,
    "template": "standard",
    "headline": "France deploys 70,000 police over living cost rallies",
-   "reach": 0,
-   "views": 8,
+   "reach": 7,
+   "views": 15,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -127,7 +122,7 @@
    "permalink": "https://www.instagram.com/p/DhI3Hp4DiUE/",
    "posted": "2026-12-19T22:56:22+05:30",
    "hour": 22,
-   "age_h": 1.2,
+   "age_h": 1.4,
    "format": "Post",
    "card_id": "20261219-2247-fd6890",
    "category": "Cricket",
@@ -148,7 +143,7 @@
    "permalink": "https://www.instagram.com/p/DhIgafDG24e/",
    "posted": "2026-12-19T19:37:57+05:30",
    "hour": 19,
-   "age_h": 4.5,
+   "age_h": 4.8,
    "format": "Post",
    "card_id": "20261219-1808-61d6af",
    "category": "World",
@@ -166,143 +161,25 @@
   }
  ],
  "competition": {
-  "updated": "2026-12-20T00:09:42.559408+05:30",
-  "lessons": [
-   "Focus scripts on emotionally charged TN pop culture and cricket narratives like Bigg Boss and Kohli instead of detached global politics.",
-   "Schedule automated Reels during peak Tamil viewer windows at 06:00-09:00 IST morning commute and 21:00-24:00 IST late-night wind down.",
-   "Structure AI voiceovers with intense curiosity hooks and emotional drama rather than neutral, formal newsreader commentary.",
-   "Scale automated output to at least 4 to 6 Reels daily, prioritizing breaking Tamil cinema buzz and viral sports moments to build reach."
-  ],
-  "caption_style": "Ultra-short, emoji-heavy reaction hooks and curiosity-inducing spoiler prompts that trigger immediate comment debates outperform dense text.",
-  "profiles": [
-   {
-    "username": "mokkaengineer_",
-    "name": "Mokka Engineer",
-    "followers": 497962,
-    "posts_per_day": 19.1,
-    "avg_engagement": 4882,
-    "eng_rate_pct": 0.98,
-    "formats": {
-     "Carousel": {
-      "posts": 1,
-      "avg": 9657
-     },
-     "Image": {
-      "posts": 19,
-      "avg": 6396
-     },
-     "Reel": {
-      "posts": 10,
-      "avg": 1530
-     }
-    },
-    "best_hours_ist": [
-     "15-18",
-     "21-24"
-    ],
-    "avg_caption_len": 400,
-    "emoji_per_post": 1.6,
-    "hashtags_per_post": 2.0,
-    "tamil_share_pct": 0,
-    "top_posts": [
-     {
-      "caption": "What a farewell ❤️🫂\n\nIf this turns out to be Virat Kohli’s last international innings on Indian soil, he could hardly have made it more memorable. A magnificent century has turned the occasion into a potentially iconic m",
-      "likes": 16126,
-      "comments": 24,
-      "format": "Image",
-      "permalink": "https://www.instagram.com/p/DhIudgNI9MV/",
-      "when": "19 Dec 21:41"
-     },
-     {
-      "caption": "Pls god ❤️🫂 It’s all about gods plan 🙏🥺",
-      "likes": 14300,
-      "comments": 34,
-      "format": "Image",
-      "permalink": "https://www.instagram.com/p/DhIr-O0oYKO/",
-      "when": "19 Dec 21:19"
-     },
-     {
-      "caption": "PSL franchise owner Fawad Sarwar has reportedly offered Virat Kohli $50 million (approximately ₹462 crore) for a three-year stint with his team. The massive reported offer has sparked attention among cricket fans.",
-      "likes": 11310,
-      "comments": 70,
-      "format": "Image",
-      "permalink": "https://www.instagram.com/p/DhHwlU_InLf/",
-      "when": "19 Dec 12:40"
-     }
-    ]
-   },
-   {
-    "username": "itssarathhere",
-    "name": "Sarath Kumar Baskaran",
-    "followers": 1146919,
-    "posts_per_day": 5.7,
-    "avg_engagement": 30769,
-    "eng_rate_pct": 2.68,
-    "formats": {
-     "Image": {
-      "posts": 19,
-      "avg": 35268
-     },
-     "Reel": {
-      "posts": 5,
-      "avg": 31637
-     },
-     "Carousel": {
-      "posts": 6,
-      "avg": 15802
-     }
-    },
-    "best_hours_ist": [
-     "06-09",
-     "09-12"
-    ],
-    "avg_caption_len": 88,
-    "emoji_per_post": 3.3,
-    "hashtags_per_post": 0.3,
-    "tamil_share_pct": 0,
-    "top_posts": [
-     {
-      "caption": "vasan__enfielder ❤️‍🔥❤️‍🔥❤️‍🔥",
-      "likes": 105249,
-      "comments": 274,
-      "format": "Image",
-      "permalink": "https://www.instagram.com/p/DhIeiO8yuzj/",
-      "when": "19 Dec 19:21"
-     },
-     {
-      "caption": "🫢🫢🫢😱😱😱",
-      "likes": 95507,
-      "comments": 256,
-      "format": "Reel",
-      "permalink": "https://www.instagram.com/reel/Dg_hN6MSfvR/",
-      "when": "16 Dec 07:52"
-     },
-     {
-      "caption": "#SPOILERS : Don't open the comments 😶‍🌫️",
-      "likes": 63641,
-      "comments": 347,
-      "format": "Image",
-      "permalink": "https://www.instagram.com/p/DhDZWJ9Sggm/",
-      "when": "17 Dec 19:59"
-     }
-    ]
-   }
-  ]
+  "updated": null,
+  "lessons": null,
+  "caption_style": null,
+  "profiles": []
  },
  "best_post": {
   "media_id": "18129082819706490",
   "permalink": "https://www.instagram.com/reel/DhI7NE3wHJ7/",
   "posted": "2026-12-19T23:32:44+05:30",
   "hour": 23,
-  "age_h": 0.6,
+  "age_h": 0.8,
   "format": "Reel",
   "card_id": "20261219-2330-cf7c5d",
   "category": "World",
   "breaking": true,
   "template": "standard",
   "headline": "France deploys 70,000 police over living cost rallies",
-  "reach": 0,
-  "views": 8,
+  "reach": 7,
+  "views": 15,
   "likes": 0,
   "comments": 0,
   "shares": 0,
@@ -310,7 +187,7 @@
   "total_interactions": 0
  },
  "learning": {
-  "updated": "2026-12-20T00:09:41.326357+05:30",
+  "updated": "2026-12-20T00:23:16.384398+05:30",
   "posts_analysed": 3,
   "category_rank": [
    "World (2 posts)",
@@ -324,8 +201,8 @@
    {
     "name": "Reel",
     "posts": 1,
-    "avg_reach": 0,
-    "avg_value": 0,
+    "avg_reach": 7,
+    "avg_value": 7,
     "shares": 0,
     "saves": 0
    },
@@ -342,8 +219,8 @@
    {
     "name": "standard",
     "posts": 3,
-    "avg_reach": 0,
-    "avg_value": 0,
+    "avg_reach": 2,
+    "avg_value": 2,
     "shares": 0,
     "saves": 0
    }
@@ -352,8 +229,8 @@
    {
     "name": "World",
     "posts": 2,
-    "avg_reach": 0,
-    "avg_value": 0,
+    "avg_reach": 4,
+    "avg_value": 4,
     "shares": 0,
     "saves": 0
    },
@@ -370,8 +247,8 @@
    {
     "name": "21-24",
     "posts": 2,
-    "avg_reach": 0,
-    "avg_value": 0,
+    "avg_reach": 4,
+    "avg_value": 4,
     "shares": 0,
     "saves": 0
    },
@@ -393,13 +270,8 @@
   "notes": [
    "Still collecting data: insights become useful after about 15-20 posts."
   ],
-  "competitor_lessons": [
-   "Focus scripts on emotionally charged TN pop culture and cricket narratives like Bigg Boss and Kohli instead of detached global politics.",
-   "Schedule automated Reels during peak Tamil viewer windows at 06:00-09:00 IST morning commute and 21:00-24:00 IST late-night wind down.",
-   "Structure AI voiceovers with intense curiosity hooks and emotional drama rather than neutral, formal newsreader commentary.",
-   "Scale automated output to at least 4 to 6 Reels daily, prioritizing breaking Tamil cinema buzz and viral sports moments to build reach."
-  ],
-  "caption_style": "Ultra-short, emoji-heavy reaction hooks and curiosity-inducing spoiler prompts that trigger immediate comment debates outperform dense text.",
+  "competitor_lessons": [],
+  "caption_style": "",
   "post_review_changes": [],
   "next_steps": [
    "Switch exclusively to Reels with local Tamil Nadu viral news and regional hashtags to kickstart discovery on the Explore feed.",
