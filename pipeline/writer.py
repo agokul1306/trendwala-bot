@@ -11,24 +11,57 @@ BRAND = """You are the editor of Trendwala (@trendwala_in), an Instagram news pa
 covering India and world news, trends and viral moments. Voice: plain English, punchy, factual,
 no clickbait lies, no hate, no defamation. Fact first, then a short smart take."""
 
+CF_TEXT_MODEL = os.environ.get("CF_TEXT_MODEL", "@cf/meta/llama-3.3-70b-instruct-fp8-fast")
+GEMINI_BUDGET = int(os.environ.get("GEMINI_BUDGET_SECONDS", "150"))
+
+def _cloudflare(prompt):
+    """Free backup writer: Cloudflare Workers AI (same free 10k neurons/day as images)."""
+    acct, token = os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]
+    r = requests.post(
+        f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{CF_TEXT_MODEL}",
+        headers={"Authorization": f"Bearer {token}"}, timeout=120,
+        json={"messages": [{"role": "system", "content": "Reply with valid JSON only, no prose."},
+                           {"role": "user", "content": prompt}],
+              "max_tokens": 2500, "temperature": 0.4})
+    r.raise_for_status()
+    res = r.json()["result"]
+    out = res.get("response", res)
+    return out if isinstance(out, str) else json.dumps(out)
+
 def _call(prompt, json_mode=True, search=False):
+    try:
+        return _gemini(prompt, json_mode, search)
+    except requests.HTTPError:
+        if search: raise          # writer() retries without search first
+        print("[writer] Gemini failed; using Cloudflare backup"); return _cloudflare(prompt)
+    except (RuntimeError, requests.Timeout, requests.ConnectionError) as e:
+        if search: raise requests.HTTPError(str(e))
+        print(f"[writer] Gemini unavailable ({e}); using Cloudflare backup")
+        return _cloudflare(prompt)
+
+def _gemini(prompt, json_mode=True, search=False):
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.4}}
     if search:
         body["tools"] = [{"google_search": {}}]
     elif json_mode:
         body["generationConfig"]["responseMimeType"] = "application/json"
-    last = None
-    for model in MODELS:                 # free-tier models get busy: try the next one
-        for attempt in range(3):
-            r = requests.post(URL.format(m=model), json=body, timeout=180,
-                              headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+    last, start = None, time.time()
+    for model in MODELS:
+        if time.time() - start > GEMINI_BUDGET:
+            break                 # free-tier models get busy: try the next one
+        for attempt in range(2):
+            try:
+                r = requests.post(URL.format(m=model), json=body, timeout=60,
+                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+            except requests.Timeout:
+                last = f"{model}: timeout"; print(f"[gemini] {last}"); break
             if search and r.status_code == 429:   # search quota used up: answer without it
                 raise requests.HTTPError(f"{model}: search quota {r.text[:150]}")
             if r.status_code in (429, 500, 503):
                 last = f"{model}: {r.status_code} {r.text[:200]}"
                 print(f"[gemini] {last}")
-                time.sleep(15 * (attempt + 1)); continue
+                time.sleep(8); continue
             if r.status_code == 404:
                 last = f"{model}: not found"; break
             if r.status_code >= 400 and search:
