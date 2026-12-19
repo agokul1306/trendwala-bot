@@ -1,0 +1,38 @@
+name: Self-test (no posting)
+
+# Checks the voiceover service from GitHub's servers and sends a sample to Telegram.
+on:
+  workflow_dispatch:
+
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+      TG_ADMIN_CHAT_ID: ${{ secrets.TG_ADMIN_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Voice sample
+        run: |
+          python - <<'PY'
+          import sys, requests, os
+          sys.path.insert(0, "pipeline")
+          import voice
+          text = ("Big news from Chennai! This is how Trendwala Reels will sound. "
+                  "Fast, fact-checked news from Tamil Nadu and across India. Follow Trendwala for more.")
+          secs = voice.speak(text, "sample.mp3")
+          print("voice seconds:", secs)
+          if secs:
+              requests.post(f"https://api.telegram.org/bot{os.environ['TG_BOT_TOKEN']}/sendAudio",
+                            data={"chat_id": os.environ["TG_ADMIN_CHAT_ID"], "title": "Trendwala voice sample",
+                                  "caption": f"Voiceover sample ({secs:.1f}s, voice {voice.VOICE})"},
+                            files={"audio": open("sample.mp3", "rb")}, timeout=60).raise_for_status()
+          else:
+              sys.exit("voice failed")
+          PY

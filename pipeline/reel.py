@@ -43,11 +43,13 @@ def bands_png(path, breaking, category):
     os.unlink(s)
 
 
-def make_reel(bg_png, fg_png, out_mp4, card, breaking=False):
+def make_reel(bg_png, fg_png, out_mp4, card, breaking=False, voice_mp3=None, voice_secs=0.0):
+    """With a voiceover, the Reel runs as long as the voice plus a beat (9-20 s) and the music ducks under it."""
+    dur = max(DUR, min(20.0, voice_secs + 1.8)) if voice_secs else DUR
     bands = out_mp4 + ".bands.png"
     bands_png(bands, breaking, card.get("category", ""))
     track = pick_track(card, breaking)
-    frames = int(DUR * 30)
+    frames = int(dur * 30)
     fx = (
         f"[0:v]scale=-1:{H},crop={W}:{H},boxblur=28:2,eq=brightness=-0.22:saturation=1.15,setsar=1[blur];"
         f"[1:v]scale={W * 2}:-1,zoompan=z='min(1+0.0003*on,1.08)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
@@ -56,16 +58,21 @@ def make_reel(bg_png, fg_png, out_mp4, card, breaking=False):
         f"[blur][zoom]overlay=0:{TOP}[a];"
         f"[a][fg]overlay=0:'{TOP}+max(0,24*(1-(t-0.3)/0.6))':eval=frame[b];"
         f"[b][3:v]overlay=0:0,format=yuv420p[v];"
-        f"[4:a]atrim=0:{DUR},afade=t=in:st=0:d=0.3,afade=t=out:st={DUR - 1.2}:d=1.2,volume=0.9[aud]"
     )
+    if voice_secs:
+        fx += (f"[4:a]atrim=0:{dur},afade=t=in:st=0:d=0.3,afade=t=out:st={dur - 1.2}:d=1.2,volume=0.22[mus];"
+               f"[5:a]adelay=450|450,volume=1.5[vo];"
+               f"[mus][vo]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[aud]")
+    else:
+        fx += f"[4:a]atrim=0:{dur},afade=t=in:st=0:d=0.3,afade=t=out:st={dur - 1.2}:d=1.2,volume=0.9[aud]"
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
-           "-loop", "1", "-t", str(DUR), "-i", bg_png,
-           "-loop", "1", "-t", str(DUR), "-i", bg_png,
-           "-loop", "1", "-t", str(DUR), "-i", fg_png,
-           "-loop", "1", "-t", str(DUR), "-i", bands,
-           "-stream_loop", "-1", "-i", track,
+           "-loop", "1", "-t", str(dur), "-i", bg_png,
+           "-loop", "1", "-t", str(dur), "-i", bg_png,
+           "-loop", "1", "-t", str(dur), "-i", fg_png,
+           "-loop", "1", "-t", str(dur), "-i", bands,
+           "-stream_loop", "-1", "-i", track] + (["-i", voice_mp3] if voice_secs else []) + [
            "-filter_complex", fx, "-map", "[v]", "-map", "[aud]",
-           "-t", str(DUR), "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+           "-t", str(dur), "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
            "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out_mp4]
     subprocess.run(cmd, check=True)
     os.remove(bands)

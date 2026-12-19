@@ -10,6 +10,9 @@ def _api(method, **kw):
 def send_for_approval(post_id, png_path, caption, meta):
     chat = os.environ["TG_ADMIN_CHAT_ID"]
     flag = "⚠️ SENSITIVE: check carefully\n" if meta.get("sensitive") else ""
+    if meta.get("needs_review"):
+        probs = "; ".join((meta.get("verify") or {}).get("problems") or [])[:400]
+        flag = f"🛑 FACT-CHECK FLAGGED, not auto-posted: {probs}\n" + flag
     tag = "⚡ BREAKING" if meta.get("breaking") else "🆕"
     why = ("\nWhy now: " + "; ".join(meta.get("signals") or [])[:300]) if meta.get("signals") else ""
     head = f"{flag}{tag} {meta['category']} · score {meta.get('score','?')}\n{meta['title']}{why}\n\n"

@@ -31,22 +31,24 @@ def _cloudflare(prompt):
     return out if isinstance(out, str) else json.dumps(out)
 
 _GEMINI_DOWN = False   # once Gemini fails in a run, skip it for the rest of the run
+LAST_ENGINE = None     # "gemini" or "cloudflare": the verifier uses the other one
 
 def _call(prompt, json_mode=True, search=False):
-    global _GEMINI_DOWN
+    global _GEMINI_DOWN, LAST_ENGINE
     if _GEMINI_DOWN:
         if search: raise requests.HTTPError("gemini down this run")
-        return _cloudflare(prompt)
+        LAST_ENGINE = "cloudflare"; return _cloudflare(prompt)
     try:
-        return _gemini(prompt, json_mode, search)
+        out = _gemini(prompt, json_mode, search); LAST_ENGINE = "gemini"; return out
     except requests.HTTPError:
         if search: raise          # writer() retries without search first
-        print("[writer] Gemini failed; using Cloudflare backup"); return _cloudflare(prompt)
+        print("[writer] Gemini failed; using Cloudflare backup")
+        LAST_ENGINE = "cloudflare"; return _cloudflare(prompt)
     except (RuntimeError, requests.Timeout, requests.ConnectionError) as e:
         _GEMINI_DOWN = True
         if search: raise requests.HTTPError(str(e))
         print(f"[writer] Gemini unavailable ({e}); using Cloudflare backup")
-        return _cloudflare(prompt)
+        LAST_ENGINE = "cloudflare"; return _cloudflare(prompt)
 
 def _gemini(prompt, json_mode=True, search=False):
     body = {"contents": [{"parts": [{"text": prompt}]}],
@@ -191,6 +193,9 @@ CARD FIELDS (keep within limits)
                 a summary, NEVER a quotation.
     "standard"  everything else (uses sticker_value / sticker_label).
 - focus_y: 0.3-0.6, where the main subject sits vertically in the image.
+- voiceover: what a news presenter says over the Reel, in natural spoken Indian English, 25-40 words:
+  a hook first ("Big news from Chennai..."), then the facts, then end with "Follow Trendwala for more."
+  Write numbers the way people say them ("twenty-eight crore rupees", "two to one"), no symbols or brackets.
 - mood: background music for the Reel: "energetic" (sport, big wins, breaking), "news" (serious,
   politics, policy, tragedy), or "upbeat" (cinema, tech, viral, celebrations).
 
@@ -198,7 +203,7 @@ Return JSON only:
 {{"category": {json.dumps(pick['category']) if pick.get('category') else 'one of ["Tamil Nadu","Politics","Sports","Cinema","Tech","Business","Events","Viral","India","World"]'},
 "sensitive": bool (politics, religion, death, crime, disaster), "date": str, "sticker_label": str, "sticker_value": str,
 "headline": str, "context": str, "take": str, "sources": str, "caption": str,
-"image_prompt": str, "focus_y": float, "mood": str, "template": str, "score": {{}}, "poster": {{}}, "statement": {{}}, "facts_checked": [{{"fact": str, "outlets": [str]}}]}}"""
+"image_prompt": str, "focus_y": float, "mood": str, "voiceover": str, "template": str, "score": {{}}, "poster": {{}}, "statement": {{}}, "facts_checked": [{{"fact": str, "outlets": [str]}}]}}"""
     try:
         return _call_json(prompt, search=USE_SEARCH)
     except requests.HTTPError as e:
@@ -206,3 +211,41 @@ Return JSON only:
             print(f"[writer] search grounding failed ({e}); using RSS evidence only")
             return _call_json(prompt.replace("You may also use Google Search to confirm facts.", ""))
         raise
+
+
+VERIFY = """You are a strict fact-checker for a news page. Another editor wrote the post below from the
+evidence below. Check EVERY claim: names, numbers, scores, dates, places, who did what, and the voiceover.
+A claim is OK only if the evidence (or, for team-sent stories, the 'Trendwala team' note) supports it.
+Opinion in the 'take' is fine unless it states a false fact. Flag anything defamatory or that reads as a
+quote of a real person when the evidence has no such quote.
+
+EVIDENCE:
+{evidence}
+
+POST:
+{post}
+
+Return JSON only: {{"ok": true/false, "problems": ["short description of each unsupported or wrong claim"]}}"""
+
+
+def verify(card, evidence):
+    """Second, independent check by the other model. Returns {"ok": bool, "problems": [...], "by": engine}."""
+    post = {k: card.get(k) for k in ("headline", "context", "take", "sticker_label", "sticker_value", "score",
+                                     "poster", "statement", "voiceover", "sources", "date")}
+    prompt = VERIFY.format(evidence=json.dumps(evidence, ensure_ascii=False)[:9000],
+                           post=json.dumps(post, ensure_ascii=False))
+    writer_engine = LAST_ENGINE
+    try:
+        if writer_engine == "gemini" or _GEMINI_DOWN:
+            out, by = _json(_cloudflare(prompt)), "cloudflare"
+        else:
+            out, by = _json(_gemini(prompt, json_mode=True)), "gemini"
+    except Exception as e:
+        print(f"[verify] other model unavailable ({e}); checking with the backup")
+        try:
+            out, by = _json(_cloudflare(prompt)), "cloudflare"
+        except Exception as e2:
+            return {"ok": False, "problems": [f"verifier unavailable: {e2}"], "by": None}
+    out["ok"] = bool(out.get("ok")) and not out.get("problems")
+    out["by"] = by
+    return out

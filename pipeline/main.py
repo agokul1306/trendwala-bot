@@ -6,7 +6,7 @@
 import datetime as dt, hashlib, json, os, sys, traceback
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import trends, writer, imagegen, render, reel, telegram
+import trends, writer, imagegen, render, reel, voice, telegram
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 HIST = os.path.join(ROOT, "state", "history.json")
@@ -57,6 +57,8 @@ def make_card(p, now, hist):
     err = valid(card, manual=bool(p.get("manual")))
     if err:
         print(f"[skip] {p['title']}: {err}"); return None
+    check = writer.verify(card, ev)                     # second, independent fact-check
+    print(f"[verify] {'OK' if check['ok'] else 'PROBLEMS'} by {check.get('by')}: {check.get('problems')}")
     photo = telegram.download_photo(os.environ["PHOTO_FILE_ID"]) if os.environ.get("PHOTO_FILE_ID") else None
     img = photo or imagegen.generate(card["image_prompt"])
     credit = "Trendwala" if photo else "AI illustration"
@@ -71,8 +73,12 @@ def make_card(p, now, hist):
         bg, fg = png + ".bg.png", png + ".fg.png"
         render.render(card, img, bg, focus=focus, breaking=brk, credit=credit, part="bg")
         render.render(card, img, fg, focus=focus, breaking=brk, credit=credit, part="fg")
-        reel_path = reel.make_reel(bg, fg, os.path.join(REELS, pid + ".mp4"), card, breaking=brk)
-        os.remove(bg); os.remove(fg)
+        vo = png + ".vo.mp3"
+        secs = voice.speak(card.get("voiceover", ""), vo)
+        reel_path = reel.make_reel(bg, fg, os.path.join(REELS, pid + ".mp4"), card, breaking=brk,
+                                   voice_mp3=vo if secs else None, voice_secs=secs)
+        for f in (bg, fg, vo):
+            if os.path.exists(f): os.remove(f)
     except Exception as e:
         print(f"[reel] failed, card only: {e}")
     sensitive = bool(p.get("sensitive") or card.get("sensitive"))
@@ -80,6 +86,7 @@ def make_card(p, now, hist):
             "sensitive": sensitive, "breaking": bool(p.get("breaking")), "signals": p.get("signals"),
             "caption": card["caption"], "image": f"docs/cards/{pid}.png", "card": card,
             "reel": f"docs/reels/{pid}.mp4" if reel_path else None, "own_photo": bool(photo),
+            "verify": check, "needs_review": not check["ok"],
             "facts_checked": card.get("facts_checked", []), "created": now.isoformat()}
     save(os.path.join(PENDING, pid + ".json"), meta)
     hist.append({"id": pid, "title": p["title"], "query": p["search_query"], "created": now.isoformat()})
@@ -131,8 +138,8 @@ def notify():
         meta = load(os.path.join(PENDING, pid + ".json"), None)
         if not meta:
             continue
-        can_auto = (auto == "all") or (auto == "safe" and not meta.get("sensitive")
-                                         and len(meta.get("facts_checked", [])) >= 1)
+        can_auto = not meta.get("needs_review") and (
+            auto == "all" or (auto == "safe" and not meta.get("sensitive") and len(meta.get("facts_checked", [])) >= 1))
         if can_auto:
             try:
                 link, kind = publish.publish(meta)
