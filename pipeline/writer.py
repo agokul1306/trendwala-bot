@@ -84,7 +84,17 @@ def _json(text):
     m = re.search(r"```(?:json)?\s*(.*?)```", text, re.S)
     if m: text = m.group(1)
     start = min([i for i in (text.find("{"), text.find("[")) if i >= 0], default=0)
-    return json.loads(text[start:])
+    end = max(text.rfind("}"), text.rfind("]"))
+    body = text[start:end + 1] if end > start else text[start:]
+    return json.loads(body, strict=False)   # allow raw newlines inside strings (captions)
+
+def _call_json(prompt, **kw):
+    """Call the model and parse JSON; ask once more if the reply isn't valid JSON."""
+    try:
+        return _json(_call(prompt, **kw))
+    except json.JSONDecodeError as e:
+        print(f"[writer] reply was not valid JSON ({e}); retrying once")
+        return _json(_call(prompt + "\n\nReturn ONLY one valid JSON object. Escape newlines inside strings as \\n.", **kw))
 
 def pick(cands, recent_titles, n=3):
     prompt = f"""{BRAND}
@@ -108,7 +118,7 @@ Candidates:
 Return JSON: {{"picks": [{{"title": str, "search_query": "3-6 word news search query",
 "category": one of ["India","World","Business","Tech","Cricket","Sports","Entertainment","Trends"],
 "score": int, "sensitive": bool (politics, religion, death, crime, disaster), "why": str}}]}}"""
-    return _json(_call(prompt))["picks"]
+    return _call_json(prompt)["picks"]
 
 def write(pick, evidence, today):
     prompt = f"""{BRAND}
@@ -150,9 +160,9 @@ Return JSON only:
 "headline": str, "context": str, "take": str, "sources": str, "caption": str,
 "image_prompt": str, "focus_y": float, "facts_checked": [{{"fact": str, "outlets": [str]}}]}}"""
     try:
-        return _json(_call(prompt, search=USE_SEARCH))
+        return _call_json(prompt, search=USE_SEARCH)
     except requests.HTTPError as e:
         if USE_SEARCH:  # grounding unavailable on this key/tier: retry on evidence alone
             print(f"[writer] search grounding failed ({e}); using RSS evidence only")
-            return _json(_call(prompt.replace("You may also use Google Search to confirm facts.", "")))
+            return _call_json(prompt.replace("You may also use Google Search to confirm facts.", ""))
         raise
