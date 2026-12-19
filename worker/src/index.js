@@ -27,15 +27,31 @@ async function igGet(env, path, fields) {
   return r.json();
 }
 
+async function waitReady(env, id, tries = 40, pause = 4000) {
+  for (let i = 0; i < tries; i++) {
+    const s = await igGet(env, id, "status_code");
+    if (s.status_code === "FINISHED") return;
+    if (s.status_code === "ERROR") throw new Error("Instagram could not process the media");
+    await new Promise((res) => setTimeout(res, pause));
+  }
+  throw new Error("Instagram took too long to process the media");
+}
+
 async function publish(env, id) {
   const meta = await (await fetch(`${env.RAW_BASE}/docs/pending/${id}.json`, { cf: { cacheTtl: 0 } })).json();
-  const imageUrl = `${env.RAW_BASE}/${meta.image}`;
-  const container = await igPost(env, `${env.IG_USER_ID}/media`, { image_url: imageUrl, caption: meta.caption });
-  for (let i = 0; i < 10; i++) {  // wait until Instagram has fetched the image
-    const s = await igGet(env, container.id, "status_code");
-    if (s.status_code === "FINISHED") break;
-    if (s.status_code === "ERROR") throw new Error("Instagram could not process the image");
-    await new Promise((res) => setTimeout(res, 2000));
+  const cdn = `https://cdn.jsdelivr.net/gh/${env.GH_REPO}@main`;
+  let container;
+  if (meta.reel) {
+    try {                                          // Reel first (best reach), card image as fallback
+      container = await igPost(env, `${env.IG_USER_ID}/media`, {
+        media_type: "REELS", video_url: `${cdn}/${meta.reel}`, cover_url: `${env.RAW_BASE}/${meta.image}`,
+        caption: meta.caption, share_to_feed: "true" });
+      await waitReady(env, container.id);
+    } catch (e) { container = null; }
+  }
+  if (!container) {
+    container = await igPost(env, `${env.IG_USER_ID}/media`, { image_url: `${env.RAW_BASE}/${meta.image}`, caption: meta.caption });
+    await waitReady(env, container.id, 10, 2000);
   }
   const media = await igPost(env, `${env.IG_USER_ID}/media_publish`, { creation_id: container.id });
   const info = await igGet(env, media.id, "permalink");

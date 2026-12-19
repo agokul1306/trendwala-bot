@@ -12,7 +12,8 @@ def send_for_approval(post_id, png_path, caption, meta):
     flag = "⚠️ SENSITIVE: check carefully\n" if meta.get("sensitive") else ""
     if meta.get("needs_review"):
         probs = "; ".join((meta.get("verify") or {}).get("problems") or [])[:400]
-        flag = f"🛑 FACT-CHECK FLAGGED, not auto-posted: {probs}\n" + flag
+        flag = (f"🛑 FACT-CHECK FLAGGED: {probs}\nTap Approve to post as is, Reject to drop. No reply in "
+                f"{os.environ.get('HOLD_MINUTES', '5')} min = I fix it, re-check it and post the corrected version.\n") + flag
     tag = "⚡ BREAKING" if meta.get("breaking") else "🆕"
     why = ("\nWhy now: " + "; ".join(meta.get("signals") or [])[:300]) if meta.get("signals") else ""
     head = f"{flag}{tag} {meta['category']} · score {meta.get('score','?')}\n{meta['title']}{why}\n\n"

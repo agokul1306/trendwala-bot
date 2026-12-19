@@ -249,3 +249,29 @@ def verify(card, evidence):
     out["ok"] = bool(out.get("ok")) and not out.get("problems")
     out["by"] = by
     return out
+
+
+FIX = """A fact-checker found problems in this news post. Rewrite ONLY what is needed so every remaining
+claim is supported by the evidence: remove or soften unsupported numbers, names, scores or details.
+Keep the same JSON fields and style, keep the limits (headline <= 60 chars, context <= 150, take <= 95).
+If the core story itself is unsupported, return {{"skip": "reason"}}.
+
+PROBLEMS: {problems}
+
+EVIDENCE:
+{evidence}
+
+POST (JSON):
+{post}
+
+Return the corrected post as JSON only."""
+
+
+def fix(card, evidence, problems):
+    prompt = FIX.format(problems=json.dumps(problems, ensure_ascii=False),
+                        evidence=json.dumps(evidence, ensure_ascii=False)[:9000],
+                        post=json.dumps(card, ensure_ascii=False))
+    out = _call_json(prompt)
+    if "skip" in out:
+        return out
+    return {**card, **out}
