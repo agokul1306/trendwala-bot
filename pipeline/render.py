@@ -71,10 +71,10 @@ def rich(line, base=CREAM):
         else:
             buf += ch
     if buf: out.append((buf, hl))
-    return "".join(f'<tspan fill="{"url(#hg)" if h else base}">{esc(t)}</tspan>' for t, h in out)
+    return "".join(f'<tspan fill="{"url(#hl)" if h else base}">{esc(t)}</tspan>' for t, h in out)
 
 def cover(img_bytes, img_h, fx=0.5, fy=0.45):
-    im = Image.open(io.BytesIO(img_bytes)).convert("RGB")
+    im = trim_bars(Image.open(io.BytesIO(img_bytes)).convert("RGB"))
     sw, sh = im.size
     s = max(W / sw, img_h / sh)
     im = im.resize((round(sw * s), round(sh * s)), Image.LANCZOS)
@@ -84,6 +84,22 @@ def cover(img_bytes, img_h, fx=0.5, fy=0.45):
     im = im.crop((l, t, l + W, t + img_h))
     b = io.BytesIO(); im.save(b, "JPEG", quality=90)
     return "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
+
+def trim_bars(im, thresh=18):
+    """Remove near-black letterbox bars that image models sometimes add."""
+    g = im.convert("L")
+    w, h = g.size
+    def dark_row(y): return max(g.crop((0, y, w, y + 1)).getdata()) < thresh
+    def dark_col(x): return max(g.crop((x, 0, x + 1, h)).getdata()) < thresh
+    t = 0
+    while t < h // 4 and dark_row(t): t += 1
+    b = h
+    while b > h * 3 // 4 and dark_row(b - 1): b -= 1
+    l = 0
+    while l < w // 4 and dark_col(l): l += 1
+    r = w
+    while r > w * 3 // 4 and dark_col(r - 1): r -= 1
+    return im.crop((l, t, r, b)) if (t or l or b < h or r < w) else im
 
 def icon(x, y, s):
     return f'''<g transform="translate({x},{y}) scale({s})">
@@ -134,7 +150,8 @@ def render(card, img_bytes, out_png, focus=(0.5, 0.45)):
               for i, l in enumerate(p["take"]))
 
     # sticker: sits above the headline, right aligned
-    sv = card["sticker_value"]
+    sv = (card.get("sticker_value") or "").strip()
+    show_sticker = any(ch.isdigit() for ch in sv)
     sv_w = int(max(300, text_w(sv, "unbounded-latin-900-normal.ttf", 72, -3) + 60,
                    text_w(card["sticker_label"], "Inter-Bold.otf", 24) + 60))
     st_y = max(190, head_top - 190)
@@ -149,7 +166,8 @@ def render(card, img_bytes, out_png, focus=(0.5, 0.45)):
     chip_w = int(text_w(cat, "Inter-ExtraBold.otf", 26) + 44)
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <defs>
- <linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{SAFF}"/><stop offset="1" stop-color="{MAG}"/></linearGradient>
+ <linearGradient id="hg" gradientUnits="userSpaceOnUse" x1="{X0}" y1="0" x2="{X1}" y2="0"><stop offset="0" stop-color="{SAFF}"/><stop offset="1" stop-color="{MAG}"/></linearGradient>
+ <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB23F"/><stop offset="1" stop-color="#FF5A3C"/></linearGradient>
  <linearGradient id="st" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient>
  <linearGradient id="tile" x1="0.05" y1="0" x2="0.95" y2="1"><stop offset="0" stop-color="{SAFF}"/><stop offset="0.6" stop-color="{MAG}"/><stop offset="1" stop-color="{VIO}"/></linearGradient>
  <linearGradient id="topfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B0820" stop-opacity="0.85"/><stop offset="1" stop-color="#0B0820" stop-opacity="0"/></linearGradient>
@@ -165,7 +183,7 @@ def render(card, img_bytes, out_png, focus=(0.5, 0.45)):
 <text x="{X1-chip_w/2}" y="95" text-anchor="middle" font-family="Inter" font-weight="800" font-size="26" fill="{IND}">{esc(cat)}</text>
 <rect x="{X1-150}" y="122" width="150" height="36" rx="18" fill="#0B0820" fill-opacity="0.6"/>
 <text x="{X1-75}" y="147" text-anchor="middle" font-family="Inter" font-weight="600" font-size="22" fill="#FFFFFF" fill-opacity="0.85">{esc(card["date"])}</text>
-{sticker}
+{sticker if show_sticker else ""}
 {head}
 <rect x="{X0}" y="{img_h+12}" width="96" height="6" rx="3" fill="url(#hg)"/>
 {ctx}

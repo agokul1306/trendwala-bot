@@ -28,13 +28,20 @@ def _cloudflare(prompt):
     out = res.get("response", res)
     return out if isinstance(out, str) else json.dumps(out)
 
+_GEMINI_DOWN = False   # once Gemini fails in a run, skip it for the rest of the run
+
 def _call(prompt, json_mode=True, search=False):
+    global _GEMINI_DOWN
+    if _GEMINI_DOWN:
+        if search: raise requests.HTTPError("gemini down this run")
+        return _cloudflare(prompt)
     try:
         return _gemini(prompt, json_mode, search)
     except requests.HTTPError:
         if search: raise          # writer() retries without search first
         print("[writer] Gemini failed; using Cloudflare backup"); return _cloudflare(prompt)
     except (RuntimeError, requests.Timeout, requests.ConnectionError) as e:
+        _GEMINI_DOWN = True
         if search: raise requests.HTTPError(str(e))
         print(f"[writer] Gemini unavailable ({e}); using Cloudflare backup")
         return _cloudflare(prompt)
@@ -125,7 +132,8 @@ HARD RULES
 CARD FIELDS (keep within limits)
 - headline: max 60 characters. Put [square brackets] around the 1-3 word key phrase to highlight.
 - sticker_label: max 22 characters, e.g. "Record IPL bid"
-- sticker_value: max 7 characters, the key number, e.g. "₹28 Cr", "2 Bn", "#1", "99%"
+- sticker_value: max 7 characters and MUST contain a digit: the key number, e.g. "₹28 Cr",
+  "2 Bn", "#1", "99%", "28.5K". If the story has no confirmed number, use "" (no sticker).
 - context: 1-2 sentences, max 150 characters total. Extra facts that explain the headline.
 - take: max 95 characters.
 - sources: 2-3 outlet names that confirm the facts, comma separated.

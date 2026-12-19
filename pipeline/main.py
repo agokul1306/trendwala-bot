@@ -15,7 +15,7 @@ CARDS, PENDING = os.path.join(ROOT, "docs", "cards"), os.path.join(ROOT, "docs",
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 POSTS_PER_RUN = int(os.environ.get("POSTS_PER_RUN", "1"))
 
-LIMITS = {"headline": 70, "sticker_label": 24, "sticker_value": 8, "context": 170, "take": 110}
+LIMITS = {"headline": 70, "context": 170, "take": 110}
 
 def load(path, default):
     try:
@@ -30,6 +30,8 @@ def valid(card):
     for k, n in LIMITS.items():
         if not card.get(k) or len(card[k].replace("[", "").replace("]", "")) > n:
             return f"{k} missing or longer than {n}"
+    if len(card.get("sticker_label", "")) > 24 or len(card.get("sticker_value", "")) > 8:
+        return "sticker too long"
     if len({s.strip() for s in card.get("sources", "").split(",") if s.strip()}) < 2:
         return "fewer than two sources"
     return None
