@@ -1,0 +1,56 @@
+name: Deploy publishing worker
+
+on:
+  workflow_dispatch:
+  push:
+    paths: ["worker/**"]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Find or create the KV store
+        run: |
+          API=https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/storage/kv/namespaces
+          ID=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$API?per_page=100" | jq -r '.result[] | select(.title=="trendwala") | .id')
+          if [ -z "$ID" ]; then
+            ID=$(curl -s -X POST -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "content-type: application/json" \
+                 -d '{"title":"trendwala"}' "$API" | jq -r '.result.id')
+          fi
+          echo "KV id: $ID"
+          sed -i "s/PASTE_KV_NAMESPACE_ID/$ID/" worker/wrangler.toml
+          sed -i "s#YOUR_GITHUB_USERNAME#${{ github.repository_owner }}#" worker/wrangler.toml
+      - name: Deploy
+        working-directory: worker
+        run: npx -y wrangler@4 deploy
+      - name: Set worker secrets
+        working-directory: worker
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_ADMIN_CHAT_ID: ${{ secrets.TG_ADMIN_CHAT_ID }}
+          TG_WEBHOOK_SECRET: ${{ secrets.TG_WEBHOOK_SECRET }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          for k in TG_BOT_TOKEN TG_ADMIN_CHAT_ID TG_WEBHOOK_SECRET IG_TOKEN IG_USER_ID; do
+            v="${!k}"
+            if [ -n "$v" ]; then printf '%s' "$v" | npx -y wrangler@4 secret put "$k"; else echo "skip $k (not set yet)"; fi
+          done
+      - name: Point Telegram buttons at the worker
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_WEBHOOK_SECRET: ${{ secrets.TG_WEBHOOK_SECRET }}
+        run: |
+          SUB=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain | jq -r .result.subdomain)
+          URL="https://trendwala-worker.$SUB.workers.dev/telegram"
+          curl -s "https://api.telegram.org/bot$TG_BOT_TOKEN/setWebhook" \
+            --data-urlencode "url=$URL" --data-urlencode "secret_token=$TG_WEBHOOK_SECRET" \
+            --data-urlencode 'allowed_updates=["callback_query"]'
+          echo; echo "Worker: $URL"

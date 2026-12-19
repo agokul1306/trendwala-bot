@@ -1,0 +1,26 @@
+"""Send a finished card to the admin on Telegram with Approve / Reject buttons."""
+import json, os
+import requests
+
+def _api(method, **kw):
+    r = requests.post(f"https://api.telegram.org/bot{os.environ['TG_BOT_TOKEN']}/{method}", timeout=60, **kw)
+    r.raise_for_status()
+    return r.json()
+
+def send_for_approval(post_id, png_path, caption, meta):
+    chat = os.environ["TG_ADMIN_CHAT_ID"]
+    flag = "⚠️ SENSITIVE: check carefully\n" if meta.get("sensitive") else ""
+    head = f"{flag}🆕 {meta['category']} · score {meta.get('score','?')}\n{meta['title']}\n\n"
+    buttons = {"inline_keyboard": [[
+        {"text": "✅ Approve & post", "callback_data": f"ok:{post_id}"},
+        {"text": "❌ Reject", "callback_data": f"no:{post_id}"}]]}
+    with open(png_path, "rb") as f:
+        _api("sendPhoto", data={"chat_id": chat, "caption": (head + caption)[:1024],
+                                "reply_markup": json.dumps(buttons)},
+             files={"photo": f})
+    checks = "\n".join(f"• {c['fact']} ({', '.join(c['outlets'])})" for c in meta.get("facts_checked", []))
+    if checks:
+        _api("sendMessage", data={"chat_id": chat, "text": f"Fact check for {post_id}:\n{checks}"[:4000]})
+
+def notify(text):
+    _api("sendMessage", data={"chat_id": os.environ["TG_ADMIN_CHAT_ID"], "text": text[:4000]})

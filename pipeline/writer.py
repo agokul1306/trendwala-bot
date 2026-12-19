@@ -1,0 +1,117 @@
+"""Gemini (free tier) picks stories and writes cards from evidence only."""
+import json, os, re, time
+import requests
+
+MODELS = [m.strip() for m in os.environ.get(
+    "GEMINI_MODELS", "gemini-flash-latest,gemini-3.8-flash,gemini-3.6-flash,gemini-flash-lite-latest").split(",") if m.strip()]
+URL = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
+USE_SEARCH = os.environ.get("GEMINI_GROUNDING", "1") == "1"
+
+BRAND = """You are the editor of Trendwala (@trendwala_in), an Instagram news page for young Indians
+covering India and world news, trends and viral moments. Voice: plain English, punchy, factual,
+no clickbait lies, no hate, no defamation. Fact first, then a short smart take."""
+
+def _call(prompt, json_mode=True, search=False):
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0.4}}
+    if search:
+        body["tools"] = [{"google_search": {}}]
+    elif json_mode:
+        body["generationConfig"]["responseMimeType"] = "application/json"
+    last = None
+    for model in MODELS:                 # free-tier models get busy: try the next one
+        for attempt in range(3):
+            r = requests.post(URL.format(m=model), json=body, timeout=180,
+                              headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+            if search and r.status_code == 429:   # search quota used up: answer without it
+                raise requests.HTTPError(f"{model}: search quota {r.text[:150]}")
+            if r.status_code in (429, 500, 503):
+                last = f"{model}: {r.status_code} {r.text[:200]}"
+                print(f"[gemini] {last}")
+                time.sleep(15 * (attempt + 1)); continue
+            if r.status_code == 404:
+                last = f"{model}: not found"; break
+            if r.status_code >= 400 and search:
+                raise requests.HTTPError(f"{model}: {r.status_code} {r.text[:200]}")
+            r.raise_for_status()
+            parts = r.json()["candidates"][0]["content"]["parts"]
+            return "".join(p.get("text", "") for p in parts)
+    if search:
+        raise requests.HTTPError(f"search unavailable: {last}")
+    raise RuntimeError(f"All Gemini models busy or unavailable: {last}")
+
+def _json(text):
+    m = re.search(r"```(?:json)?\s*(.*?)```", text, re.S)
+    if m: text = m.group(1)
+    start = min([i for i in (text.find("{"), text.find("[")) if i >= 0], default=0)
+    return json.loads(text[start:])
+
+def pick(cands, recent_titles, n=3):
+    prompt = f"""{BRAND}
+
+Below are today's trending candidates (Google Trends India + Google News India/world sections).
+Pick the {n} best stories for an Instagram news card right now.
+
+Score each 0-100 on: broad interest to Indians aged 18-35, freshness (last 24h), shareability,
+a clear concrete number or fact for the sticker, and visual potential.
+Skip: stories we already covered (list below), pure speculation or rumours, graphic crime,
+celebrity personal tragedies, anything only one outlet reports, and stories that need a real
+person's photo to make sense.
+Prefer a mix of categories.
+
+Already covered recently:
+{json.dumps(recent_titles[-60:], ensure_ascii=False)}
+
+Candidates:
+{json.dumps(cands, ensure_ascii=False)}
+
+Return JSON: {{"picks": [{{"title": str, "search_query": "3-6 word news search query",
+"category": one of ["India","World","Business","Tech","Cricket","Sports","Entertainment","Trends"],
+"score": int, "sensitive": bool (politics, religion, death, crime, disaster), "why": str}}]}}"""
+    return _json(_call(prompt))["picks"]
+
+def write(pick, evidence, today):
+    prompt = f"""{BRAND}
+
+Write one Trendwala news card about: {pick['title']}
+Today's date: {today}
+
+EVIDENCE (headlines and snippets from different outlets):
+{json.dumps(evidence, ensure_ascii=False)}
+
+{"You may also use Google Search to confirm facts." if USE_SEARCH else ""}
+
+HARD RULES
+- Every fact and number on the card must be supported by at least TWO different outlets
+  (in the evidence or your search results). If two outlets disagree on a number, leave it out.
+- If you cannot confirm the core fact from two outlets, return {{"skip": "reason"}}.
+- Never invent quotes. No real person's words in quotation marks.
+- The "take" is our opinion: one witty or insightful line, fair, no insults, no political side-taking.
+- For political, religious, death, crime or disaster stories keep the take neutral and factual.
+
+CARD FIELDS (keep within limits)
+- headline: max 60 characters. Put [square brackets] around the 1-3 word key phrase to highlight.
+- sticker_label: max 22 characters, e.g. "Record IPL bid"
+- sticker_value: max 7 characters, the key number, e.g. "₹28 Cr", "2 Bn", "#1", "99%"
+- context: 1-2 sentences, max 150 characters total. Extra facts that explain the headline.
+- take: max 95 characters.
+- sources: 2-3 outlet names that confirm the facts, comma separated.
+- date: the date of the event, like "16 Dec 2026".
+- caption: Instagram caption, 3 short paragraphs: the news, why it matters, a question to the
+  reader. Then "Sources: ..." line, then 8-12 relevant hashtags including #trendwala. Max 1500 chars.
+- image_prompt: a cinematic, photorealistic illustration of the THEME (objects, places, symbols).
+  No real people, no faces, no logos, no text, no flags of political parties. Vertical-friendly
+  composition, subject in the upper-middle, dramatic lighting, vivid colours.
+- focus_y: 0.3-0.6, where the main subject sits vertically in the image.
+
+Return JSON only:
+{{"category": "{pick['category']}", "date": str, "sticker_label": str, "sticker_value": str,
+"headline": str, "context": str, "take": str, "sources": str, "caption": str,
+"image_prompt": str, "focus_y": float, "facts_checked": [{{"fact": str, "outlets": [str]}}]}}"""
+    try:
+        return _json(_call(prompt, search=USE_SEARCH))
+    except requests.HTTPError as e:
+        if USE_SEARCH:  # grounding unavailable on this key/tier: retry on evidence alone
+            print(f"[writer] search grounding failed ({e}); using RSS evidence only")
+            return _json(_call(prompt.replace("You may also use Google Search to confirm facts.", "")))
+        raise

@@ -1,0 +1,51 @@
+name: Generate Trendwala cards
+
+on:
+  schedule:
+    # 07:37, 11:37, 15:37 and 19:37 IST (cron is in UTC)
+    - cron: "7 2,6,10,14 * * *"
+  workflow_dispatch:
+    inputs:
+      posts:
+        description: "Cards to make this run"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+      TG_ADMIN_CHAT_ID: ${{ secrets.TG_ADMIN_CHAT_ID }}
+      POSTS_PER_RUN: ${{ github.event.inputs.posts || '1' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install tools and fonts
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin fonts-dejavu-core
+          mkdir -p ~/.fonts && cp fonts/* ~/.fonts/ && fc-cache -f
+          pip install -q -r requirements.txt
+      - name: Find trends and make cards
+        run: python pipeline/main.py generate
+      - name: Save cards to the repo
+        run: |
+          git config user.name "trendwala-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs state
+          git diff --cached --quiet || (git commit -m "cards $(date -u +%FT%H%M)" && git push)
+      - name: Send cards to Telegram for approval
+        run: python pipeline/main.py notify
