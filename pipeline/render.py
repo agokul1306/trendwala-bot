@@ -150,7 +150,7 @@ def render(card, img_bytes, out_png, focus=(0.5, 0.45)):
               for i, l in enumerate(p["take"]))
 
     # sticker: sits above the headline, right aligned
-    sv = (card.get("sticker_value") or "").strip()
+    sv = (card.get("sticker_value") or "").strip().replace("-", "–")  # display font's hyphen is tiny
     show_sticker = any(ch.isdigit() for ch in sv)
     sv_w = int(max(300, text_w(sv, "unbounded-latin-900-normal.ttf", 72, -3) + 60,
                    text_w(card["sticker_label"], "Inter-Bold.otf", 24) + 60))
