@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:58:55.572976+05:30",
+ "updated": "2026-12-20T00:09:41.326357+05:30",
  "posts_analysed": 3,
  "category_rank": [
   "World (2 posts)",
@@ -82,9 +82,17 @@
  "notes": [
   "Still collecting data: insights become useful after about 15-20 posts."
  ],
+ "competitor_lessons": [
+  "Focus scripts on emotionally charged TN pop culture and cricket narratives like Bigg Boss and Kohli instead of detached global politics.",
+  "Schedule automated Reels during peak Tamil viewer windows at 06:00-09:00 IST morning commute and 21:00-24:00 IST late-night wind down.",
+  "Structure AI voiceovers with intense curiosity hooks and emotional drama rather than neutral, formal newsreader commentary.",
+  "Scale automated output to at least 4 to 6 Reels daily, prioritizing breaking Tamil cinema buzz and viral sports moments to build reach."
+ ],
+ "caption_style": "Ultra-short, emoji-heavy reaction hooks and curiosity-inducing spoiler prompts that trigger immediate comment debates outperform dense text.",
+ "post_review_changes": [],
  "next_steps": [
-  "Post Cricket",
-  "Try 21h Reel",
-  "Test World"
+  "Switch exclusively to Reels with local Tamil Nadu viral news and regional hashtags to kickstart discovery on the Explore feed.",
+  "Post 4 automated Reels during the 6-9 AM and 9-12 PM IST windows because consistent volume during peak Tamil hours triggers algorithmic distribution.",
+  "Replace global politics with high-emotion Tamil cinema or cricket hook scripts to maximize viewer watch time and shares among local audiences."
  ]
 }

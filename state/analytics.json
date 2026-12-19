@@ -9,6 +9,16 @@
    "profile_views": 0,
    "accounts_engaged": 0,
    "total_interactions": 0
+  },
+  {
+   "date": "2026-12-20",
+   "followers": 11,
+   "media_count": 6,
+   "reach": 1,
+   "views": 3,
+   "profile_views": 0,
+   "accounts_engaged": 0,
+   "total_interactions": 0
   }
  ],
  "posts": [
@@ -17,7 +27,7 @@
    "permalink": "https://www.instagram.com/reel/DhI7NE3wHJ7/",
    "posted": "2026-12-19T23:32:44+05:30",
    "hour": 23,
-   "age_h": 0.4,
+   "age_h": 0.6,
    "format": "Reel",
    "card_id": "20261219-2330-cf7c5d",
    "category": "World",
@@ -25,7 +35,7 @@
    "template": "standard",
    "headline": "France deploys 70,000 police over living cost rallies",
    "reach": 0,
-   "views": 1,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -37,7 +47,7 @@
    "permalink": "https://www.instagram.com/p/DhI3Hp4DiUE/",
    "posted": "2026-12-19T22:56:22+05:30",
    "hour": 22,
-   "age_h": 1.0,
+   "age_h": 1.2,
    "format": "Post",
    "card_id": "20261219-2247-fd6890",
    "category": "Cricket",
@@ -57,7 +67,7 @@
    "permalink": "https://www.instagram.com/p/DhIgafDG24e/",
    "posted": "2026-12-19T19:37:57+05:30",
    "hour": 19,
-   "age_h": 4.3,
+   "age_h": 4.5,
    "format": "Post",
    "card_id": "20261219-1808-61d6af",
    "category": "World",
