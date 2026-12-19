@@ -1,0 +1,54 @@
+{
+ "days": [
+  {
+   "date": "2026-12-19",
+   "followers": 11,
+   "reach": 1,
+   "views": 3,
+   "profile_views": 0,
+   "accounts_engaged": 0,
+   "total_interactions": 0,
+   "website_clicks": 0
+  }
+ ],
+ "posts": [
+  {
+   "media_id": "17978347995194931",
+   "permalink": "https://www.instagram.com/p/DhI3Hp4DiUE/",
+   "posted": "2026-12-19T22:56:22+05:30",
+   "hour": 22,
+   "age_h": 0.1,
+   "card_id": "20261219-2247-fd6890",
+   "category": "Cricket",
+   "breaking": false,
+   "headline": "Kohli and Gill hit twin tons as India seal ODI series",
+   "sticker": true,
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  },
+  {
+   "media_id": "18141138265639538",
+   "permalink": "https://www.instagram.com/p/DhIgafDG24e/",
+   "posted": "2026-12-19T19:37:57+05:30",
+   "hour": 19,
+   "age_h": 3.4,
+   "card_id": "20261219-1808-61d6af",
+   "category": "World",
+   "breaking": false,
+   "headline": "Trump threatens to pull US troops from South Korea",
+   "sticker": false,
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0
+  }
+ ]
+}
