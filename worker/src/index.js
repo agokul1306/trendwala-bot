@@ -105,6 +105,7 @@ const HELP = [
   "• post: <story>  → make and post a card about that story now.",
   "• radar → run the viral radar now.",
   "• report → send the performance report now.",
+  "• compete add @page / compete remove @page / compete list → manage the competitor pages we track.",
   "Only use photos you have the right to use (your own, or official handouts that allow reuse).",
 ].join("\n");
 
@@ -124,6 +125,16 @@ async function handleMessage(env, msg) {
   if (m) {
     const st = await dispatch(env, "generate.yml", { topic: m[1].slice(0, 250), posts: "1" });
     return say(st === 204 ? `On it: "${m[1].slice(0, 120)}". Fact-checking, then posting.` : `Could not start (${st}).`);
+  }
+  const c = text.match(/^\/?compete\s+(add|remove|list)\s*@?([\w.]*)/i);
+  if (c) {
+    const list = JSON.parse((await env.KV.get("competitors")) || "[]");
+    const name = (c[2] || "").toLowerCase();
+    if (c[1].toLowerCase() === "add" && name && !list.includes(name)) list.push(name);
+    if (c[1].toLowerCase() === "remove") { const i = list.indexOf(name); if (i >= 0) list.splice(i, 1); }
+    await env.KV.put("competitors", JSON.stringify(list));
+    return say("Tracking (besides the defaults @mokkaengineer_ and @itssarathhere): " + (list.length ? list.map((x) => "@" + x).join(", ") : "none yet") +
+               "\nOnly public business or creator accounts can be read. Changes show in tonight's review.");
   }
   if (/^\/?radar$/i.test(text)) return say((await dispatch(env, "radar.yml")) === 204 ? "Radar running." : "Could not start radar.");
   if (/^\/?report$/i.test(text)) return say((await dispatch(env, "analytics.yml")) === 204 ? "Report coming up." : "Could not start report.");

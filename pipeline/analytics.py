@@ -22,6 +22,8 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 STORE = os.path.join(ROOT, "state", "analytics.json")
 LEARN = os.path.join(ROOT, "state", "learning.json")
 DASH = os.path.join(ROOT, "state", "dashboard.json")
+COMP = os.path.join(ROOT, "state", "competition.json")
+REVIEWS = os.path.join(ROOT, "state", "reviews.json")
 HIST = os.path.join(ROOT, "state", "history.json")
 GRAPH = "https://graph.facebook.com/v23.0"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
@@ -121,6 +123,37 @@ def next_steps(summary):
     return steps[:3]
 
 
+def review_posts(posts, avg_reach, comp):
+    """Review each of our posts once, about a day after it went out: numbers vs our average, plus an
+    editor's verdict on hook, topic, timing and caption, measured against what works for competitors."""
+    done = json.load(open(REVIEWS)) if os.path.exists(REVIEWS) else {}
+    due = [p for p in posts if 20 <= p["age_h"] <= 72 and p["media_id"] not in done][:8]
+    if not due:
+        return done, []
+    import writer
+    new = []
+    for p in due:
+        facts = {k: p.get(k) for k in ("headline", "category", "format", "template", "hour", "breaking", "reach",
+                                       "views", "likes", "comments", "shares", "saved")}
+        prompt = ("You review one Instagram post for @trendwala_in, a new Tamil Nadu-first news page. Our average reach "
+                  f"per post is {avg_reach}. Competitor lessons: {json.dumps(comp.get('lessons', []), ensure_ascii=False)}. "
+                  "Give a verdict (one of: strong, ok, weak), one short line on what worked, and one concrete "
+                  "change for next time (hook, topic, timing, caption or format). Each line under 130 characters. "
+                  "Return JSON {\"verdict\": str, \"worked\": str, \"change\": str}.\n\nPOST:\n"
+                  + json.dumps(facts, ensure_ascii=False))
+        try:
+            r = writer._call_json(prompt)
+            rec = {"verdict": str(r.get("verdict", "ok"))[:10], "worked": str(r.get("worked", ""))[:160],
+                   "change": str(r.get("change", ""))[:160], "reach": p.get("reach"), "headline": p.get("headline"),
+                   "reviewed": dt.datetime.now(IST).isoformat()}
+        except Exception as e:
+            print(f"[review] {p['media_id']}: {e}"); continue
+        done[p["media_id"]] = rec
+        new.append(rec)
+    json.dump(done, open(REVIEWS, "w"), ensure_ascii=False, indent=1)
+    return done, new
+
+
 def learn(posts):
     scored = [p for p in posts if p.get("reach") is not None]
     L = {"updated": dt.datetime.now(IST).isoformat(), "posts_analysed": len(scored)}
@@ -201,16 +234,34 @@ def main():
         "formats": L.get("formats"), "categories": (L.get("categories") or [])[:6], "templates": L.get("templates"),
         "top_headlines": L.get("top_headlines"), "notes": L.get("notes"),
     }
-    if report or not os.path.exists(LEARN):
+    prev_L = json.load(open(LEARN)) if os.path.exists(LEARN) else {}
+    if report:
+        import competitors
+        comp = competitors.run({"followers": f_now, "posts_7d": len(last7), "avg_reach_7d": summary["avg_reach_7d"],
+                                "formats": L.get("formats"), "top_headlines": L.get("top_headlines")})
+        json.dump(comp, open(COMP, "w"), ensure_ascii=False, indent=1)
+    else:
+        comp = json.load(open(COMP)) if os.path.exists(COMP) else {}
+    summary["competitor_lessons"] = comp.get("lessons", [])
+    L["competitor_lessons"] = comp.get("lessons", [])
+    L["caption_style"] = comp.get("caption_style", "")
+    reviews, new_reviews = review_posts(posts, summary["avg_reach_7d"], comp) if report else (
+        json.load(open(REVIEWS)) if os.path.exists(REVIEWS) else {}, [])
+    changes = [r["change"] for r in reviews.values() if r.get("change")][-6:]
+    L["post_review_changes"] = changes
+    if report or not prev_L:
         L["next_steps"] = next_steps(summary)
     else:                                   # keep the nightly next steps between silent refreshes
-        L["next_steps"] = json.load(open(LEARN)).get("next_steps", [])
+        L["next_steps"] = prev_L.get("next_steps", [])
     json.dump(L, open(LEARN, "w"), ensure_ascii=False, indent=1)
 
     hist = json.load(open(HIST)) if os.path.exists(HIST) else []
     dash = {
         "updated": now.isoformat(), "account": acct, "summary": summary, "days": days[-30:],
-        "posts": sorted(posts, key=lambda p: p["posted"], reverse=True)[:40],
+        "posts": [{**p, "review": reviews.get(p["media_id"])} for p in sorted(posts, key=lambda p: p["posted"], reverse=True)[:40]],
+        "competition": {k: comp.get(k) for k in ("updated", "lessons", "caption_style")} | {
+            "profiles": [{k: v for k, v in pr.items() if k != "top_posts"} | {"top_posts": (pr.get("top_posts") or [])[:3]}
+                         for pr in comp.get("profiles", [])]},
         "best_post": best, "learning": L,
         "cards_made_today": sum(1 for h in hist if h["created"][:10] == today),
     }
@@ -232,6 +283,14 @@ def main():
     if best:
         lines.append(f"Top post: {best.get('headline', '')[:60]} (reach {best.get('reach', 0)}, shares {best.get('shares', 0)})")
     lines += [f"💡 {n}" for n in L.get("notes", [])]
+    for r in new_reviews[:5]:
+        icon = {"strong": "🟢", "ok": "🟡", "weak": "🔴"}.get(r["verdict"].lower(), "🟡")
+        lines.append(f"{icon} {r['headline'][:45]} (reach {r.get('reach', 0)}): {r['change']}")
+    profs = [p for p in comp.get("profiles", []) if "error" not in p and p.get("followers")]
+    if profs:
+        lines.append("Competitors: " + "; ".join(f"@{p['username']} {p['followers']:,} followers, {p.get('posts_per_day', 0)}/day, "
+                                                 f"avg {p.get('avg_engagement', 0):,} likes+comments" for p in profs[:3]))
+    lines += [f"🔍 {x}" for x in comp.get("lessons", [])[:3]]
     lines.append("Next steps:")
     lines += [f"{i}. {s}" for i, s in enumerate(L["next_steps"], 1)]
     if os.environ.get("DASH_URL"):

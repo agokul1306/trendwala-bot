@@ -51,6 +51,7 @@ svg text{fill:var(--quiet);font-size:11px}
  <section><h2>Formats and times</h2><div id="fmt"></div><div id="hrs" style="margin-top:10px"></div></section>
 </div>
 <section style="margin-top:14px"><h2>Recent posts</h2><div id="posts"></div></section>
+<section><h2>Competitors</h2><div id="comp"></div></section>
 <section><h2>What the bot is learning</h2><div id="learn"></div></section>
 <script>
 const K=${JSON.stringify(key)};
@@ -93,7 +94,15 @@ fetch("/dashboard.json?k="+encodeURIComponent(K)).then(r=>r.json()).then(D=>{
   $("posts").innerHTML=P.length?P.map(p=>'<a class="post" href="'+esc(p.permalink)+'" target="_blank" rel="noopener"><div class="h">'+
    esc(p.headline)+'</div><div class="meta">'+(p.category?'<span class="tag">'+esc(p.category)+'</span>':'')+'<span>'+esc(p.format)+'</span><span>'+
    new Date(p.posted).toLocaleString("en-IN",{hour:"numeric",minute:"2-digit",day:"numeric",month:"short"})+'</span><span>reach '+n(p.reach)+
-   '</span><span>views '+n(p.views)+'</span><span>shares '+n(p.shares)+'</span><span>saves '+n(p.saved)+'</span></div></a>').join(""):'<p class="empty">No posts yet.</p>';
+   '</span><span>views '+n(p.views)+'</span><span>shares '+n(p.shares)+'</span><span>saves '+n(p.saved)+'</span></div>'+
+   (p.review?'<div class="note" style="margin-top:4px">'+({strong:"🟢",ok:"🟡",weak:"🔴"}[String(p.review.verdict).toLowerCase()]||"🟡")+' '+esc(p.review.change)+'</div>':'')+'</a>').join(""):'<p class="empty">No posts yet.</p>';
+  const C=D.competition||{};
+  $("comp").innerHTML=((C.profiles||[]).filter(p=>!p.error).map(p=>'<div class="post"><div class="h">@'+esc(p.username)+
+   ' <span style="color:var(--quiet);font-weight:400">'+n(p.followers)+' followers</span></div><div class="meta"><span>'+
+   p.posts_per_day+' posts/day</span><span>avg '+n(p.avg_engagement)+' likes+comments</span><span>best '+esc((p.best_hours_ist||[]).join(", "))+
+   ' IST</span></div>'+((p.top_posts||[])[0]?'<div class="note">Top: '+esc(p.top_posts[0].caption.slice(0,90))+' ('+n(p.top_posts[0].likes)+' likes)</div>':'')+'</div>').join("")
+   ||'<p class="empty">Competitor data arrives with tonight\'s review.</p>')+
+   (C.lessons||[]).map(t=>'<p class="note">🔍 '+esc(t)+'</p>').join("");
   const w=Object.entries(L.category_weight||{});
   $("learn").innerHTML=(L.notes||[]).map(t=>'<p class="note">💡 '+esc(t)+'</p>').join("")+
    (w.length?'<p class="note">Radar boosts: '+w.map(([k,v])=>esc(k)+' ×'+v).join(", ")+'</p>':'')+

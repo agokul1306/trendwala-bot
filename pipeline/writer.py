@@ -116,6 +116,12 @@ def learnings():
         lines.append("Headlines that performed worst (avoid this style): " + " | ".join(L["weak_headlines"][:3]))
     if L.get("notes"):
         lines.append("Notes: " + " ".join(L["notes"][:4]))
+    if L.get("competitor_lessons"):
+        lines.append("Lessons from bigger pages in our niche: " + " ".join(L["competitor_lessons"][:4]))
+    if L.get("caption_style"):
+        lines.append("Caption style that works in our niche: " + L["caption_style"])
+    if L.get("post_review_changes"):
+        lines.append("Changes our post reviews asked for: " + " ".join(L["post_review_changes"][-4:]))
     return ("\nWHAT OUR AUDIENCE RESPONDS TO (from our own Instagram insights):\n" + "\n".join(lines) + "\n") if lines else ""
 
 def pick(cands, recent_titles, n=3):
