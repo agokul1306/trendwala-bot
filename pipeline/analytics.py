@@ -1,12 +1,15 @@
-"""Nightly performance tracker for @trendwala_in.
+"""Performance tracker and growth review for @trendwala_in.
 
-1. Pulls Instagram insights for every post (reach, views, likes, comments, shares, saves)
-   and account totals (followers, reach, profile activity).
-2. Matches posts to our cards (category, posting hour, breaking or not, sticker, headline).
-3. Learns what works and writes state/learning.json, which the radar and the writer read:
-     - category_weight: boosts categories our audience responds to (radar score multiplier)
-     - category_rank, top/weak headlines, notes: fed into the writer's prompt
-4. Sends a short report to Telegram and keeps history in state/analytics.json.
+Runs every 3 hours (silent, refreshes the dashboard) and nightly at 23:07 IST (REPORT=1: also sends
+the growth review to Telegram).
+
+1. Pulls Instagram insights for every post (reach, views, likes, comments, shares, saves) and account
+   totals (followers, reach, views, profile visits).
+2. Matches posts to our cards: category, format (Reel or post), template, hour, breaking or not.
+3. Learns what works -> state/learning.json (read by the radar and the writer):
+     category_weight (radar boost), best formats / hours / topics, top and weak headlines, notes,
+     next_steps (3 concrete actions, written by the AI editor from the numbers)
+4. Writes state/dashboard.json (served by the Worker's /dashboard page) and keeps daily history.
 """
 import datetime as dt, glob, json, os, statistics, sys
 
@@ -18,15 +21,17 @@ import telegram
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 STORE = os.path.join(ROOT, "state", "analytics.json")
 LEARN = os.path.join(ROOT, "state", "learning.json")
+DASH = os.path.join(ROOT, "state", "dashboard.json")
+HIST = os.path.join(ROOT, "state", "history.json")
 GRAPH = "https://graph.facebook.com/v23.0"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 MEDIA_METRICS = ["reach", "views", "likes", "comments", "shares", "saved", "total_interactions"]
+MIN_N = 3     # trust a group (category, hour, format) only after this many posts
 
 
 def g(path, **params):
     params["access_token"] = os.environ["IG_TOKEN"]
-    r = requests.get(f"{GRAPH}/{path}", params=params, timeout=60)
-    return r.json()
+    return requests.get(f"{GRAPH}/{path}", params=params, timeout=60).json()
 
 
 def media_insights(mid):
@@ -48,7 +53,8 @@ def account_stats(ig):
     out = {}
     info = g(ig, fields="followers_count,media_count")
     out["followers"] = info.get("followers_count")
-    for m in ["reach", "views", "profile_views", "accounts_engaged", "total_interactions", "website_clicks"]:
+    out["media_count"] = info.get("media_count")
+    for m in ["reach", "views", "profile_views", "accounts_engaged", "total_interactions"]:
         j = g(f"{ig}/insights", metric=m, period="day", metric_type="total_value")
         if "data" in j and j["data"]:
             out[m] = j["data"][0].get("total_value", {}).get("value")
@@ -59,114 +65,166 @@ def load_cards():
     cards = {}
     for p in glob.glob(os.path.join(ROOT, "docs", "pending", "*.json")):
         m = json.load(open(p))
-        cards[m["caption"][:80]] = m
+        cards[(m.get("caption") or "")[:80]] = m
     return cards
 
 
+def value(p):
+    """One score per post: reach, boosted by shares and saves (what Instagram rewards most for news)."""
+    r = p.get("reach") or 0
+    return r * (1 + 3 * ((p.get("shares") or 0) + (p.get("saved") or 0)) / max(1, r))
+
+
+def group(posts, key):
+    out = {}
+    for p in posts:
+        k = key(p)
+        if k is not None:
+            out.setdefault(k, []).append(p)
+    rows = []
+    for k, ps in out.items():
+        rows.append({"name": k, "posts": len(ps), "avg_reach": round(statistics.mean((p.get("reach") or 0) for p in ps)),
+                     "avg_value": round(statistics.mean(value(p) for p in ps)),
+                     "shares": sum(p.get("shares") or 0 for p in ps), "saves": sum(p.get("saved") or 0 for p in ps)})
+    return sorted(rows, key=lambda r: -r["avg_value"])
+
+
+def next_steps(summary):
+    """Three concrete actions from the numbers, written by the AI editor; plain fallback if it is down."""
+    try:
+        import writer
+        prompt = ("You are the growth strategist for @trendwala_in, an Instagram news page focused on Tamil Nadu, "
+                  "then sports, cinema, tech, politics, events and viral stories. It posts automatically as Reels "
+                  "with voiceover. From the stats below, give exactly 3 specific, practical next steps for the "
+                  "next 24 hours (what to post more or less of, when, which format, what to try). Each under 140 "
+                  "characters. If data is thin, say what to test. Return JSON {\"steps\": [str, str, str]}.\n\n"
+                  + json.dumps(summary, ensure_ascii=False)[:6000])
+        steps = writer._call_json(prompt).get("steps") or []
+        if steps: return [str(s)[:200] for s in steps[:3]]
+    except Exception as e:
+        print(f"[analytics] next steps fallback: {e}")
+    steps = []
+    if summary.get("best_category"): steps.append(f"Lean into {summary['best_category']}: it gets the best response so far.")
+    if summary.get("best_hours"): steps.append(f"Your strongest window so far is {summary['best_hours']} IST.")
+    steps.append("Keep posting 6-10 Reels a day; reach on a new page grows with consistency.")
+    return steps[:3]
+
+
 def learn(posts):
-    """Turn per-post numbers into weights and notes. Needs a few posts before it says much."""
-    scored = [p for p in posts if p.get("reach")]
+    scored = [p for p in posts if p.get("reach") is not None]
+    L = {"updated": dt.datetime.now(IST).isoformat(), "posts_analysed": len(scored)}
     if not scored:
-        return {"updated": dt.datetime.now(IST).isoformat(), "notes": ["Not enough data yet."]}
-    for p in scored:
-        inter = sum(p.get(k, 0) or 0 for k in ("likes", "comments", "shares", "saved"))
-        p["eng_rate"] = inter / max(1, p["reach"])
-        # shares and saves are what Instagram rewards most for news pages
-        p["value"] = p["reach"] * (1 + 3 * ((p.get("shares", 0) or 0) + (p.get("saved", 0) or 0)) / max(1, p["reach"]))
-    avg = statistics.mean(p["value"] for p in scored)
-
-    by_cat = {}
-    for p in scored:
-        by_cat.setdefault(p.get("category") or "Other", []).append(p["value"])
-    weight, rank = {}, []
-    for cat, vals in sorted(by_cat.items(), key=lambda kv: -statistics.mean(kv[1])):
-        rank.append(f"{cat} ({len(vals)} posts)")
-        if len(vals) >= 3:          # only trust a category after 3 posts
-            weight[cat] = round(max(0.8, min(1.3, statistics.mean(vals) / avg)), 2)
-
-    by_hour = {}
-    for p in scored:
-        if p.get("hour") is not None:
-            by_hour.setdefault(p["hour"] // 3 * 3, []).append(p["value"])
-    best_slots = sorted(by_hour.items(), key=lambda kv: -statistics.mean(kv[1]))
-
-    ranked = sorted([p for p in scored if p.get("headline")], key=lambda p: -p["value"])
+        L["notes"] = ["Not enough data yet."]
+        return L
+    avg = statistics.mean(value(p) for p in scored) or 1
+    cats = group(scored, lambda p: p.get("category") or "Other")
+    L["category_rank"] = [f"{c['name']} ({c['posts']} posts)" for c in cats]
+    L["category_weight"] = {c["name"]: round(max(0.8, min(1.3, c["avg_value"] / avg)), 2)
+                            for c in cats if c["posts"] >= MIN_N and avg > 0}
+    hours = group(scored, lambda p: f"{p['hour'] // 3 * 3:02d}-{p['hour'] // 3 * 3 + 3:02d}" if p.get("hour") is not None else None)
+    formats = group(scored, lambda p: p.get("format"))
+    templates = group(scored, lambda p: p.get("template"))
+    L["best_hours_ist"] = [h["name"] for h in hours if h["posts"] >= 2][:3]
+    L["formats"], L["templates"], L["categories"], L["hours"] = formats, templates, cats, hours
+    ranked = sorted([p for p in scored if p.get("headline")], key=lambda p: -value(p))
+    L["top_headlines"] = [p["headline"] for p in ranked[:5]]
+    L["weak_headlines"] = [p["headline"] for p in ranked[-3:]] if len(ranked) >= 6 else []
     notes = []
-    br = [p["value"] for p in scored if p.get("breaking")]
-    nb = [p["value"] for p in scored if not p.get("breaking")]
-    if len(br) >= 3 and len(nb) >= 3:
-        diff = statistics.mean(br) / statistics.mean(nb)
-        notes.append(f"Breaking posts get {diff:.1f}x the reach-value of planned ones.")
-    st = [p["value"] for p in scored if p.get("sticker")]
-    ns = [p["value"] for p in scored if p.get("sticker") is False]
-    if len(st) >= 3 and len(ns) >= 3:
-        notes.append("Cards with a number sticker do " + ("better" if statistics.mean(st) > statistics.mean(ns) else "worse")
-                     + " than cards without one.")
-    if best_slots and len(best_slots[0][1]) >= 2:
-        h = best_slots[0][0]
-        notes.append(f"Best posting window so far: {h:02d}:00-{h+3:02d}:00 IST.")
-
-    return {
-        "updated": dt.datetime.now(IST).isoformat(),
-        "posts_analysed": len(scored),
-        "category_weight": weight,
-        "category_rank": [r for r in rank],
-        "best_hours_ist": [f"{h:02d}-{h+3:02d}" for h, _ in best_slots[:3]],
-        "top_headlines": [p["headline"] for p in ranked[:5]],
-        "weak_headlines": [p["headline"] for p in ranked[-3:]] if len(ranked) >= 6 else [],
-        "notes": notes,
-    }
+    fm = {f["name"]: f for f in formats}
+    if "Reel" in fm and "Post" in fm and fm["Reel"]["posts"] >= MIN_N and fm["Post"]["posts"] >= MIN_N:
+        ratio = fm["Reel"]["avg_reach"] / max(1, fm["Post"]["avg_reach"])
+        notes.append(f"Reels reach {ratio:.1f}x what image posts reach.")
+    br = [value(p) for p in scored if p.get("breaking")]
+    nb = [value(p) for p in scored if not p.get("breaking")]
+    if len(br) >= MIN_N and len(nb) >= MIN_N:
+        notes.append(f"Breaking posts get {statistics.mean(br) / max(1, statistics.mean(nb)):.1f}x the response of others.")
+    L["notes"] = notes or (["Still collecting data: insights become useful after about 15-20 posts."] if len(scored) < 15 else [])
+    return L
 
 
 def main():
     ig = os.environ["IG_USER_ID"]
     now = dt.datetime.now(IST)
+    report = os.environ.get("REPORT", "1") == "1"
     cards = load_cards()
-    media = g(f"{ig}/media", fields="id,caption,timestamp,permalink,media_type", limit=50).get("data", [])
+    media = g(f"{ig}/media", fields="id,caption,timestamp,permalink,media_type,media_product_type", limit=60).get("data", [])
 
     posts = []
     for m in media:
         ts = dt.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")).astimezone(IST)
         if (now - ts).days > 30: continue
         c = cards.get((m.get("caption") or "")[:80])
-        row = {"media_id": m["id"], "permalink": m.get("permalink"), "posted": ts.isoformat(),
-               "hour": ts.hour, "age_h": round((now - ts).total_seconds() / 3600, 1)}
+        row = {"media_id": m["id"], "permalink": m.get("permalink"), "posted": ts.isoformat(), "hour": ts.hour,
+               "age_h": round((now - ts).total_seconds() / 3600, 1),
+               "format": "Reel" if m.get("media_product_type") == "REELS" else ("Carousel" if m.get("media_type") == "CAROUSEL_ALBUM" else "Post")}
         if c:
             row.update({"card_id": c["id"], "category": c.get("category"), "breaking": c.get("breaking", False),
-                        "headline": c["card"]["headline"].replace("[", "").replace("]", ""),
-                        "sticker": any(ch.isdigit() for ch in c["card"].get("sticker_value", ""))})
+                        "template": c["card"].get("template", "standard"),
+                        "headline": c["card"]["headline"].replace("[", "").replace("]", "")})
+        else:
+            row["headline"] = (m.get("caption") or "post").split("\n")[0][:70]
         row.update(media_insights(m["id"]))
         posts.append(row)
 
     acct = account_stats(ig)
     store = json.load(open(STORE)) if os.path.exists(STORE) else {"days": []}
-    prev = store["days"][-1] if store["days"] else {}
-    store["days"].append({"date": now.strftime("%Y-%m-%d"), **acct})
+    today = now.strftime("%Y-%m-%d")
+    store["days"] = [d for d in store["days"] if d["date"] != today] + [{"date": today, **acct}]
     store["days"] = store["days"][-90:]
     store["posts"] = posts
     json.dump(store, open(STORE, "w"), ensure_ascii=False, indent=1)
 
     L = learn([dict(p) for p in posts])
+    days = store["days"]
+    f_now = acct.get("followers")
+    f_week = next((d.get("followers") for d in days if d["date"] <= (now - dt.timedelta(days=7)).strftime("%Y-%m-%d")), days[0].get("followers"))
+    last24 = [p for p in posts if p["age_h"] <= 24]
+    last7 = [p for p in posts if p["age_h"] <= 24 * 7]
+    best = max(posts, key=value) if posts else None
+    summary = {
+        "followers": f_now, "followers_change_7d": (f_now - f_week) if isinstance(f_now, int) and isinstance(f_week, int) else None,
+        "posts_24h": len(last24), "posts_7d": len(last7),
+        "avg_reach_7d": round(statistics.mean((p.get("reach") or 0) for p in last7)) if last7 else 0,
+        "best_category": (L.get("categories") or [{}])[0].get("name") if L.get("categories") else None,
+        "best_hours": (L.get("best_hours_ist") or [None])[0],
+        "formats": L.get("formats"), "categories": (L.get("categories") or [])[:6], "templates": L.get("templates"),
+        "top_headlines": L.get("top_headlines"), "notes": L.get("notes"),
+    }
+    if report or not os.path.exists(LEARN):
+        L["next_steps"] = next_steps(summary)
+    else:                                   # keep the nightly next steps between silent refreshes
+        L["next_steps"] = json.load(open(LEARN)).get("next_steps", [])
     json.dump(L, open(LEARN, "w"), ensure_ascii=False, indent=1)
 
-    # --- Telegram report ---
-    last24 = [p for p in posts if p["age_h"] <= 24]
-    f_now, f_prev = acct.get("followers"), prev.get("followers")
-    delta = f" ({f_now - f_prev:+d})" if isinstance(f_now, int) and isinstance(f_prev, int) else ""
-    lines = [f"📊 Trendwala daily report, {now:%d %b}",
-             f"Followers: {f_now}{delta}",
-             f"Account reach today: {acct.get('reach', 'n/a')} · views: {acct.get('views', 'n/a')} · "
-             f"profile visits: {acct.get('profile_views', 'n/a')}",
-             f"Posts in last 24h: {len(last24)}"]
-    for p in sorted(last24, key=lambda p: -(p.get("reach") or 0))[:5]:
-        lines.append(f"• {(p.get('headline') or 'post')[:50]}: reach {p.get('reach', 0)}, "
-                     f"shares {p.get('shares', 0)}, saves {p.get('saved', 0)}")
-    if posts:
-        best = max(posts, key=lambda p: p.get("reach") or 0)
-        lines.append(f"Best post (30 days): {(best.get('headline') or 'post')[:50]}, reach {best.get('reach', 0)}")
-    if L.get("category_weight"):
-        lines.append("Boosting: " + ", ".join(f"{k} x{v}" for k, v in L["category_weight"].items()))
+    hist = json.load(open(HIST)) if os.path.exists(HIST) else []
+    dash = {
+        "updated": now.isoformat(), "account": acct, "summary": summary, "days": days[-30:],
+        "posts": sorted(posts, key=lambda p: p["posted"], reverse=True)[:40],
+        "best_post": best, "learning": L,
+        "cards_made_today": sum(1 for h in hist if h["created"][:10] == today),
+    }
+    json.dump(dash, open(DASH, "w"), ensure_ascii=False, indent=1)
+
+    if not report:
+        print("[analytics] dashboard refreshed"); return
+    ch = summary["followers_change_7d"]
+    lines = [f"📈 Trendwala growth review, {now:%d %b}",
+             f"Followers: {f_now}" + (f" ({ch:+d} this week)" if ch is not None else ""),
+             f"Today: reach {acct.get('reach', 'n/a')}, views {acct.get('views', 'n/a')}, profile visits {acct.get('profile_views', 'n/a')}",
+             f"Posts: {len(last24)} today, {len(last7)} this week, avg reach {summary['avg_reach_7d']}"]
+    if L.get("formats"):
+        lines.append("Best format: " + ", ".join(f"{f['name']} (avg reach {f['avg_reach']})" for f in L["formats"][:2]))
+    if L.get("categories"):
+        lines.append("Best topics: " + ", ".join(f"{c['name']} ({c['avg_reach']})" for c in L["categories"][:3]))
+    if L.get("best_hours_ist"):
+        lines.append("Best times (IST): " + ", ".join(L["best_hours_ist"]))
+    if best:
+        lines.append(f"Top post: {best.get('headline', '')[:60]} (reach {best.get('reach', 0)}, shares {best.get('shares', 0)})")
     lines += [f"💡 {n}" for n in L.get("notes", [])]
+    lines.append("Next steps:")
+    lines += [f"{i}. {s}" for i, s in enumerate(L["next_steps"], 1)]
+    if os.environ.get("DASH_URL"):
+        lines.append(f"Dashboard: {os.environ['DASH_URL']}")
     telegram.notify("\n".join(lines))
     print("\n".join(lines))
 

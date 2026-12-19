@@ -1,3 +1,4 @@
+import { dashboardHtml } from "./dashboard.js";
 // Trendwala approval + publishing worker (Cloudflare Workers free plan).
 // Telegram button tap -> Instagram Graph API publish. Weekly cron refreshes the Instagram token.
 
@@ -141,6 +142,15 @@ export default {
       else if (update.message) await handleMessage(env, update.message);
       return new Response("ok");
     }
+    if (url.pathname === "/dashboard" || url.pathname === "/dashboard.json") {
+      if (!env.DASH_KEY || url.searchParams.get("k") !== env.DASH_KEY) return new Response("Not found", { status: 404 });
+      if (url.pathname === "/dashboard") {
+        return new Response(dashboardHtml(env.DASH_KEY), { headers: { "content-type": "text/html; charset=utf-8",
+          "cache-control": "no-store", "x-robots-tag": "noindex" } });
+      }
+      const r = await fetch(`${env.RAW_BASE}/state/dashboard.json`, { cf: { cacheTtl: 120 } });
+      return new Response(r.ok ? await r.text() : "{}", { headers: { "content-type": "application/json", "cache-control": "no-store" } });
+    }
     return new Response("Trendwala worker is running");
   },
 
@@ -148,8 +158,9 @@ export default {
   async scheduled(event, env) {
     if (event.cron !== env.TOKEN_REFRESH_CRON) {
       // Start the right GitHub workflow (GitHub's own cron is unreliable).
-      const workflow = event.cron === "37 17 * * *" ? "analytics.yml" : "radar.yml";
-      const status = await dispatch(env, workflow);
+      const workflow = event.cron === "*/15 * * * *" ? "radar.yml" : "analytics.yml";
+      const inputs = event.cron === "37 17 * * *" ? { report: "1" } : (workflow === "analytics.yml" ? { report: "0" } : {});
+      const status = await dispatch(env, workflow, inputs);
       if (status !== 204) {
         const last = Number(await env.KV.get("dispatch_alert") || 0);
         if (Date.now() - last > 3 * 3600 * 1000) {        // at most one alert every 3 hours

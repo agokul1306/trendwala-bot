@@ -3,7 +3,7 @@ main = "src/index.js"
 compatibility_date = "2026-12-01"
 
 [triggers]
-crons = ["17 3 * * 1", "*/15 * * * *", "37 17 * * *"]  # Mon token check; radar every 15 min; report 23:07 IST
+crons = ["17 3 * * 1", "*/15 * * * *", "37 17 * * *", "52 */3 * * *"]  # token check; radar 15 min; review 23:07 IST; dashboard refresh 3h
 
 [[kv_namespaces]]
 binding = "KV"
@@ -16,4 +16,4 @@ TOKEN_REFRESH_CRON = "17 3 * * 1"
 GH_REPO = "agokul1306/trendwala-bot"
 RAW_BASE = "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/trendwala-bot/main"
 # Secrets (set with `npx wrangler secret put NAME`, never written here):
-# TG_BOT_TOKEN, TG_ADMIN_CHAT_ID, TG_WEBHOOK_SECRET, IG_TOKEN, IG_USER_ID, GH_DISPATCH_TOKEN
+# TG_BOT_TOKEN, TG_ADMIN_CHAT_ID, TG_WEBHOOK_SECRET, IG_TOKEN, IG_USER_ID, GH_DISPATCH_TOKEN, DASH_KEY
