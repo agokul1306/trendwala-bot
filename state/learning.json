@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-19T23:02:56.463835+05:30",
+ "updated": "2026-12-19T23:58:55.572976+05:30",
+ "posts_analysed": 3,
+ "category_rank": [
+  "World (2 posts)",
+  "Cricket (1 posts)"
+ ],
+ "category_weight": {},
+ "best_hours_ist": [
+  "21-24"
+ ],
+ "formats": [
+  {
+   "name": "Reel",
+   "posts": 1,
+   "avg_reach": 0,
+   "avg_value": 0,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "Post",
+   "posts": 2,
+   "avg_reach": 0,
+   "avg_value": 0,
+   "shares": 0,
+   "saves": 0
+  }
+ ],
+ "templates": [
+  {
+   "name": "standard",
+   "posts": 3,
+   "avg_reach": 0,
+   "avg_value": 0,
+   "shares": 0,
+   "saves": 0
+  }
+ ],
+ "categories": [
+  {
+   "name": "World",
+   "posts": 2,
+   "avg_reach": 0,
+   "avg_value": 0,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "Cricket",
+   "posts": 1,
+   "avg_reach": 0,
+   "avg_value": 0,
+   "shares": 0,
+   "saves": 0
+  }
+ ],
+ "hours": [
+  {
+   "name": "21-24",
+   "posts": 2,
+   "avg_reach": 0,
+   "avg_value": 0,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "18-21",
+   "posts": 1,
+   "avg_reach": 0,
+   "avg_value": 0,
+   "shares": 0,
+   "saves": 0
+  }
+ ],
+ "top_headlines": [
+  "France deploys 70,000 police over living cost rallies",
+  "Kohli and Gill hit twin tons as India seal ODI series",
+  "Trump threatens to pull US troops from South Korea"
+ ],
+ "weak_headlines": [],
  "notes": [
-  "Not enough data yet."
+  "Still collecting data: insights become useful after about 15-20 posts."
+ ],
+ "next_steps": [
+  "Post Cricket",
+  "Try 21h Reel",
+  "Test World"
  ]
 }
