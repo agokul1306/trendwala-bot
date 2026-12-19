@@ -120,7 +120,8 @@ def layout(card):
     stat = sv if any(ch.isdigit() for ch in sv) else ""
     return dict(size=size, head=head, ctx=ctx, take=take, stat=stat)
 
-def render(card, img_bytes, out_png, focus=(0.5, 0.4), breaking=False, credit="AI illustration"):
+def render(card, img_bytes, out_png, focus=(0.5, 0.4), breaking=False, credit="AI illustration", part="all"):
+    """part: "all" = finished card, "bg" = photo + fades only, "fg" = text layer on transparent background."""
     p = layout(card)
     size, lh = p["size"], round(p["size"] * 0.98)
     tag_bg, tag_fg = CAT.get(card["category"], (MAG, "#FFFFFF"))
@@ -169,20 +170,20 @@ def render(card, img_bytes, out_png, focus=(0.5, 0.4), breaking=False, credit="A
 <circle cx="{bx + 26}" cy="82" r="8" fill="#FFFFFF"/>
 <text x="{bx + 44}" y="91" font-family="Inter" font-weight="800" font-size="25" fill="#FFFFFF">BREAKING</text>'''
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
-<defs>
+    defs = f'''<defs>
  <linearGradient id="tile" x1="0.05" y1="0" x2="0.95" y2="1"><stop offset="0" stop-color="{SAFF}"/><stop offset="0.6" stop-color="{MAG}"/><stop offset="1" stop-color="{VIO}"/></linearGradient>
  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{SAFF}"/><stop offset="0.55" stop-color="{MAG}"/><stop offset="1" stop-color="{VIO}"/></linearGradient>
  <linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{INK}" stop-opacity="0.8"/><stop offset="1" stop-color="{INK}" stop-opacity="0"/></linearGradient>
  <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
   <stop offset="0" stop-color="{IND}" stop-opacity="0"/><stop offset="0.35" stop-color="{IND}" stop-opacity="0.75"/>
   <stop offset="0.6" stop-color="{IND}" stop-opacity="0.96"/><stop offset="1" stop-color="{IND}" stop-opacity="1"/></linearGradient>
-</defs>
-<rect width="{W}" height="{H}" fill="{IND}"/>
+</defs>'''
+    bg = f'''<rect width="{W}" height="{H}" fill="{IND}"/>
 <image x="0" y="0" width="{W}" height="{H}" xlink:href="{data}"/>
 <rect width="{W}" height="230" fill="url(#top)"/>
 <rect y="{fade_from:.0f}" width="{W}" height="{H - fade_from:.0f}" fill="url(#fade)"/>
-{icon(X0, 56, 0.52)}
+<rect y="{H - 8}" width="{W}" height="8" fill="url(#bar)"/>'''
+    fg = f'''{icon(X0, 56, 0.52)}
 <text x="{X0 + 66}" y="94" font-family="Unbounded" font-weight="900" font-size="30" letter-spacing="-1" fill="#FFFFFF">trendwala</text>
 <text x="{X0 + 66}" y="124" font-family="Inter" font-weight="600" font-size="20" fill="#FFFFFF" fill-opacity="0.75">{esc(card["date"])}</text>
 {tags}
@@ -193,8 +194,11 @@ def render(card, img_bytes, out_png, focus=(0.5, 0.4), breaking=False, credit="A
 <line x1="{X0}" y1="{y}" x2="{X1}" y2="{y}" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
 <text x="{X0}" y="{y + 44}" font-family="Inter" font-weight="500" font-size="21" fill="{QUIET}">{esc("Source: " + card["sources"])}</text>
 <text x="{X0}" y="{y + 74}" font-family="Inter" font-weight="500" font-size="18" fill="{QUIET}" fill-opacity="0.6">{esc("Image: " + credit)}</text>
-<text x="{X1}" y="{y + 58}" text-anchor="end" font-family="Unbounded" font-weight="800" font-size="23" fill="{CREAM}">@trendwala_in</text>
-<rect y="{H - 8}" width="{W}" height="8" fill="url(#bar)"/>
+<text x="{X1}" y="{y + 58}" text-anchor="end" font-family="Unbounded" font-weight="800" font-size="23" fill="{CREAM}">@trendwala_in</text>'''
+    body = {"all": bg + fg, "bg": bg, "fg": fg}[part]
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+{defs}
+{body}
 </svg>'''
     with tempfile.NamedTemporaryFile("w", suffix=".svg", delete=False) as f:
         f.write(svg); path = f.name

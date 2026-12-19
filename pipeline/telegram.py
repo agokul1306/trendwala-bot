@@ -26,3 +26,13 @@ def send_for_approval(post_id, png_path, caption, meta):
 
 def notify(text):
     _api("sendMessage", data={"chat_id": os.environ["TG_ADMIN_CHAT_ID"], "text": text[:4000]})
+
+
+def download_photo(file_id):
+    """Fetch a photo the admin sent to the bot (largest size)."""
+    tok = os.environ["TG_BOT_TOKEN"]
+    info = requests.get(f"https://api.telegram.org/bot{tok}/getFile", params={"file_id": file_id}, timeout=30).json()
+    path = info["result"]["file_path"]
+    r = requests.get(f"https://api.telegram.org/file/bot{tok}/{path}", timeout=60)
+    r.raise_for_status()
+    return r.content

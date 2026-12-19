@@ -154,6 +154,7 @@ EVIDENCE (headlines and snippets from different outlets):
 
 {"You may also use Google Search to confirm facts." if USE_SEARCH else ""}
 
+{"THIS STORY WAS SENT BY OUR OWN TEAM. The item from 'Trendwala team' is a first-hand source: you may use it as one of the sources (write it as 'Trendwala'). Still never invent numbers or quotes." if pick.get("manual") else ""}
 HARD RULES
 - Every fact and number on the card must be supported by at least TWO different outlets
   (in the evidence or your search results). If two outlets disagree on a number, leave it out.
@@ -177,12 +178,14 @@ CARD FIELDS (keep within limits)
   No real people, no faces, no logos, no text, no flags of political parties. Vertical-friendly
   composition, subject in the upper-middle, dramatic lighting, vivid colours.
 - focus_y: 0.3-0.6, where the main subject sits vertically in the image.
+- mood: background music for the Reel: "energetic" (sport, big wins, breaking), "news" (serious,
+  politics, policy, tragedy), or "upbeat" (cinema, tech, viral, celebrations).
 
 Return JSON only:
 {{"category": {json.dumps(pick['category']) if pick.get('category') else 'one of ["Tamil Nadu","Politics","Sports","Cinema","Tech","Business","Events","Viral","India","World"]'},
 "sensitive": bool (politics, religion, death, crime, disaster), "date": str, "sticker_label": str, "sticker_value": str,
 "headline": str, "context": str, "take": str, "sources": str, "caption": str,
-"image_prompt": str, "focus_y": float, "facts_checked": [{{"fact": str, "outlets": [str]}}]}}"""
+"image_prompt": str, "focus_y": float, "mood": str, "facts_checked": [{{"fact": str, "outlets": [str]}}]}}"""
     try:
         return _call_json(prompt, search=USE_SEARCH)
     except requests.HTTPError as e:

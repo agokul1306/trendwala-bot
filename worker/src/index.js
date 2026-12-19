@@ -72,6 +72,47 @@ async function handleCallback(env, cq) {
   }
 }
 
+async function dispatch(env, workflow, inputs = {}) {
+  const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/actions/workflows/${workflow}/dispatches`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`, Accept: "application/vnd.github+json",
+               "User-Agent": "trendwala-worker", "content-type": "application/json" },
+    body: JSON.stringify({ ref: "main", inputs }),
+  });
+  return r.status;
+}
+
+const HELP = [
+  "Trendwala Desk commands:",
+  "• Send a photo with a caption describing the story → I make a card + Reel with your photo and post it.",
+  "• post: <story>  → make and post a card about that story now.",
+  "• radar → run the viral radar now.",
+  "• report → send the performance report now.",
+  "Only use photos you have the right to use (your own, or official handouts that allow reuse).",
+].join("\n");
+
+async function handleMessage(env, msg) {
+  if (String(msg.from?.id) !== String(env.TG_ADMIN_CHAT_ID)) return;
+  const chat = msg.chat.id;
+  const say = (text) => tg(env, "sendMessage", { chat_id: chat, text });
+  const text = (msg.caption || msg.text || "").trim();
+  if (msg.photo && msg.photo.length) {
+    if (!text) return say("Add a caption to the photo describing the story, then send it again.");
+    const fileId = msg.photo[msg.photo.length - 1].file_id;
+    const st = await dispatch(env, "generate.yml", { topic: text.slice(0, 250), photo: fileId, posts: "1" });
+    return say(st === 204 ? `Making a card + Reel with your photo about: "${text.slice(0, 120)}". It will post in a few minutes.`
+                          : `Could not start (${st}).`);
+  }
+  const m = text.match(/^\/?post[:\s]+(.+)/i);
+  if (m) {
+    const st = await dispatch(env, "generate.yml", { topic: m[1].slice(0, 250), posts: "1" });
+    return say(st === 204 ? `On it: "${m[1].slice(0, 120)}". Fact-checking, then posting.` : `Could not start (${st}).`);
+  }
+  if (/^\/?radar$/i.test(text)) return say((await dispatch(env, "radar.yml")) === 204 ? "Radar running." : "Could not start radar.");
+  if (/^\/?report$/i.test(text)) return say((await dispatch(env, "analytics.yml")) === 204 ? "Report coming up." : "Could not start report.");
+  return say(HELP);
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -81,6 +122,7 @@ export default {
       }
       const update = await req.json();
       if (update.callback_query) await handleCallback(env, update.callback_query);
+      else if (update.message) await handleMessage(env, update.message);
       return new Response("ok");
     }
     return new Response("Trendwala worker is running");
@@ -91,17 +133,12 @@ export default {
     if (event.cron !== env.TOKEN_REFRESH_CRON) {
       // Start the right GitHub workflow (GitHub's own cron is unreliable).
       const workflow = event.cron === "37 17 * * *" ? "analytics.yml" : "radar.yml";
-      const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/actions/workflows/${workflow}/dispatches`, {
-        method: "POST",
-        headers: { Authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`, Accept: "application/vnd.github+json",
-                   "User-Agent": "trendwala-worker", "content-type": "application/json" },
-        body: JSON.stringify({ ref: "main" }),
-      });
-      if (r.status !== 204) {
+      const status = await dispatch(env, workflow);
+      if (status !== 204) {
         const last = Number(await env.KV.get("dispatch_alert") || 0);
         if (Date.now() - last > 3 * 3600 * 1000) {        // at most one alert every 3 hours
           await env.KV.put("dispatch_alert", String(Date.now()));
-          await tg(env, "sendMessage", { chat_id: env.TG_ADMIN_CHAT_ID, text: `Could not start ${workflow}: ${r.status} ${await r.text()}` });
+          await tg(env, "sendMessage", { chat_id: env.TG_ADMIN_CHAT_ID, text: `Could not start ${workflow}: ${status}` });
         }
       }
       return;
