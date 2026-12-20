@@ -120,8 +120,15 @@ def evidence(query, max_items=18, full_articles=4):
             return email.utils.parsedate_to_datetime(e.get("published", "")).timestamp()
         except Exception:
             return 0
+    import time
+    fresh_after = time.time() - 48 * 3600
+    items = [e for e in items if ts(e) >= fresh_after]          # only the last 2 days, undated items dropped
     items.sort(key=ts, reverse=True)
-    items = items[:max_items]
+    per, kept = {}, []
+    for e in items:                                                # max 3 reports per outlet, so no one outlet dominates
+        per[e["source"]] = per.get(e["source"], 0) + 1
+        if per[e["source"]] <= 3: kept.append(e)
+    items = kept[:max_items]
     read = set()
     for e in items:
         if len(read) >= full_articles: break
