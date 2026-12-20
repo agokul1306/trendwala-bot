@@ -1,0 +1,114 @@
+{
+ "id": "20261220-1331-9ae49d",
+ "title": "Bigg Boss Tamil Season 10 Winner is Lakshmi Priya, reveals SCREEN poll",
+ "category": "Cinema",
+ "score": 78,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News kollywood: 1+ outlets, 2.4h old",
+  "Google News entertainment: 5+ outlets, 2.5h old"
+ ],
+ "caption": "The Screen poll has revealed that Lakshmi Priya is projected to win Bigg Boss Tamil Season 10.\n\nAs the grand finale approaches, viewer excitement and voting trends are reaching their peak across Tamil Nadu.\n\nWho did you vote for this season? Let us know below.\n\nSources: The Indian Express, The Economic Times\n\n#BiggBossTamil #LakshmiPriya #BiggBossTamil10 #Kollywood #VijayTelevision #RealityTV #Chennai #TamilNews #Trendwala",
+ "image": "docs/cards/20261220-1331-9ae49d.png",
+ "card": {
+  "category": "Cinema",
+  "sensitive": false,
+  "date": "20 Dec 2026",
+  "sticker_label": "BB Tamil 10",
+  "sticker_value": "#1",
+  "headline": "Screen poll picks [Lakshmi Priya] for BB Tamil win",
+  "context": "The Screen poll results point to Lakshmi Priya as the winner for Bigg Boss Tamil Season 10 ahead of the grand finale.",
+  "take": "Polls set the stage, but the housemates decide the trophy.",
+  "sources": "The Indian Express, The Economic Times",
+  "caption": "The Screen poll has revealed that Lakshmi Priya is projected to win Bigg Boss Tamil Season 10.\n\nAs the grand finale approaches, viewer excitement and voting trends are reaching their peak across Tamil Nadu.\n\nWho did you vote for this season? Let us know below.\n\nSources: The Indian Express, The Economic Times\n\n#BiggBossTamil #LakshmiPriya #BiggBossTamil10 #Kollywood #VijayTelevision #RealityTV #Chennai #TamilNews #Trendwala",
+  "image_prompt": "A television screen showing a reality show stage under bright studio lights, shot from the back of the audience with a shallow depth of field, natural lighting, 35mm lens look, no recognizable faces, no logos.",
+  "focus_y": 0.4,
+  "mood": "upbeat",
+  "voiceover": "Big updates from the world of television. The Screen poll reveals Lakshmi Priya as the projected winner for Bigg Boss Tamil Season ten. Follow Trendwala for more.",
+  "template": "poster",
+  "score": {},
+  "poster": {
+   "title": "Bigg Boss Tamil 10",
+   "figure": "Lakshmi Priya",
+   "label": "Screen poll winner"
+  },
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Bigg Boss Tamil Season 10 Winner is Lakshmi Priya, reveals SCREEN poll",
+    "outlets": [
+     "The Indian Express",
+     "The Economic Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261220-1331-9ae49d.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Indian Express",
+   "title": "Bigg Boss Tamil Season 10 Winner is Lakshmi Priya, reveals SCREEN poll",
+   "published": "Sun, 20 Dec 2026 05:35:00 GMT",
+   "snippet": "Bigg Boss Tamil Season 10 Winner is Lakshmi Priya, reveals SCREEN poll The Indian Express"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Bigg Boss 20 winner is Qazi Touqeer, reveals SCREEN poll",
+   "published": "Sun, 20 Dec 2026 05:30:10 GMT",
+   "snippet": "Bigg Boss 20 winner is Qazi Touqeer, reveals SCREEN poll The Indian Express"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Bigg Boss Telugu Season 10 Winner is Thrigun, reveals SCREEN poll",
+   "published": "Sun, 20 Dec 2026 05:34:50 GMT",
+   "snippet": "Bigg Boss Telugu Season 10 Winner is Thrigun, reveals SCREEN poll The Indian Express"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Bigg Boss Tamil 10 grand finale: Streaming date and time, where to watch on OTT, top five finalists, prize",
+   "published": "Sun, 20 Dec 2026 03:04:23 GMT",
+   "snippet": "Bigg Boss Tamil 10 grand finale: Streaming date and time, where to watch on OTT, top five finalists, prize The Economic Times"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Bigg Boss 20 Grand Finale Live Streaming: When and where to watch, online and on TV",
+   "published": "Sun, 20 Dec 2026 03:30:03 GMT",
+   "snippet": "Bigg Boss 20 Grand Finale Live Streaming: When and where to watch, online and on TV The Indian Express"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "‘I wouldn’t have survived another two months’: Jeetendra recalls quitting alcohol 27 years ago",
+   "published": "Sun, 20 Dec 2026 07:00:03 GMT",
+   "snippet": "‘I wouldn’t have survived another two months’: Jeetendra recalls quitting alcohol 27 years ago The Indian Express"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Bigg Boss 20 Grand Finale: Date, Winner Announcement Time, Finalists, Prize Money and Guest List",
+   "published": "Sat, 19 Dec 2026 09:30:15 GMT",
+   "snippet": "Bigg Boss 20 Grand Finale: Date, Winner Announcement Time, Finalists, Prize Money and Guest List The Indian Express"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Bigg Boss Tamil Season 10 Winner is Lakshmi Priya, reveals SCREEN poll",
+   "outlets": [
+    "The Indian Express",
+    "The Economic Times"
+   ]
+  }
+ ],
+ "created": "2026-12-20T13:31:15.787128+05:30"
+}
