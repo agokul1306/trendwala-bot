@@ -1,0 +1,183 @@
+{
+ "id": "20261220-1415-f03d7c",
+ "title": "Tamil Nadu Shocker: Four Arrested, Including Minor, Over Alleged Gang Rape of 25-Year-Old Woman in Tirunelveli",
+ "category": "Tamil Nadu",
+ "score": 93,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 4.4h old",
+  "Google News india_top: 5+ outlets, 5.5h old"
+ ],
+ "caption": "A 25-year-old woman was gang-raped at her home in Tirunelveli. Four men, including a minor, have been arrested. \nThis incident raises concerns about women's safety in Tamil Nadu. \nWhat can be done to prevent such crimes? \nSources: Hindustan Times, The New Indian Express\n#trendwala #Tirunelveli #TamilNadu #crime #justice",
+ "image": "docs/cards/20261220-1415-f03d7c.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "20 Dec 2026",
+  "sticker_label": "Arrested",
+  "sticker_value": "4",
+  "headline": "[Tirunelveli] Gang Rape",
+  "context": "Four arrested, including a minor, for alleged gang rape of a 25-year-old woman.",
+  "take": "Justice must be served",
+  "sources": "Hindustan Times, The New Indian Express",
+  "caption": "A 25-year-old woman was gang-raped at her home in Tirunelveli. Four men, including a minor, have been arrested. \nThis incident raises concerns about women's safety in Tamil Nadu. \nWhat can be done to prevent such crimes? \nSources: Hindustan Times, The New Indian Express\n#trendwala #Tirunelveli #TamilNadu #crime #justice",
+  "image_prompt": "A realistic image of a police station in Tirunelveli, with people in the background, shot in a 35mm style",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Tirunelveli, four men arrested for alleged gang rape, Follow Trendwala for more.",
+  "template": "standard",
+  "facts_checked": [
+   {
+    "fact": "Four men arrested",
+    "outlets": [
+     "Hindustan Times",
+     "The New Indian Express"
+    ]
+   },
+   {
+    "fact": "Including a minor",
+    "outlets": [
+     "The New Indian Express",
+     "News18"
+    ]
+   },
+   {
+    "fact": "25-year-old woman gang-raped",
+    "outlets": [
+     "Hindustan Times",
+     "The New Indian Express"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261220-1415-f03d7c.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Howl.link",
+   "title": "Tamil Nadu Shocker: Four Arrested, Including Minor, Over Alleged Gang Rape of 25-Year-Old Woman in Tirunelveli",
+   "published": "Sun, 20 Dec 2026 04:19:11 GMT",
+   "snippet": "Tamil Nadu Shocker: Four Arrested, Including Minor, Over Alleged Gang Rape of 25-Year-Old Woman in Tirunelveli Howl.link"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Woman gang-raped at home in Tamil Nadu's Tirunelveli, all four accused arrested | India News",
+   "published": "Sun, 20 Dec 2026 05:11:24 GMT",
+   "snippet": "Woman gang-raped at home in Tamil Nadu's Tirunelveli, all four accused arrested | India News Hindustan Times"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Tamil Nadu: Four, including minor, barge into Nellai home, rape woman",
+   "published": "Sun, 20 Dec 2026 02:36:23 GMT",
+   "snippet": "Tamil Nadu: Four, including minor, barge into Nellai home, rape woman The New Indian Express"
+  },
+  {
+   "source": "India Today",
+   "title": "Woman dragged into woods, gang-raped in Tamil Nadu; minor among 4 in custody",
+   "published": "Sun, 20 Dec 2026 03:15:10 GMT",
+   "snippet": "Woman dragged into woods, gang-raped in Tamil Nadu; minor among 4 in custody India Today"
+  },
+  {
+   "source": "The Week",
+   "title": "Tirunelveli gangrape: Juvenile among four held; Vijay govt under fire",
+   "published": "Sun, 20 Dec 2026 03:17:05 GMT",
+   "snippet": "Tirunelveli gangrape: Juvenile among four held; Vijay govt under fire The Week"
+  },
+  {
+   "source": "ETV Bharat",
+   "title": "14-Year-Old Girl Allegedly Sold For Rs 2.5 Lakh, Gang-Raped In Gujarat; Seven Arrested",
+   "published": "Sat, 19 Dec 2026 17:25:20 GMT",
+   "snippet": "14-Year-Old Girl Allegedly Sold For Rs 2.5 Lakh, Gang-Raped In Gujarat; Seven Arrested ETV Bharat"
+  },
+  {
+   "source": "News18",
+   "title": "Tamil Nadu Shocker: 25-Year-Old Woman Gangraped At Home; Four, Including Minor, Arrested",
+   "published": "Sun, 20 Dec 2026 03:14:54 GMT",
+   "snippet": "Tamil Nadu Shocker: 25-Year-Old Woman Gangraped At Home; Four, Including Minor, Arrested News18"
+  },
+  {
+   "source": "NDTV",
+   "title": "Video | Tamil Nadu Woman Gang-Raped At Home. 4, Including Minor, Arrested",
+   "published": "Sun, 20 Dec 2026 02:36:12 GMT",
+   "snippet": "Video | Tamil Nadu Woman Gang-Raped At Home. 4, Including Minor, Arrested NDTV"
+  },
+  {
+   "source": "DNA India",
+   "title": "Tamil Nadu horror: Minor among 4 arrested in Tirunelveli gangrape of 25-year-old woman",
+   "published": "Sun, 20 Dec 2026 03:36:00 GMT",
+   "snippet": "Tamil Nadu horror: Minor among 4 arrested in Tirunelveli gangrape of 25-year-old woman DNA India"
+  },
+  {
+   "source": "The Hans India",
+   "title": "Woman gang-raped at home in Tirunelveli, Oppn slams govt",
+   "published": "Sat, 19 Dec 2026 19:20:20 GMT",
+   "snippet": "Woman gang-raped at home in Tirunelveli, Oppn slams govt The Hans India"
+  },
+  {
+   "source": "NDTV",
+   "title": "Tamil Nadu Woman Gang-Raped At Home. 4, Including Minor, Arrested",
+   "published": "Sat, 19 Dec 2026 18:06:00 GMT",
+   "snippet": "Tamil Nadu Woman Gang-Raped At Home. 4, Including Minor, Arrested NDTV"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Woman gang-raped by 4 men inside home; Udhayanidhi Stalin questions Vijay government over women's safety",
+   "published": "Sat, 19 Dec 2026 11:53:00 GMT",
+   "snippet": "Woman gang-raped by 4 men inside home; Udhayanidhi Stalin questions Vijay government over women's safety The Times of India"
+  },
+  {
+   "source": "AOL.co.uk",
+   "title": "Horror as 4 men 'barge into woman's home and gang rape her' while husband is at work",
+   "published": "Sat, 19 Dec 2026 20:01:57 GMT",
+   "snippet": "Horror as 4 men 'barge into woman's home and gang rape her' while husband is at work AOL.co.uk"
+  },
+  {
+   "source": "News18",
+   "title": "'Dummy Chief Minister': Udhayanidhi Targets Vijay Over Tirunelveli Gangrape, Women's Safety In Tamil Nadu",
+   "published": "Sun, 20 Dec 2026 03:03:02 GMT",
+   "snippet": "'Dummy Chief Minister': Udhayanidhi Targets Vijay Over Tirunelveli Gangrape, Women's Safety In Tamil Nadu News18"
+  },
+  {
+   "source": "www.jezebel.com",
+   "title": "Buffalo Bills Dismissed ‘Punt God’ Rookie Accused of Gang Raping a Teenager",
+   "published": "Sat, 19 Dec 2026 04:16:55 GMT",
+   "snippet": "Buffalo Bills Dismissed ‘Punt God’ Rookie Accused of Gang Raping a Teenager www.jezebel.com"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Four men arrested",
+   "outlets": [
+    "Hindustan Times",
+    "The New Indian Express"
+   ]
+  },
+  {
+   "fact": "Including a minor",
+   "outlets": [
+    "The New Indian Express",
+    "News18"
+   ]
+  },
+  {
+   "fact": "25-year-old woman gang-raped",
+   "outlets": [
+    "Hindustan Times",
+    "The New Indian Express"
+   ]
+  }
+ ],
+ "created": "2026-12-20T14:15:43.285500+05:30"
+}
