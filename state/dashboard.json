@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T06:23:30.604927+05:30",
+ "updated": "2026-12-20T09:23:13.938484+05:30",
  "account": {
   "followers": 11,
   "media_count": 6,
-  "reach": 110,
-  "views": 125,
+  "reach": 212,
+  "views": 254,
   "profile_views": 0,
   "accounts_engaged": 0,
   "total_interactions": 0
@@ -14,15 +14,15 @@
   "followers_change_7d": 0,
   "posts_24h": 3,
   "posts_7d": 3,
-  "avg_reach_7d": 36,
+  "avg_reach_7d": 38,
   "best_category": "World",
   "best_hours": "21-24",
   "formats": [
    {
     "name": "Reel",
     "posts": 1,
-    "avg_reach": 109,
-    "avg_value": 109,
+    "avg_reach": 114,
+    "avg_value": 114,
     "shares": 0,
     "saves": 0
    },
@@ -39,8 +39,8 @@
    {
     "name": "World",
     "posts": 2,
-    "avg_reach": 54,
-    "avg_value": 54,
+    "avg_reach": 57,
+    "avg_value": 57,
     "shares": 0,
     "saves": 0
    },
@@ -57,8 +57,8 @@
    {
     "name": "standard",
     "posts": 3,
-    "avg_reach": 36,
-    "avg_value": 36,
+    "avg_reach": 38,
+    "avg_value": 38,
     "shares": 0,
     "saves": 0
    }
@@ -88,8 +88,8 @@
    "date": "2026-12-20",
    "followers": 11,
    "media_count": 6,
-   "reach": 110,
-   "views": 125,
+   "reach": 212,
+   "views": 254,
    "profile_views": 0,
    "accounts_engaged": 0,
    "total_interactions": 0
@@ -101,15 +101,15 @@
    "permalink": "https://www.instagram.com/reel/DhI7NE3wHJ7/",
    "posted": "2026-12-19T23:32:44+05:30",
    "hour": 23,
-   "age_h": 6.8,
+   "age_h": 9.8,
    "format": "Reel",
    "card_id": "20261219-2330-cf7c5d",
    "category": "World",
    "breaking": true,
    "template": "standard",
    "headline": "France deploys 70,000 police over living cost rallies",
-   "reach": 109,
-   "views": 124,
+   "reach": 114,
+   "views": 128,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -122,7 +122,7 @@
    "permalink": "https://www.instagram.com/p/DhI3Hp4DiUE/",
    "posted": "2026-12-19T22:56:22+05:30",
    "hour": 22,
-   "age_h": 7.5,
+   "age_h": 10.4,
    "format": "Post",
    "card_id": "20261219-2247-fd6890",
    "category": "Cricket",
@@ -143,7 +143,7 @@
    "permalink": "https://www.instagram.com/p/DhIgafDG24e/",
    "posted": "2026-12-19T19:37:57+05:30",
    "hour": 19,
-   "age_h": 10.8,
+   "age_h": 13.8,
    "format": "Post",
    "card_id": "20261219-1808-61d6af",
    "category": "World",
@@ -171,15 +171,15 @@
   "permalink": "https://www.instagram.com/reel/DhI7NE3wHJ7/",
   "posted": "2026-12-19T23:32:44+05:30",
   "hour": 23,
-  "age_h": 6.8,
+  "age_h": 9.8,
   "format": "Reel",
   "card_id": "20261219-2330-cf7c5d",
   "category": "World",
   "breaking": true,
   "template": "standard",
   "headline": "France deploys 70,000 police over living cost rallies",
-  "reach": 109,
-  "views": 124,
+  "reach": 114,
+  "views": 128,
   "likes": 0,
   "comments": 0,
   "shares": 0,
@@ -187,7 +187,7 @@
   "total_interactions": 0
  },
  "learning": {
-  "updated": "2026-12-20T06:23:34.337709+05:30",
+  "updated": "2026-12-20T09:23:18.464690+05:30",
   "posts_analysed": 3,
   "category_rank": [
    "World (2 posts)",
@@ -201,8 +201,8 @@
    {
     "name": "Reel",
     "posts": 1,
-    "avg_reach": 109,
-    "avg_value": 109,
+    "avg_reach": 114,
+    "avg_value": 114,
     "shares": 0,
     "saves": 0
    },
@@ -219,8 +219,8 @@
    {
     "name": "standard",
     "posts": 3,
-    "avg_reach": 36,
-    "avg_value": 36,
+    "avg_reach": 38,
+    "avg_value": 38,
     "shares": 0,
     "saves": 0
    }
@@ -229,8 +229,8 @@
    {
     "name": "World",
     "posts": 2,
-    "avg_reach": 54,
-    "avg_value": 54,
+    "avg_reach": 57,
+    "avg_value": 57,
     "shares": 0,
     "saves": 0
    },
@@ -247,8 +247,8 @@
    {
     "name": "21-24",
     "posts": 2,
-    "avg_reach": 54,
-    "avg_value": 54,
+    "avg_reach": 57,
+    "avg_value": 57,
     "shares": 0,
     "saves": 0
    },
