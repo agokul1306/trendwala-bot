@@ -1,0 +1,174 @@
+{
+ "id": "20261220-1200-2eb68a",
+ "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+ "category": "World",
+ "score": 75,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 7.9h old",
+  "Google News world: 5+ outlets, 7.9h old"
+ ],
+ "caption": "Thousands of demonstrators took to the streets in Tel Aviv in the largest protests yet since Prime Minister Gadi Eisenkot took office. Opposition figures, including former Prime Minister Benjamin Netanyahu, backed the rallies opposing the new coalition.\n\nThe demonstrations turned violent in several areas, resulting in at least twenty-nine police officers sustaining injuries during clashes. The unrest reflects deepening political polarization across the country following the recent transition of power.\n\nHow do you see this political turmoil shaping the region's stability? Let us know in the comments below.\n\nSources: AP News, The Hindu, The Times of India\n\n#worldnews #israel #telaviv #protest #geopolitics #currentaffairs #middleeast #trendwala",
+ "image": "docs/cards/20261220-1200-2eb68a.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "20 Dec 2026",
+  "sticker_label": "Police injured",
+  "sticker_value": "29",
+  "headline": "Massive [anti-government protests] hit Israel",
+  "context": "Thousands protested in Tel Aviv against PM Gadi Eisenkot's new government. Clashes left twenty-nine police officers injured.",
+  "take": "The shift in power has quickly spilled over from parliament onto the streets.",
+  "sources": "AP News, The Hindu, The Times of India",
+  "caption": "Thousands of demonstrators took to the streets in Tel Aviv in the largest protests yet since Prime Minister Gadi Eisenkot took office. Opposition figures, including former Prime Minister Benjamin Netanyahu, backed the rallies opposing the new coalition.\n\nThe demonstrations turned violent in several areas, resulting in at least twenty-nine police officers sustaining injuries during clashes. The unrest reflects deepening political polarization across the country following the recent transition of power.\n\nHow do you see this political turmoil shaping the region's stability? Let us know in the comments below.\n\nSources: AP News, The Hindu, The Times of India\n\n#worldnews #israel #telaviv #protest #geopolitics #currentaffairs #middleeast #trendwala",
+  "image_prompt": "A wide angle photo of a modern city boulevard at night illuminated by urban streetlights and distant blue emergency vehicle lights, silhouettes of large crowds gathered along a closed avenue, captured from an elevated photojournalist perspective, 35mm lens look, realistic documentary style, no visible faces, no party flags, no logos, no text",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from West Asia. Massive anti-government protests have rocked Israel, marking the biggest demonstrations since Prime Minister Gadi Eisenkot took office. Twenty-nine police officers were injured in clashes. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Thousands rallied across Israel in the biggest protests yet since Prime Minister Gadi Eisenkot took office",
+    "outlets": [
+     "AP News",
+     "Al Jazeera",
+     "The Hindu"
+    ]
+   },
+   {
+    "fact": "At least 29 police officers were injured during clashes at the demonstrations",
+    "outlets": [
+     "The Hindu",
+     "The Times of India"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261220-1200-2eb68a.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "Twenty-nine police injured as protests against new Israeli Government turns violent",
+   "published": "Sat, 19 Dec 2026 22:33:38 GMT",
+   "snippet": "Twenty-nine police injured as protests against new Israeli Government turns violent The Hindu"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Thousands join Israel’s biggest protest yet against new government",
+   "published": "Sun, 20 Dec 2026 02:20:17 GMT",
+   "snippet": "Thousands join Israel’s biggest protest yet against new government Al Jazeera"
+  },
+  {
+   "source": "AP News",
+   "title": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office",
+   "published": "Sun, 20 Dec 2026 00:34:00 GMT",
+   "snippet": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office AP News"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Why are thousands protesting against Gadi Eisenkot-led government in Israel",
+   "published": "Sun, 20 Dec 2026 02:25:37 GMT",
+   "snippet": "Why are thousands protesting against Gadi Eisenkot-led government in Israel The Indian Express"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Thousands gather for Israel's biggest protest since PM Eisenkot took office; Netanyahu backs rallies, warn",
+   "published": "Sun, 20 Dec 2026 04:47:27 GMT",
+   "snippet": "Thousands gather for Israel's biggest protest since PM Eisenkot took office; Netanyahu backs rallies, warn The Economic Times"
+  },
+  {
+   "source": "CNN",
+   "title": "Out of office, Netanyahu takes the campaign against Eisenkot’s new government to the streets",
+   "published": "Sat, 19 Dec 2026 20:07:14 GMT",
+   "snippet": "Out of office, Netanyahu takes the campaign against Eisenkot’s new government to the streets CNN"
+  },
+  {
+   "source": "NBC News",
+   "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+   "published": "Sat, 19 Dec 2026 23:47:29 GMT",
+   "snippet": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office NBC News"
+  },
+  {
+   "source": "France 24",
+   "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+   "published": "Sat, 19 Dec 2026 20:17:34 GMT",
+   "snippet": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere' France 24"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "Thousands Rally Against Eisenkot Government in Tel Aviv",
+   "published": "Sun, 20 Dec 2026 01:06:40 GMT",
+   "snippet": "Thousands Rally Against Eisenkot Government in Tel Aviv Deccan Chronicle"
+  },
+  {
+   "source": "The Pioneer",
+   "title": "Thousands protest against Israel's new PM Gadi Eisenkot as Netanyahu backs demonstrations",
+   "published": "Sun, 20 Dec 2026 03:44:17 GMT",
+   "snippet": "Thousands protest against Israel's new PM Gadi Eisenkot as Netanyahu backs demonstrations The Pioneer"
+  },
+  {
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "title": "'Violent' protests in Israel as anti-government demonstrators take to streets",
+   "published": "Sun, 20 Dec 2026 02:24:10 GMT",
+   "snippet": "'Violent' protests in Israel as anti-government demonstrators take to streets ABC News - Breaking News, Latest News and Videos"
+  },
+  {
+   "source": "The Statesman",
+   "title": "Netanyahu-backed protest against Israel’s new government turns violent in Tel Aviv, anti-Arab slogans raised",
+   "published": "Sun, 20 Dec 2026 02:35:00 GMT",
+   "snippet": "Netanyahu-backed protest against Israel’s new government turns violent in Tel Aviv, anti-Arab slogans raised The Statesman"
+  },
+  {
+   "source": "The Times of India",
+   "title": "At least 29 police officers injured as thousands protest against Israeli government",
+   "published": "Sun, 20 Dec 2026 01:53:00 GMT",
+   "snippet": "At least 29 police officers injured as thousands protest against Israeli government The Times of India"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "Israel Protests: Netanyahu Leads Rally Against Eisenkot",
+   "published": "Sun, 20 Dec 2026 00:44:12 GMT",
+   "snippet": "Israel Protests: Netanyahu Leads Rally Against Eisenkot Mathrubhumi English"
+  },
+  {
+   "source": "Oskaloosa Herald",
+   "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+   "published": "Sun, 20 Dec 2026 01:29:51 GMT",
+   "snippet": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office Oskaloosa Herald"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Thousands rallied across Israel in the biggest protests yet since Prime Minister Gadi Eisenkot took office",
+   "outlets": [
+    "AP News",
+    "Al Jazeera",
+    "The Hindu"
+   ]
+  },
+  {
+   "fact": "At least 29 police officers were injured during clashes at the demonstrations",
+   "outlets": [
+    "The Hindu",
+    "The Times of India"
+   ]
+  }
+ ],
+ "created": "2026-12-20T12:00:49.429206+05:30"
+}
