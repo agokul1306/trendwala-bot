@@ -170,6 +170,9 @@ def main():
     cands = collect(now, memory)
 
     covered = [h for h in hist if h["created"] >= (now - dt.timedelta(hours=48)).isoformat()]
+    # stories the editor turned down in the last 24h count as covered too
+    covered += [x for x in load(os.path.join(ROOT, "state", "skipped.json"), [])
+                if x["created"] >= (now - dt.timedelta(hours=24)).isoformat()]
     today = [h for h in hist if h["created"][:10] == now.strftime("%Y-%m-%d")]
     last_post = max((h["created"] for h in hist), default=None)
     mins_since = (now - dt.datetime.fromisoformat(last_post)).total_seconds() / 60 if last_post else 1e9

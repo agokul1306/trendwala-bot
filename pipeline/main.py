@@ -63,6 +63,15 @@ def build_media(pid, card, img, focus, brk, credit):
         print(f"[reel] failed, card only: {e}")
         return None
 
+SKIPPED = os.path.join(ROOT, "state", "skipped.json")
+
+def remember_skip(p, now):
+    """Remember a story the editor turned down so the radar does not pick it again for a day."""
+    cutoff = (now - dt.timedelta(hours=24)).isoformat()
+    sk = [x for x in load(SKIPPED, []) if x["created"] >= cutoff]
+    sk.append({"title": p.get("title", ""), "query": p.get("search_query", ""), "created": now.isoformat()})
+    save(SKIPPED, sk)
+
 def make_card(p, now, hist):
     """Research, write, illustrate and render one story. Returns the card id, or None if skipped."""
     ev = trends.evidence(p["search_query"])
@@ -70,14 +79,14 @@ def make_card(p, now, hist):
     if p.get("manual"):                    # you sent this story yourself: your note counts as a source
         ev.append({"source": "Trendwala team", "title": p["title"], "snippet": p["title"]})
     elif len(outlets) < 2:
-        print(f"[skip] {p['title']}: only {len(outlets)} outlet(s)"); return None
+        print(f"[skip] {p['title']}: only {len(outlets)} outlet(s)"); remember_skip(p, now); return None
     card = writer.write(p, ev, now.strftime("%d %b %Y"))
     if "skip" in card:
-        print(f"[skip] {p['title']}: {card['skip']}"); return None
+        print(f"[skip] {p['title']}: {card['skip']}"); remember_skip(p, now); return None
     card["category"] = p.get("category") or card.get("category") or "Trends"
     err = valid(card, manual=bool(p.get("manual")))
     if err:
-        print(f"[skip] {p['title']}: {err}"); return None
+        print(f"[skip] {p['title']}: {err}"); remember_skip(p, now); return None
     check = writer.verify(card, ev)                     # second, independent fact-check
     if not check["ok"] and any("unavailable" in str(x) for x in check.get("problems", [])):
         check = writer.verify(card, ev)                 # checker hiccup: try once more
