@@ -8,7 +8,7 @@
  "signals": [
   "Google News india_top: 5+ outlets, 0.6h old"
  ],
- "caption": "Gunshots were fired at singer Guru Randhawa's ancestral home in Punjab's Gurdaspur district, with family members inside the house at the time of the incident. A video of the attack surfaced shortly after.\n\nFollowing the incident, a US-based gangster claimed responsibility for the firing through social media, prompting local law enforcement to step up investigations into the security breach.\n\nIncidents targeting public figures highlight ongoing concerns about organized crime networks operating across state borders.\n\nSources: The Indian Express, News18\n\n#GuruRandhawa #PunjabNews #Gurdaspur #CrimeNews #IndiaNews #LawAndOrder #Trending #NewsUpdate #Trendwala",
+ "caption": "Gunshots were fired at singer Guru Randhawa's ancestral home in Punjab's Gurdaspur district, with family members inside the house at the time of the incident. A video of the attack surfaced shortly after.\n\nFollowing the incident, gang members claimed responsibility for the firing through social media.\n\nIncidents targeting public figures highlight ongoing concerns about organized crime networks.\n\nSources: The Indian Express, News18\n\n#GuruRandhawa #PunjabNews #Gurdaspur #CrimeNews #IndiaNews #LawAndOrder #Trending #NewsUpdate #Trendwala",
  "image": "docs/cards/20261220-0930-ccd700.png",
  "card": {
   "category": "India",
@@ -17,28 +17,28 @@
   "sticker_label": "Shots fired",
   "sticker_value": "6",
   "headline": "Shots fired at [Guru Randhawa's] home",
-  "context": "Six rounds of gunfire hit the singer's ancestral residence in Punjab. A US-based gangster claimed responsibility online.",
+  "context": "Six rounds of gunfire hit the singer's ancestral residence in Punjab. Gang members claimed responsibility online.",
   "take": "Celebrity homes becoming soft targets raises serious security concerns.",
   "sources": "The Indian Express, News18",
-  "caption": "Gunshots were fired at singer Guru Randhawa's ancestral home in Punjab's Gurdaspur district, with family members inside the house at the time of the incident. A video of the attack surfaced shortly after.\n\nFollowing the incident, a US-based gangster claimed responsibility for the firing through social media, prompting local law enforcement to step up investigations into the security breach.\n\nIncidents targeting public figures highlight ongoing concerns about organized crime networks operating across state borders.\n\nSources: The Indian Express, News18\n\n#GuruRandhawa #PunjabNews #Gurdaspur #CrimeNews #IndiaNews #LawAndOrder #Trending #NewsUpdate #Trendwala",
+  "caption": "Gunshots were fired at singer Guru Randhawa's ancestral home in Punjab's Gurdaspur district, with family members inside the house at the time of the incident. A video of the attack surfaced shortly after.\n\nFollowing the incident, gang members claimed responsibility for the firing through social media.\n\nIncidents targeting public figures highlight ongoing concerns about organized crime networks.\n\nSources: The Indian Express, News18\n\n#GuruRandhawa #PunjabNews #Gurdaspur #CrimeNews #IndiaNews #LawAndOrder #Trending #NewsUpdate #Trendwala",
   "image_prompt": "A residential street in Punjab with police tape and officers outside a gated house, realistic news photography style, natural lighting, shallow depth of field, 35mm look, no recognisable faces, upper middle focus",
   "focus_y": 0.4,
   "mood": "news",
-  "voiceover": "Six rounds of gunfire were reported at the ancestral home of singer Guru Randhawa in Punjab, with a US-based gangster claiming responsibility online. Police are investigating the incident. Follow Trendwala for more.",
+  "voiceover": "Six rounds of gunfire were reported at the ancestral home of singer Guru Randhawa in Punjab, with gang members claiming responsibility online. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
   "statement": {},
   "facts_checked": [
    {
-    "fact": "Six rounds fired at Guru Randhawa's home in Gurdaspur",
+    "fact": "Six rounds fired at Guru Randhawa's ancestral home in Gurdaspur",
     "outlets": [
      "The Indian Express",
      "News18"
     ]
    },
    {
-    "fact": "Gangster claimed responsibility",
+    "fact": "Gangsters claimed responsibility",
     "outlets": [
      "The Indian Express",
      "News18"
@@ -49,15 +49,11 @@
  "reel": "docs/reels/20261220-0930-ccd700.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The evidence does not support the claim that a US-based gangster claimed responsibility online. The gangsters mentioned in the evidence are Goldy Dhillon and Lawrence Bishnoi, but their locations are not specified as US-based.",
-   "The voiceover mentions 'Police are investigating the incident', but there is no evidence to support this claim.",
-   "The evidence does not specify that the incident occurred on 18 Dec 2026 at the exact residence of Guru Randhawa, but rather at his ancestral home in Punjab's Gurdaspur."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "cloudflare"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "NDTV",
