@@ -53,7 +53,8 @@ def build_media(pid, card, img, focus, brk, credit):
         bg, fg, vo = png + ".bg.png", png + ".fg.png", png + ".vo.mp3"
         render.render(card, img, bg, focus=focus, breaking=brk, credit=credit, part="bg")
         render.render(card, img, fg, focus=focus, breaking=brk, credit=credit, part="fg")
-        secs = voice.speak(card.get("voiceover", ""), vo)
+        # Voiceover is off by default (music only); set VOICEOVER=on to bring it back
+        secs = voice.speak(card.get("voiceover", ""), vo) if os.environ.get("VOICEOVER", "off") == "on" else 0.0
         out = reel.make_reel(bg, fg, os.path.join(REELS, pid + ".mp4"), card, breaking=brk,
                              voice_mp3=vo if secs else None, voice_secs=secs)
         for f in (bg, fg, vo):
