@@ -1,0 +1,163 @@
+{
+ "id": "20261220-1600-2cc156",
+ "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+ "category": "India",
+ "score": 80,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.9h old"
+ ],
+ "caption": "Army divers have joined the rescue operations at the coal mine site as the search enters its final phase, with thirty-five bodies recovered so far.\n\nWith rescue efforts stretching into the eighth day following the blast, authorities hold scant hope of finding any survivors.\n\nOur thoughts are with the families waiting for answers.\n\nSources: CNBC TV18, The Business Standard, BusinessLine\n\n#coalmine #rescue #indianews #breakingnews #asansol #accident #updates #trendwala",
+ "image": "docs/cards/20261220-1600-2cc156.png",
+ "card": {
+  "category": "India",
+  "sensitive": true,
+  "date": "20 Dec 2026",
+  "sticker_label": "Bodies recovered",
+  "sticker_value": "35",
+  "headline": "Army divers join [coal mine] rescue",
+  "context": "Army divers have joined the ongoing rescue operations at the coal mine site, with officials holding scant hope of survivors after a week.",
+  "take": "Tragic update as search operations enter the final phase.",
+  "sources": "CNBC TV18, The Business Standard, BusinessLine",
+  "caption": "Army divers have joined the rescue operations at the coal mine site as the search enters its final phase, with thirty-five bodies recovered so far.\n\nWith rescue efforts stretching into the eighth day following the blast, authorities hold scant hope of finding any survivors.\n\nOur thoughts are with the families waiting for answers.\n\nSources: CNBC TV18, The Business Standard, BusinessLine\n\n#coalmine #rescue #indianews #breakingnews #asansol #accident #updates #trendwala",
+  "image_prompt": "A realistic press photograph of rescue personnel and equipment gathered near an industrial coal mine site under overcast daylight. Moody atmosphere, distant silhouettes of workers, shallow depth of field, 35mm lens style.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Army divers have joined the coal mine rescue operations as the search enters its final phase with thirty five bodies recovered so far. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+    "outlets": [
+     "BusinessLine",
+     "The Business Standard"
+    ]
+   },
+   {
+    "fact": "35 bodies recovered as rescue operation enters eighth day",
+    "outlets": [
+     "CNBC TV18"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261220-1600-2cc156.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Reuters",
+   "title": "Families prepare for worst as India coal mine rescue enters final phase",
+   "published": "Sun, 20 Dec 2026 09:35:12 GMT",
+   "snippet": "Families prepare for worst as India coal mine rescue enters final phase Reuters"
+  },
+  {
+   "source": "BusinessLine",
+   "title": "Army divers join Asansol mine rescue, scant hope of survivors a week on",
+   "published": "Sun, 20 Dec 2026 04:00:18 GMT",
+   "snippet": "Army divers join Asansol mine rescue, scant hope of survivors a week on BusinessLine"
+  },
+  {
+   "source": "The Business Standard",
+   "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+   "published": "Sun, 20 Dec 2026 09:37:33 GMT",
+   "snippet": "Army divers join India coal mine rescue, scant hope of survivors a week on The Business Standard"
+  },
+  {
+   "source": "TradingView",
+   "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+   "published": "Sun, 20 Dec 2026 03:42:00 GMT",
+   "snippet": "Army divers join India coal mine rescue, scant hope of survivors a week on TradingView"
+  },
+  {
+   "source": "Y100 WNCY",
+   "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+   "published": "Sun, 20 Dec 2026 09:09:07 GMT",
+   "snippet": "Army divers join India coal mine rescue, scant hope of survivors a week on Y100 WNCY"
+  },
+  {
+   "source": "The Jerusalem Post",
+   "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+   "published": "Sun, 20 Dec 2026 05:53:06 GMT",
+   "snippet": "Army divers join India coal mine rescue, scant hope of survivors a week on The Jerusalem Post"
+  },
+  {
+   "source": "Internazionale",
+   "title": "Families prepare for worst as India coal mine rescue enters final phase",
+   "published": "Sun, 20 Dec 2026 03:52:27 GMT",
+   "snippet": "Families prepare for worst as India coal mine rescue enters final phase Internazionale"
+  },
+  {
+   "source": "CNBC TV18",
+   "title": "Chinakuri mine blast latest update: 35 bodies recovered as rescue operation enters eighth day",
+   "published": "Sun, 20 Dec 2026 07:55:14 GMT",
+   "snippet": "Chinakuri mine blast latest update: 35 bodies recovered as rescue operation enters eighth day CNBC TV18"
+  },
+  {
+   "source": "The Star",
+   "title": "Fire, fury and dice: Ajith Kumar makes comeback to big screen with ‘Dare Devil’",
+   "published": "Sun, 20 Dec 2026 07:26:00 GMT",
+   "snippet": "Fire, fury and dice: Ajith Kumar makes comeback to big screen with ‘Dare Devil’ The Star"
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Families told to prepare for worst as India coal mine search enters final phase",
+   "published": "Sun, 20 Dec 2026 08:30:00 GMT",
+   "snippet": "Families told to prepare for worst as India coal mine search enters final phase The Straits Times"
+  },
+  {
+   "source": "TradingView",
+   "title": "Key facts: Lilly revenue rose 39%; Foundayo cleared in EU; French prices set",
+   "published": "Sat, 19 Dec 2026 08:00:00 GMT",
+   "snippet": "Key facts: Lilly revenue rose 39%; Foundayo cleared in EU; French prices set TradingView"
+  },
+  {
+   "source": "The Star",
+   "title": "Nine-year-old girl dies after man slams her head against ground in Gurugram, India",
+   "published": "Sat, 19 Dec 2026 07:55:00 GMT",
+   "snippet": "Nine-year-old girl dies after man slams her head against ground in Gurugram, India The Star"
+  },
+  {
+   "source": "TradingView",
+   "title": "Sleep Cycle: Strategy unveiled, targets to follow at CMD",
+   "published": "Fri, 18 Dec 2026 13:30:00 GMT",
+   "snippet": "Sleep Cycle: Strategy unveiled, targets to follow at CMD TradingView"
+  },
+  {
+   "source": "TradingView",
+   "title": "Key facts: USDC Russia passes VAT bill; Carrefour transfers USDC; U.S. Bank subscribes to fund",
+   "published": "Fri, 18 Dec 2026 12:00:00 GMT",
+   "snippet": "Key facts: USDC Russia passes VAT bill; Carrefour transfers USDC; U.S. Bank subscribes to fund TradingView"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+   "outlets": [
+    "BusinessLine",
+    "The Business Standard"
+   ]
+  },
+  {
+   "fact": "35 bodies recovered as rescue operation enters eighth day",
+   "outlets": [
+    "CNBC TV18"
+   ]
+  }
+ ],
+ "created": "2026-12-20T16:00:43.793341+05:30"
+}
