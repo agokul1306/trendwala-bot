@@ -1,0 +1,178 @@
+{
+ "id": "20261220-1115-d76f83",
+ "title": "US Blames Russian Spy Agency For Serbia Factory Blast That Killed 16: Report",
+ "category": "World",
+ "score": 83,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 2.8h old",
+  "Google News world: 5+ outlets, 2.8h old"
+ ],
+ "caption": "US intelligence has reportedly linked Russia's military spy service to a deadly explosion at a Serbian explosives factory that claimed 16 lives. \n\nIf confirmed, this sabotage incident involving a Kremlin-friendly nation could significantly strain regional dynamics and international relations.\n\nHow will this impact diplomatic ties in Eastern Europe? Drop your thoughts below.\n\nSources: The New York Times, NDTV, News18\n\n#trendwala #serbia #russia #usintelligence #worldnews #breakingnews #globalpolitics #newsupdate #serbiablast",
+ "image": "docs/cards/20261220-1115-d76f83.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "19 Dec 2026",
+  "sticker_label": "Lives lost",
+  "sticker_value": "16",
+  "headline": "US [blames Russia] for Serbia blast",
+  "context": "U.S. intelligence officials assess that a Russian military spy agency was behind deadly explosions at a Serbian explosives factory.",
+  "take": "Geopolitics gets murky as traditional alliances face unexpected tests.",
+  "sources": "The New York Times, NDTV, News18",
+  "caption": "US intelligence has reportedly linked Russia's military spy service to a deadly explosion at a Serbian explosives factory that claimed 16 lives. \n\nIf confirmed, this sabotage incident involving a Kremlin-friendly nation could significantly strain regional dynamics and international relations.\n\nHow will this impact diplomatic ties in Eastern Europe? Drop your thoughts below.\n\nSources: The New York Times, NDTV, News18\n\n#trendwala #serbia #russia #usintelligence #worldnews #breakingnews #globalpolitics #newsupdate #serbiablast",
+  "image_prompt": "A realistic press photo style scene of a restricted industrial factory area with emergency lights in the background, night setting, smoke haze, shallow depth of field, 35mm look, no text or recognizable faces, upper middle focus.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the international desk. United States intelligence agencies have reportedly blamed a Russian spy agency for a deadly factory blast in Serbia that killed sixteen people. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "US intelligence blames Russian spy agency for Serbia factory blast",
+    "outlets": [
+     "The New York Times",
+     "NDTV",
+     "News18"
+    ]
+   },
+   {
+    "fact": "16 people killed in the Serbia factory blast",
+    "outlets": [
+     "NDTV",
+     "News18"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261220-1115-d76f83.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "Number of lives lost is inconsistent across sources (16 in some, at least 14 in others)",
+   "Voiceover quote is not supported by evidence",
+   "Date should be range (19-20 Dec 2026) as sources were published on both days"
+  ],
+  "by": "cloudflare"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The New York Times",
+   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+   "published": "Sat, 19 Dec 2026 20:04:12 GMT",
+   "snippet": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions The New York Times"
+  },
+  {
+   "source": "NDTV",
+   "title": "US Blames Russian Spy Agency For Serbia Factory Blast That Killed 16: Report",
+   "published": "Sun, 20 Dec 2026 02:54:28 GMT",
+   "snippet": "US Blames Russian Spy Agency For Serbia Factory Blast That Killed 16: Report NDTV"
+  },
+  {
+   "source": "News18",
+   "title": "US Intel Blames Russian Spy Agency For Deadly Serbia Factory Blasts That Killed 16: Report",
+   "published": "Sun, 20 Dec 2026 04:50:42 GMT",
+   "snippet": "US Intel Blames Russian Spy Agency For Deadly Serbia Factory Blasts That Killed 16: Report News18"
+  },
+  {
+   "source": "Anadolu Ajansı",
+   "title": "US intelligence blames Russian spies for deadly Serbian factory blasts: Report",
+   "published": "Sat, 19 Dec 2026 18:48:38 GMT",
+   "snippet": "US intelligence blames Russian spies for deadly Serbian factory blasts: Report Anadolu Ajansı"
+  },
+  {
+   "source": "Nacionale",
+   "title": "What is the GRU? The Russian spy agency US officials blame for the Serbia explosives plant blasts",
+   "published": "Sat, 19 Dec 2026 21:37:37 GMT",
+   "snippet": "What is the GRU? The Russian spy agency US officials blame for the Serbia explosives plant blasts Nacionale"
+  },
+  {
+   "source": "Yeni Safak English",
+   "title": "US Intelligence Blames Russia for Serbia Factory Blasts | Europe News",
+   "published": "Sat, 19 Dec 2026 20:04:44 GMT",
+   "snippet": "US Intelligence Blames Russia for Serbia Factory Blasts | Europe News Yeni Safak English"
+  },
+  {
+   "source": "Facebook",
+   "title": "The New York Times. . The U.S. intelligence community has assessed that Russia’s military spy service was responsible for deadly blasts at a Serbian explosives factory, according to officials. If the explosions are proven to be Russian sabotage, it would amount to an assault on an apparent Kremlin ally that has straddled both sides of the war between Russia and Ukraine.",
+   "published": "Sat, 19 Dec 2026 22:57:24 GMT",
+   "snippet": "The New York Times. . The U.S. intelligence community has assessed that Russia’s military spy service was responsible for deadly blasts at a Serbian explosives factory, according to officials. If the explosions are proven to be Russian sabotage, it would amount to an assault on an apparent Kremlin ally that has straddled both sides of the war between Russia and Ukraine. Facebook"
+  },
+  {
+   "source": "South China Morning Post",
+   "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+   "published": "Sat, 19 Dec 2026 20:19:05 GMT",
+   "snippet": "US believes Russia was behind Serbia explosives factory blast, report says South China Morning Post"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Quickreads: Get quick information on latest, top breaking news",
+   "published": "Sat, 19 Dec 2026 18:12:06 GMT",
+   "snippet": "Quickreads: Get quick information on latest, top breaking news Hindustan Times"
+  },
+  {
+   "source": "Українська правда",
+   "title": "US intelligence blames Russia's GRU for detonation at Serbian explosives plant – NYT",
+   "published": "Sat, 19 Dec 2026 18:21:00 GMT",
+   "snippet": "US intelligence blames Russia's GRU for detonation at Serbian explosives plant – NYT Українська правда"
+  },
+  {
+   "source": "i24NEWS",
+   "title": "Report: US Intelligence Blames Russia For Deadly Serbian Factory Explosions",
+   "published": "Sat, 19 Dec 2026 18:43:43 GMT",
+   "snippet": "Report: US Intelligence Blames Russia For Deadly Serbian Factory Explosions i24NEWS"
+  },
+  {
+   "source": "BBC",
+   "title": "Serbia seek help to investigate factory explosion near Belgrade",
+   "published": "Sun, 20 Dec 2026 02:00:53 GMT",
+   "snippet": "Serbia seek help to investigate factory explosion near Belgrade BBC"
+  },
+  {
+   "source": "Newsweek",
+   "title": "US Officials Link Russia to Deadly Serbia Explosions: Report",
+   "published": "Sat, 19 Dec 2026 21:09:00 GMT",
+   "snippet": "US Officials Link Russia to Deadly Serbia Explosions: Report Newsweek"
+  },
+  {
+   "source": "The Times",
+   "title": "US said to blame Russia for fatal blast at Serbian arms factory",
+   "published": "Sat, 19 Dec 2026 21:00:00 GMT",
+   "snippet": "US said to blame Russia for fatal blast at Serbian arms factory The Times"
+  },
+  {
+   "source": "NewsCord",
+   "title": "U.S. Intelligence Says GRU Was Responsible for Serbian Factory Blasts That Killed At Least 14: 7 outlets compared",
+   "published": "Sat, 19 Dec 2026 18:37:31 GMT",
+   "snippet": "U.S. Intelligence Says GRU Was Responsible for Serbian Factory Blasts That Killed At Least 14: 7 outlets compared NewsCord"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "US intelligence blames Russian spy agency for Serbia factory blast",
+   "outlets": [
+    "The New York Times",
+    "NDTV",
+    "News18"
+   ]
+  },
+  {
+   "fact": "16 people killed in the Serbia factory blast",
+   "outlets": [
+    "NDTV",
+    "News18"
+   ]
+  }
+ ],
+ "created": "2026-12-20T11:15:44.706040+05:30"
+}
