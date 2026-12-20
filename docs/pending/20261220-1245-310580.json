@@ -1,0 +1,178 @@
+{
+ "id": "20261220-1245-310580",
+ "title": "Woman gang-raped in Tamil Nadu home, 4 arrested; DMK slams Vijay govt",
+ "category": "Tamil Nadu",
+ "score": 83,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 4.0h old"
+ ],
+ "caption": "A 25-year-old woman was allegedly gang-raped inside her home in Tamil Nadu's Tirunelveli district. Police have arrested four individuals, including a minor, in connection with the crime.\n\nThe incident has triggered sharp political reactions across the state, with opposition leaders questioning the government over women's safety and law and order.\n\nWhat measures are needed to truly make public and private spaces safer for women in the state?\n\nSources: India Today, Hindustan Times, NDTV\n\n#trendwala #tamilnadu #tirunelveli #womenssafety #tnews #chennai #tnpolitics #lawandorder #newsupdate",
+ "image": "docs/cards/20261220-1245-310580.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "20 Dec 2026",
+  "sticker_label": "Arrested",
+  "sticker_value": "4",
+  "headline": "Tirunelveli [Gangrape] Case",
+  "context": "A 25-year-old woman was attacked inside her home in Tamil Nadu. Four people, including a minor, were arrested.",
+  "take": "Safety of women remains an urgent priority requiring strict law enforcement.",
+  "sources": "India Today, Hindustan Times, NDTV",
+  "caption": "A 25-year-old woman was allegedly gang-raped inside her home in Tamil Nadu's Tirunelveli district. Police have arrested four individuals, including a minor, in connection with the crime.\n\nThe incident has triggered sharp political reactions across the state, with opposition leaders questioning the government over women's safety and law and order.\n\nWhat measures are needed to truly make public and private spaces safer for women in the state?\n\nSources: India Today, Hindustan Times, NDTV\n\n#trendwala #tamilnadu #tirunelveli #womenssafety #tnews #chennai #tnpolitics #lawandorder #newsupdate",
+  "image_prompt": "A realistic news-photo-style scene of a police station exterior in Tamil Nadu at dusk, with soft blue and red lights in the background, shot on a 35mm lens with natural light and shallow depth of field, no recognizable faces, no text, no logos.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Four people, including a minor, have been arrested after a twenty-five-year-old woman was allegedly gang-raped inside her home in Tamil Nadu's Tirunelveli district, sparking sharp political reactions. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "DMK leaders",
+   "point": "Slammed the Vijay government over women's safety and law and order in the state following the incident."
+  },
+  "facts_checked": [
+   {
+    "fact": "A woman was gang-raped in Tamil Nadu's Tirunelveli district and four people including a minor were arrested",
+    "outlets": [
+     "India Today",
+     "Hindustan Times",
+     "NDTV"
+    ]
+   },
+   {
+    "fact": "DMK leaders slammed the Vijay government over the incident",
+    "outlets": [
+     "The Week",
+     "The Times of India",
+     "News18"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261220-1245-310580.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "India Today",
+   "title": "Woman dragged into woods, gang-raped in Tamil Nadu; minor among 4 in custody",
+   "published": "Sun, 20 Dec 2026 03:15:10 GMT",
+   "snippet": "Woman dragged into woods, gang-raped in Tamil Nadu; minor among 4 in custody India Today"
+  },
+  {
+   "source": "Howl.link",
+   "title": "Tamil Nadu Shocker: Four Arrested, Including Minor, Over Alleged Gang Rape of 25-Year-Old Woman in Tirunelveli",
+   "published": "Sun, 20 Dec 2026 04:19:11 GMT",
+   "snippet": "Tamil Nadu Shocker: Four Arrested, Including Minor, Over Alleged Gang Rape of 25-Year-Old Woman in Tirunelveli Howl.link"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Woman gang-raped at home in Tamil Nadu's Tirunelveli, all four accused arrested | India News",
+   "published": "Sun, 20 Dec 2026 05:11:24 GMT",
+   "snippet": "Woman gang-raped at home in Tamil Nadu's Tirunelveli, all four accused arrested | India News Hindustan Times"
+  },
+  {
+   "source": "NDTV",
+   "title": "Video | Tamil Nadu Woman Gang-Raped At Home. 4, Including Minor, Arrested",
+   "published": "Sun, 20 Dec 2026 02:36:12 GMT",
+   "snippet": "Video | Tamil Nadu Woman Gang-Raped At Home. 4, Including Minor, Arrested NDTV"
+  },
+  {
+   "source": "The Week",
+   "title": "Tirunelveli gangrape: Juvenile among four held; Vijay govt under fire",
+   "published": "Sun, 20 Dec 2026 03:17:05 GMT",
+   "snippet": "Tirunelveli gangrape: Juvenile among four held; Vijay govt under fire The Week"
+  },
+  {
+   "source": "bdnews24.com",
+   "title": "4 held over ‘gang-rape’ at home in India’s Tamil Nadu",
+   "published": "Sun, 20 Dec 2026 03:56:00 GMT",
+   "snippet": "4 held over ‘gang-rape’ at home in India’s Tamil Nadu bdnews24.com"
+  },
+  {
+   "source": "India Today",
+   "title": "Woman gang-raped in Tamil Nadu home, 4 arrested; DMK slams Vijay govt",
+   "published": "Sun, 20 Dec 2026 03:15:10 GMT",
+   "snippet": "Woman gang-raped in Tamil Nadu home, 4 arrested; DMK slams Vijay govt India Today"
+  },
+  {
+   "source": "News18",
+   "title": "Tamil Nadu Shocker: 25-Year-Old Woman Gangraped At Home; Four, Including Minor, Arrested",
+   "published": "Sun, 20 Dec 2026 03:14:54 GMT",
+   "snippet": "Tamil Nadu Shocker: 25-Year-Old Woman Gangraped At Home; Four, Including Minor, Arrested News18"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "Kanimozhi Slams Vijay Govt Over Tirunelveli Gangrape Case",
+   "published": "Sat, 19 Dec 2026 18:54:59 GMT",
+   "snippet": "Kanimozhi Slams Vijay Govt Over Tirunelveli Gangrape Case Deccan Chronicle"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Woman gang-raped by 4 men inside home; Udhayanidhi Stalin questions Vijay government over women's safety",
+   "published": "Sat, 19 Dec 2026 11:53:00 GMT",
+   "snippet": "Woman gang-raped by 4 men inside home; Udhayanidhi Stalin questions Vijay government over women's safety The Times of India"
+  },
+  {
+   "source": "News18",
+   "title": "'Dummy Chief Minister': Udhayanidhi Targets Vijay Over Tirunelveli Gangrape, Women's Safety In Tamil Nadu",
+   "published": "Sun, 20 Dec 2026 03:03:02 GMT",
+   "snippet": "'Dummy Chief Minister': Udhayanidhi Targets Vijay Over Tirunelveli Gangrape, Women's Safety In Tamil Nadu News18"
+  },
+  {
+   "source": "NDTV",
+   "title": "Video | Annamalai Questions Stability Of TVK Govt, Hints At Possible Early Elections",
+   "published": "Sun, 20 Dec 2026 02:36:58 GMT",
+   "snippet": "Video | Annamalai Questions Stability Of TVK Govt, Hints At Possible Early Elections NDTV"
+  },
+  {
+   "source": "Dynamite News",
+   "title": "Tirunelveli Gangrape: Udhayanidhi, Kanimozhi Target Vijay Government Over Women's Safety",
+   "published": "Sat, 19 Dec 2026 13:21:49 GMT",
+   "snippet": "Tirunelveli Gangrape: Udhayanidhi, Kanimozhi Target Vijay Government Over Women's Safety Dynamite News"
+  },
+  {
+   "source": "NDTV",
+   "title": "Video | Tamil Nadu News | CM Vijay Reviews Chennai Metro's 'Mayil' Tunnel Boring Machine, Greets Supporters",
+   "published": "Sat, 19 Dec 2026 14:24:24 GMT",
+   "snippet": "Video | Tamil Nadu News | CM Vijay Reviews Chennai Metro's 'Mayil' Tunnel Boring Machine, Greets Supporters NDTV"
+  },
+  {
+   "source": "NDTV",
+   "title": "Video | Chennai Faces Major Water Crisis? Reservoirs Run Dry Months Before Summer | NDTV Ground Report",
+   "published": "Sat, 19 Dec 2026 16:34:43 GMT",
+   "snippet": "Video | Chennai Faces Major Water Crisis? Reservoirs Run Dry Months Before Summer | NDTV Ground Report NDTV"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "A woman was gang-raped in Tamil Nadu's Tirunelveli district and four people including a minor were arrested",
+   "outlets": [
+    "India Today",
+    "Hindustan Times",
+    "NDTV"
+   ]
+  },
+  {
+   "fact": "DMK leaders slammed the Vijay government over the incident",
+   "outlets": [
+    "The Week",
+    "The Times of India",
+    "News18"
+   ]
+  }
+ ],
+ "created": "2026-12-20T12:45:41.855315+05:30"
+}
