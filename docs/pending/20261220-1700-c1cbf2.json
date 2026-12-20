@@ -1,0 +1,171 @@
+{
+ "id": "20261220-1700-c1cbf2",
+ "title": "Pakistan and India summon diplomats over border incident",
+ "category": "India",
+ "score": 80,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.8h old"
+ ],
+ "caption": "India and Pakistan have summoned each other's senior diplomats following a cross-border gunfire incident along the international border in the Punjab sector.\n\nWhile the BSF rejected Pakistan's allegations regarding a civilian casualty, India lodged a formal demarche protesting repeated infiltration attempts and demanding respect for border sanctity.\n\nHow can both nations find a lasting solution to ease ongoing frontier tensions?\n\nSources: Reuters, Al Jazeera, The Hindu\n\n#IndiaPakistan #BorderTensions #Punjab #Diplomacy #MEA #BSF #SouthAsia #NewsUpdate #Trendwala",
+ "image": "docs/cards/20261220-1700-c1cbf2.png",
+ "card": {
+  "category": "India",
+  "sensitive": true,
+  "date": "20 Dec 2026",
+  "sticker_label": "Punjab Border",
+  "sticker_value": "1",
+  "headline": "India & Pak [summon] diplomats",
+  "context": "Both nations exchanged diplomatic protests following a cross-border shooting incident in the Punjab sector.",
+  "take": "Borders remain tense as diplomatic channels stay active.",
+  "sources": "Reuters, Al Jazeera, The Hindu",
+  "caption": "India and Pakistan have summoned each other's senior diplomats following a cross-border gunfire incident along the international border in the Punjab sector.\n\nWhile the BSF rejected Pakistan's allegations regarding a civilian casualty, India lodged a formal demarche protesting repeated infiltration attempts and demanding respect for border sanctity.\n\nHow can both nations find a lasting solution to ease ongoing frontier tensions?\n\nSources: Reuters, Al Jazeera, The Hindu\n\n#IndiaPakistan #BorderTensions #Punjab #Diplomacy #MEA #BSF #SouthAsia #NewsUpdate #Trendwala",
+  "image_prompt": "A realistic news-photo-style scene of a border security checkpoint under daylight, barbed wire fences, distant watchtower, natural lighting, shallow depth of field, 35mm lens look, no recognizable faces, no logos.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "India and Pakistan have summoned senior diplomats following a cross border gunfire incident along the Punjab sector, with both nations trading protests over border security and infiltration attempts. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "India and Pakistan summoned each other's diplomats over a border incident.",
+    "outlets": [
+     "Reuters",
+     "Al Jazeera"
+    ]
+   },
+   {
+    "fact": "The incident occurred along the Punjab sector border.",
+    "outlets": [
+     "The Hindu",
+     "WION"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261220-1700-c1cbf2.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Reuters",
+   "title": "India and Pakistan summon diplomats over border gunfire incident",
+   "published": "Sun, 20 Dec 2026 10:17:48 GMT",
+   "snippet": "India and Pakistan summon diplomats over border gunfire incident Reuters"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Pakistan and India summon diplomats over border incident",
+   "published": "Sun, 20 Dec 2026 10:41:15 GMT",
+   "snippet": "Pakistan and India summon diplomats over border incident Al Jazeera"
+  },
+  {
+   "source": "TheWire.in",
+   "title": "BSF Rejects Pakistans Allegation of Killing Civilian Along Punjab Border, Diplomats of Both Nations Summoned",
+   "published": "Sun, 20 Dec 2026 10:16:24 GMT",
+   "snippet": "BSF Rejects Pakistans Allegation of Killing Civilian Along Punjab Border, Diplomats of Both Nations Summoned TheWire.in"
+  },
+  {
+   "source": "The Hindu",
+   "title": "MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector",
+   "published": "Sun, 20 Dec 2026 09:53:30 GMT",
+   "snippet": "MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector The Hindu"
+  },
+  {
+   "source": "Voice of Ladakh",
+   "title": "Ministry of External Affairs Summons Senior Pakistani Diplomat Over Cross-Border Infiltration Incident",
+   "published": "Sun, 20 Dec 2026 10:56:19 GMT",
+   "snippet": "Ministry of External Affairs Summons Senior Pakistani Diplomat Over Cross-Border Infiltration Incident Voice of Ladakh"
+  },
+  {
+   "source": "WION",
+   "title": "India summons Pakistani diplomat over border incident in Punjab",
+   "published": "Sun, 20 Dec 2026 08:41:00 GMT",
+   "snippet": "India summons Pakistani diplomat over border incident in Punjab WION"
+  },
+  {
+   "source": "News On AIR",
+   "title": "MEA summons senior Pakistani diplomat over repeated cross-border infiltration attempts along International Border",
+   "published": "Sun, 20 Dec 2026 09:46:31 GMT",
+   "snippet": "MEA summons senior Pakistani diplomat over repeated cross-border infiltration attempts along International Border News On AIR"
+  },
+  {
+   "source": "Greater Kashmir",
+   "title": "India summons Pakistani diplomat over infiltration incident in Punjab sector",
+   "published": "Sun, 20 Dec 2026 11:07:55 GMT",
+   "snippet": "India summons Pakistani diplomat over infiltration incident in Punjab sector Greater Kashmir"
+  },
+  {
+   "source": "ETV Bharat",
+   "title": "India, Pakistan Summon Each Other's Diplomats Over Ferozepur Border Shooting",
+   "published": "Sun, 20 Dec 2026 09:07:52 GMT",
+   "snippet": "India, Pakistan Summon Each Other's Diplomats Over Ferozepur Border Shooting ETV Bharat"
+  },
+  {
+   "source": "Dynamite News",
+   "title": "India-Pakistan Border Row: Both Countries Summon Diplomats After BSF Kills Pakistani Intruder",
+   "published": "Sun, 20 Dec 2026 09:44:58 GMT",
+   "snippet": "India-Pakistan Border Row: Both Countries Summon Diplomats After BSF Kills Pakistani Intruder Dynamite News"
+  },
+  {
+   "source": "Telegraph India",
+   "title": "India summons Pakistani diplomat, protests 'repeated infiltration attempts' after Punjab border incident",
+   "published": "Sun, 20 Dec 2026 09:52:43 GMT",
+   "snippet": "India summons Pakistani diplomat, protests 'repeated infiltration attempts' after Punjab border incident Telegraph India"
+  },
+  {
+   "source": "ANI News",
+   "title": "“Ensure respect for sanctity of International Border\": MEA summons Pak HC diplomat; lodges demarche over infiltration attempt",
+   "published": "Sun, 20 Dec 2026 09:07:00 GMT",
+   "snippet": "“Ensure respect for sanctity of International Border\": MEA summons Pak HC diplomat; lodges demarche over infiltration attempt ANI News"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "India summons Pakistan diplomat after intruder opens fire on BSF troops along Punjab border",
+   "published": "Sun, 20 Dec 2026 09:46:07 GMT",
+   "snippet": "India summons Pakistan diplomat after intruder opens fire on BSF troops along Punjab border The New Indian Express"
+  },
+  {
+   "source": "ThePrint",
+   "title": "India summons Pakistani diplomat over infiltration incident in Punjab sector",
+   "published": "Sun, 20 Dec 2026 09:45:52 GMT",
+   "snippet": "India summons Pakistani diplomat over infiltration incident in Punjab sector ThePrint"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "India Summons Pak Diplomat Over Cross-Border Infiltration in Punjab",
+   "published": "Sun, 20 Dec 2026 09:44:00 GMT",
+   "snippet": "India Summons Pak Diplomat Over Cross-Border Infiltration in Punjab Deccan Chronicle"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "India and Pakistan summoned each other's diplomats over a border incident.",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "fact": "The incident occurred along the Punjab sector border.",
+   "outlets": [
+    "The Hindu",
+    "WION"
+   ]
+  }
+ ],
+ "created": "2026-12-20T17:00:42.161148+05:30"
+}
