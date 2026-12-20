@@ -31,7 +31,9 @@ QUIET_DAY_THRESHOLD = int(os.environ.get("QUIET_DAY_SCORE", "55"))
 QUIET_DAY_HOURS = float(os.environ.get("QUIET_DAY_HOURS", "4"))
 MIN_GAP_MIN = int(os.environ.get("MIN_GAP_MIN", "40"))
 PRIORITY_BOOST = int(os.environ.get("TN_BOOST", "18"))    # Tamil Nadu is the page's main focus
-MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "10"))
+MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "16"))
+# Keep slots for the evening peak (best reach 6 PM - midnight): before 6 PM use at most this many
+DAYTIME_CAP = int(os.environ.get("DAYTIME_CAP", "9"))
 QUIET_START, QUIET_END = int(os.environ.get("QUIET_START", "0")), int(os.environ.get("QUIET_END", "7"))
 
 STOP = set(("the a an of to in on for and or is are was were be by with at from as after over into new "
@@ -200,6 +202,7 @@ def main():
     reason = None
     if QUIET_START <= now.hour < QUIET_END: reason = "quiet hours"
     elif len(today) >= MAX_PER_DAY: reason = f"daily cap {MAX_PER_DAY} reached"
+    elif now.hour < 18 and len(today) >= DAYTIME_CAP: reason = f"daytime cap {DAYTIME_CAP} reached, saving slots for the evening peak"
     elif mins_since < MIN_GAP_MIN: reason = f"last card {mins_since:.0f} min ago"
     elif not fresh or fresh[0]["score"] < bar: reason = "nothing above the bar"
     if reason:
