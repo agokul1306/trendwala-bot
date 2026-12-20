@@ -1,0 +1,175 @@
+{
+ "id": "20261220-1515-f0beee",
+ "title": "US-Iran War Live Updates | Houthi drone strikes gas company in Saudi Arabia’s Jeddah: Coalition",
+ "category": "World",
+ "score": 109,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.3h old",
+  "Google News world: 5+ outlets, 0.3h old"
+ ],
+ "caption": "A Houthi drone attack has struck a gas company facility in the Saudi port city of Jeddah, according to statements released by the Saudi-led coalition.\n\nThe strike marks a sharp escalation in cross-border hostilities across the region, putting critical energy infrastructure and key Red Sea supply corridors back in the crosshairs.\n\nHow do you think escalating conflicts in the Middle East will impact global energy prices?\n\nSources: Reuters, Al Jazeera, Hindustan Times\n\n#SaudiArabia #Jeddah #MiddleEast #WorldNews #EnergyNews #GlobalAffairs #BreakingNews #trendwala",
+ "image": "docs/cards/20261220-1515-f0beee.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "20 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "Houthi Drone Hits [Jeddah Gas Facility]",
+  "context": "The Saudi-led coalition confirmed the drone strike targeted a gas company in the port city of Jeddah amid escalating regional hostilities.",
+  "take": "Energy infrastructure strikes risk disrupting global markets and regional stability.",
+  "sources": "Reuters, Al Jazeera, Hindustan Times",
+  "caption": "A Houthi drone attack has struck a gas company facility in the Saudi port city of Jeddah, according to statements released by the Saudi-led coalition.\n\nThe strike marks a sharp escalation in cross-border hostilities across the region, putting critical energy infrastructure and key Red Sea supply corridors back in the crosshairs.\n\nHow do you think escalating conflicts in the Middle East will impact global energy prices?\n\nSources: Reuters, Al Jazeera, Hindustan Times\n\n#SaudiArabia #Jeddah #MiddleEast #WorldNews #EnergyNews #GlobalAffairs #BreakingNews #trendwala",
+  "image_prompt": "A wide cinematic shot of an industrial oil and gas refinery complex near a coastal port at dusk, metal storage tanks and industrial piping silhouetted against a dramatic dusky sky, realistic editorial press photograph style, 35mm film aesthetic, shallow depth of field, natural evening light, no visible people, no logos, no text",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Tensions are rising in the Middle East. The Saudi-led coalition says a Houthi drone has struck a gas facility in Jeddah, threatening key infrastructure. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Saudi-led Coalition",
+   "point": "A Houthi drone strike hit a gas facility in Jeddah amid escalating regional conflict."
+  },
+  "facts_checked": [
+   {
+    "fact": "A Houthi drone struck a gas facility in Jeddah",
+    "outlets": [
+     "Reuters",
+     "Al Jazeera"
+    ]
+   },
+   {
+    "fact": "The Saudi-led coalition reported and confirmed the attack",
+    "outlets": [
+     "Hindustan Times",
+     "Gulf News"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261220-1515-f0beee.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Hindustan Times",
+   "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions | World News",
+   "published": "Sun, 20 Dec 2026 09:23:01 GMT",
+   "snippet": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions | World News Hindustan Times"
+  },
+  {
+   "source": "Latest news from Azerbaijan",
+   "title": "Saudi Arabia reports Houthi drone attack on Jeddah gas company",
+   "published": "Sun, 20 Dec 2026 08:24:51 GMT",
+   "snippet": "Saudi Arabia reports Houthi drone attack on Jeddah gas company Latest news from Azerbaijan"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "published": "Sun, 20 Dec 2026 09:33:45 GMT",
+   "snippet": "Saudi-led coalition says Houthi drone hits Jeddah gas facility Al Jazeera"
+  },
+  {
+   "source": "Firstpost",
+   "title": "Houthis strike Saudi gas facility in Jeddah as hostilities between two sides escalate",
+   "published": "Sun, 20 Dec 2026 09:21:33 GMT",
+   "snippet": "Houthis strike Saudi gas facility in Jeddah as hostilities between two sides escalate Firstpost"
+  },
+  {
+   "source": "Anadolu Ajansı",
+   "title": "Houthi drone targets gas facility in Jeddah: Saudi-led coalition",
+   "published": "Sun, 20 Dec 2026 08:13:29 GMT",
+   "snippet": "Houthi drone targets gas facility in Jeddah: Saudi-led coalition Anadolu Ajansı"
+  },
+  {
+   "source": "Reuters",
+   "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+   "published": "Sun, 20 Dec 2026 07:00:36 GMT",
+   "snippet": "Saudi-led coalition says Houthi drone struck gas company in Jeddah Reuters"
+  },
+  {
+   "source": "Gulf News",
+   "title": "Saudi Arabia reports Houthi drone attack on Jeddah gas company",
+   "published": "Sun, 20 Dec 2026 06:58:42 GMT",
+   "snippet": "Saudi Arabia reports Houthi drone attack on Jeddah gas company Gulf News"
+  },
+  {
+   "source": "Al Arabiya English",
+   "title": "Houthi drone attack targets gas company in Saudi Arabia’s Jeddah, coalition says",
+   "published": "Sun, 20 Dec 2026 07:25:00 GMT",
+   "snippet": "Houthi drone attack targets gas company in Saudi Arabia’s Jeddah, coalition says Al Arabiya English"
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Houthi drone hits Jeddah gas firm, Saudi-led coalition says",
+   "published": "Sun, 20 Dec 2026 07:58:00 GMT",
+   "snippet": "Houthi drone hits Jeddah gas firm, Saudi-led coalition says The Straits Times"
+  },
+  {
+   "source": "Breakingthenews.net",
+   "title": "Houthis hit gas company in Saudi Arabia's Jeddah",
+   "published": "Sun, 20 Dec 2026 07:14:00 GMT",
+   "snippet": "Houthis hit gas company in Saudi Arabia's Jeddah Breakingthenews.net"
+  },
+  {
+   "source": "صوت الإمارات",
+   "title": "Houthi drone targets \"Khazeen\" gas company in Jeddah",
+   "published": "Sun, 20 Dec 2026 07:32:19 GMT",
+   "snippet": "Houthi drone targets \"Khazeen\" gas company in Jeddah صوت الإمارات"
+  },
+  {
+   "source": "联合早报",
+   "title": "Saudi-led coalition vows firm response to Houthi drone attack on Jeddah gas company",
+   "published": "Sun, 20 Dec 2026 07:59:30 GMT",
+   "snippet": "Saudi-led coalition vows firm response to Houthi drone attack on Jeddah gas company 联合早报"
+  },
+  {
+   "source": "Gulf Today",
+   "title": "Saudi coalition reports Houthi attack on Jeddah LPG firm",
+   "published": "Sun, 20 Dec 2026 08:02:21 GMT",
+   "snippet": "Saudi coalition reports Houthi attack on Jeddah LPG firm Gulf Today"
+  },
+  {
+   "source": "The Defense Post",
+   "title": "Houthis Declare Jeddah, Saudi Red Sea Ports Targets, Urge Evacuation",
+   "published": "Sun, 20 Dec 2026 01:08:02 GMT",
+   "snippet": "Houthis Declare Jeddah, Saudi Red Sea Ports Targets, Urge Evacuation The Defense Post"
+  },
+  {
+   "source": "Anadolu Ajansı",
+   "title": "Saudi-led coalition intercepts Houthi cruise missile, drone targeting Riyadh region",
+   "published": "Sat, 19 Dec 2026 20:13:12 GMT",
+   "snippet": "Saudi-led coalition intercepts Houthi cruise missile, drone targeting Riyadh region Anadolu Ajansı"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "A Houthi drone struck a gas facility in Jeddah",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "fact": "The Saudi-led coalition reported and confirmed the attack",
+   "outlets": [
+    "Hindustan Times",
+    "Gulf News"
+   ]
+  }
+ ],
+ "created": "2026-12-20T15:15:43.448355+05:30"
+}
