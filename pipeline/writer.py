@@ -188,14 +188,14 @@ CARD FIELDS (keep within limits)
   35mm look. People only as distant silhouettes or from behind; no recognisable faces, no logos, no text,
   no party flags. Main subject in the upper-middle of the frame.
 - template: pick ONE:
-    "score"     sports results. Fill "score": {"team_a","score_a","team_b","score_b","result",
-                "stars": up to 3 short chips like "Gill 112*"}. Every score and figure must be confirmed by
+    "score"     sports results. Fill "score": {{"team_a","score_a","team_b","score_b","result",
+                "stars": up to 3 short chips like "Gill 112*"}}. Every score and figure must be confirmed by
                 two outlets; if not, use "standard".
-    "poster"    cinema / OTT / box office. Fill "poster": {"title": film name, "figure": the key number
-                (e.g. "₹230 Cr", "4.5/5", "Jan 14"), "label": what the figure is (e.g. "India gross, 2 days")}.
+    "poster"    cinema / OTT / box office. Fill "poster": {{"title": film name, "figure": the key number
+                (e.g. "₹230 Cr", "4.5/5", "Jan 14"), "label": what the figure is (e.g. "India gross, 2 days")}}.
                 Figure must be confirmed by two outlets; if outlets differ, give the range or use "standard".
-    "statement" politics / government decisions. Fill "statement": {"who": the person, party or body,
-                "point": the decision or claim summarised in your own words (max 110 characters)}. This is
+    "statement" politics / government decisions. Fill "statement": {{"who": the person, party or body,
+                "point": the decision or claim summarised in your own words (max 110 characters)}}. This is
                 a summary, NEVER a quotation.
     "standard"  everything else (uses sticker_value / sticker_label).
 - focus_y: 0.3-0.6, where the main subject sits vertically in the image.

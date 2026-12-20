@@ -136,7 +136,7 @@ def generate(topic=None):
         except Exception:
             print(f"[error] {p.get('title')}"); traceback.print_exc()
     save(HIST, hist)
-    save(NEW, load(NEW, []) + made)
+    save(NEW, made)   # only this run's cards: never re-send older ones
     cleanup()
     if not made:
         print("[main] nothing made this run")
@@ -193,6 +193,21 @@ def hold_then_release(meta):
                     f"{'checked' if only_unavailable else 'corrected'} version ({kind}): {meta['title']}\n{link}")
 
 
+def already_posted(pid):
+    try:
+        import kv
+        return bool(kv.get("posted:" + pid)) or (kv.get("done:" + pid) or "") in ("posted", "posting")
+    except Exception as e:
+        print(f"[notify] posted check failed ({e}); treating as posted to be safe")
+        return True
+
+def mark_posted(pid, link):
+    try:
+        import kv
+        kv.put("posted:" + pid, link or "1")
+    except Exception as e:
+        print(f"[notify] could not record {pid} as posted: {e}")
+
 def notify():
     """Post new cards (auto-post), or hold flagged ones for HOLD_MINUTES and then release them."""
     import publish
@@ -202,11 +217,15 @@ def notify():
         meta = load(os.path.join(PENDING, pid + ".json"), None)
         if not meta:
             continue
+        if already_posted(pid):
+            print(f"[notify] {pid} was already posted; skipping")
+            continue
         can_auto = not meta.get("needs_review") and (
             auto == "all" or (auto == "safe" and not meta.get("sensitive") and len(meta.get("facts_checked", [])) >= 1))
         if can_auto:
             try:
                 link, kind = publish.publish(meta)
+                mark_posted(pid, link)
                 telegram.notify(f"⚡ Auto-posted ({kind}): {meta['title']}\n{link}")
                 continue
             except Exception as e:
