@@ -1,0 +1,191 @@
+{
+ "id": "20261220-2145-beec9f",
+ "title": "Tamil Nadu won't allow a single brick for Mekedatu, says minister Anand",
+ "category": "Tamil Nadu",
+ "score": 88,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 3.7h old",
+  "Google News tamil_nadu: 1+ outlets, 3.3h old",
+  "Google News tamil_nadu: 1+ outlets, 0.9h old",
+  "Google News tn_hindu: 1+ outlets, 0.9h old"
+ ],
+ "caption": "Tamil Nadu has announced it will mount a legal challenge against Karnataka's proposed Mekedatu reservoir project, asserting that no construction work will be allowed.\n\nThe stance was reiterated by state Water Resources Minister N Anand during an inspection of Cauvery delta farmlands in Nagapattinam. The reaction comes after reports indicated that conditional clearance had been granted for preliminary ground surveys in the Cauvery Wildlife Sanctuary.\n\nWith agricultural livelihoods across the delta dependent on river flows, how do you see this dispute moving forward in court?\n\nSources: Deccan Herald, The Hindu, The New Indian Express\n\n#TamilNadu #Cauvery #Mekedatu #Karnataka #TNGovt #Farmers #SouthIndia #Trendwala",
+ "image": "docs/cards/20261220-2145-beec9f.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "20 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "TN Vows Legal Fight Over [Mekedatu Dam] Plan",
+  "context": "The announcement follows wildlife board clearance for survey work in the Cauvery basin, sparking concern in delta districts.",
+  "take": "Cauvery water sharing remains one of south India's most contentious interstate disputes.",
+  "sources": "Deccan Herald, The Hindu, The New Indian Express",
+  "caption": "Tamil Nadu has announced it will mount a legal challenge against Karnataka's proposed Mekedatu reservoir project, asserting that no construction work will be allowed.\n\nThe stance was reiterated by state Water Resources Minister N Anand during an inspection of Cauvery delta farmlands in Nagapattinam. The reaction comes after reports indicated that conditional clearance had been granted for preliminary ground surveys in the Cauvery Wildlife Sanctuary.\n\nWith agricultural livelihoods across the delta dependent on river flows, how do you see this dispute moving forward in court?\n\nSources: Deccan Herald, The Hindu, The New Indian Express\n\n#TamilNadu #Cauvery #Mekedatu #Karnataka #TNGovt #Farmers #SouthIndia #Trendwala",
+  "image_prompt": "A wide journalistic shot of the Cauvery river flowing quietly through dry, sun-baked agricultural delta plains under an overcast sky. In the far distance, silhouettes of officials stand by the riverbank. Cinematic 35mm documentary photography, natural daylight, soft focal blur, no recognizable faces, no text.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Tamil Nadu. The state government has announced it will legally challenge Karnataka over the Mekedatu dam project, asserting it will not permit any construction. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Tamil Nadu Government",
+   "point": "Pledges legal action against Karnataka's Mekedatu project to halt any construction work"
+  },
+  "facts_checked": [
+   {
+    "fact": "Tamil Nadu Water Resources Minister N Anand stated the state will legally counter Karnataka's Mekedatu dam project.",
+    "outlets": [
+     "Deccan Herald",
+     "The New Indian Express",
+     "ET Government"
+    ]
+   },
+   {
+    "fact": "The issue arose following conditional wildlife clearance granted for preliminary survey work for the Mekedatu project.",
+    "outlets": [
+     "Deccan Herald",
+     "Hindustan Times",
+     "The Indian Express"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261220-2145-beec9f.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "Tamil Nadu will not allow Karnataka to build dam at Mekedatu: Minister",
+   "published": "Sun, 20 Dec 2026 15:19:07 GMT",
+   "snippet": "Tamil Nadu will not allow Karnataka to build dam at Mekedatu: Minister The Hindu"
+  },
+  {
+   "source": "NewsBytes",
+   "title": "Tamil Nadu vows legal fight against Karnataka's Mekedatu dam plan",
+   "published": "Sun, 20 Dec 2026 14:50:14 GMT",
+   "snippet": "Tamil Nadu vows legal fight against Karnataka's Mekedatu dam plan NewsBytes"
+  },
+  {
+   "source": "India Today",
+   "title": "Won't allow even a single brick: TN to legally oppose Karnataka's Mekedatu dam",
+   "published": "Sun, 20 Dec 2026 14:37:11 GMT",
+   "snippet": "Won't allow even a single brick: TN to legally oppose Karnataka's Mekedatu dam India Today"
+  },
+  {
+   "source": "DT Next",
+   "title": "DT Next News Recap: What are the top headlines of today, December 20, 2026?",
+   "published": "Sun, 20 Dec 2026 13:03:35 GMT",
+   "snippet": "DT Next News Recap: What are the top headlines of today, December 20, 2026? DT Next"
+  },
+  {
+   "source": "ET Government",
+   "title": "Tamil Nadu won't allow single brick for Mekedatu, says minister Anand",
+   "published": "Sun, 20 Dec 2026 13:00:23 GMT",
+   "snippet": "Tamil Nadu won't allow single brick for Mekedatu, says minister Anand ET Government"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Tamil Nadu won't allow a single brick for Mekedatu, says minister Anand",
+   "published": "Sun, 20 Dec 2026 12:35:33 GMT",
+   "snippet": "Tamil Nadu won't allow a single brick for Mekedatu, says minister Anand The New Indian Express"
+  },
+  {
+   "source": "Urban Acres",
+   "title": "Tamil Nadu to Legally Challenge Mekedatu Survey Clearance",
+   "published": "Sun, 20 Dec 2026 12:11:17 GMT",
+   "snippet": "Tamil Nadu to Legally Challenge Mekedatu Survey Clearance Urban Acres"
+  },
+  {
+   "source": "Udayavani",
+   "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+   "published": "Sun, 20 Dec 2026 07:43:59 GMT",
+   "snippet": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors Udayavani"
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "Won't allow even a single brick: TN to legally oppose Karnataka's Mekedatu dam",
+   "published": "Sun, 20 Dec 2026 06:37:11 GMT",
+   "snippet": "Tamil Nadu Water Resources Minister N Anand says the state will legally oppose Karnataka's proposed Mekedatu dam and not allow construction to begin. The Tamil Nadu government is preparing to submit a ...",
+   "url": "https://www.msn.com/en-in/news/other/wont-allow-even-a-single-brick-tn-to-legally-oppose-karnatakas-mekedatu-dam/ar-AA2jYYfE"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "Tamil Nadu won't allow single brick for Mekedatu dam: State Minister Anand",
+   "published": "Sun, 20 Dec 2026 04:51:00 GMT",
+   "snippet": "Water Resources Minister N Anand asserted that Tamil Nadu will legally counter Karnataka over the proposed Mekedatu project and stop any construction work.",
+   "url": "https://www.deccanherald.com/india/tamil-nadu-wont-allow-single-brick-for-mekedatu-dam-state-minister-anand-4261423",
+   "article": "Tamil Nadu Water Resources Minister N Anand (left) with Tamil Nadu Chief Minister C Joseph Vijay.\nCredit: X/BussyAnand\nNagapattinam (Tamil Nadu): Tamil Nadu will not allow Karnataka to lay \"even a single brick\" for the proposed Mekedatu dam across the Cauvery and will counter the project legally, state Water Resources Minister N Anand said on Sunday.\nExperience a more refined e-paper today\nFurther, Revenue and Disaster Management Minister K A Sengottaiyan announced that consolidated crop damage details from drought-hit delta districts would be sent to the Centre by January-end next year.\nThe ministers' statements came during a two-day inspection of withered standing paddy crops and review meetings by a ministerial team, including Anand and Sengottaiyan, across the Cauvery delta districts, after a deficient northeast monsoon left fields starved of irrigation water.\nSpeaking to reporters in Nagapattinam in response to reports that permission had been granted for a survey for the Mekedatu project, Anand said, \"At no point will the Tamil Nadu government allow them to lay even a single brick.\"\n\"The Tamil Nadu government will face it legally,\" he added, urging farmers not to worry.\nAnand said Chief Minister C Joseph Vijay, keeping farmers' welfare in mind, would take every step required to oppose the move through legal channels, and assured that all grievances raised by delta cultivators would be placed before the CM for necessary assistance.\nThe remarks follow the disclosure of mi"
+  },
+  {
+   "source": "The New Indian Express on MSN",
+   "title": "Tamil Nadu won't allow a single brick for Mekedatu, says minister Anand",
+   "published": "Sun, 20 Dec 2026 04:35:33 GMT",
+   "snippet": "Tamil Nadu Water Resources Minister N Anand on Sunday stressed that the state will not allow Karnataka to lay \"even a single brick\" for the proposed Mekedatu dam across the Cauvery. The minister added ...",
+   "url": "https://www.msn.com/en-in/news/other/tamil-nadu-wont-allow-a-single-brick-for-mekedatu-says-minister-anand/ar-AA2jYUYc"
+  },
+  {
+   "source": "Economic Times Government",
+   "title": "Tamil Nadu won't allow single brick for Mekedatu, says minister Anand",
+   "published": "Sun, 20 Dec 2026 04:20:00 GMT",
+   "snippet": "Speaking to reporters in Nagapattinam in response to reports that permission had been granted for a survey for the Mekedatu project, state Water Resources Minister N Anand said, \"At no point will the ...",
+   "url": "https://government.economictimes.indiatimes.com/news/governance/tamil-nadu-wont-allow-single-brick-for-mekedatu-says-minister-anand/136896464",
+   "article": "Tamil Nadu will not allow Karnataka to lay \"even a single brick\" for the proposed Mekedatu dam across the Cauvery and will counter the project legally, state Water Resources Minister N Anand said on Sunday.Further, Revenue and Disaster Management Minister K A Sengottaiyan announced that consolidated crop damage details from drought-hit delta districts would be sent to the Centre by January-end next year.The ministers' statements came during a two-day inspection of withered standing paddy crops and review meetings by a ministerial team, including Anand and Sengottaiyan, across the Cauvery delta districts, after a deficient northeast monsoon left fields starved of irrigation water.Speaking to reporters in Nagapattinam in response to reports that permission had been granted for a survey for the Mekedatu project, Anand said, \"At no point will the Tamil Nadu government allow them to lay even a single brick.\"\"The Tamil Nadu government will face it legally,\" he added, urging farmers not to worry.Anand said Chief Minister C Joseph Vijay, keeping farmers' welfare in mind, would take every step required to oppose the move through legal channels, and assured that all grievances raised by delta cultivators would be placed before the CM for necessary assistance.The remarks follow the disclosure of minutes from the November 23 meeting of the Standing Committee of the National Board for Wildlife (SC-NBWL), which gave conditional clearance strictly for ground survey and investigation inside "
+  },
+  {
+   "source": "The Print",
+   "title": "TN won’t allow single brick for Mekedatu, says minister Anand",
+   "published": "Sun, 20 Dec 2026 04:15:00 GMT",
+   "snippet": "Preferred Source Google Discover Nagapattinam (Tamil Nadu), Dec 20 (PTI) Tamil Nadu will not allow Karnataka to lay “even a single brick” for the proposed Mekedatu dam across the Cauvery and will ...",
+   "url": "https://theprint.in/india/tn-wont-allow-single-brick-for-mekedatu-says-minister-anand/3131910/",
+   "article": "Nagapattinam (Tamil Nadu), Dec 20 (PTI) Tamil Nadu will not allow Karnataka to lay “even a single brick” for the proposed Mekedatu dam across the Cauvery and will counter the project legally, state Water Resources Minister N Anand said on Sunday.\nFurther, Revenue and Disaster Management Minister K A Sengottaiyan announced that consolidated crop damage details from drought-hit delta districts would be sent to the Centre by January-end next year.\nThe ministers’ statements came during a two-day inspection of withered standing paddy crops and review meetings by a ministerial team, including Anand and Sengottaiyan, across the Cauvery delta districts, after a deficient northeast monsoon left fields starved of irrigation water.\nSpeaking to reporters in Nagapattinam in response to reports that permission had been granted for a survey for the Mekedatu project, Anand said, “At no point will the Tamil Nadu government allow them to lay even a single brick.”\n“The Tamil Nadu government will face it legally,” he added, urging farmers not to worry.\nAnand said Chief Minister C Joseph Vijay, keeping farmers’ welfare in mind, would take every step required to oppose the move through legal channels, and assured that all grievances raised by delta cultivators would be placed before the CM for necessary assistance.\nThe remarks follow the disclosure of minutes from the November 23 meeting of the Standing Committee of the National Board for Wildlife (SC-NBWL), which gave conditional clearance strict"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "PMK, Congress condemn Centre's nod for Mekedatu dam studies",
+   "published": "Sun, 20 Dec 2026 03:44:00 GMT",
+   "snippet": "Anbumani said Karnataka was advancing its plans for the dam in a phased manner, while the Tamil Nadu government remained inactive. | India News ...",
+   "url": "https://www.hindustantimes.com/india-news/pmk-congress-condemn-centres-nod-for-mekedatu-dam-studies-101797766580520.html",
+   "article": "PMK, Congress condemn Centre's nod for Mekedatu dam studies\nAnbumani said Karnataka was advancing its plans for the dam in a phased manner, while the Tamil Nadu government remained inactive.\nPMK chief Anbumani Ramadoss and TNCC president B Manickam Tagore on Sunday strongly condemned the Centre's decision to permit Karnataka to undertake preliminary studies for the proposed Mekedatu dam across the Cauvery, alleging that the move would undermine Tamil Nadu's interests and threaten the livelihood of delta farmers.\nWhile Anbumani demanded that the permission be withdrawn and an all-party meeting convened, Tagore termed the clearance a betrayal of Tamil Nadu's farmers and urged the state Congress to oppose the move strongly.\nAlso Read | Mekedatu reservoir: Karnataka tells officials to finalise land in 3 districts by Nov-end\nIn a statement, Anbumani said Karnataka was advancing its plans for the dam in a phased manner, while the Tamil Nadu government remained inactive instead of taking steps to thwart the project.\n\"Several developments have since taken place in Karnataka's favour\", he said adding \"the Supreme Court has also ruled on two occasions that there is no impediment to the Central Water Commission or the Cauvery Water Management Authority examining the DPR and taking a decision on it\".\n\"It was against this backdrop that the Centre granted permission for studies inside the Cauvery Wildlife Sanctuary in connection with the proposed dam\", he said.\nAnbumani reiterated his warn"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Mekedatu survey, project in Amrabad reserve among proposals recommended by wildlife panel",
+   "published": "Sat, 19 Dec 2026 04:34:00 GMT",
+   "snippet": "Mekedatu survey, project in Amrabad reserve among proposals recommended by wildlife panel The Indian Express"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Tamil Nadu Water Resources Minister N Anand stated the state will legally counter Karnataka's Mekedatu dam project.",
+   "outlets": [
+    "Deccan Herald",
+    "The New Indian Express",
+    "ET Government"
+   ]
+  },
+  {
+   "fact": "The issue arose following conditional wildlife clearance granted for preliminary survey work for the Mekedatu project.",
+   "outlets": [
+    "Deccan Herald",
+    "Hindustan Times",
+    "The Indian Express"
+   ]
+  }
+ ],
+ "created": "2026-12-20T21:45:51.270390+05:30"
+}
