@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:23:16.308521+05:30",
+ "updated": "2026-12-20T23:07:24.708386+05:30",
  "account": {
   "followers": null,
   "media_count": null
@@ -40,14 +40,25 @@
  ],
  "posts": [],
  "competition": {
-  "updated": null,
-  "lessons": null,
-  "caption_style": null,
-  "profiles": []
+  "updated": "2026-12-20T23:07:25.912177+05:30",
+  "lessons": [],
+  "caption_style": "",
+  "profiles": [
+   {
+    "username": "mokkaengineer_",
+    "error": "API access blocked.",
+    "top_posts": []
+   },
+   {
+    "username": "itssarathhere",
+    "error": "API access blocked.",
+    "top_posts": []
+   }
+  ]
  },
  "best_post": null,
  "learning": {
-  "updated": "2026-12-20T21:23:17.273358+05:30",
+  "updated": "2026-12-20T23:07:25.270350+05:30",
   "posts_analysed": 0,
   "notes": [
    "Not enough data yet."
@@ -56,10 +67,10 @@
   "caption_style": "",
   "post_review_changes": [],
   "next_steps": [
-   "Switch exclusively to Reels with local Tamil Nadu viral news and regional hashtags to kickstart discovery on the Explore feed.",
-   "Post 4 automated Reels during the 6-9 AM and 9-12 PM IST windows because consistent volume during peak Tamil hours triggers algorithmic distribution.",
-   "Replace global politics with high-emotion Tamil cinema or cricket hook scripts to maximize viewer watch time and shares among local audiences."
+   "Post 3 short Tamil Nadu breaking news Reels between 6 PM and 9 PM to kickstart the Instagram algorithm with high-interest regional updates.",
+   "Add 5-8 targeted Tamil trending hashtags like #TamilNews and #Chennai to captions to boost discoverability on Explore for fresh accounts.",
+   "Publish 1 viral Kollywood cinema update with bold on-screen Tamil text in the first 2 seconds to hook viewers and increase Reel watch time."
   ]
  },
- "cards_made_today": 10
+ "cards_made_today": 11
 }
