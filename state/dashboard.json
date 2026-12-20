@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:07:24.708386+05:30",
+ "updated": "2026-12-21T00:23:30.015493+05:30",
  "account": {
   "followers": null,
   "media_count": null
@@ -36,29 +36,23 @@
    "date": "2026-12-20",
    "followers": null,
    "media_count": null
+  },
+  {
+   "date": "2026-12-21",
+   "followers": null,
+   "media_count": null
   }
  ],
  "posts": [],
  "competition": {
-  "updated": "2026-12-20T23:07:25.912177+05:30",
-  "lessons": [],
-  "caption_style": "",
-  "profiles": [
-   {
-    "username": "mokkaengineer_",
-    "error": "API access blocked.",
-    "top_posts": []
-   },
-   {
-    "username": "itssarathhere",
-    "error": "API access blocked.",
-    "top_posts": []
-   }
-  ]
+  "updated": null,
+  "lessons": null,
+  "caption_style": null,
+  "profiles": []
  },
  "best_post": null,
  "learning": {
-  "updated": "2026-12-20T23:07:25.270350+05:30",
+  "updated": "2026-12-21T00:23:30.696558+05:30",
   "posts_analysed": 0,
   "notes": [
    "Not enough data yet."
@@ -72,5 +66,5 @@
    "Publish 1 viral Kollywood cinema update with bold on-screen Tamil text in the first 2 seconds to hook viewers and increase Reel watch time."
   ]
  },
- "cards_made_today": 11
+ "cards_made_today": 0
 }
