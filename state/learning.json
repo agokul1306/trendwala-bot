@@ -1,27 +1,28 @@
 {
- "updated": "2026-12-20T15:23:22.074343+05:30",
- "posts_analysed": 10,
+ "updated": "2026-12-20T18:23:21.605778+05:30",
+ "posts_analysed": 12,
  "category_rank": [
   "Cinema (2 posts)",
   "World (4 posts)",
-  "India (1 posts)",
   "Tamil Nadu (2 posts)",
+  "India (3 posts)",
   "Cricket (1 posts)"
  ],
  "category_weight": {
-  "World": 1.07
+  "World": 1.05,
+  "India": 0.8
  },
  "best_hours_ist": [
-  "21-24",
+  "12-15",
   "09-12",
-  "12-15"
+  "21-24"
  ],
  "formats": [
   {
    "name": "Reel",
-   "posts": 8,
-   "avg_reach": 56,
-   "avg_value": 56,
+   "posts": 10,
+   "avg_reach": 68,
+   "avg_value": 68,
    "shares": 0,
    "saves": 0
   },
@@ -38,24 +39,24 @@
   {
    "name": "poster",
    "posts": 2,
-   "avg_reach": 100,
-   "avg_value": 100,
-   "shares": 0,
-   "saves": 0
-  },
-  {
-   "name": "standard",
-   "posts": 6,
-   "avg_reach": 38,
-   "avg_value": 38,
+   "avg_reach": 108,
+   "avg_value": 108,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "statement",
    "posts": 2,
-   "avg_reach": 9,
-   "avg_value": 9,
+   "avg_reach": 72,
+   "avg_value": 72,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "standard",
+   "posts": 8,
+   "avg_reach": 41,
+   "avg_value": 41,
    "shares": 0,
    "saves": 0
   }
@@ -64,32 +65,32 @@
   {
    "name": "Cinema",
    "posts": 2,
-   "avg_reach": 100,
-   "avg_value": 100,
+   "avg_reach": 108,
+   "avg_value": 108,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "World",
    "posts": 4,
-   "avg_reach": 48,
-   "avg_value": 48,
-   "shares": 0,
-   "saves": 0
-  },
-  {
-   "name": "India",
-   "posts": 1,
-   "avg_reach": 38,
-   "avg_value": 38,
+   "avg_reach": 60,
+   "avg_value": 60,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Tamil Nadu",
    "posts": 2,
-   "avg_reach": 9,
-   "avg_value": 9,
+   "avg_reach": 51,
+   "avg_value": 51,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "India",
+   "posts": 3,
+   "avg_reach": 43,
+   "avg_value": 43,
    "shares": 0,
    "saves": 0
   },
@@ -104,6 +105,22 @@
  ],
  "hours": [
   {
+   "name": "12-15",
+   "posts": 4,
+   "avg_reach": 76,
+   "avg_value": 76,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "09-12",
+   "posts": 2,
+   "avg_reach": 67,
+   "avg_value": 67,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "name": "21-24",
    "posts": 2,
    "avg_reach": 66,
@@ -112,26 +129,10 @@
    "saves": 0
   },
   {
-   "name": "09-12",
-   "posts": 2,
-   "avg_reach": 54,
-   "avg_value": 54,
-   "shares": 0,
-   "saves": 0
-  },
-  {
-   "name": "12-15",
-   "posts": 4,
-   "avg_reach": 52,
-   "avg_value": 52,
-   "shares": 0,
-   "saves": 0
-  },
-  {
    "name": "15-18",
-   "posts": 1,
-   "avg_reach": 0,
-   "avg_value": 0,
+   "posts": 3,
+   "avg_reach": 38,
+   "avg_value": 38,
    "shares": 0,
    "saves": 0
   },
@@ -145,11 +146,11 @@
   }
  ],
  "top_headlines": [
-  "France deploys 70,000 police over living cost rallies",
   "Screen poll picks Lakshmi Priya for BB Tamil win",
+  "France deploys 70,000 police over living cost rallies",
+  "Tirunelveli Gangrape Case",
   "'Love Bite' sees big jump",
-  "Massive anti-government protests hit Israel",
-  "Shots fired at Guru Randhawa's home"
+  "Massive anti-government protests hit Israel"
  ],
  "weak_headlines": [
   "Tirunelveli Gang Rape",

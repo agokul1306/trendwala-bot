@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-20T15:23:13.937481+05:30",
+ "updated": "2026-12-20T18:23:13.103960+05:30",
  "account": {
   "followers": 11,
-  "media_count": 13,
-  "reach": 585,
-  "views": 648,
+  "media_count": 15,
+  "reach": 809,
+  "views": 911,
   "profile_views": 0,
-  "accounts_engaged": 0,
-  "total_interactions": 0
+  "accounts_engaged": 1,
+  "total_interactions": 1
  },
  "summary": {
   "followers": 11,
   "followers_change_7d": 0,
-  "posts_24h": 10,
-  "posts_7d": 10,
-  "avg_reach_7d": 45,
+  "posts_24h": 12,
+  "posts_7d": 12,
+  "avg_reach_7d": 57,
   "best_category": "Cinema",
-  "best_hours": "21-24",
+  "best_hours": "12-15",
   "formats": [
    {
     "name": "Reel",
-    "posts": 8,
-    "avg_reach": 56,
-    "avg_value": 56,
+    "posts": 10,
+    "avg_reach": 68,
+    "avg_value": 68,
     "shares": 0,
     "saves": 0
    },
@@ -39,32 +39,32 @@
    {
     "name": "Cinema",
     "posts": 2,
-    "avg_reach": 100,
-    "avg_value": 100,
+    "avg_reach": 108,
+    "avg_value": 108,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "World",
     "posts": 4,
-    "avg_reach": 48,
-    "avg_value": 48,
-    "shares": 0,
-    "saves": 0
-   },
-   {
-    "name": "India",
-    "posts": 1,
-    "avg_reach": 38,
-    "avg_value": 38,
+    "avg_reach": 60,
+    "avg_value": 60,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "Tamil Nadu",
     "posts": 2,
-    "avg_reach": 9,
-    "avg_value": 9,
+    "avg_reach": 51,
+    "avg_value": 51,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "India",
+    "posts": 3,
+    "avg_reach": 43,
+    "avg_value": 43,
     "shares": 0,
     "saves": 0
    },
@@ -81,34 +81,34 @@
    {
     "name": "poster",
     "posts": 2,
-    "avg_reach": 100,
-    "avg_value": 100,
-    "shares": 0,
-    "saves": 0
-   },
-   {
-    "name": "standard",
-    "posts": 6,
-    "avg_reach": 38,
-    "avg_value": 38,
+    "avg_reach": 108,
+    "avg_value": 108,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "statement",
     "posts": 2,
-    "avg_reach": 9,
-    "avg_value": 9,
+    "avg_reach": 72,
+    "avg_value": 72,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "standard",
+    "posts": 8,
+    "avg_reach": 41,
+    "avg_value": 41,
     "shares": 0,
     "saves": 0
    }
   ],
   "top_headlines": [
-   "France deploys 70,000 police over living cost rallies",
    "Screen poll picks Lakshmi Priya for BB Tamil win",
+   "France deploys 70,000 police over living cost rallies",
+   "Tirunelveli Gangrape Case",
    "'Love Bite' sees big jump",
-   "Massive anti-government protests hit Israel",
-   "Shots fired at Guru Randhawa's home"
+   "Massive anti-government protests hit Israel"
   ],
   "notes": [
    "Still collecting data: insights become useful after about 15-20 posts."
@@ -129,29 +129,71 @@
   {
    "date": "2026-12-20",
    "followers": 11,
-   "media_count": 13,
-   "reach": 585,
-   "views": 648,
+   "media_count": 15,
+   "reach": 809,
+   "views": 911,
    "profile_views": 0,
-   "accounts_engaged": 0,
-   "total_interactions": 0
+   "accounts_engaged": 1,
+   "total_interactions": 1
   }
  ],
  "posts": [
+  {
+   "media_id": "18130776404292601",
+   "permalink": "https://www.instagram.com/reel/DhKze6UsH6R/",
+   "posted": "2026-12-20T17:04:13+05:30",
+   "hour": 17,
+   "age_h": 1.3,
+   "format": "Reel",
+   "card_id": "20261220-1700-c1cbf2",
+   "category": "India",
+   "breaking": true,
+   "template": "standard",
+   "headline": "India & Pak summon diplomats",
+   "reach": 50,
+   "views": 61,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "review": null
+  },
+  {
+   "media_id": "18112518698189882",
+   "permalink": "https://www.instagram.com/reel/DhKsstSP5r0/",
+   "posted": "2026-12-20T16:04:12+05:30",
+   "hour": 16,
+   "age_h": 2.3,
+   "format": "Reel",
+   "card_id": "20261220-1600-2cc156",
+   "category": "India",
+   "breaking": true,
+   "template": "standard",
+   "headline": "Army divers join coal mine rescue",
+   "reach": 21,
+   "views": 22,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "review": null
+  },
   {
    "media_id": "18125500523073625",
    "permalink": "https://www.instagram.com/reel/DhKnffLPL2z/",
    "posted": "2026-12-20T15:18:49+05:30",
    "hour": 15,
-   "age_h": 0.1,
+   "age_h": 3.1,
    "format": "Reel",
    "card_id": "20261220-1515-f0beee",
    "category": "World",
    "breaking": true,
    "template": "statement",
    "headline": "Houthi Drone Hits Jeddah Gas Facility",
-   "reach": 0,
-   "views": 0,
+   "reach": 42,
+   "views": 47,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -164,15 +206,15 @@
    "permalink": "https://www.instagram.com/reel/DhKgwZ4CEbC/",
    "posted": "2026-12-20T14:19:44+05:30",
    "hour": 14,
-   "age_h": 1.1,
+   "age_h": 4.1,
    "format": "Reel",
    "card_id": "20261220-1415-f03d7c",
    "category": "Tamil Nadu",
    "breaking": true,
    "template": "standard",
    "headline": "Tirunelveli Gang Rape",
-   "reach": 0,
-   "views": 0,
+   "reach": 1,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -185,15 +227,15 @@
    "permalink": "https://www.instagram.com/reel/DhKbjDUgxUx/",
    "posted": "2026-12-20T13:34:35+05:30",
    "hour": 13,
-   "age_h": 1.8,
+   "age_h": 4.8,
    "format": "Reel",
    "card_id": "20261220-1331-9ae49d",
    "category": "Cinema",
    "breaking": true,
    "template": "poster",
    "headline": "Screen poll picks Lakshmi Priya for BB Tamil win",
-   "reach": 129,
-   "views": 138,
+   "reach": 138,
+   "views": 145,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -206,15 +248,15 @@
    "permalink": "https://www.instagram.com/reel/DhKWWiGFqei/",
    "posted": "2026-12-20T12:48:58+05:30",
    "hour": 12,
-   "age_h": 2.6,
+   "age_h": 5.6,
    "format": "Reel",
    "card_id": "20261220-1245-310580",
    "category": "Tamil Nadu",
    "breaking": true,
    "template": "statement",
    "headline": "Tirunelveli Gangrape Case",
-   "reach": 18,
-   "views": 35,
+   "reach": 101,
+   "views": 121,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -227,15 +269,15 @@
    "permalink": "https://www.instagram.com/reel/DhKRCKXqfpp/",
    "posted": "2026-12-20T12:02:28+05:30",
    "hour": 12,
-   "age_h": 3.3,
+   "age_h": 6.3,
    "format": "Reel",
    "card_id": "20261220-1200-2eb68a",
    "category": "World",
    "breaking": true,
    "template": "standard",
    "headline": "Massive anti-government protests hit Israel",
-   "reach": 60,
-   "views": 67,
+   "reach": 66,
+   "views": 74,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -248,15 +290,15 @@
    "permalink": "https://www.instagram.com/reel/DhKFNO2S7IS/",
    "posted": "2026-12-20T10:19:22+05:30",
    "hour": 10,
-   "age_h": 5.1,
+   "age_h": 8.1,
    "format": "Reel",
    "card_id": "20261220-1015-cfd310",
    "category": "Cinema",
    "breaking": true,
    "template": "poster",
    "headline": "'Love Bite' sees big jump",
-   "reach": 71,
-   "views": 83,
+   "reach": 77,
+   "views": 89,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -269,15 +311,15 @@
    "permalink": "https://www.instagram.com/reel/DhKA4VxhSOR/",
    "posted": "2026-12-20T09:41:19+05:30",
    "hour": 9,
-   "age_h": 5.7,
+   "age_h": 8.7,
    "format": "Reel",
    "card_id": "20261220-0930-ccd700",
    "category": "India",
    "breaking": true,
    "template": "standard",
    "headline": "Shots fired at Guru Randhawa's home",
-   "reach": 38,
-   "views": 41,
+   "reach": 57,
+   "views": 59,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -290,7 +332,7 @@
    "permalink": "https://www.instagram.com/reel/DhI7NE3wHJ7/",
    "posted": "2026-12-19T23:32:44+05:30",
    "hour": 23,
-   "age_h": 15.8,
+   "age_h": 18.8,
    "format": "Reel",
    "card_id": "20261219-2330-cf7c5d",
    "category": "World",
@@ -311,7 +353,7 @@
    "permalink": "https://www.instagram.com/p/DhI3Hp4DiUE/",
    "posted": "2026-12-19T22:56:22+05:30",
    "hour": 22,
-   "age_h": 16.4,
+   "age_h": 19.4,
    "format": "Post",
    "card_id": "20261219-2247-fd6890",
    "category": "Cricket",
@@ -332,7 +374,7 @@
    "permalink": "https://www.instagram.com/p/DhIgafDG24e/",
    "posted": "2026-12-19T19:37:57+05:30",
    "hour": 19,
-   "age_h": 19.8,
+   "age_h": 22.8,
    "format": "Post",
    "card_id": "20261219-1808-61d6af",
    "category": "World",
@@ -356,19 +398,19 @@
   "profiles": []
  },
  "best_post": {
-  "media_id": "18129082819706490",
-  "permalink": "https://www.instagram.com/reel/DhI7NE3wHJ7/",
-  "posted": "2026-12-19T23:32:44+05:30",
-  "hour": 23,
-  "age_h": 15.8,
+  "media_id": "18121881875009517",
+  "permalink": "https://www.instagram.com/reel/DhKbjDUgxUx/",
+  "posted": "2026-12-20T13:34:35+05:30",
+  "hour": 13,
+  "age_h": 4.8,
   "format": "Reel",
-  "card_id": "20261219-2330-cf7c5d",
-  "category": "World",
+  "card_id": "20261220-1331-9ae49d",
+  "category": "Cinema",
   "breaking": true,
-  "template": "standard",
-  "headline": "France deploys 70,000 police over living cost rallies",
-  "reach": 131,
-  "views": 148,
+  "template": "poster",
+  "headline": "Screen poll picks Lakshmi Priya for BB Tamil win",
+  "reach": 138,
+  "views": 145,
   "likes": 0,
   "comments": 0,
   "shares": 0,
@@ -376,29 +418,30 @@
   "total_interactions": 0
  },
  "learning": {
-  "updated": "2026-12-20T15:23:22.074343+05:30",
-  "posts_analysed": 10,
+  "updated": "2026-12-20T18:23:21.605778+05:30",
+  "posts_analysed": 12,
   "category_rank": [
    "Cinema (2 posts)",
    "World (4 posts)",
-   "India (1 posts)",
    "Tamil Nadu (2 posts)",
+   "India (3 posts)",
    "Cricket (1 posts)"
   ],
   "category_weight": {
-   "World": 1.07
+   "World": 1.05,
+   "India": 0.8
   },
   "best_hours_ist": [
-   "21-24",
+   "12-15",
    "09-12",
-   "12-15"
+   "21-24"
   ],
   "formats": [
    {
     "name": "Reel",
-    "posts": 8,
-    "avg_reach": 56,
-    "avg_value": 56,
+    "posts": 10,
+    "avg_reach": 68,
+    "avg_value": 68,
     "shares": 0,
     "saves": 0
    },
@@ -415,24 +458,24 @@
    {
     "name": "poster",
     "posts": 2,
-    "avg_reach": 100,
-    "avg_value": 100,
-    "shares": 0,
-    "saves": 0
-   },
-   {
-    "name": "standard",
-    "posts": 6,
-    "avg_reach": 38,
-    "avg_value": 38,
+    "avg_reach": 108,
+    "avg_value": 108,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "statement",
     "posts": 2,
-    "avg_reach": 9,
-    "avg_value": 9,
+    "avg_reach": 72,
+    "avg_value": 72,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "standard",
+    "posts": 8,
+    "avg_reach": 41,
+    "avg_value": 41,
     "shares": 0,
     "saves": 0
    }
@@ -441,32 +484,32 @@
    {
     "name": "Cinema",
     "posts": 2,
-    "avg_reach": 100,
-    "avg_value": 100,
+    "avg_reach": 108,
+    "avg_value": 108,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "World",
     "posts": 4,
-    "avg_reach": 48,
-    "avg_value": 48,
-    "shares": 0,
-    "saves": 0
-   },
-   {
-    "name": "India",
-    "posts": 1,
-    "avg_reach": 38,
-    "avg_value": 38,
+    "avg_reach": 60,
+    "avg_value": 60,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "Tamil Nadu",
     "posts": 2,
-    "avg_reach": 9,
-    "avg_value": 9,
+    "avg_reach": 51,
+    "avg_value": 51,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "India",
+    "posts": 3,
+    "avg_reach": 43,
+    "avg_value": 43,
     "shares": 0,
     "saves": 0
    },
@@ -481,6 +524,22 @@
   ],
   "hours": [
    {
+    "name": "12-15",
+    "posts": 4,
+    "avg_reach": 76,
+    "avg_value": 76,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "09-12",
+    "posts": 2,
+    "avg_reach": 67,
+    "avg_value": 67,
+    "shares": 0,
+    "saves": 0
+   },
+   {
     "name": "21-24",
     "posts": 2,
     "avg_reach": 66,
@@ -489,26 +548,10 @@
     "saves": 0
    },
    {
-    "name": "09-12",
-    "posts": 2,
-    "avg_reach": 54,
-    "avg_value": 54,
-    "shares": 0,
-    "saves": 0
-   },
-   {
-    "name": "12-15",
-    "posts": 4,
-    "avg_reach": 52,
-    "avg_value": 52,
-    "shares": 0,
-    "saves": 0
-   },
-   {
     "name": "15-18",
-    "posts": 1,
-    "avg_reach": 0,
-    "avg_value": 0,
+    "posts": 3,
+    "avg_reach": 38,
+    "avg_value": 38,
     "shares": 0,
     "saves": 0
    },
@@ -522,11 +565,11 @@
    }
   ],
   "top_headlines": [
-   "France deploys 70,000 police over living cost rallies",
    "Screen poll picks Lakshmi Priya for BB Tamil win",
+   "France deploys 70,000 police over living cost rallies",
+   "Tirunelveli Gangrape Case",
    "'Love Bite' sees big jump",
-   "Massive anti-government protests hit Israel",
-   "Shots fired at Guru Randhawa's home"
+   "Massive anti-government protests hit Israel"
   ],
   "weak_headlines": [
    "Tirunelveli Gang Rape",
@@ -545,5 +588,5 @@
    "Replace global politics with high-emotion Tamil cinema or cricket hook scripts to maximize viewer watch time and shares among local audiences."
   ]
  },
- "cards_made_today": 8
+ "cards_made_today": 10
 }
