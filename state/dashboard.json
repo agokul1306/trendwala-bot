@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T09:23:13.938484+05:30",
+ "updated": "2026-12-20T12:23:15.662703+05:30",
  "account": {
   "followers": 11,
-  "media_count": 6,
-  "reach": 212,
-  "views": 254,
+  "media_count": 9,
+  "reach": 344,
+  "views": 386,
   "profile_views": 0,
   "accounts_engaged": 0,
   "total_interactions": 0
@@ -12,17 +12,17 @@
  "summary": {
   "followers": 11,
   "followers_change_7d": 0,
-  "posts_24h": 3,
-  "posts_7d": 3,
-  "avg_reach_7d": 38,
-  "best_category": "World",
+  "posts_24h": 6,
+  "posts_7d": 6,
+  "avg_reach_7d": 35,
+  "best_category": "Cinema",
   "best_hours": "21-24",
   "formats": [
    {
     "name": "Reel",
-    "posts": 1,
-    "avg_reach": 114,
-    "avg_value": 114,
+    "posts": 4,
+    "avg_reach": 52,
+    "avg_value": 52,
     "shares": 0,
     "saves": 0
    },
@@ -37,10 +37,26 @@
   ],
   "categories": [
    {
-    "name": "World",
-    "posts": 2,
+    "name": "Cinema",
+    "posts": 1,
     "avg_reach": 57,
     "avg_value": 57,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "World",
+    "posts": 3,
+    "avg_reach": 42,
+    "avg_value": 42,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "India",
+    "posts": 1,
+    "avg_reach": 26,
+    "avg_value": 26,
     "shares": 0,
     "saves": 0
    },
@@ -55,18 +71,28 @@
   ],
   "templates": [
    {
+    "name": "poster",
+    "posts": 1,
+    "avg_reach": 57,
+    "avg_value": 57,
+    "shares": 0,
+    "saves": 0
+   },
+   {
     "name": "standard",
-    "posts": 3,
-    "avg_reach": 38,
-    "avg_value": 38,
+    "posts": 5,
+    "avg_reach": 30,
+    "avg_value": 30,
     "shares": 0,
     "saves": 0
    }
   ],
   "top_headlines": [
    "France deploys 70,000 police over living cost rallies",
-   "Kohli and Gill hit twin tons as India seal ODI series",
-   "Trump threatens to pull US troops from South Korea"
+   "'Love Bite' sees big jump",
+   "Shots fired at Guru Randhawa's home",
+   "Massive anti-government protests hit Israel",
+   "Kohli and Gill hit twin tons as India seal ODI series"
   ],
   "notes": [
    "Still collecting data: insights become useful after about 15-20 posts."
@@ -87,9 +113,9 @@
   {
    "date": "2026-12-20",
    "followers": 11,
-   "media_count": 6,
-   "reach": 212,
-   "views": 254,
+   "media_count": 9,
+   "reach": 344,
+   "views": 386,
    "profile_views": 0,
    "accounts_engaged": 0,
    "total_interactions": 0
@@ -97,19 +123,82 @@
  ],
  "posts": [
   {
+   "media_id": "18354584584281776",
+   "permalink": "https://www.instagram.com/reel/DhKRCKXqfpp/",
+   "posted": "2026-12-20T12:02:28+05:30",
+   "hour": 12,
+   "age_h": 0.3,
+   "format": "Reel",
+   "card_id": "20261220-1200-2eb68a",
+   "category": "World",
+   "breaking": true,
+   "template": "standard",
+   "headline": "Massive anti-government protests hit Israel",
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "review": null
+  },
+  {
+   "media_id": "18132417397880050",
+   "permalink": "https://www.instagram.com/reel/DhKFNO2S7IS/",
+   "posted": "2026-12-20T10:19:22+05:30",
+   "hour": 10,
+   "age_h": 2.1,
+   "format": "Reel",
+   "card_id": "20261220-1015-cfd310",
+   "category": "Cinema",
+   "breaking": true,
+   "template": "poster",
+   "headline": "'Love Bite' sees big jump",
+   "reach": 57,
+   "views": 69,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "review": null
+  },
+  {
+   "media_id": "18138163360707005",
+   "permalink": "https://www.instagram.com/reel/DhKA4VxhSOR/",
+   "posted": "2026-12-20T09:41:19+05:30",
+   "hour": 9,
+   "age_h": 2.7,
+   "format": "Reel",
+   "card_id": "20261220-0930-ccd700",
+   "category": "India",
+   "breaking": true,
+   "template": "standard",
+   "headline": "Shots fired at Guru Randhawa's home",
+   "reach": 26,
+   "views": 28,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "review": null
+  },
+  {
    "media_id": "18129082819706490",
    "permalink": "https://www.instagram.com/reel/DhI7NE3wHJ7/",
    "posted": "2026-12-19T23:32:44+05:30",
    "hour": 23,
-   "age_h": 9.8,
+   "age_h": 12.8,
    "format": "Reel",
    "card_id": "20261219-2330-cf7c5d",
    "category": "World",
    "breaking": true,
    "template": "standard",
    "headline": "France deploys 70,000 police over living cost rallies",
-   "reach": 114,
-   "views": 128,
+   "reach": 125,
+   "views": 143,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -122,7 +211,7 @@
    "permalink": "https://www.instagram.com/p/DhI3Hp4DiUE/",
    "posted": "2026-12-19T22:56:22+05:30",
    "hour": 22,
-   "age_h": 10.4,
+   "age_h": 13.4,
    "format": "Post",
    "card_id": "20261219-2247-fd6890",
    "category": "Cricket",
@@ -143,7 +232,7 @@
    "permalink": "https://www.instagram.com/p/DhIgafDG24e/",
    "posted": "2026-12-19T19:37:57+05:30",
    "hour": 19,
-   "age_h": 13.8,
+   "age_h": 16.8,
    "format": "Post",
    "card_id": "20261219-1808-61d6af",
    "category": "World",
@@ -171,15 +260,15 @@
   "permalink": "https://www.instagram.com/reel/DhI7NE3wHJ7/",
   "posted": "2026-12-19T23:32:44+05:30",
   "hour": 23,
-  "age_h": 9.8,
+  "age_h": 12.8,
   "format": "Reel",
   "card_id": "20261219-2330-cf7c5d",
   "category": "World",
   "breaking": true,
   "template": "standard",
   "headline": "France deploys 70,000 police over living cost rallies",
-  "reach": 114,
-  "views": 128,
+  "reach": 125,
+  "views": 143,
   "likes": 0,
   "comments": 0,
   "shares": 0,
@@ -187,22 +276,27 @@
   "total_interactions": 0
  },
  "learning": {
-  "updated": "2026-12-20T09:23:18.464690+05:30",
-  "posts_analysed": 3,
+  "updated": "2026-12-20T12:23:22.623772+05:30",
+  "posts_analysed": 6,
   "category_rank": [
-   "World (2 posts)",
+   "Cinema (1 posts)",
+   "World (3 posts)",
+   "India (1 posts)",
    "Cricket (1 posts)"
   ],
-  "category_weight": {},
+  "category_weight": {
+   "World": 1.21
+  },
   "best_hours_ist": [
-   "21-24"
+   "21-24",
+   "09-12"
   ],
   "formats": [
    {
     "name": "Reel",
-    "posts": 1,
-    "avg_reach": 114,
-    "avg_value": 114,
+    "posts": 4,
+    "avg_reach": 52,
+    "avg_value": 52,
     "shares": 0,
     "saves": 0
    },
@@ -217,20 +311,44 @@
   ],
   "templates": [
    {
+    "name": "poster",
+    "posts": 1,
+    "avg_reach": 57,
+    "avg_value": 57,
+    "shares": 0,
+    "saves": 0
+   },
+   {
     "name": "standard",
-    "posts": 3,
-    "avg_reach": 38,
-    "avg_value": 38,
+    "posts": 5,
+    "avg_reach": 30,
+    "avg_value": 30,
     "shares": 0,
     "saves": 0
    }
   ],
   "categories": [
    {
-    "name": "World",
-    "posts": 2,
+    "name": "Cinema",
+    "posts": 1,
     "avg_reach": 57,
     "avg_value": 57,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "World",
+    "posts": 3,
+    "avg_reach": 42,
+    "avg_value": 42,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "India",
+    "posts": 1,
+    "avg_reach": 26,
+    "avg_value": 26,
     "shares": 0,
     "saves": 0
    },
@@ -247,8 +365,24 @@
    {
     "name": "21-24",
     "posts": 2,
-    "avg_reach": 57,
-    "avg_value": 57,
+    "avg_reach": 62,
+    "avg_value": 62,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "09-12",
+    "posts": 2,
+    "avg_reach": 42,
+    "avg_value": 42,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "12-15",
+    "posts": 1,
+    "avg_reach": 0,
+    "avg_value": 0,
     "shares": 0,
     "saves": 0
    },
@@ -263,10 +397,16 @@
   ],
   "top_headlines": [
    "France deploys 70,000 police over living cost rallies",
+   "'Love Bite' sees big jump",
+   "Shots fired at Guru Randhawa's home",
+   "Massive anti-government protests hit Israel",
+   "Kohli and Gill hit twin tons as India seal ODI series"
+  ],
+  "weak_headlines": [
+   "Massive anti-government protests hit Israel",
    "Kohli and Gill hit twin tons as India seal ODI series",
    "Trump threatens to pull US troops from South Korea"
   ],
-  "weak_headlines": [],
   "notes": [
    "Still collecting data: insights become useful after about 15-20 posts."
   ],
@@ -279,5 +419,5 @@
    "Replace global politics with high-emotion Tamil cinema or cricket hook scripts to maximize viewer watch time and shares among local audiences."
   ]
  },
- "cards_made_today": 0
+ "cards_made_today": 4
 }

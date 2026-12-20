@@ -1,20 +1,25 @@
 {
- "updated": "2026-12-20T09:23:18.464690+05:30",
- "posts_analysed": 3,
+ "updated": "2026-12-20T12:23:22.623772+05:30",
+ "posts_analysed": 6,
  "category_rank": [
-  "World (2 posts)",
+  "Cinema (1 posts)",
+  "World (3 posts)",
+  "India (1 posts)",
   "Cricket (1 posts)"
  ],
- "category_weight": {},
+ "category_weight": {
+  "World": 1.21
+ },
  "best_hours_ist": [
-  "21-24"
+  "21-24",
+  "09-12"
  ],
  "formats": [
   {
    "name": "Reel",
-   "posts": 1,
-   "avg_reach": 114,
-   "avg_value": 114,
+   "posts": 4,
+   "avg_reach": 52,
+   "avg_value": 52,
    "shares": 0,
    "saves": 0
   },
@@ -29,20 +34,44 @@
  ],
  "templates": [
   {
+   "name": "poster",
+   "posts": 1,
+   "avg_reach": 57,
+   "avg_value": 57,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "name": "standard",
-   "posts": 3,
-   "avg_reach": 38,
-   "avg_value": 38,
+   "posts": 5,
+   "avg_reach": 30,
+   "avg_value": 30,
    "shares": 0,
    "saves": 0
   }
  ],
  "categories": [
   {
-   "name": "World",
-   "posts": 2,
+   "name": "Cinema",
+   "posts": 1,
    "avg_reach": 57,
    "avg_value": 57,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "World",
+   "posts": 3,
+   "avg_reach": 42,
+   "avg_value": 42,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "India",
+   "posts": 1,
+   "avg_reach": 26,
+   "avg_value": 26,
    "shares": 0,
    "saves": 0
   },
@@ -59,8 +88,24 @@
   {
    "name": "21-24",
    "posts": 2,
-   "avg_reach": 57,
-   "avg_value": 57,
+   "avg_reach": 62,
+   "avg_value": 62,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "09-12",
+   "posts": 2,
+   "avg_reach": 42,
+   "avg_value": 42,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "12-15",
+   "posts": 1,
+   "avg_reach": 0,
+   "avg_value": 0,
    "shares": 0,
    "saves": 0
   },
@@ -75,10 +120,16 @@
  ],
  "top_headlines": [
   "France deploys 70,000 police over living cost rallies",
+  "'Love Bite' sees big jump",
+  "Shots fired at Guru Randhawa's home",
+  "Massive anti-government protests hit Israel",
+  "Kohli and Gill hit twin tons as India seal ODI series"
+ ],
+ "weak_headlines": [
+  "Massive anti-government protests hit Israel",
   "Kohli and Gill hit twin tons as India seal ODI series",
   "Trump threatens to pull US troops from South Korea"
  ],
- "weak_headlines": [],
  "notes": [
   "Still collecting data: insights become useful after about 15-20 posts."
  ],
