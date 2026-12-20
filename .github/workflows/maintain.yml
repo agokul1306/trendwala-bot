@@ -1,0 +1,17 @@
+name: Maintenance
+on:
+  workflow_dispatch:
+    inputs:
+      action: {default: list}
+      ids: {default: ""}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      ACTION: ${{ inputs.action }}
+      IDS: ${{ inputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python pipeline/maintain.py

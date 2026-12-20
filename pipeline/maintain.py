@@ -1,0 +1,16 @@
+"""List recent Instagram media, or delete given media ids (used only on the owner's instruction)."""
+import os, sys, json, requests
+G = "https://graph.facebook.com/v23.0"
+tok, ig = os.environ["IG_TOKEN"], os.environ["IG_USER_ID"]
+action, ids = os.environ.get("ACTION", "list"), [i for i in os.environ.get("IDS", "").replace(",", " ").split() if i]
+if action == "list":
+    r = requests.get(f"{G}/{ig}/media", params={"fields": "id,caption,timestamp,media_product_type,permalink",
+                                                 "limit": 50, "access_token": tok}, timeout=30).json()
+    for m in r.get("data", []):
+        print("MEDIA", m["timestamp"], m["id"], m.get("media_product_type"), m.get("permalink"),
+              (m.get("caption") or "")[:60].replace("\n", " "))
+    if "error" in r: print(r)
+elif action == "delete":
+    for i in ids:
+        r = requests.delete(f"{G}/{i}", params={"access_token": tok}, timeout=30)
+        print("DELETE", i, r.status_code, r.text[:200])
