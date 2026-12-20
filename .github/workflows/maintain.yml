@@ -14,4 +14,4 @@ jobs:
       IDS: ${{ inputs.ids }}
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q requests && python pipeline/maintain.py
+      - run: pip install -q -r requirements.txt && python pipeline/maintain.py

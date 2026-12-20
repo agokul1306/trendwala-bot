@@ -37,6 +37,13 @@ def valid(card, manual=False):
         return "sticker too long"
     if not manual and len({s.strip() for s in card.get("sources", "").split(",") if s.strip()}) < 2:
         return "fewer than two sources"
+    if not manual:
+        facts = card.get("facts_checked") or []
+        if not facts:
+            return "no fact-check list"
+        for f in facts:
+            if len({o.strip().lower() for o in f.get("outlets", []) if o.strip()}) < 2:
+                return f"fact confirmed by only one outlet: {f.get('fact', '')[:60]}"
     return None
 
 def recent_history(now, days=7):
@@ -64,6 +71,7 @@ def build_media(pid, card, img, focus, brk, credit):
         print(f"[reel] failed, card only: {e}")
         return None
 
+MIN_OUTLETS = int(os.environ.get("MIN_OUTLETS", "3"))   # a story must be covered by this many outlets
 SKIPPED = os.path.join(ROOT, "state", "skipped.json")
 
 def remember_skip(p, now):
@@ -79,8 +87,8 @@ def make_card(p, now, hist):
     outlets = {e["source"] for e in ev}
     if p.get("manual"):                    # you sent this story yourself: your note counts as a source
         ev.append({"source": "Trendwala team", "title": p["title"], "snippet": p["title"]})
-    elif len(outlets) < 2:
-        print(f"[skip] {p['title']}: only {len(outlets)} outlet(s)"); remember_skip(p, now); return None
+    elif len(outlets) < MIN_OUTLETS:
+        print(f"[skip] {p['title']}: only {len(outlets)} outlet(s), need {MIN_OUTLETS}"); remember_skip(p, now); return None
     card = writer.write(p, ev, now.strftime("%d %b %Y"))
     if "skip" in card:
         print(f"[skip] {p['title']}: {card['skip']}"); remember_skip(p, now); return None

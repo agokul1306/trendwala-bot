@@ -1,7 +1,7 @@
 """List recent Instagram media, or delete given media ids (used only on the owner's instruction)."""
 import os, sys, json, requests
 G = "https://graph.facebook.com/v23.0"
-tok, ig = os.environ["IG_TOKEN"], os.environ["IG_USER_ID"]
+tok, ig = os.environ.get("IG_TOKEN", ""), os.environ.get("IG_USER_ID", "")
 action, ids = os.environ.get("ACTION", "list"), [i for i in os.environ.get("IDS", "").replace(",", " ").split() if i]
 if action == "list":
     r = requests.get(f"{G}/{ig}/media", params={"fields": "id,caption,timestamp,media_product_type,permalink",
@@ -14,3 +14,7 @@ elif action == "delete":
     for i in ids:
         r = requests.delete(f"{G}/{i}", params={"access_token": tok}, timeout=30)
         print("DELETE", i, r.status_code, r.text[:200])
+elif action == "evidence":
+    sys.path.insert(0, os.path.dirname(__file__)); import trends
+    for e in trends.evidence(os.environ.get("IDS", "")):
+        print("EV", e["source"], "|", e["title"][:70], "|", "ARTICLE %d chars" % len(e.get("article", "")) if e.get("article") else "")

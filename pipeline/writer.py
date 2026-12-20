@@ -164,6 +164,11 @@ EVIDENCE (headlines and snippets from different outlets):
 
 {"THIS STORY WAS SENT BY OUR OWN TEAM. The item from 'Trendwala team' is a first-hand source: you may use it as one of the sources (write it as 'Trendwala'). Still never invent numbers or quotes." if pick.get("manual") else ""}
 HARD RULES
+- Read ALL the reports below, not just the first one. They are sorted newest first; items with
+  "article" contain the full report. Use the LATEST confirmed figures (death tolls, scores, counts
+  change over time) and say "so far" when a number is still rising.
+- Polls, predictions, leaks, "sources say" and social-media claims are not confirmed facts: never
+  state them as fact. If the story rests only on such a claim, return {{"skip": "unconfirmed"}}.
 - Every fact and number on the card must be supported by at least TWO different outlets
   (in the evidence or your search results). If two outlets disagree on a number, leave it out.
 - If you cannot confirm the core fact from two outlets, return {{"skip": "reason"}}.

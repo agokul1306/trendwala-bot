@@ -58,7 +58,7 @@ def candidates(per_feed=12):
             out.append(item)
     return out
 
-def evidence(query, max_items=15):
+def _gn_evidence(query, max_items=15):
     """Headlines and snippets from different outlets about one story (last 2 days)."""
     q = urllib.parse.quote(f"{query} when:2d")
     d = _get(f"https://news.google.com/rss/search?q={q}&{GN}")
@@ -72,4 +72,63 @@ def evidence(query, max_items=15):
                       "snippet": _clean(e.get("summary", ""))[:400]})
         if len(items) >= max_items:
             break
+    return items
+
+
+def _bing_evidence(query, max_items=10):
+    """Bing News: a second, independent news index with direct article links."""
+    try:
+        d = _get("https://www.bing.com/news/search?" + urllib.parse.urlencode(
+            {"q": query, "format": "rss", "cc": "IN", "qft": 'interval="8"'}))
+    except Exception as e:
+        print(f"[evidence] Bing unavailable: {e}"); return []
+    items = []
+    for e in d.entries[:max_items]:
+        src = (e.get("news_source") or e.get("source", {}).get("title") or "").strip()
+        link = e.get("link", "")
+        m = re.search(r"[?&]url=([^&]+)", link)
+        if m: link = urllib.parse.unquote(m.group(1))
+        if not src:
+            src = urllib.parse.urlparse(link).netloc.replace("www.", "")
+        items.append({"source": src, "title": _clean(e.get("title", "")), "published": e.get("published", ""),
+                      "snippet": _clean(e.get("summary", ""))[:400], "url": link})
+    return items
+
+
+def _article_text(url, limit=1500):
+    """Main text of a news article, so the writer reads the full report, not just the headline."""
+    try:
+        import trafilatura
+        r = requests.get(url, timeout=15, headers={"User-Agent": "Mozilla/5.0 (Trendwala news bot)"})
+        if r.status_code != 200: return ""
+        return (trafilatura.extract(r.text, include_comments=False) or "")[:limit]
+    except Exception:
+        return ""
+
+
+def evidence(query, max_items=18, full_articles=4):
+    """Coverage of one story from many outlets (Google News + Bing News, last 2 days),
+    newest first, with the full text of a few articles from different outlets."""
+    items, seen = [], set()
+    for e in _gn_evidence(query) + _bing_evidence(query):
+        key = (e["source"].lower(), e["title"].lower()[:60])
+        if not e["source"] or key in seen: continue
+        seen.add(key); items.append(e)
+    def ts(e):
+        try:
+            import email.utils
+            return email.utils.parsedate_to_datetime(e.get("published", "")).timestamp()
+        except Exception:
+            return 0
+    items.sort(key=ts, reverse=True)
+    items = items[:max_items]
+    read = set()
+    for e in items:
+        if len(read) >= full_articles: break
+        if e.get("url") and e["source"] not in read:
+            text = _article_text(e["url"])
+            if len(text) > 300:
+                e["article"] = text; read.add(e["source"])
+    print(f"[evidence] {len(items)} reports from {len({e['source'] for e in items})} outlets, "
+          f"{len(read)} full articles read")
     return items
