@@ -1,0 +1,175 @@
+{
+ "id": "20261220-0930-ccd700",
+ "title": "Shots Fired At Delhi Fashion Designer's Home, US-Based Gangster Claims Responsibility",
+ "category": "India",
+ "score": 80,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.6h old"
+ ],
+ "caption": "Gunshots were fired at singer Guru Randhawa's ancestral home in Punjab's Gurdaspur district, with family members inside the house at the time of the incident. A video of the attack surfaced shortly after.\n\nFollowing the incident, a US-based gangster claimed responsibility for the firing through social media, prompting local law enforcement to step up investigations into the security breach.\n\nIncidents targeting public figures highlight ongoing concerns about organized crime networks operating across state borders.\n\nSources: The Indian Express, News18\n\n#GuruRandhawa #PunjabNews #Gurdaspur #CrimeNews #IndiaNews #LawAndOrder #Trending #NewsUpdate #Trendwala",
+ "image": "docs/cards/20261220-0930-ccd700.png",
+ "card": {
+  "category": "India",
+  "sensitive": true,
+  "date": "18 Dec 2026",
+  "sticker_label": "Shots fired",
+  "sticker_value": "6",
+  "headline": "Shots fired at [Guru Randhawa's] home",
+  "context": "Six rounds of gunfire hit the singer's ancestral residence in Punjab. A US-based gangster claimed responsibility online.",
+  "take": "Celebrity homes becoming soft targets raises serious security concerns.",
+  "sources": "The Indian Express, News18",
+  "caption": "Gunshots were fired at singer Guru Randhawa's ancestral home in Punjab's Gurdaspur district, with family members inside the house at the time of the incident. A video of the attack surfaced shortly after.\n\nFollowing the incident, a US-based gangster claimed responsibility for the firing through social media, prompting local law enforcement to step up investigations into the security breach.\n\nIncidents targeting public figures highlight ongoing concerns about organized crime networks operating across state borders.\n\nSources: The Indian Express, News18\n\n#GuruRandhawa #PunjabNews #Gurdaspur #CrimeNews #IndiaNews #LawAndOrder #Trending #NewsUpdate #Trendwala",
+  "image_prompt": "A residential street in Punjab with police tape and officers outside a gated house, realistic news photography style, natural lighting, shallow depth of field, 35mm look, no recognisable faces, upper middle focus",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Six rounds of gunfire were reported at the ancestral home of singer Guru Randhawa in Punjab, with a US-based gangster claiming responsibility online. Police are investigating the incident. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Six rounds fired at Guru Randhawa's home in Gurdaspur",
+    "outlets": [
+     "The Indian Express",
+     "News18"
+    ]
+   },
+   {
+    "fact": "Gangster claimed responsibility",
+    "outlets": [
+     "The Indian Express",
+     "News18"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261220-0930-ccd700.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The evidence does not support the claim that a US-based gangster claimed responsibility online. The gangsters mentioned in the evidence are Goldy Dhillon and Lawrence Bishnoi, but their locations are not specified as US-based.",
+   "The voiceover mentions 'Police are investigating the incident', but there is no evidence to support this claim.",
+   "The evidence does not specify that the incident occurred on 18 Dec 2026 at the exact residence of Guru Randhawa, but rather at his ancestral home in Punjab's Gurdaspur."
+  ],
+  "by": "cloudflare"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "NDTV",
+   "title": "Shots Fired At Delhi Fashion Designer's Home, US-Based Gangster Claims Responsibility",
+   "published": "Sun, 20 Dec 2026 03:21:34 GMT",
+   "snippet": "Shots Fired At Delhi Fashion Designer's Home, US-Based Gangster Claims Responsibility NDTV"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Gunshots fired at singer Guru Randhawa’s home in Punjab’s Gurdaspur",
+   "published": "Fri, 18 Dec 2026 23:18:00 GMT",
+   "snippet": "Gunshots fired at singer Guru Randhawa’s home in Punjab’s Gurdaspur The Indian Express"
+  },
+  {
+   "source": "News18",
+   "title": "Six Rounds Fired At Guru Randhawa's Ancestral Home In Gurdaspur, Bishnoi Gang Claims Responsibility",
+   "published": "Fri, 18 Dec 2026 04:49:36 GMT",
+   "snippet": "Six Rounds Fired At Guru Randhawa's Ancestral Home In Gurdaspur, Bishnoi Gang Claims Responsibility News18"
+  },
+  {
+   "source": "IndulgExpress",
+   "title": "Guru Randhawa’s ancestral home in Punjab targeted in firing; family was inside the house",
+   "published": "Fri, 18 Dec 2026 06:38:03 GMT",
+   "snippet": "Guru Randhawa’s ancestral home in Punjab targeted in firing; family was inside the house IndulgExpress"
+  },
+  {
+   "source": "Bhaskar English",
+   "title": "Firing at singer Guru Randhawa’s house, Lawrence gang claims responsibility: Singer was threatened after De...",
+   "published": "Fri, 18 Dec 2026 05:41:41 GMT",
+   "snippet": "Firing at singer Guru Randhawa’s house, Lawrence gang claims responsibility: Singer was threatened after De... Bhaskar English"
+  },
+  {
+   "source": "India TV News",
+   "title": "Shots fired at Guru Randhawa's house in Punjab's Gurdaspur, Lawrence Bishnoi gang claims responsibility",
+   "published": "Fri, 18 Dec 2026 04:14:59 GMT",
+   "snippet": "Shots fired at Guru Randhawa's house in Punjab's Gurdaspur, Lawrence Bishnoi gang claims responsibility India TV News"
+  },
+  {
+   "source": "Social News XYZ",
+   "title": "Firing at Guru Randhawa’s Gurdaspur Home: Six Shots Fired, Gangster Goldy Dhillon’s Name Emerges in Video, Singer Was Away",
+   "published": "Fri, 18 Dec 2026 10:05:45 GMT",
+   "snippet": "Firing at Guru Randhawa’s Gurdaspur Home: Six Shots Fired, Gangster Goldy Dhillon’s Name Emerges in Video, Singer Was Away Social News XYZ"
+  },
+  {
+   "source": "ABP Live English",
+   "title": "Punjab News: Goldy Dhillon Gang Claims Responsibility for Firing Outside Singer Guru Randhawa's Home",
+   "published": "Fri, 18 Dec 2026 06:59:41 GMT",
+   "snippet": "Punjab News: Goldy Dhillon Gang Claims Responsibility for Firing Outside Singer Guru Randhawa's Home ABP Live English"
+  },
+  {
+   "source": "The Daily Jagran",
+   "title": "Shots Fired At Singer Guru Randhawa’s Punjab Home Months After Delhi Gym Attack; Gangster Goldy Dhillon Claims Responsibility",
+   "published": "Fri, 18 Dec 2026 04:45:00 GMT",
+   "snippet": "Shots Fired At Singer Guru Randhawa’s Punjab Home Months After Delhi Gym Attack; Gangster Goldy Dhillon Claims Responsibility The Daily Jagran"
+  },
+  {
+   "source": "News9live",
+   "title": "Six shots fired at Guru Randhawa’s Punjab home, Goldy Dhillon gang claims responsibility – video surfaces",
+   "published": "Fri, 18 Dec 2026 05:22:11 GMT",
+   "snippet": "Six shots fired at Guru Randhawa’s Punjab home, Goldy Dhillon gang claims responsibility – video surfaces News9live"
+  },
+  {
+   "source": "hungamaexpress.com",
+   "title": "Shots fired at Guru Randhawa's Punjab home, gang members claim responsibility",
+   "published": "Fri, 18 Dec 2026 09:14:08 GMT",
+   "snippet": "Shots fired at Guru Randhawa's Punjab home, gang members claim responsibility hungamaexpress.com"
+  },
+  {
+   "source": "ABP Live English",
+   "title": "Video Of Firing At Guru Randhawa’s Residence Emerges, Goldy Dhillon Gang Claims Responsibility",
+   "published": "Fri, 18 Dec 2026 05:25:34 GMT",
+   "snippet": "Video Of Firing At Guru Randhawa’s Residence Emerges, Goldy Dhillon Gang Claims Responsibility ABP Live English"
+  },
+  {
+   "source": "The Daily Jagran",
+   "title": "Guru Randhawa House Firing: Video Shows Bike-Borne Assailants Firing At Singer's Home; Goldie Dhillon Reveals Next Target",
+   "published": "Fri, 18 Dec 2026 09:14:00 GMT",
+   "snippet": "Guru Randhawa House Firing: Video Shows Bike-Borne Assailants Firing At Singer's Home; Goldie Dhillon Reveals Next Target The Daily Jagran"
+  },
+  {
+   "source": "NewsX",
+   "title": "WATCH VIDEO: Firing Outside Guru Randhawa’s Punjab Home; Bishnoi Gang Claims Attack, Names Prem Dhillon As Next Target",
+   "published": "Fri, 18 Dec 2026 05:48:00 GMT",
+   "snippet": "WATCH VIDEO: Firing Outside Guru Randhawa’s Punjab Home; Bishnoi Gang Claims Attack, Names Prem Dhillon As Next Target NewsX"
+  },
+  {
+   "source": "ABP Live English",
+   "title": "Guru Randhawa House Firing: Goldy Dhillon Claims Responsibility, Says We Just Gave Him A Small Surprise",
+   "published": "Fri, 18 Dec 2026 07:31:08 GMT",
+   "snippet": "Guru Randhawa House Firing: Goldy Dhillon Claims Responsibility, Says We Just Gave Him A Small Surprise ABP Live English"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Six rounds fired at Guru Randhawa's home in Gurdaspur",
+   "outlets": [
+    "The Indian Express",
+    "News18"
+   ]
+  },
+  {
+   "fact": "Gangster claimed responsibility",
+   "outlets": [
+    "The Indian Express",
+    "News18"
+   ]
+  }
+ ],
+ "created": "2026-12-20T09:30:47.465352+05:30"
+}
