@@ -12,6 +12,7 @@ jobs:
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       ACTION: ${{ inputs.action }}
       IDS: ${{ inputs.ids }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

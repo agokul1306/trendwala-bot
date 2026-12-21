@@ -18,3 +18,8 @@ elif action == "evidence":
     sys.path.insert(0, os.path.dirname(__file__)); import trends
     for e in trends.evidence(os.environ.get("IDS", "")):
         print("EV", e["source"], "|", e["title"][:70], "|", "ARTICLE %d chars" % len(e.get("article", "")) if e.get("article") else "")
+elif action == "groqtest":
+    sys.path.insert(0, os.path.dirname(__file__)); import writer
+    print("GROQ key present:", bool(os.environ.get("GROQ_API_KEY")))
+    try: print("GROQ reply:", writer._groq('Return {"ok": true, "model": "say hi"}')[:200])
+    except Exception as e: print("GROQ error:", str(e)[:300])
