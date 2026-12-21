@@ -30,7 +30,7 @@ def _cloudflare(prompt):
     out = res.get("response", res)
     return out if isinstance(out, str) else json.dumps(out)
 
-GROQ_MODEL = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
 
 def _groq(prompt, json_mode=True):
     """Primary writer when GROQ_API_KEY is set: Groq's free tier, fast and rarely overloaded."""
