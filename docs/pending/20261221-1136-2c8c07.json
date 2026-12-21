@@ -1,0 +1,206 @@
+{
+ "id": "20261221-1136-2c8c07",
+ "title": "Parliament Winter Session Live: 'नाराज फूफाओं के चेहरे पर मुस्कान आ जाए', संसद सत्र से पहले बोले PM मोदी",
+ "category": "Politics",
+ "score": 90,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google Trends 2000+ searches",
+  "Google News india_top: 5+ outlets, 0.2h old"
+ ],
+ "caption": "Parliament's Winter Session began on December 21 with seven sittings scheduled over ten days until December 30. Finance Minister Nirmala Sitharaman is set to introduce GST amendment bills alongside other legislative business.\n\nThe brief session comes amid demands from opposition parties for discussions on tribal rights, electoral roll revisions, and inflation.\n\nWill the ten-day session manage to clear its legislative agenda amidst protests?\n\nSources: Jagran, The New Indian Express\n\n#WinterSession #Parliament #LokSabha #RajyaSabha #IndianPolitics #Delhi #India #trendwala",
+ "image": "docs/cards/20261221-1136-2c8c07.png",
+ "card": {
+  "category": "Politics",
+  "sensitive": true,
+  "date": "21 Dec 2026",
+  "sticker_label": "Scheduled sittings",
+  "sticker_value": "7",
+  "headline": "[Winter Session] begins with 7 sittings set till Dec 30",
+  "context": "The 10-day Parliament Winter Session kicked off on December 21 with key bills on the agenda while opposition leaders staged protests.",
+  "take": "Short sessions often face packed agendas and intense debates in both houses.",
+  "sources": "Jagran, The New Indian Express",
+  "caption": "Parliament's Winter Session began on December 21 with seven sittings scheduled over ten days until December 30. Finance Minister Nirmala Sitharaman is set to introduce GST amendment bills alongside other legislative business.\n\nThe brief session comes amid demands from opposition parties for discussions on tribal rights, electoral roll revisions, and inflation.\n\nWill the ten-day session manage to clear its legislative agenda amidst protests?\n\nSources: Jagran, The New Indian Express\n\n#WinterSession #Parliament #LokSabha #RajyaSabha #IndianPolitics #Delhi #India #trendwala",
+  "image_prompt": "A wide architectural press view of the Parliament building in New Delhi under soft morning winter light, shallow depth of field, natural exterior view with distant silhouettes of journalists in the foreground, 35mm press photo look.",
+  "focus_y": 0.5,
+  "mood": "news",
+  "voiceover": "Parliament's Winter Session began today with seven sittings scheduled over ten days. The government faces a busy legislative agenda while opposition parties demand debates on key issues. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Parliament of India",
+   "point": "Winter Session begins with seven sittings scheduled over ten days amid opposition protests"
+  },
+  "facts_checked": [
+   {
+    "fact": "Winter session scheduled for 10 days with 7 sittings from Dec 21 to Dec 30",
+    "outlets": [
+     "Dainik Bhaskar",
+     "Jagran"
+    ]
+   },
+   {
+    "fact": "Opposition disrupted proceedings on opening day demanding debates",
+    "outlets": [
+     "The New Indian Express",
+     "Jagran"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261221-1136-2c8c07.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Facebook",
+   "title": "संसद के शीतकालीन सत्र से पहले कांग्रेस सांसद सोनिया गांधी ने वोटर लिस्ट मामले पर चुप्पी तोड़ी। सुनिए इस विवाद पर उन्होंने क्या कहा।\n\n#SoniaGandhi #VoterListCase #WinterSession2026 #ParliamentWinterSession #Congress",
+   "published": "Mon, 21 Dec 2026 06:01:34 GMT",
+   "snippet": "संसद के शीतकालीन सत्र से पहले कांग्रेस सांसद सोनिया गांधी ने वोटर लिस्ट मामले पर चुप्पी तोड़ी। सुनिए इस विवाद पर उन्होंने क्या कहा। #SoniaGandhi #VoterListCase #WinterSession2026 #ParliamentWinterSession #Congress Facebook"
+  },
+  {
+   "source": "Facebook",
+   "title": "संसद के शीतकालीन सत्र में शामिल होने पहुंचे BJP के राष्ट्रीय अध्यक्ष और सांसद नितिन नबीन।\n\n#NitinNabin #BJP #Parliament #WinterSession #Delhi #PoliticalNews",
+   "published": "Mon, 21 Dec 2026 05:59:02 GMT",
+   "snippet": "संसद के शीतकालीन सत्र में शामिल होने पहुंचे BJP के राष्ट्रीय अध्यक्ष और सांसद नितिन नबीन। #NitinNabin #BJP #Parliament #WinterSession #Delhi #PoliticalNews Facebook"
+  },
+  {
+   "source": "Dainik Bhaskar",
+   "title": "10 दिन में 7 बैठकें, SIR, आदिवासी अधिकार पर सरकार-विपक्ष में टकराव के आसार; कीर्ति आजाद की सिटिंग बदली",
+   "published": "Sun, 20 Dec 2026 23:30:00 GMT",
+   "snippet": "10 दिन में 7 बैठकें, SIR, आदिवासी अधिकार पर सरकार-विपक्ष में टकराव के आसार; कीर्ति आजाद की सिटिंग बदली Dainik Bhaskar"
+  },
+  {
+   "source": "पत्रिका",
+   "title": "Breaking News Today: संसद से सुप्रीम कोर्ट तक, आज की हर बड़ी खबर यहां लाइव (फोटो ...",
+   "published": "Sun, 20 Dec 2026 21:51:00 GMT",
+   "snippet": "21 दिसंबर 2026 को देश-दुनिया की हर बड़ी खबर LIVE पढ़े पत्रिका पर। राजनीति, मौसम, कारोबार, खेल और राज्यों की ताजा खबरों के पल-पल के अपडेट्स के लिए जुड़े रहें Patrika.com के साथ। ...",
+   "url": "https://www.patrika.com/live-blog/national-news/daily-breaking-news-live-updates-21-december-2026-21266441",
+   "article": "Live\nBreaking News Today, Hindi News Live: देश और दुनिया में आज कई बड़े घटनाक्रम सामने आ रहे हैं। राजनीतिक हलचल, संसद की कार्यवाही, सुप्रीम कोर्ट के फैसले, चुनावी गतिविधियां, बाजार और कारोबार की खबरें तथा अंतरराष्ट्रीय मोर्चे के ताजा अपडेट हम इस लाइव ब्लॉग में आप तक पहुंचाते रहेंगे। बड़े बयान और जरूरी जानकारी सबसे पहले पाने के लिए इस पेज से जुड़े रहें।\nलोकसभा में आदिवासी आंदोलन पर चर्चा की मांग को लेकर विपक्ष ने हंगामा किया। स्पीकर ओम बिरला ने शांति की अपील करते हुए कहा कि कार्यवाही इस तरह रुकने वाली नहीं है।\n21 Dec 2026, 11:20 AM IST\nलोकसभा की कार्यवाही के दौरान सोमवार को विपक्षी दलों ने सदन में हंगामा किया। विपक्ष की मांग है कि आदिवासी आंदोलन के मुद्दे पर सरकार सदन में चर्चा कराए। इस बीच स्पीकर ओम बिरला ने सांसदों से शांति बनाए रखने की अपील की और साफ संदेश दिया कि सदन की कार्यवाही इस तरह रुकने वाली नहीं है।\n21 Dec 2026, 11:06 AM IST\nसंसद के शीतकालीन सत्र की अवधि को लेकर कांग्रेस अध्यक्ष मल्लिकार्जुन खरगे ने सरकार पर निशाना साधा है। दिल्ली में एएनआई से बातचीत में उन्होंने कहा कि सरकार ने सत्र सिर्फ औपचारिकता के लिए छोटा रखा है। उन्होंने यह भी आरोप लगाया कि 850 सांसदों का आंकड़ा बहस को स्थायी रूप से खत्म करने के लिए लाया गया है।\n21 Dec 2026, 10:02 AM IST\nहरियाणा के गुरुग्राम में एक रिहायशी इमारत में आग लग गई है। घटना सेक्टर-37 स्थित आईएलडी फ्लैट्स की है। सूचना मिलते ही दमकल विभाग की टीमें मौके पर पहुंच गईं और आग बुझाने का काम जारी है।\nआग किस वजह से लगी, इसकी जानकारी अभी सामने नहीं आई है। यह भी साफ नहीं है कि आग कितने हिस्से में फैली है और कितने फ्लैट इसकी चपेट में आए हैं। किस"
+  },
+  {
+   "source": "NDTV इंडिया on MSN",
+   "title": "'कुछ ऐसा करें कि नाराज फूफाओं के चेहरे पर मुस्कान आए...', संसद के शीतकालीन सत्र पर पीएम मोदी का बयान",
+   "published": "Sun, 20 Dec 2026 21:31:06 GMT",
+   "snippet": "कुछ ऐसा करें जो नाराज फुफाओं के चेहरे पर मुस्कान आए... संसद के शीतकालीन सत्र पर पीएम मोदी का बयान ...",
+   "url": "https://www.msn.com/hi-in/news/other/%E0%A4%95%E0%A5%81%E0%A4%9B-%E0%A4%90%E0%A4%B8-%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-%E0%A4%95-%E0%A4%A8-%E0%A4%B0-%E0%A4%9C-%E0%A4%AB%E0%A5%82%E0%A4%AB-%E0%A4%93%E0%A4%82-%E0%A4%95%E0%A5%87-%E0%A4%9A%E0%A5%87%E0%A4%B9%E0%A4%B0%E0%A5%87-%E0%A4%AA%E0%A4%B0-%E0%A4%AE%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%95-%E0%A4%A8-%E0%A4%86%E0%A4%8F-%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A4%A6-%E0%A4%95%E0%A5%87-%E0%A4%B6-%E0%A4%A4%E0%A4%95-%E0%A4%B2-%E0%A4%A8-%E0%A4%B8%E0%A4%A4%E0%A5%8D%E0%A4%B0-%E0%A4%AA%E0%A4%B0-%E0%A4%AA-%E0%A4%8F%E0%A4%AE-%E0%A4%AE-%E0%A4%A6-%E0%A4%95-%E0%A4%AC%E0%A4%AF-%E0%A4%A8/ar-AA2k1bJn"
+  },
+  {
+   "source": "दैनिक जागरण",
+   "title": "संसद का शीतकालीन सत्र: 7 बैठकें और 6 विधेयक, परिसीमन पर वोटिंग के बाद ...",
+   "published": "Sun, 20 Dec 2026 21:18:00 GMT",
+   "snippet": "Parliament Winter Session 2026 Live। संसद का शीतकालीन सत्र आज से शुरू हो रहा है। विपक्ष 'स्पेशल इंटेंसिव रिवीजन' (SIR), बढ़ती कीमतों और चुनावी प्रक्रियाओं पर सवाल उठाने की तैयारी में है। वहीं, सरकार 1 ...",
+   "url": "https://www.jagran.com/news/national-parliament-winter-session-2026-live-updates-6-bills-to-be-tabled-amid-opposition-uproar-over-sir-price-rise-lb-30000891.html",
+   "article": "Parliament Winter Session Live: लोकसभा में विपक्ष का जोरदार हंगामा, आदिवासी अधिकारों पर चर्चा की उठी मांग\nParliament Winter Session 2026 Live। संसद का शीतकालीन सत्र आज से शुरू हो रहा है। विपक्ष 'स्पेशल इंटेंसिव रिवीजन' (SIR), बढ़ती कीमतों और चुनावी प्रक्रियाओं पर सवाल उठाने की तैयारी में है। वहीं, सरकार 10 दिनों तक चलने वाले इस सत्र में अपने विधायी एजेंडे को आगे बढ़ाने की योजना बना रही है। यह सत्र 30 दिसंबर को समाप्त होगा। 10 दिनों के इस सत्र में कुल सात बैठकें होंगी।\nParliament Winter Session Live Updates: संसद का शीतकालीन सत्र सोमवार, 21 दिसंबर से शुरू हो रहा है। विपक्ष SIR प्रक्रिया, बढ़ती कीमतों और चुनावी प्रक्रियाओं पर सवाल उठाने की तैयारी में है। वहीं, सरकार 10 दिनों तक चलने वाले इस सत्र में अपने विधायी एजेंडे को आगे बढ़ाने की योजना बना रही है। शीतकालीन सत्र 30 दिसंबर को खत्म होगा। 10 दिनों के इस सत्र में कुल सात अहम बैठकें होंगी।\nइससे पहले रविवार को संसद भवन एनेक्सी में रक्षा मंत्री राजनाथ सिंह की अध्यक्षता में हुई सर्वदलीय बैठक में रिजिजू ने कहा कि विपक्ष द्वारा उठाए जाने वाले सभी मुद्दों पर सरकार चर्चा के लिए तैयार है। उन्होंने बताया कि इस बैठक में 31 राजनीतिक दलों के 51 सदस्यों ने हिस्सा लिया।\nबता दें कांग्रेस ने SIR और बढ़ती कीमतों पर चर्चा की मांग की है। तृणमूल कांग्रेस (TMC) ने भी दोनों सदनों में नोटिस दिए हैं, जिनमें कोयला खदान हादसे, चुनावी भागीदारी, SIR और इलेक्ट्रॉनिक वोटिंग मशीनों (EVM) वाली इमारतों में आग लगने की घटनाओं पर चर्चा की मांग की गई है।\nउम्मीद है कि वित्त मंत्री निर्मला सीतारमण सत्र के पहले दिन लोकसभा में वस्तु एवं सेवा कर (GST) संशोधन से जुड़े ती"
+  },
+  {
+   "source": "एबीपी न्यूज़",
+   "title": "राहुल गांधी संसद में दिया स्थगन प्रस्ताव नोटिस, 'ऐसे समय में जब ...",
+   "published": "Sun, 20 Dec 2026 21:00:00 GMT",
+   "snippet": "राहुल गांधी ने आदिवासियों के जल, जंगल, जमीन और स्वशासन के अधिकारों पर चर्चा के लिए संसद में स्थगन प्रस्ताव का नोटिस दिया है. जानें FRA और PESA पर उन्होंने क्या कहा है.",
+   "url": "https://www.abplive.com/news/india/rahul-gandhi-adjournment-motion-adivasi-in-parliament-3229785",
+   "article": "राहुल गांधी संसद में दिया स्थगन प्रस्ताव नोटिस, 'ऐसे समय में जब सार्वजनिक चर्चाओं से...'\nराहुल गांधी ने आदिवासियों के जल, जंगल, जमीन और स्वशासन के अधिकारों पर चर्चा के लिए संसद में स्थगन प्रस्ताव का नोटिस दिया है. जानें FRA और PESA पर उन्होंने क्या कहा है.\nराहुल गांधी संसद में स्थगन प्रस्ताव नोटिस दिया है. उन्होंने एक्स पर पोस्ट कर जानकारी दी. राहुल ने लिखा कि मैंने संसद में स्थगन प्रस्ताव के लिए नोटिस दिया है, ताकि आदिवासियों के जल, जंगल, ज़मीन, स्वशासन और प्रतिनिधित्व के अधिकारों में हो रही लगातार कटौती पर चर्चा की जा सके.\nराहुल गांधी ने आगे लिखा कि उनकी जमीनें छीनी जा रही हैं, जंगल कॉरपोरेट घरानों को सौंपे जा रहे हैं और FRA (वन अधिकार अधिनियम) समेत पंचायत उपबंध - अनुसूचित क्षेत्रों तक विस्तार अधिनियम (PESA) जैसे कानूनों को कमज़ोर किया जा रहा है. ऐसे समय में जब सार्वजनिक चर्चाओं से उनकी आवाज को मिटाया जा रहा है, संसद में उनकी चिंताओं को सुना जाना जरूरी है.\nI have given notice for an adjournment motion in Parliament to discuss the systematic erosion of Adivasis’ rights over their jal, jungle, zameen, self-governance and representation. Their lands are being snatched, forests handed over to corporates, and laws like FRA and PESA weakened. At a time when their voices are being erased from public discourse, their concerns must be heard in Parliament.\n— Rahul Gandhi (@RahulGandhi) December 21, 2026\nछत्तीसगढ़ के विरोध प्रदर्शन का जिक्र\nराहुल गांधी ने लेटर में लिखा कि आदिवासियों के अधिकारों पर सुनियोजित हमले हो रहे हैं. इस वजह से आदिवासी समुदायों में गहरा आक्रोश है. छत्तीसगढ़ में "
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Parliament Winter Session LIVE | Lok Sabha begins amid Opposition sloganeering on first day",
+   "published": "Sun, 20 Dec 2026 18:53:00 GMT",
+   "snippet": "The Lok Sabha will take up four key bills on the first day of Parliament's Winter Session on December 21, including three proposed changes to GST laws and amend ...",
+   "url": "https://www.newindianexpress.com/live/2026/Dec/21/parliament-winter-session-live-updates-day-1",
+   "article": "Parliament's Winter Session began on Monday, December 21, with Finance Minister Nirmala Sitharaman set to introduce three Bills to amend the Central GST, Integrated GST and Union Territory GST Acts. The Lok Sabha is also scheduled to take up the Corporate Laws (Amendment) Bill, 2026, while the Rajya Sabha is set to consider key legislative proposals, including the National Anti-Doping (Amendment) Bill and the Banking Corporate Governance Reforms Bill.\nThe government is also scheduled to move the First Batch of Supplementary Demands for Grants for 2026-27. Meanwhile, Opposition parties are pressing for discussions on the Special Intensive Revision (SIR) of electoral rolls, tribal rights and the situation in Chhattisgarh, inflation, the Chinakuri coal mine tragedy in West Bengal and other issues. Follow our LIVE updates for the latest developments from Parliament.\nProceedings in the Lok Sabha were disrupted by loud sloganeering by Opposition members on Monday, even as Finance Minister Nirmala Sitharaman continued her speech in the House.\nDespite repeated protests and interruptions, Sitharaman continued addressing the House amid noisy scenes on the opening day of Parliament's Winter Session.\nThe Opposition has been seeking discussions on several issues, including the Special Intensive Revision (SIR) of electoral rolls, tribal rights, inflation and the West Bengal coal mine tragedy.\nOpposition MPs continued raising slogans during Lok Sabha proceedings on Monday, with members hear"
+  },
+  {
+   "source": "आज तक",
+   "title": "संसद के शीतकालीन सत्र से पहले सर्वदलीय बैठक, विपक्ष ने अवधि पर उठाए ...",
+   "published": "Sun, 20 Dec 2026 16:00:00 GMT",
+   "snippet": "संसद भवन एनेक्सी में रक्षा मंत्री राजनाथ सिंह की अध्यक्षता में एक सर्वदलीय बैठक का आयोजन किया गया. यह बैठक केंद्रीय संसदीय कार्य मंत्री किरेन रिजिजू द्वारा आगामी सत्र के सुचारू संचालन और विभिन्न महत्व ...",
+   "url": "https://www.aajtak.in/india/news/video/all-party-meeting-held-ahead-of-parliament-winter-session-ytvd-2727212-2026-12-21"
+  },
+  {
+   "source": "ANI News",
+   "title": "Fadnavis targets Rahul Gandhi, says parliament disruptions contradict constitutional values",
+   "published": "Sun, 20 Dec 2026 14:54:12 GMT",
+   "snippet": "Fadnavis targets Rahul Gandhi, says parliament disruptions contradict constitutional values ANI News"
+  },
+  {
+   "source": "Outlook India",
+   "title": "Breaking News LIVE: PM Modi Takes 'Naraaz Phupha' Jibe At Opposition In Customary Address Before Winter Session",
+   "published": "Sun, 20 Dec 2026 13:06:00 GMT",
+   "snippet": "Leader of Opposition in the Lok Sabha Rahul Gandhi has given notice for an adjournment motion on the first day of the Winter Session to discus ...",
+   "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-parliament-winter-session-asansol-coal-mine-rescue-up-election-punjab-polls-2027-dec-21"
+  },
+  {
+   "source": "प्रभात खबर",
+   "title": "चिनाकुड़ी खदान हादसे से लेकर EVM की सुरक्षा तक, TMC ने संसद के दोनों ...",
+   "published": "Sun, 20 Dec 2026 13:01:00 GMT",
+   "snippet": "TMC सांसदों ने कोयला खदान हादसे की जवाबदेही और चुनावी प्रक्रिया को पारदर्शी बनाने की मांग की. जानिए पूरा मामला.",
+   "url": "https://www.prabhatkhabar.com/national/tmc-notices-both-houses-of-parliament-over-coal-mine-tragedy-poll-integrity-evm-storage-fires"
+  },
+  {
+   "source": "Howl.link",
+   "title": "HEADLINES ON 20-12-2026 AT 1700 HRS - YouTube",
+   "published": "Sun, 20 Dec 2026 11:40:10 GMT",
+   "snippet": "HEADLINES ON 20-12-2026 AT 1700 HRS - YouTube Howl.link"
+  },
+  {
+   "source": "Howl.link",
+   "title": "HEADLINES ON 20-12-2026 AT 1600 HRS - YouTube",
+   "published": "Sun, 20 Dec 2026 10:40:43 GMT",
+   "snippet": "HEADLINES ON 20-12-2026 AT 1600 HRS - YouTube Howl.link"
+  },
+  {
+   "source": "Howl.link",
+   "title": "20 दिसंबर, 2026 I माॅर्निंग प्रादेशिक हिन्दी समाचार/आकाशवाणी रायपुर//Chhattisgarh Newsonair - YouTube",
+   "published": "Sun, 20 Dec 2026 10:27:43 GMT",
+   "snippet": "20 दिसंबर, 2026 I माॅर्निंग प्रादेशिक हिन्दी समाचार/आकाशवाणी रायपुर//Chhattisgarh Newsonair - YouTube Howl.link"
+  },
+  {
+   "source": "Dainik Bhaskar",
+   "title": "6 नए बिल आएंगे, कांग्रेस आदिवासियों से जुड़े मुद्दे उठाएगी; 21 से 30 दिसंबर तक चलेगा सदन",
+   "published": "Sat, 19 Dec 2026 23:53:00 GMT",
+   "snippet": "6 नए बिल आएंगे, कांग्रेस आदिवासियों से जुड़े मुद्दे उठाएगी; 21 से 30 दिसंबर तक चलेगा सदन Dainik Bhaskar"
+  },
+  {
+   "source": "Dainik Bhaskar",
+   "title": "बंगाल खदान हादसे पर समय तय करें; विंटर सेशन से एक दिन पहले सर्वदलीय बैठक",
+   "published": "Sat, 19 Dec 2026 23:53:00 GMT",
+   "snippet": "बंगाल खदान हादसे पर समय तय करें; विंटर सेशन से एक दिन पहले सर्वदलीय बैठक Dainik Bhaskar"
+  },
+  {
+   "source": "प्रभात खबर",
+   "title": "UP Politics: संसद के शीतकालीन सत्र में सपा-कांग्रेस गठबंधन पर लगेगी मुहर ...",
+   "published": "Sat, 19 Dec 2026 23:02:00 GMT",
+   "snippet": "UP Politics: उत्तर प्रदेश 2027 चुनाव के लिए सपा और कांग्रेस में गठबंधन की सुगबुगाहट तेज. सीटों के बंटवारे पर बन सकती है सहमति, राहुल-अखिलेश की मुलाकात पर टिकीं निगाहें.",
+   "url": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-politics-2027-rahul-akhilesh-meeting-sp-congress-seat-sharing-formula"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.5
+ ],
+ "facts_checked": [
+  {
+   "fact": "Winter session scheduled for 10 days with 7 sittings from Dec 21 to Dec 30",
+   "outlets": [
+    "Dainik Bhaskar",
+    "Jagran"
+   ]
+  },
+  {
+   "fact": "Opposition disrupted proceedings on opening day demanding debates",
+   "outlets": [
+    "The New Indian Express",
+    "Jagran"
+   ]
+  }
+ ],
+ "created": "2026-12-21T11:36:14.703543+05:30"
+}
