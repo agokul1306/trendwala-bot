@@ -1,0 +1,201 @@
+{
+ "id": "20261221-2030-8326ef",
+ "title": "CM Vijay announces all-party meeting on Mekedatu on December 28",
+ "category": "Tamil Nadu",
+ "score": 72,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 0.3h old",
+  "Google News tn_politics: 1+ outlets, 4.1h old"
+ ],
+ "caption": "CM C. Joseph Vijay announced an all‑party meeting for 28 December at Kalaivanar Arangam in Chennai.\n\nThe gathering is aimed at consolidating Tamil Nadu’s position on the contested Mekedatu dam project with Karnataka.\n\nWill this united front sway the centre’s decision?\nSources: The Hindu, The South First, Dynamite News\n#trendwala #TamilNadu #Mekedatu #CMVijay #AllPartyMeet #WaterDispute #Karnataka #Cauvery #Politics #IndiaNews",
+ "image": "docs/cards/20261221-2030-8326ef.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "28 Dec 2026",
+  "sticker_label": "All‑party meet",
+  "sticker_value": "",
+  "headline": "[Mekedatu Meet] CM Vijay calls all‑party meet Dec 28",
+  "context": "CM C. Joseph Vijay has scheduled an all‑party meeting on 28 Dec at Kalaivanar Arangam to discuss the Mekedatu dam dispute.",
+  "take": "The meeting aims to unify Tamil Nadu’s stance against Karnataka’s Mekedatu project.",
+  "sources": "The Hindu, The South First, Dynamite News",
+  "caption": "CM C. Joseph Vijay announced an all‑party meeting for 28 December at Kalaivanar Arangam in Chennai.\n\nThe gathering is aimed at consolidating Tamil Nadu’s position on the contested Mekedatu dam project with Karnataka.\n\nWill this united front sway the centre’s decision?\nSources: The Hindu, The South First, Dynamite News\n#trendwala #TamilNadu #Mekedatu #CMVijay #AllPartyMeet #WaterDispute #Karnataka #Cauvery #Politics #IndiaNews",
+  "image_prompt": "A press‑photographer’s shot of Kalaivanar Arangam hall in Chennai, early morning light filtering through high windows, empty chairs in rows, a distant silhouette of a speaker’s podium at the front, no faces visible, the building’s historic façade occupying the upper‑middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – CM C Joseph Vijay has set an all‑party meeting on twenty‑eight December at Kalaivanar Arangam to hash out Tamil Nadu’s response to the Mekedatu dam plan. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "CM C. Joseph Vijay",
+   "point": "calls an all‑party meeting on 28 Dec to coordinate Tamil Nadu’s response to the Mekedatu dam proposal"
+  },
+  "facts_checked": [
+   {
+    "fact": "CM Vijay announced an all‑party meeting on 28 Dec",
+    "outlets": [
+     "The Hindu",
+     "Dynamite News",
+     "The South First"
+    ]
+   },
+   {
+    "fact": "Meeting to discuss Mekedatu dam dispute",
+    "outlets": [
+     "The Hindu",
+     "The South First"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261221-2030-8326ef.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "CM Vijay announces all-party meeting on Mekedatu on December 28",
+   "published": "Mon, 21 Dec 2026 14:40:23 GMT",
+   "snippet": "CM Vijay announces all-party meeting on Mekedatu on December 28 The Hindu"
+  },
+  {
+   "source": "Dynamite News",
+   "title": "Mekedatu Dam Row: TN CM Vijay Writes to PM Modi, Seeks Withdrawal of Wildlife Panel's Clearance",
+   "published": "Mon, 21 Dec 2026 14:32:17 GMT",
+   "snippet": "Mekedatu Dam Row: TN CM Vijay Writes to PM Modi, Seeks Withdrawal of Wildlife Panel's Clearance Dynamite News"
+  },
+  {
+   "source": "Dynamite News",
+   "title": "Mekedatu Dam Row: TN CM Vijay Calls All-Party Meet on December 28 as Stalin Steps Up Pressure",
+   "published": "Mon, 21 Dec 2026 13:48:23 GMT",
+   "snippet": "Mekedatu Dam Row: TN CM Vijay Calls All-Party Meet on December 28 as Stalin Steps Up Pressure Dynamite News"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Mekedatu dam issue: Tamil Nadu govt expresses objection to national wildlife panel’s recommendation for s",
+   "published": "Mon, 21 Dec 2026 13:22:00 GMT",
+   "snippet": "Mekedatu dam issue: Tamil Nadu govt expresses objection to national wildlife panel’s recommendation for s The Times of India"
+  },
+  {
+   "source": "Dynamite News",
+   "title": "Periyar Arivulagam Book Procurement Case: Madras HC Denies Bail to Akal Vilakku Publications Owner",
+   "published": "Mon, 21 Dec 2026 12:45:04 GMT",
+   "snippet": "Periyar Arivulagam Book Procurement Case: Madras HC Denies Bail to Akal Vilakku Publications Owner Dynamite News"
+  },
+  {
+   "source": "India's News.Net",
+   "title": "\"RJD best placed to explain absence\": JD(U) leader Sanjay Jha on party skipping all-party meeting",
+   "published": "Mon, 21 Dec 2026 12:32:00 GMT",
+   "snippet": "\"RJD best placed to explain absence\": JD(U) leader Sanjay Jha on party skipping all-party meeting India's News.Net"
+  },
+  {
+   "source": "tennews.in",
+   "title": "TN Cabinet to meet on Dec 24; Mekedatu, water crisis likely to dominate agenda",
+   "published": "Mon, 21 Dec 2026 11:53:14 GMT",
+   "snippet": "TN Cabinet to meet on Dec 24; Mekedatu, water crisis likely to dominate agenda tennews.in"
+  },
+  {
+   "source": "ANI News",
+   "title": "\"Will CM Vijay break his silence?\": DMK MP Kanimozhi targets Tamil Nadu govt over Mekedatu dam",
+   "published": "Mon, 21 Dec 2026 08:57:00 GMT",
+   "snippet": "\"Will CM Vijay break his silence?\": DMK MP Kanimozhi targets Tamil Nadu govt over Mekedatu dam ANI News"
+  },
+  {
+   "source": "India TV News",
+   "title": "Major setback for AAP in Punjab as party MLA Harmeet Singh Sandhu joins Congress after getting ticket",
+   "published": "Mon, 21 Dec 2026 06:46:00 GMT",
+   "snippet": "AAP MLA Harmeet Singh Sandhu joined the Congress party. The number of MLAs who have left Punjab's ruling Aam Aadmi Party in the last one and a half months have now reached 10.",
+   "url": "https://www.indiatvnews.com/news/india/major-setback-for-aap-in-punjab-as-party-mla-harmeet-singh-sandhu-joins-congress-after-getting-ticket-2026-12-21-1062489"
+  },
+  {
+   "source": "thehawk",
+   "title": "TN Cabinet to meet on Dec 24; Mekedatu, water crisis likely to dominate agenda",
+   "published": "Mon, 21 Dec 2026 03:39:00 GMT",
+   "snippet": "Tamil Nadu Cabinet meets Dec 24 under CM Vijay; Mekedatu dam, Cauvery water crisis and Samba paddy concerns likely to dominate the agenda.",
+   "url": "https://www.thehawk.in/news/states-and-uts/tamil-nadu/tn-cabinet-to-meet-on-dec-24-mekedatu-water-crisis-likely-to-dominate-agenda"
+  },
+  {
+   "source": "ANI News",
+   "title": "Bihar: Prashant Kishor announces formation of teachers’ struggle committee, warns of agitation over 7th pay commission scale demand",
+   "published": "Sun, 20 Dec 2026 22:23:00 GMT",
+   "snippet": "Bihar: Prashant Kishor announces formation of teachers’ struggle committee, warns of agitation over 7th pay commission scale demand ANI News"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "Stalin faults TN CM, convenes meet on Mekedatu dam row on Dec 23",
+   "published": "Sun, 20 Dec 2026 22:03:00 GMT",
+   "snippet": "Chennai, Dec 21 (PTI) DMK president M K Stalin on Monday announced convening an all-party meeting here on December 23, over the inter-state water dispute, including Mekedatu, with neighbouring ...",
+   "url": "https://www.msn.com/en-in/news/other/stalin-faults-tn-cm-convenes-meet-on-mekedatu-dam-row-on-dec-23/ar-AA2k336b"
+  },
+  {
+   "source": "The South First",
+   "title": "Vijay writes to PM Modi, convenes all-party meeting on December 28, hours after Stalin’s letter",
+   "published": "Sun, 20 Dec 2026 21:45:00 GMT",
+   "snippet": "The government said the meeting has been convened to obtain the views and suggestions of representatives of all legislative parties and discuss measures to address the issue.",
+   "url": "https://thesouthfirst.com/tamilnadu/cm-vijay-writes-to-pm-modi-convenes-all-party-meeting-on-december-28-hours-after-stalins-letter/",
+   "article": "Vijay writes to PM Modi, convenes all-party meeting on December 28, hours after Stalin’s letter\nThe government said the meeting has been convened to obtain the views and suggestions of representatives of all legislative parties and discuss measures to address the issue.\nTamil Nadu Chief Minister C. Joseph Vijay on Monday wrote to Prime Minister Narendra Modi urging his intervention to stop Karnataka’s proposed Mekedatu dam project on the Cauvery River. The CM has also called an all-party meeting on December 28 to decide on the state’s course of action in opposing the project.\nNotably, the TVK-led government’s move came hours after former chief minister and DMK chief M.K. Stalin convened an all-party meeting on the same issue. The DMK-led all-party meeting is scheduled for December 23. In his letter to the political parties, Stalin had alleged that repeated demands to CM Vijay to convene an all-party meeting had gone unanswered, forcing the parties to come together independently.\nAdvertisement\nAdvertisement\nAccording to an official press release issued by the TVK-led government, the meeting of leaders and representatives of all legislative parties will be held at 11 am on December 28 at Kalaivanar Arangam in Chennai, under the chairmanship of the chief minister.\nAdvertisement\nThe government said the meeting has been convened to obtain the views and suggestions of representatives of all legislative parties and discuss measures to address the issue.\nMeanwhile, the chief minister"
+  },
+  {
+   "source": "ANI News",
+   "title": "TVK is Tamil Nadu's only political future, says Nirmal Kumar; urges cadres to prepare for local body polls",
+   "published": "Sun, 20 Dec 2026 14:37:00 GMT",
+   "snippet": "TVK is Tamil Nadu's only political future, says Nirmal Kumar; urges cadres to prepare for local body polls ANI News"
+  },
+  {
+   "source": "The Hawk",
+   "title": "Congress announces five guarantees for Punjab ahead of Assembly polls",
+   "published": "Sun, 20 Dec 2026 11:55:51 GMT",
+   "snippet": "Congress announces five guarantees for Punjab ahead of Assembly polls The Hawk"
+  },
+  {
+   "source": "Udayavani",
+   "title": "All-party meeting underway ahead of Winter Session; Opposition likely to raise SIR, tribal rights, banking reforms",
+   "published": "Sun, 20 Dec 2026 07:18:54 GMT",
+   "snippet": "All-party meeting underway ahead of Winter Session; Opposition likely to raise SIR, tribal rights, banking reforms Udayavani"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Centre to hold all-party meeting on Sunday ahead of Parliament's Winter Session",
+   "published": "Sun, 20 Dec 2026 04:33:00 GMT",
+   "snippet": "Centre to hold all-party meeting on Sunday ahead of Parliament's Winter Session The Times of India"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Winter Session: 51 leaders from 31 parties attend all-party meet; opposition flags tribal unrest, SIR, price rise",
+   "published": "Sun, 20 Dec 2026 00:12:00 GMT",
+   "snippet": "The government convened an all-party meeting on Sunday ahead of the Winter Session of Parliament, scheduled to run from December 21 to 30.",
+   "url": "https://timesofindia.indiatimes.com/india/winter-session-51-leaders-from-31-parties-attend-all-party-meet-opposition-flags-tribal-unrest-sir-price-rise/articleshow/136891967.cms"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "CM Vijay announced an all‑party meeting on 28 Dec",
+   "outlets": [
+    "The Hindu",
+    "Dynamite News",
+    "The South First"
+   ]
+  },
+  {
+   "fact": "Meeting to discuss Mekedatu dam dispute",
+   "outlets": [
+    "The Hindu",
+    "The South First"
+   ]
+  }
+ ],
+ "created": "2026-12-21T20:30:53.579691+05:30"
+}
