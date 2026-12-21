@@ -1,0 +1,158 @@
+{
+ "id": "20261221-1330-2b825e",
+ "title": "'80% of time wasted in Parl is because of Rahul'",
+ "category": "Politics",
+ "score": 80,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.9h old"
+ ],
+ "caption": "Union Minister Pralhad Joshi defended the duration of the ongoing Winter Session of Parliament, claiming that a major chunk of legislative time is lost due to disruptions by the opposition, specifically targeting Congress.\n\nThis comes amid ongoing debates between the government and opposition over the truncated calendar and legislative efficiency in the house.\n\nDo you think shorter parliament sessions hurt democracy? Drop your thoughts below.\n\nSources: Republic World, The News Mill, Babushahi.com\n\n#Parliament #IndianPolitics #WinterSession #RahulGandhi #PralhadJoshi #NewsUpdate #CurrentAffairs #DelhiNews #IndianNews #Trendwala",
+ "image": "docs/cards/20261221-1330-2b825e.png",
+ "card": {
+  "category": "Politics",
+  "sensitive": true,
+  "date": "21 Dec 2026",
+  "sticker_label": "Time Wasted",
+  "sticker_value": "80%",
+  "headline": "Parliament [Disruptions] Blamed On Opposition",
+  "context": "Union Minister Pralhad Joshi defended the Winter Session duration, stating opposition disruptions cost productive hours.",
+  "take": "Shorter sessions or better cooperation? Both sides have a point here.",
+  "sources": "Republic World, The News Mill, Babushahi.com",
+  "caption": "Union Minister Pralhad Joshi defended the duration of the ongoing Winter Session of Parliament, claiming that a major chunk of legislative time is lost due to disruptions by the opposition, specifically targeting Congress.\n\nThis comes amid ongoing debates between the government and opposition over the truncated calendar and legislative efficiency in the house.\n\nDo you think shorter parliament sessions hurt democracy? Drop your thoughts below.\n\nSources: Republic World, The News Mill, Babushahi.com\n\n#Parliament #IndianPolitics #WinterSession #RahulGandhi #PralhadJoshi #NewsUpdate #CurrentAffairs #DelhiNews #IndianNews #Trendwala",
+  "image_prompt": "A realistic photo-style shot of the Parliament building dome at dusk under soft lighting, shot from a low angle with a shallow depth of field, no people or text visible.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from New Delhi. Union Minister Pralhad Joshi defended the winter session duration, claiming eighty percent of wasted parliamentary time is because of Rahul Gandhi and opposition disruptions. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Pralhad Joshi",
+   "point": "Blamed opposition disruptions for wasting eighty percent of parliamentary time during the session."
+  },
+  "facts_checked": [
+   {
+    "fact": "Pralhad Joshi defended the Winter Session duration and targeted Congress regarding disruptions.",
+    "outlets": [
+     "Republic World",
+     "The News Mill",
+     "Babushahi.com"
+    ]
+   },
+   {
+    "fact": "Union Minister stated eighty percent of time was wasted largely because of Rahul Gandhi.",
+    "outlets": [
+     "Republic World",
+     "Babushahi.com"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261221-1330-2b825e.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The voiceover attributes the 80% time waste directly to Rahul Gandhi, but the evidence only quotes Pralhad Joshi as saying '80% of time wasted largely because of Rahul Gandhi', implying Rahul Gandhi's actions are a significant cause, not the sole cause.",
+   "The post does not provide a score or any information that would require a score section, yet it includes an empty 'score' field.",
+   "The post includes an empty 'poster' field without any context or relevance to the provided evidence.",
+   "The evidence does not support the inclusion of a 'sticker_label' or 'sticker_value' in the context provided; these seem to be based on a quote but are presented as factual summaries rather than direct quotes."
+  ],
+  "by": "cloudflare"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "Rediff.com",
+   "title": "Rituparna Sengupta Stands Up For Shah Rukh Khan",
+   "published": "Mon, 21 Dec 2026 07:41:27 GMT",
+   "snippet": "Rituparna Sengupta Stands Up For Shah Rukh Khan Rediff.com"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "No Room For Colonial Inscriptions On New National Museum",
+   "published": "Mon, 21 Dec 2026 07:37:26 GMT",
+   "snippet": "No Room For Colonial Inscriptions On New National Museum Rediff.com"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "Election Fever In UP, Buzz In Mumbai",
+   "published": "Mon, 21 Dec 2026 07:33:33 GMT",
+   "snippet": "Election Fever In UP, Buzz In Mumbai Rediff.com"
+  },
+  {
+   "source": "Republic World",
+   "title": "'80% of Time Wasted Because of Rahul Gandhi': Pralhad Joshi Defends Winter Session Duration, Targets Congress Over Disruptions",
+   "published": "Mon, 21 Dec 2026 06:47:49 GMT",
+   "snippet": "'80% of Time Wasted Because of Rahul Gandhi': Pralhad Joshi Defends Winter Session Duration, Targets Congress Over Disruptions Republic World"
+  },
+  {
+   "source": "The News Mill",
+   "title": "Pralhad Joshi defends Winter Session, blames Rahul Gandhi",
+   "published": "Mon, 21 Dec 2026 06:17:25 GMT",
+   "snippet": "Pralhad Joshi defends Winter Session, blames Rahul Gandhi The News Mill"
+  },
+  {
+   "source": "Babushahi.com",
+   "title": "“80% of time wasted largely because of Rahul Gandhi”: Pralhad Joshi defends Winter Session duration, targets Congress over disruptions",
+   "published": "Sun, 20 Dec 2026 22:49:00 GMT",
+   "snippet": "New Delhi, December 21, 2026 (ANI): Union Minister Pralhad Joshi on Monday defended the duration of the ongoing Winter Session of Parliament, rejecting the Opposition's criticism over its short length ...",
+   "url": "https://www.babushahi.com/full-news.php?id=231577&headline=“80%-of-time-wasted-largely-because-of-Rahul-Gandhi”:-Pralhad-Joshi-defends-Winter-Session-duration,-targets-Congress-over-disruptions"
+  },
+  {
+   "source": "english.dainikjagranmpcg",
+   "title": "How to Maintain Bone Health Through Food and Physical Activity",
+   "published": "Sun, 20 Dec 2026 16:00:00 GMT",
+   "snippet": "Discover how calcium-rich foods, vitamin D, walking and strength training can help maintain bone health and support healthy ageing.",
+   "url": "https://english.dainikjagranmpcg.com/life-style/how-to-maintain-bone-health-through-food-and-physical-activity/article-52862",
+   "article": "How to Maintain Bone Health Through Food and Physical Activity\nSandeep Patel\nDiscover how calcium-rich foods, vitamin D, walking and strength training can help maintain bone health and support healthy ageing.\nBone health is often overlooked until someone experiences a fracture, persistent discomfort or difficulty performing everyday physical activities. However, maintaining strong bones is a lifelong process that begins during childhood and continues into older age.\nBones provide structural support, protect important organs and help the body move. They also store minerals such as calcium, which play important roles in several bodily functions.\nBone strength can change with age, hormonal changes, nutritional deficiencies, certain medical conditions and lifestyle habits. Women may face additional concerns after menopause because declining oestrogen levels can accelerate bone loss.\nA combination of appropriate nutrition, physical activity and healthy daily habits can help support bone health and reduce the risk of future complications.\n1. Include Calcium-Rich Foods in Everyday Meals\nCalcium is an important mineral required for maintaining healthy bones and teeth. When dietary calcium intake is inadequate, the body may draw calcium from bones to maintain normal blood calcium levels.\nIndian households have several affordable food options that can contribute to calcium intake.\nThese include:\n-\nMilk, curd and other dairy products.\n-\nRagi and other calcium-containing millets.\n-\nSesam"
+  },
+  {
+   "source": "m.rediff.com",
+   "title": "Election Fever In UP, Buzz In Mumbai",
+   "published": "Sun, 20 Dec 2026 14:57:00 GMT",
+   "snippet": "This is a poster on an autorickshaw in Mumbai that reads Mission 2027.But wait a minute. Is there any election in Mumbai before 2029? The BMC election?No, the civic polls were held ...",
+   "url": "https://m.rediff.com/news/commentary/2026/dec/21/election-fever-in-up-buzz-in-mumbai/aba3dee72425e3c26ed92d651db52069",
+   "article": "12:57\nPhotograph: Hemant Waje/Rediff.com\nThis is a poster on an autorickshaw in Mumbai that reads 'Mission 2027'.\nBut wait a minute. Is there any election in Mumbai before 2029?\nThe BMC election?\nNo, the civic polls were held in 2026.\nOh, then it must be for the assembly elections? No, the next ones are scheduled for 2029.\nThen what is it?\nJust go back to the image and read the poster carefully.\nIs Mughalsarai (now Pandit Deen Dayal Upadhyaya Nagar) in Mumbai or Maharashtra?\nNo, it's in Uttar Pradesh.\nBingo! Santosh Kumar Gupta, the BJP's hopeful candidate, is trying to woo voters from his constituency while being in Mumbai.\nEven though the Election Commission hasn't announced the polling dates and the BJP is yet to formally announce its candidates, Mr Gupta has already started canvassing, not just in his constituency but also far away in Mumbai.\nSo, Mr Gupta, you need to buckle up, as you have a large area to cover!"
+  },
+  {
+   "source": "IMPACT Magazine",
+   "title": "Innerwear’s Fame Game",
+   "published": "Sun, 20 Dec 2026 13:21:00 GMT",
+   "snippet": "As celebrity associations crowd India’s innerwear category, IMPACT explores if star power still creates meaningful brand recall, or has attention become an expensive shortcut?",
+   "url": "https://www.impactonnet.com/talking-point/innerwears-fame-game-18188.html"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "As Rahul Gandhi goes after ‘traitorous’ allies, is it a gamble with risks too high?",
+   "published": "Sat, 19 Dec 2026 17:30:00 GMT",
+   "snippet": "Alliances remain the name of the game – even though both the Congress and BJP may want to believe otherwise. Look at the tussle over Nishad Party ...",
+   "url": "https://indianexpress.com/article/political-pulse/rahul-gandhi-traitorous-allies-risks-congress-leadership-gamble-11013126/"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Pralhad Joshi defended the Winter Session duration and targeted Congress regarding disruptions.",
+   "outlets": [
+    "Republic World",
+    "The News Mill",
+    "Babushahi.com"
+   ]
+  },
+  {
+   "fact": "Union Minister stated eighty percent of time was wasted largely because of Rahul Gandhi.",
+   "outlets": [
+    "Republic World",
+    "Babushahi.com"
+   ]
+  }
+ ],
+ "created": "2026-12-21T13:30:45.876738+05:30"
+}
