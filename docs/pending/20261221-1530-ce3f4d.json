@@ -1,0 +1,102 @@
+{
+ "id": "20261221-1530-ce3f4d",
+ "title": "Tamil Nadu disburses ₹12.34 crore to emerging startups under TANSEED and Space Tech Fund",
+ "category": "Tamil Nadu",
+ "score": 88,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 3.6h old",
+  "Google News tamil_nadu: 1+ outlets, 1.2h old",
+  "Google News tn_hindu: 1+ outlets, 0.7h old"
+ ],
+ "caption": "The Tamil Nadu government has disbursed ₹12.34 crore in equity-linked seed funding to 64 emerging startups across the state.\n\nFund sanction orders were distributed at the StartupTN headquarters in Chennai, covering 51 startups under TANSEED and 13 under the TN Space Tech Fund to boost early-stage innovation.\n\nWhich emerging sector in Tamil Nadu excites you the most?\n\nSources: BusinessLine, The Hindu\n#trendwala #TamilNadu #Startups #TANSEED #ChennaiNews #TechTamilNadu #Innovation #SpaceTech #Entrepreneurship #TNStartups",
+ "image": "docs/cards/20261221-1530-ce3f4d.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "21 Dec 2026",
+  "sticker_label": "Startups Funded",
+  "sticker_value": "₹12.34Cr",
+  "headline": "TN Disburses ₹12.34 Cr To [64 Startups]",
+  "context": "The state government distributed equity-linked seed funding under TANSEED and the Space Tech Fund in Chennai.",
+  "take": "Small funds today, giant leaps tomorrow for Tamil Nadu's tech dreams.",
+  "sources": "BusinessLine, The Hindu",
+  "caption": "The Tamil Nadu government has disbursed ₹12.34 crore in equity-linked seed funding to 64 emerging startups across the state.\n\nFund sanction orders were distributed at the StartupTN headquarters in Chennai, covering 51 startups under TANSEED and 13 under the TN Space Tech Fund to boost early-stage innovation.\n\nWhich emerging sector in Tamil Nadu excites you the most?\n\nSources: BusinessLine, The Hindu\n#trendwala #TamilNadu #Startups #TANSEED #ChennaiNews #TechTamilNadu #Innovation #SpaceTech #Entrepreneurship #TNStartups",
+  "image_prompt": "A modern startup incubator workspace in Chennai with sleek wooden desks, laptops glowing under warm pendant lights, and a whiteboard covered in flowchart diagrams in the background. Shot like a press photographer, natural lighting, shallow depth of field, 35mm look, no recognizable faces, no text or logos.",
+  "focus_y": 0.45,
+  "mood": "upbeat",
+  "voiceover": "Big news from Chennai. The Tamil Nadu government has disbursed twelve point three four crore rupees to sixty-four emerging startups under TANSEED and the Space Tech Fund. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Tamil Nadu Government",
+   "point": "Disbursed ₹12.34 crore to 64 emerging startups under TANSEED and Space Tech Fund."
+  },
+  "facts_checked": [
+   {
+    "fact": "Tamil Nadu disbursed ₹12.34 crore to 64 startups under TANSEED and Space Tech Fund",
+    "outlets": [
+     "BusinessLine",
+     "The Hindu"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261221-1530-ce3f4d.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "BusinessLine",
+   "title": "Tamil Nadu disburses ₹12.34 crore to emerging startups under TANSEED and Space Tech Fund",
+   "published": "Mon, 21 Dec 2026 06:26:36 GMT",
+   "snippet": "Tamil Nadu disburses ₹12.34 crore to emerging startups under TANSEED and Space Tech Fund BusinessLine"
+  },
+  {
+   "source": "The Hindu BusinessLine",
+   "title": "Tamil Nadu disburses ₹12.34 crore to emerging startups under TANSEED and Space Tech Fund",
+   "published": "Mon, 21 Dec 2026 02:00:00 GMT",
+   "snippet": "Tamil Nadu disburses ₹12.34 crore to 64 startups via TANSEED and Space Tech Fund, boosting early-stage and space-tech funding.",
+   "url": "https://www.thehindubusinessline.com/companies/tamil-nadu-disburses-1234-crore-to-emerging-startupsunder-tanseed-and-space-tech-fund/article71840195.ece",
+   "article": "The Government of Tamil Nadu has disbursed ₹12.34 crore in equity-linked seed funding to 64 emerging startups in the state under the Tamil Nadu Startup Seed Fund/TANSEED and TN Space tech fund.\nThe fund sanction orders were issued to the startup founders at an event here on Monday by Chief Minister Joseph Vijay in the presence of P. Mathan Raja, Minister for Micro, Small and Medium Enterprises (MSME).\nThe TANSEED fund offers ₹10-₹15 lakh in early stage equity funding to support early-stage startups, bridging funding gaps for scaling and innovation. TN Space Tech fund is a which provides up to ₹50 lakh in matching equity for space-tech companies in Tamil Nadu that raise from outside investors.\nThe startups that received fund sanction orders included Agnikul Cosmos, Big Bang Boom Solutions, Dream Aerospace, GalaxEye Space Solutions, OrbitAid Aerospace and InterCosmos.\n“In the last seven months alone, startups in Tamil Nadu have raised ₹125 crore under the Government’s TANFUND scheme that connects startups with inventors. New ideas and innovation will play a crucial role in achieving our dream of $1 trillion economy by 2036,” minister Mathan Raja said at event.\nPublished on December 21, 2026\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\nWe have migrated to a new commenting platform. If you are already a registered user of TheHindu Businessline and logged in, you may c"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Tamil Nadu CM Vijay distributes ₹12.34 crore in financial assistance to 64 startups",
+   "published": "Mon, 21 Dec 2026 00:47:00 GMT",
+   "snippet": "Tamil Nadu CM distributes ₹12.34 crore to 64 startups via TANSEED and Space Tech Fund, boosting innovation across districts.",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-distributes-1234-crore-in-financial-assistance-to-64-startups/article71840330.ece",
+   "article": "Tamil Nadu Chief Minister C. Joseph Vijay on Monday (December 21, 2026) distributed financial assistance orders worth ₹12.34 crore to 64 startups under two State government schemes at the headquarters of the Tamil Nadu Startup and Innovation Mission (StartupTN) in Nandanam, Chennai.\nOf the 64 startups, 51 were selected under the Tamil Nadu Startup Seed Fund (TANSEED), while 13 received assistance under the Tamil Nadu Space Tech Fund.\nThe Chief Minister distributed the orders to representatives of the startups in the presence of MSME Minister P. Mathan Raja, StartupTN Chairman Singai G. Ramachandran, Chief Secretary M. Sai Kumar, and Industries Commissioner and StartupTN Director and CEO P. Umnath.\nThe Chief Minister also visited the TANSIM headquarters and interacted with entrepreneurs representing startups from various emerging sectors operating in Tamil Nadu.\nThe initiatives aim to support emerging entrepreneurs by providing financial assistance to develop their business ideas into viable enterprises, officials said.\nThrough StartupTN, aspiring entrepreneurs are provided access to incubation facilities, mentoring, and assistance in connecting with investors. Under the eighth edition of the TANSEED scheme, 51 startups were selected from among 926 applicants following a multi-stage evaluation process. They will receive a total of ₹7 crore. The beneficiaries are from 17 districts, including Chennai, Ramanathapuram, Chengalpattu, Namakkal, and Erode.\nAn official release said 20"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Pondy college fund fraud case to be handed over to CBI",
+   "published": "Sun, 20 Dec 2026 19:05:00 GMT",
+   "snippet": "PUDUCHERRY: The Puducherry government has decided to transfer the case relating to the alleged embezzlement of Rs 8.84 crore funds from the Mahatma Gandhi Gover ...",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/21/pondy-college-fund-fraud-case-to-be-handed-over-to-cbi",
+   "article": "PUDUCHERRY: The Puducherry government has decided to transfer the case relating to the alleged embezzlement of Rs 8.84 crore funds from the Mahatma Gandhi Government Postgraduate Institute of Dental Sciences to the Central Bureau of Investigation (CBI), as the investigation has revealed links across several states, including Tamil Nadu, Karnataka and West Bengal, besides cryptocurrency transactions.\nPuducherry (West) Superintendent of Police (Cyber Crime Prevention) Anurag Chopra and other police officials left for New Delhi on Sunday. The officials are expected to hand over the case records to the CBI on Monday.\nSo far, the police have frozen around 2,500 bank accounts in connection with the case and recovered approximately `4 crore.\nA total of 15 people have been arrested thus far, with the most recent arrest being that of film producer Ravindaran Chandrasekhar and two other suspects from Bengaluru on Thursday for allegedly arranging bank accounts to transfer `38 lakh of the stolen money. A Puducherry court has granted conditional bail to Ravindran.\nPreviously, 12 people from Coimbatore, Chennai, Erode and West Bengal were arrested for allegedly providing their bank accounts, ATM cards and online banking passwords to a fraud gang in return for commission. However, the identity of the mastermind behind the hacking and the whereabouts of the stolen money remain unknown. The investigators are yet to establish who received the money and the country to which it was transferred.\n"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Tamil Nadu disbursed ₹12.34 crore to 64 startups under TANSEED and Space Tech Fund",
+   "outlets": [
+    "BusinessLine",
+    "The Hindu"
+   ]
+  }
+ ],
+ "created": "2026-12-21T15:30:48.370542+05:30"
+}
