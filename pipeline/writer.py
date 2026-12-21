@@ -31,6 +31,26 @@ def _cloudflare(prompt):
     return out if isinstance(out, str) else json.dumps(out)
 
 _GEMINI_DOWN = False   # once Gemini fails in a run, skip it for the rest of the run
+GEMINI_PAUSE_MIN = 90  # ...and for the next runs too, so each run doesn't waste minutes retrying it
+
+def _gemini_paused():
+    try:
+        import kv, time
+        return float(kv.get("gemini_down_until") or 0) > time.time()
+    except Exception:
+        return False
+
+def _pause_gemini():
+    try:
+        import kv, time
+        kv.put("gemini_down_until", str(time.time() + GEMINI_PAUSE_MIN * 60))
+        print(f"[writer] pausing Gemini for {GEMINI_PAUSE_MIN} min")
+    except Exception:
+        pass
+
+if _gemini_paused():
+    _GEMINI_DOWN = True
+    print("[writer] Gemini paused after recent failures; using Cloudflare")
 LAST_ENGINE = None     # "gemini" or "cloudflare": the verifier uses the other one
 
 def _call(prompt, json_mode=True, search=False):
@@ -46,6 +66,7 @@ def _call(prompt, json_mode=True, search=False):
         LAST_ENGINE = "cloudflare"; return _cloudflare(prompt)
     except (RuntimeError, requests.Timeout, requests.ConnectionError) as e:
         _GEMINI_DOWN = True
+        _pause_gemini()
         if search: raise requests.HTTPError(str(e))
         print(f"[writer] Gemini unavailable ({e}); using Cloudflare backup")
         LAST_ENGINE = "cloudflare"; return _cloudflare(prompt)
