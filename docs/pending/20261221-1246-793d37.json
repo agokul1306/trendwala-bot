@@ -1,0 +1,200 @@
+{
+ "id": "20261221-1246-793d37",
+ "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+ "category": "World",
+ "score": 92,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 2.6h old",
+  "Google News world: 5+ outlets, 2.6h old"
+ ],
+ "caption": "Malaysia's Prime Minister Anwar Ibrahim faces a major challenge as key coalition partner Barisan Nasional withdraws support. This move could lead to early elections. What do you think about the current political situation in Malaysia? Sources: Reuters, Al Jazeera, The Straits Times #trendwala #malaysia #politics #anwaribrahim",
+ "image": "docs/cards/20261221-1246-793d37.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "21 Dec 2026",
+  "sticker_label": "Seats",
+  "sticker_value": "126",
+  "headline": "[Malaysia] PM Loses Support",
+  "context": "Barisan Nasional withdraws support from PM Anwar Ibrahim's government",
+  "take": "Major blow to Anwar's government",
+  "sources": "Reuters, Al Jazeera, The Straits Times",
+  "caption": "Malaysia's Prime Minister Anwar Ibrahim faces a major challenge as key coalition partner Barisan Nasional withdraws support. This move could lead to early elections. What do you think about the current political situation in Malaysia? Sources: Reuters, Al Jazeera, The Straits Times #trendwala #malaysia #politics #anwaribrahim",
+  "image_prompt": "A press conference room in Kuala Lumpur with a podium in the center, a Malaysian flag on the wall, and people sitting in the background",
+  "focus_y": 0.5,
+  "mood": "news",
+  "voiceover": "Big news from Malaysia, Prime Minister Anwar Ibrahim loses support from key coalition partner, follow Trendwala for more",
+  "template": "standard",
+  "statement": {
+   "who": "Barisan Nasional",
+   "point": "withdraws support from PM Anwar Ibrahim's government"
+  },
+  "facts_checked": [
+   {
+    "fact": "Barisan Nasional withdraws support from PM Anwar Ibrahim's government",
+    "outlets": [
+     "Reuters",
+     "Al Jazeera",
+     "The Straits Times"
+    ]
+   },
+   {
+    "fact": "PM Anwar Ibrahim's government now has 126 seats",
+    "outlets": [
+     "Reuters",
+     "The Straits Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261221-1246-793d37.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Reuters",
+   "title": "Key bloc in Malaysia's ruling alliance pulls support from PM Anwar",
+   "published": "Mon, 21 Dec 2026 06:10:21 GMT",
+   "snippet": "Key bloc in Malaysia's ruling alliance pulls support from PM Anwar Reuters"
+  },
+  {
+   "source": "Dainik Jagran MP CG",
+   "title": "Malaysia Political Crisis: Barisan Nasional Withdraws Support for PM Anwar Ibrahim, Ministers to Resign",
+   "published": "Mon, 21 Dec 2026 06:00:19 GMT",
+   "snippet": "Malaysia Political Crisis: Barisan Nasional Withdraws Support for PM Anwar Ibrahim, Ministers to Resign Dainik Jagran MP CG"
+  },
+  {
+   "source": "The Straits Times",
+   "title": "BN quits Anwar’s government: Political blow or breathing space?",
+   "published": "Mon, 21 Dec 2026 05:30:00 GMT",
+   "snippet": "BN quits Anwar’s government: Political blow or breathing space? The Straits Times"
+  },
+  {
+   "source": "Bloomberg.com",
+   "title": "Malaysia’s Barisan Nasional Pulls Support for Anwar Government",
+   "published": "Mon, 21 Dec 2026 05:12:00 GMT",
+   "snippet": "Malaysia’s Barisan Nasional Pulls Support for Anwar Government Bloomberg.com"
+  },
+  {
+   "source": "The Killeen Daily Herald",
+   "title": "Key partner in Malaysia Anwar's government pulls support, ministers to resign in major blow",
+   "published": "Mon, 21 Dec 2026 05:02:30 GMT",
+   "snippet": "Key partner in Malaysia Anwar's government pulls support, ministers to resign in major blow The Killeen Daily Herald"
+  },
+  {
+   "source": "The Independent",
+   "title": "Key partner in Malaysia Anwar's government pulls support, ministers to resign in major blow",
+   "published": "Mon, 21 Dec 2026 05:02:00 GMT",
+   "snippet": "Key partner in Malaysia Anwar's government pulls support, ministers to resign in major blow The Independent"
+  },
+  {
+   "source": "The Sun Malaysia",
+   "title": "Terengganu BN supports withdrawal from Unity Government, calls for fresh polls",
+   "published": "Mon, 21 Dec 2026 04:48:01 GMT",
+   "snippet": "Terengganu BN supports withdrawal from Unity Government, calls for fresh polls The Sun Malaysia"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+   "published": "Mon, 21 Dec 2026 04:40:16 GMT",
+   "snippet": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim Al Jazeera"
+  },
+  {
+   "source": "Yahoo",
+   "title": "Does Anwar still have a majority after BN’s exit? Malaysia’s new political numbers explained",
+   "published": "Mon, 21 Dec 2026 04:34:00 GMT",
+   "snippet": "Does Anwar still have a majority after BN’s exit? Malaysia’s new political numbers explained Yahoo"
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Anwar's key ally BN pulls out of Malaysia's ruling coalition",
+   "published": "Mon, 21 Dec 2026 04:04:00 GMT",
+   "snippet": "Anwar's key ally BN pulls out of Malaysia's ruling coalition Nikkei Asia"
+  },
+  {
+   "source": "Business Standard",
+   "title": "Early elections likely in Malaysia as key coalition pulls support",
+   "published": "Mon, 21 Dec 2026 04:03:30 GMT",
+   "snippet": "Early elections likely in Malaysia as key coalition pulls support Business Standard"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Malaysia headed for snap polls? Key ally 'loses confidence' in PM Anwar, withdraws support days after his",
+   "published": "Mon, 21 Dec 2026 02:49:00 GMT",
+   "snippet": "Malaysia headed for snap polls? Key ally 'loses confidence' in PM Anwar, withdraws support days after his The Times of India"
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Malaysia’s BN withdraws support for PM Anwar’s unity government, Cabinet reps quit",
+   "published": "Mon, 21 Dec 2026 01:41:00 GMT",
+   "snippet": "Malaysia’s BN withdraws support for PM Anwar’s unity government, Cabinet reps quit The Straits Times"
+  },
+  {
+   "source": "The Independent on MSN",
+   "title": "Key partner in Malaysia Anwar's government pulls support, ministers to resign in major blow",
+   "published": "Sun, 20 Dec 2026 21:37:00 GMT",
+   "snippet": "Key partner in Malaysia Anwar's government pulls support, ministers to resign in major blow - A key partner in Malaysian Prime Minister Anwar Ibrahim’s unity government has withdrawn its support, deal ...",
+   "url": "https://www.msn.com/en-gb/news/other/key-partner-in-malaysia-anwar-s-government-pulls-support-ministers-to-resign-in-major-blow/ar-AA2k1gNB"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Key political coalition, Barisan Nasional, withdraws support for Malaysia’s unity government",
+   "published": "Sun, 20 Dec 2026 21:26:00 GMT",
+   "snippet": "Barisan Nasional withdraws support from Malaysia’s unity government, resigns ministers, threatening Anwar Ibrahim’s slim parliamentary majority.",
+   "url": "https://www.thehindu.com/news/international/key-political-coalition-says-has-withdrawn-support-for-malaysias-unity-government/article71840013.ece",
+   "article": "Malaysian Prime Minister Anwar Ibrahim’s grip on power took a battering on Monday (December 21, 2026) after a key coalition partner said it was withdrawing support for his unity government, shrinking its parliamentary majority.\nThe announcement is the latest blow to the veteran politician, who is grappling with an increasingly crumbling alliance little over a year before general elections.\nThe Barisan Nasional (BN) coalition said they “no longer support the Unity Government and have lost confidence in the Prime Minister”.\nThe United Malays National Organisation (UMNO) party, which leads Barisan Nasional, is also asking Mr. Anwar to dissolve parliament and hold early polls to secure a fresh mandate, UMNO secretary general Asyraf Wajdi Dusuki told AFP.\nThe next general elections are currently due in February 2028.\nBarisan Nasional accuses Mr. Anwar, 79, of violating an agreement that led to the formation of the unity government that brought him to power in 2022 following a hung parliament.\n“Concurrently, all Ministers and Deputy Ministers from Barisan Nasional — in agreement with the UMNO president and the BN Chairman — have decided to resign from their posts,” Barisan Nasional’s chairman Ahmad Zahid Hamidi, who is also UNMO president and Malaysia’s deputy prime minister, said in a statement.\nThe government now controls a diminished majority of around 126 seats — down from 156 — in the 222-seat parliament.\n“We need to see how this settles,” said Bridget Welsh, an expert on Mala"
+  },
+  {
+   "source": "Al Jazeera on MSN",
+   "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+   "published": "Sun, 20 Dec 2026 20:34:18 GMT",
+   "snippet": "The Barisan Nasional coalition’s leader says all its ministers will resign, a move that may trigger an early election.",
+   "url": "https://www.msn.com/en-us/news/other/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim/ar-AA2k1bnZ"
+  },
+  {
+   "source": "Reuters on MSN",
+   "title": "Malaysia's Barisan Nasional coalition withdraws support for PM, ministers to resign",
+   "published": "Sun, 20 Dec 2026 19:52:00 GMT",
+   "snippet": "KUALA LUMPUR, Dec 21 (Reuters) - Malaysia's Barisan Nasional coalition will withdraw all its ministers from the government after losing confidence in Prime Minister Anwar Ibrahim, the bloc's chairman ...",
+   "url": "https://www.msn.com/en-us/news/other/malaysia-s-barisan-nasional-coalition-withdraws-support-for-pm-ministers-to-resign/ar-AA2k1nkl"
+  },
+  {
+   "source": "Dawn",
+   "title": "Key bloc in Malaysia's ruling alliance pulls support from PM Anwar Ibrahim",
+   "published": "Sun, 20 Dec 2026 16:00:00 GMT",
+   "snippet": "Barisan Nasional withdrawal would leave Anwar with the support of around 126 lawmakers in the 222-member parliament.",
+   "url": "https://www.dawn.com/news/2052774/key-bloc-in-malaysias-ruling-alliance-pulls-support-from-pm-anwar-ibrahim",
+   "article": "A major bloc in Malaysia’s coalition government said on Monday it was withdrawing support for Prime Minister Anwar Ibrahim and would pull its ministers from the cabinet, a move that could trigger an early election.\nBarisan Nasional, which includes the once-dominant United Malays National Organisation (UMNO), has lost confidence in Anwar, its chairman Ahmad Zahid Hamidi said in a statement, alleging a breach of the government’s cooperation agreement.\nAnwar’s office did not immediately respond to a request for comment.\nBarisan’s withdrawal would leave Anwar with the support of around 126 lawmakers in the 222-member parliament, including 13 opposition and independent MPs who signed an agreement in October pledging to back his government.\nBut it would cost Anwar the two-thirds majority necessary to pass constitutional amendments, including some reforms promised under the agreement, such as limiting the prime minister’s tenure to two terms.\nFormer Prime Minister Muhyiddin Yassin said his party, which has six lawmakers, was ready to back Anwar to ensure national stability, state news agency Bernama reported.\nMalaysia’s next general election must be held by February 2028, but Anwar has previously said a snap poll is possible if there were problems in the ruling alliance.\nThe Malaysian ringgit slid on Monday to its lowest in more than a year after Barisan’s announcement, softening to 4.194 against the US dollar.\nUMNO says parliament should be dissolved\nBarisan’s announcement follows "
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.5
+ ],
+ "facts_checked": [
+  {
+   "fact": "Barisan Nasional withdraws support from PM Anwar Ibrahim's government",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "The Straits Times"
+   ]
+  },
+  {
+   "fact": "PM Anwar Ibrahim's government now has 126 seats",
+   "outlets": [
+    "Reuters",
+    "The Straits Times"
+   ]
+  }
+ ],
+ "created": "2026-12-21T12:46:15.390417+05:30"
+}
