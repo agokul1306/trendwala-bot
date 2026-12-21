@@ -30,6 +30,22 @@ def _cloudflare(prompt):
     out = res.get("response", res)
     return out if isinstance(out, str) else json.dumps(out)
 
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
+
+def _groq(prompt, json_mode=True):
+    """Primary writer when GROQ_API_KEY is set: Groq's free tier, fast and rarely overloaded."""
+    body = {"model": GROQ_MODEL, "temperature": 0.4, "max_tokens": 2500,
+            "messages": [{"role": "system", "content": "Reply with valid JSON only, no prose." if json_mode
+                          else "You are a careful news editor."},
+                         {"role": "user", "content": prompt}]}
+    if json_mode: body["response_format"] = {"type": "json_object"}
+    r = requests.post("https://api.groq.com/openai/v1/chat/completions", timeout=60,
+                      headers={"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}"}, json=body)
+    r.raise_for_status()
+    return r.json()["choices"][0]["message"]["content"]
+
+_GROQ_DOWN = not os.environ.get("GROQ_API_KEY")
+
 _GEMINI_DOWN = False   # once Gemini fails in a run, skip it for the rest of the run
 GEMINI_PAUSE_MIN = 90  # ...and for the next runs too, so each run doesn't waste minutes retrying it
 
@@ -54,7 +70,13 @@ if _gemini_paused():
 LAST_ENGINE = None     # "gemini" or "cloudflare": the verifier uses the other one
 
 def _call(prompt, json_mode=True, search=False):
-    global _GEMINI_DOWN, LAST_ENGINE
+    global _GEMINI_DOWN, _GROQ_DOWN, LAST_ENGINE
+    if not search and not _GROQ_DOWN:
+        try:
+            out = _groq(prompt, json_mode); LAST_ENGINE = "groq"; return out
+        except Exception as e:
+            print(f"[writer] Groq failed ({str(e)[:120]}); trying Gemini")
+            if not isinstance(e, requests.HTTPError) or "429" in str(e): _GROQ_DOWN = True
     if _GEMINI_DOWN:
         if search: raise requests.HTTPError("gemini down this run")
         LAST_ENGINE = "cloudflare"; return _cloudflare(prompt)
@@ -268,8 +290,19 @@ def verify(card, evidence):
                            post=json.dumps(post, ensure_ascii=False))
     writer_engine = LAST_ENGINE
     try:
-        if writer_engine == "gemini" or _GEMINI_DOWN:
+        if writer_engine == "groq" and not _GEMINI_DOWN:
+            try:
+                out, by = _json(_gemini(prompt, json_mode=True)), "gemini"
+            except Exception as e:
+                print(f"[verify] Gemini unavailable ({str(e)[:80]}); checking with Cloudflare")
+                out, by = _json(_cloudflare(prompt)), "cloudflare"
+        elif writer_engine == "groq":
             out, by = _json(_cloudflare(prompt)), "cloudflare"
+        elif writer_engine == "gemini" or _GEMINI_DOWN:
+            if not _GROQ_DOWN:
+                out, by = _json(_groq(prompt, True)), "groq"
+            else:
+                out, by = _json(_cloudflare(prompt)), "cloudflare"
         else:
             out, by = _json(_gemini(prompt, json_mode=True)), "gemini"
     except Exception as e:
