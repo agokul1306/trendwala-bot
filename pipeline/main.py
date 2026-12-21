@@ -51,15 +51,20 @@ def recent_history(now, days=7):
     cutoff = (now - dt.timedelta(days=days)).isoformat()
     return [h for h in hist if h["created"] >= cutoff]
 
+import render_v4
+CARD_STYLE = os.environ.get("CARD_STYLE", "v4")   # v4 = "hook" layout; v3 = previous editorial layout
+def _render(*a, **k):
+    return (render_v4 if CARD_STYLE == "v4" else render).render(*a, **k)
+
 def build_media(pid, card, img, focus, brk, credit):
     """Render the card PNG and the Reel. Returns the Reel path (or None if the Reel failed)."""
     png = os.path.join(CARDS, pid + ".png")
-    render.render(card, img, png, focus=focus, breaking=brk, credit=credit)
+    _render(card, img, png, focus=focus, breaking=brk, credit=credit)
     try:                                   # the Reel is the main format for reach; the card is the fallback
         os.makedirs(REELS, exist_ok=True)
         bg, fg, vo = png + ".bg.png", png + ".fg.png", png + ".vo.mp3"
-        render.render(card, img, bg, focus=focus, breaking=brk, credit=credit, part="bg")
-        render.render(card, img, fg, focus=focus, breaking=brk, credit=credit, part="fg")
+        _render(card, img, bg, focus=focus, breaking=brk, credit=credit, part="bg")
+        _render(card, img, fg, focus=focus, breaking=brk, credit=credit, part="fg")
         # Voiceover is off by default (music only); set VOICEOVER=on to bring it back
         secs = voice.speak(card.get("voiceover", ""), vo) if os.environ.get("VOICEOVER", "off") == "on" else 0.0
         out = reel.make_reel(bg, fg, os.path.join(REELS, pid + ".mp4"), card, breaking=brk,
