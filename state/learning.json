@@ -1,29 +1,31 @@
 {
- "updated": "2026-12-21T15:23:52.079019+05:30",
- "posts_analysed": 16,
+ "updated": "2026-12-21T18:23:29.609491+05:30",
+ "posts_analysed": 19,
  "category_rank": [
   "Cinema (2 posts)",
   "India (3 posts)",
   "Politics (2 posts)",
-  "World (6 posts)",
-  "Tamil Nadu (2 posts)",
+  "World (7 posts)",
+  "Tamil Nadu (3 posts)",
+  "Other (1 posts)",
   "Cricket (1 posts)"
  ],
  "category_weight": {
   "India": 1.3,
-  "World": 0.84
+  "World": 0.87,
+  "Tamil Nadu": 0.8
  },
  "best_hours_ist": [
-  "15-18",
   "09-12",
-  "12-15"
+  "12-15",
+  "21-24"
  ],
  "formats": [
   {
    "name": "Reel",
-   "posts": 14,
-   "avg_reach": 82,
-   "avg_value": 82,
+   "posts": 17,
+   "avg_reach": 75,
+   "avg_value": 75,
    "shares": 0,
    "saves": 0
   },
@@ -47,17 +49,17 @@
   },
   {
    "name": "statement",
-   "posts": 5,
-   "avg_reach": 72,
-   "avg_value": 72,
+   "posts": 7,
+   "avg_reach": 64,
+   "avg_value": 64,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "standard",
    "posts": 9,
-   "avg_reach": 61,
-   "avg_value": 61,
+   "avg_reach": 64,
+   "avg_value": 64,
    "shares": 0,
    "saves": 0
   }
@@ -74,32 +76,40 @@
   {
    "name": "India",
    "posts": 3,
-   "avg_reach": 96,
-   "avg_value": 96,
+   "avg_reach": 102,
+   "avg_value": 102,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Politics",
    "posts": 2,
-   "avg_reach": 72,
-   "avg_value": 72,
+   "avg_reach": 93,
+   "avg_value": 93,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "World",
-   "posts": 6,
-   "avg_reach": 60,
-   "avg_value": 60,
+   "posts": 7,
+   "avg_reach": 58,
+   "avg_value": 58,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Tamil Nadu",
-   "posts": 2,
-   "avg_reach": 59,
-   "avg_value": 59,
+   "posts": 3,
+   "avg_reach": 42,
+   "avg_value": 42,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "Other",
+   "posts": 1,
+   "avg_reach": 9,
+   "avg_value": 9,
    "shares": 0,
    "saves": 0
   },
@@ -114,26 +124,18 @@
  ],
  "hours": [
   {
-   "name": "15-18",
-   "posts": 3,
-   "avg_reach": 96,
-   "avg_value": 96,
-   "shares": 0,
-   "saves": 0
-  },
-  {
    "name": "09-12",
    "posts": 3,
-   "avg_reach": 79,
-   "avg_value": 79,
+   "avg_reach": 88,
+   "avg_value": 88,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "12-15",
    "posts": 7,
-   "avg_reach": 70,
-   "avg_value": 70,
+   "avg_reach": 79,
+   "avg_value": 79,
    "shares": 0,
    "saves": 0
   },
@@ -146,8 +148,16 @@
    "saves": 0
   },
   {
+   "name": "15-18",
+   "posts": 5,
+   "avg_reach": 64,
+   "avg_value": 64,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "name": "18-21",
-   "posts": 1,
+   "posts": 2,
    "avg_reach": 0,
    "avg_value": 0,
    "shares": 0,
@@ -162,11 +172,13 @@
   "India & Pak summon diplomats"
  ],
  "weak_headlines": [
-  "Bangladesh grants army border powers amid Hasina return buzz",
+  "Netanyahu uses protests to push for power comeback",
   "Kohli and Gill hit twin tons as India seal ODI series",
   "Trump threatens to pull US troops from South Korea"
  ],
- "notes": [],
+ "notes": [
+  "Breaking posts get 26.3x the response of others."
+ ],
  "competitor_lessons": [],
  "caption_style": "",
  "post_review_changes": [],
