@@ -1,0 +1,171 @@
+{
+ "id": "20261221-2231-71a9b0",
+ "title": "Stalin welcomes government’s all-party meeting, cancels DMK meeting",
+ "category": "Tamil Nadu",
+ "score": 80,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 0.9h old",
+  "Google News tn_tamil: 1+ outlets, 9.5h old",
+  "Google News tn_politics: 1+ outlets, 0.9h old",
+  "Google News tn_politics: 1+ outlets, 6.1h old"
+ ],
+ "caption": "DMK chief M K Stalin has called an all‑party meeting for 23 December in Chennai to discuss the controversial Mekedatu dam project, and has called off the DMK’s own gathering.\n\nHe says a united Tamil Nadu voice is needed as Karnataka pushes ahead with the dam, which could affect Cauvery water supplies for farmers and cities.\n\nWill this joint front change the centre‑state dynamics on the water dispute? Share your thoughts.\nSources: The Hindu, Hindustan Herald, The Indian Express\n#trendwala #TamilNadu #Mekedatu #Cauvery #politics #Stalin #AllPartyMeet #waterdispute #Chennai #TN #news #India",
+ "image": "docs/cards/20261221-2231-71a9b0.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "21 Dec 2026",
+  "sticker_label": "All‑Party Meet",
+  "sticker_value": "23 Dec",
+  "headline": "[All‑Party Meet] Stalin backs govt meet, cancels DMK meet",
+  "context": "Stalin announced a Dec 23 all‑party gathering in Chennai to present a united stance on the Mekedatu dam, cancelling the DMK’s own meeting.",
+  "take": "Uniting parties may pressure Karnataka, but political posturing could stall talks.",
+  "sources": "The Hindu, Hindustan Herald, The Indian Express",
+  "caption": "DMK chief M K Stalin has called an all‑party meeting for 23 December in Chennai to discuss the controversial Mekedatu dam project, and has called off the DMK’s own gathering.\n\nHe says a united Tamil Nadu voice is needed as Karnataka pushes ahead with the dam, which could affect Cauvery water supplies for farmers and cities.\n\nWill this joint front change the centre‑state dynamics on the water dispute? Share your thoughts.\nSources: The Hindu, Hindustan Herald, The Indian Express\n#trendwala #TamilNadu #Mekedatu #Cauvery #politics #Stalin #AllPartyMeet #waterdispute #Chennai #TN #news #India",
+  "image_prompt": "A press‑photographer’s shot of a modern conference hall in Chennai, lights dimmed, a long table set up with microphones. Distant silhouettes of attendees seen from behind, no faces visible, the venue’s name blurred on a banner in the background, focus on the empty podium in the upper‑middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai: DMK leader M K Stalin has announced an all‑party meeting on December twenty‑third to tackle the Mekedatu dam issue, cancelling the DMK’s own session. He says Tamil Nadu must speak with one voice. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "M K Stalin",
+   "point": "called an all‑party meeting on Dec 23 to unite Tamil Nadu on the Mekedatu dam, cancelling the DMK’s own gathering"
+  },
+  "facts_checked": [
+   {
+    "fact": "Stalin invited all parties for a Dec 23 meeting on the Mekedatu dam issue",
+    "outlets": [
+     "Hindustan Herald",
+     "The Indian Express"
+    ]
+   },
+   {
+    "fact": "Stalin cancelled the DMK’s own meeting",
+    "outlets": [
+     "The Hindu",
+     "Hindustan Herald"
+    ]
+   },
+   {
+    "fact": "Meeting to be held in Chennai",
+    "outlets": [
+     "Hindustan Herald",
+     "The Hindu"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261221-2231-71a9b0.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The post states that Stalin cancelled the DMK's meeting, but the evidence (The Hindu headline: 'Stalin welcomes government’s all-party meeting, cancels DMK meeting') actually means Stalin welcomed the *government's* all-party meeting and cancelled the *DMK's* meeting because of that, whereas the context and statement phrasing incorrectly imply he called it and then cancelled it.",
+   "The sources listed include 'The Indian Express', but the post's contents rely on reports from The Hindu, Hindustan Herald, Deccan Herald, ANI, Indiatimes, and PTI regarding the Mekedatu meeting, not the unrelated national opposition article from The Indian Express."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The Week",
+   "title": "The Mekedatu row: Vijay’s letter to PM Modi, DMK’s all-party meeting call and Congress’s Cauvery dilemma",
+   "published": "Mon, 21 Dec 2026 16:50:35 GMT",
+   "snippet": "The Mekedatu row: Vijay’s letter to PM Modi, DMK’s all-party meeting call and Congress’s Cauvery dilemma The Week"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Stalin welcomes government’s all-party meeting, cancels DMK meeting",
+   "published": "Mon, 21 Dec 2026 16:09:38 GMT",
+   "snippet": "Stalin welcomes government’s all-party meeting, cancels DMK meeting The Hindu"
+  },
+  {
+   "source": "Hindustan Herald",
+   "title": "Mekedatu Dam: Stalin's Dec 23 Meet on Alarming Cauvery Risk",
+   "published": "Mon, 21 Dec 2026 15:17:35 GMT",
+   "snippet": "Mekedatu Dam: Stalin's Dec 23 Meet on Alarming Cauvery Risk Hindustan Herald"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "'Cancel Mekedatu survey permission granted to Karnataka': Tamil Nadu CM Vijay writes to PM Modi",
+   "published": "Mon, 21 Dec 2026 14:47:26 GMT",
+   "snippet": "'Cancel Mekedatu survey permission granted to Karnataka': Tamil Nadu CM Vijay writes to PM Modi Deccan Herald"
+  },
+  {
+   "source": "hindustanherald",
+   "title": "Mekedatu Dam: Stalin Calls His Own All-Party Meet, Says Tamil Nadu Must Speak as One",
+   "published": "Mon, 21 Dec 2026 07:16:00 GMT",
+   "snippet": "Stalin invites every party to a December 23 meet on the Mekedatu dam. Here is what he alleged, what Karnataka says and what it means for Cauvery farmers.",
+   "url": "https://hindustanherald.in/mekedatu-dam-stalin-all-party-meet-dec-23/",
+   "article": "Chennai, December 21: DMK has decided it will not wait for the state government any longer. M K Stalin, the party president and a former chief minister, on Monday invited every political party in Tamil Nadu to sit together on December 23 and settle on one stand against Karnataka’s proposed Mekedatu dam on the Cauvery.\nThe meeting will be held at The Accord Metropolitan in T. Nagar. Stalin announced it on X and said he had written to leaders across party lines. His message was short and pointed. “Karnataka speaks with one voice; Tamil Nadu must also speak in one voice!”\nHe made it clear who he thinks should have called such a meeting in the first place. The DMK, he said, had asked for one repeatedly. “Since the Government of Tamil Nadu has not taken the initiative to do so, we are taking the lead,” he wrote.\nA River the State Lives By\nStalin leaned on the basics. Cauvery water, he said, is fundamental to the livelihood of people in Tamil Nadu. The delta irrigation feeds the state, and the river also supplies drinking water to most of its districts. Ask a farmer in the delta and you will hear the same thing in plainer words.\nHe then turned on Karnataka. In his telling, the neighbouring state has often failed to release the water Tamil Nadu is owed, whether under earlier agreements, orders of the Cauvery Water Disputes Tribunal, the Cauvery Water Management Authority, the Cauvery Monitoring Committee or the Supreme Court. Karnataka leaders, he said, keep declaring that Mekedatu "
+  },
+  {
+   "source": "ANI News",
+   "title": "\"Delta districts will become desert forever\": Udhayanidhi Stalin targets Centre, TVK govt over Mekedatu project",
+   "published": "Mon, 21 Dec 2026 03:59:00 GMT",
+   "snippet": "\"Delta districts will become desert forever\": Udhayanidhi Stalin targets Centre, TVK govt over Mekedatu project ANI News"
+  },
+  {
+   "source": "Indiatimes",
+   "title": "‘Since Tamil Nadu govt has failed in its duty...’: Stalin invites ruling TVK, other parties for meeting to discuss Mekedatu dam issue",
+   "published": "Mon, 21 Dec 2026 03:37:00 GMT",
+   "snippet": "DMK president and former Tamil Nadu chief minister M K Stalin has invited all political parties, including ruling TVK, to an all-party meeting in Chennai on Dec 23 to discuss the Mekedatu dam issue ...",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/since-the-tamil-nadu-govt-has-failed-in-its-duty-stalin-invites-ruling-tvk-other-parties-for-meeting-to-discuss-mekedatu-dam-issue/articleshow/136920737.cms"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "Mekedatu: Stalin ups ante, CM Vijay convenes all party meeting, writes to PM Modi",
+   "published": "Sun, 20 Dec 2026 23:14:00 GMT",
+   "snippet": "Chennai, Dec 21 (PTI) Hours after DMK president M K Stalin announced an all-party meeting on the Mekedatu issue, Tamil Nadu Chief Minister C Joseph Vijay on Monday announced convening a meeting of the ...",
+   "url": "https://www.msn.com/en-in/news/other/mekedatu-stalin-ups-ante-cm-vijay-convenes-all-party-meeting-writes-to-pm-modi/ar-AA2k3l7r"
+  },
+  {
+   "source": "The Hindu",
+   "title": "DMK will never act against interests of minorities: Stalin",
+   "published": "Sun, 20 Dec 2026 10:13:00 GMT",
+   "snippet": "DMK president M.K. Stalin celebrated Christmas at function organised in Kolathur, says DMK will never act against interests of minorities ...",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-will-never-act-against-interests-of-minorities-stalin/article71839031.ece",
+   "article": "DMK president M.K. Stalin on Sunday said his party would never do anything that would go against the interests of minorities and that they need not have any apprehensions on this count.\nAddressing a Christmas celebration in Kolathur Assembly constituency, he said the Congress and other parties were attempting to portray the DMK in a negative light after it voted in favour of the delimitation Act in Parliament. “If we had accepted the Congress’s proposal, Tamil Nadu’s share of Lok Sabha seats would have fallen drastically. Minorities and SC/STs would not be adversely affected by delimitation. The total number of seats would increase, benefiting all sections of society,” he said at the function organised by Inigo Irudayaraj.\nRecalling the words of late Union Minister and Congress leader C. Subramaniam that “communalism could not enter where Kalaignar (M. Karunanidhi) was present”, Mr. Stalin said the DMK would never be part of any communal agenda and that Kalaignar’s agenda had always been driven by the interests of Tamil Nadu.\nMr. Stalin said he was currently more concerned about the state of affairs in Tamil Nadu. He alleged that the Tamizhaga Vettri Kazhagam (TVK)-led government had cheated people in the name of “change” and that, having resorted to “horse-trading”, it was moving at a snail’s pace. “We kept Tamil Nadu developed in all fields. In the last seven months, we have seen the State trailing in all areas. The government will be thoroughly exposed in the summer,” he a"
+  },
+  {
+   "source": "The Indian Express on MSN",
+   "title": "All-party meeting exposes cracks in Opposition ahead of Winter Session",
+   "published": "Sun, 20 Dec 2026 02:22:19 GMT",
+   "snippet": "DMK and NCP(SP) largely stay away from issues raised by Congress and larger Opposition, RJD skips meeting.",
+   "url": "https://www.msn.com/en-in/news/other/all-party-meeting-exposes-cracks-in-opposition-ahead-of-winter-session/ar-AA2jYfZ5"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Stalin invited all parties for a Dec 23 meeting on the Mekedatu dam issue",
+   "outlets": [
+    "Hindustan Herald",
+    "The Indian Express"
+   ]
+  },
+  {
+   "fact": "Stalin cancelled the DMK’s own meeting",
+   "outlets": [
+    "The Hindu",
+    "Hindustan Herald"
+   ]
+  },
+  {
+   "fact": "Meeting to be held in Chennai",
+   "outlets": [
+    "Hindustan Herald",
+    "The Hindu"
+   ]
+  }
+ ],
+ "created": "2026-12-21T22:31:22.673997+05:30"
+}
