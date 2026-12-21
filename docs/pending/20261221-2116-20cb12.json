@@ -1,0 +1,148 @@
+{
+ "id": "20261221-2116-20cb12",
+ "title": "Gold Rates Today, December 21: Coin Vs Gold Bar Vs Jewellery Prices In Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad And Kochi",
+ "category": "Business",
+ "score": 90,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News business: 5+ outlets, 7.8h old"
+ ],
+ "caption": "Gold rates for coins, bars and jewellery are out for the major Indian metros today.\n\nKnowing the spread helps you decide whether to buy a coin, a bar or a piece of jewellery and avoid surprise making charges.\n\nWhich gold form are you eyeing this season?\nSources: NDTV Profit, Forbes, Mint\n#trendwala #GoldRates #IndiaFinance #Bengaluru #Chennai #Mumbai #Delhi #Hyderabad #Kochi #InvestSmart #PreciousMetals",
+ "image": "docs/cards/20261221-2116-20cb12.png",
+ "card": {
+  "category": "Business",
+  "sensitive": false,
+  "date": "21 Dec 2026",
+  "sticker_label": "Gold price snapshot",
+  "sticker_value": "",
+  "headline": "[Gold] Rates Today Across Major Indian Cities",
+  "context": "Coins are cheapest, bars cost more and jewellery carries extra making charges in Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad and Kochi.",
+  "take": "Gold’s still pricey – check rates before you splurge on bling.",
+  "sources": "NDTV Profit, Forbes, Mint",
+  "caption": "Gold rates for coins, bars and jewellery are out for the major Indian metros today.\n\nKnowing the spread helps you decide whether to buy a coin, a bar or a piece of jewellery and avoid surprise making charges.\n\nWhich gold form are you eyeing this season?\nSources: NDTV Profit, Forbes, Mint\n#trendwala #GoldRates #IndiaFinance #Bengaluru #Chennai #Mumbai #Delhi #Hyderabad #Kochi #InvestSmart #PreciousMetals",
+  "image_prompt": "A bright jeweller's shop interior with gold bars, gold coins in trays and ornate jewellery displayed on velvet. The city skyline is visible through a large window in the background. Shot in natural light, shallow depth of field, the gold items are in the upper‑middle of the frame, people only seen as distant silhouettes.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from across India – today’s gold rates are out. Coins are the cheapest, bars sit higher and jewellery adds making charges. Prices differ in Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad and Kochi. Stay sharp on your spend. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Coin price lower than bar price across listed cities",
+    "outlets": [
+     "NDTV Profit",
+     "Mint"
+    ]
+   },
+   {
+    "fact": "Jewellery prices include making charges",
+    "outlets": [
+     "NDTV Profit",
+     "Forbes"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261221-2116-20cb12.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "NDTV Profit",
+   "title": "Gold Rates Today, December 21: Coin Vs Gold Bar Vs Jewellery Prices In Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad And Kochi",
+   "published": "Mon, 21 Dec 2026 07:57:44 GMT",
+   "snippet": "Gold Rates Today, December 21: Coin Vs Gold Bar Vs Jewellery Prices In Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad And Kochi NDTV Profit"
+  },
+  {
+   "source": "NDTV Profit",
+   "title": "Gold Rate Today In Maharashtra, December 21: Check 18K, 22K And 24K Gold Prices In Mumbai, Pune, Nagpur And Other Cities",
+   "published": "Mon, 21 Dec 2026 02:27:08 GMT",
+   "snippet": "Gold Rate Today In Maharashtra, December 21: Check 18K, 22K And 24K Gold Prices In Mumbai, Pune, Nagpur And Other Cities NDTV Profit"
+  },
+  {
+   "source": "NDTV Profit",
+   "title": "Gold Rate Today, December 21: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities",
+   "published": "Mon, 21 Dec 2026 01:42:17 GMT",
+   "snippet": "Gold Rate Today, December 21: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities NDTV Profit"
+  },
+  {
+   "source": "Forbes",
+   "title": "Gold Rate Today In Bangalore: December 21, 2026",
+   "published": "Mon, 21 Dec 2026 01:35:00 GMT",
+   "snippet": "The price of gold differs across cities and states within India. Forbes Advisor has put together the gold price of one and 10 grams of 24-Carat and 22-Carat pure gold in Bangalore today, as of 9:35 am ...",
+   "url": "https://www.forbes.com/advisor/in/investing/gold/gold-rate-in-india/bangalore/"
+  },
+  {
+   "source": "Forbes",
+   "title": "Gold Rate Today In Mumbai: December 21, 2026",
+   "published": "Mon, 21 Dec 2026 01:35:00 GMT",
+   "snippet": "Retailers sell gold jewelry and coins upon full payment, or through gold saving schemes which involve individuals to pay a monthly fee without interest for a specific tenure, and jewelers pay the last ...",
+   "url": "https://www.forbes.com/advisor/in/investing/gold/gold-rate-in-india/mumbai/"
+  },
+  {
+   "source": "NDTV Profit on MSN",
+   "title": "Gold rates today: Coin vs gold bar vs jewellery prices in Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad and Kochi",
+   "published": "Sun, 20 Dec 2026 23:57:44 GMT",
+   "snippet": "Check today's gold coin, bar and jewellery prices in Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad and Kochi, with GST and making charges worked out.",
+   "url": "https://www.msn.com/en-in/money/economy/gold-rates-today-coin-vs-gold-bar-vs-jewellery-prices-in-bengaluru-chennai-mumbai-pune-delhi-hyderabad-and-kochi/ar-AA2k1Tis"
+  },
+  {
+   "source": "Mint on MSN",
+   "title": "Gold, silver prices today, 21 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi",
+   "published": "Sun, 20 Dec 2026 21:20:35 GMT",
+   "snippet": "Gold, silver prices today, 21 December 2026: Check retail prices of 18K, 22K and 24K gold and 999 Fine silver in your cities — Delhi, Chennai, Ahmedabad, Mumbai, Bengaluru, Hyderabad, Kolkata and ...",
+   "url": "https://www.msn.com/en-in/news/other/gold-silver-prices-today-21-december-check-retail-rates-of-24k-22k-18k-gold-999-fine-silver-chennai-mumbai-delhi/ar-AA2k1Ayu"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Silver Price Today in kolkata",
+   "published": "Sun, 20 Dec 2026 18:05:00 GMT",
+   "snippet": "The silver rate in Kolkata today is updated daily based on international commodity markets, currency rates, and local demand.",
+   "url": "https://timesofindia.indiatimes.com/business/silver-rates-today/silver-price-in-kolkata"
+  },
+  {
+   "source": "NDTV",
+   "title": "Gold Rates",
+   "published": "Sat, 19 Dec 2026 16:00:00 GMT",
+   "snippet": "Find Gold Rates Latest News, Videos & Pictures on Gold Rates and see latest updates, news, information from NDTV.COM. Explore more on Gold Rates.",
+   "url": "https://www.ndtv.com/topic/gold-rates"
+  },
+  {
+   "source": "gadgets360",
+   "title": "Gold Rate in Bangalore",
+   "published": "Sat, 19 Dec 2026 16:00:00 GMT",
+   "snippet": "* Gold rates are reflective of market trends and interest rates. They do not include GST, TCS and other levies. For the latest and exact prices contact your local jeweller. Making charges may apply.",
+   "url": "https://www.gadgets360.com/finance/gold-rate-in-bangalore"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Coin price lower than bar price across listed cities",
+   "outlets": [
+    "NDTV Profit",
+    "Mint"
+   ]
+  },
+  {
+   "fact": "Jewellery prices include making charges",
+   "outlets": [
+    "NDTV Profit",
+    "Forbes"
+   ]
+  }
+ ],
+ "created": "2026-12-21T21:16:22.917830+05:30"
+}
