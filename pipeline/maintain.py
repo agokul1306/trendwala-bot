@@ -21,5 +21,10 @@ elif action == "evidence":
 elif action == "groqtest":
     sys.path.insert(0, os.path.dirname(__file__)); import writer
     print("GROQ key present:", bool(os.environ.get("GROQ_API_KEY")))
+    try:
+        ms = requests.get("https://api.groq.com/openai/v1/models", timeout=30,
+                          headers={"Authorization": f"Bearer {os.environ.get('GROQ_API_KEY','')}"}).json()
+        print("GROQ models:", sorted(m["id"] for m in ms.get("data", [])))
+    except Exception as e: print("GROQ models error:", e)
     try: print("GROQ reply:", writer._groq('Return {"ok": true, "model": "say hi"}')[:200])
     except Exception as e: print("GROQ error:", str(e)[:300])
