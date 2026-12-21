@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:23:30.436279+05:30",
+ "updated": "2026-12-21T23:07:45.259887+05:30",
  "posts_analysed": 21,
  "category_rank": [
   "Cinema (2 posts)",
@@ -13,7 +13,7 @@
  ],
  "category_weight": {
   "India": 1.3,
-  "World": 0.98,
+  "World": 0.96,
   "Tamil Nadu": 0.8
  },
  "best_hours_ist": [
@@ -25,8 +25,8 @@
   {
    "name": "Reel",
    "posts": 19,
-   "avg_reach": 69,
-   "avg_value": 69,
+   "avg_reach": 72,
+   "avg_value": 72,
    "shares": 0,
    "saves": 0
   },
@@ -51,8 +51,8 @@
   {
    "name": "statement",
    "posts": 7,
-   "avg_reach": 68,
-   "avg_value": 68,
+   "avg_reach": 71,
+   "avg_value": 71,
    "shares": 0,
    "saves": 0
   },
@@ -85,32 +85,32 @@
   {
    "name": "Politics",
    "posts": 2,
-   "avg_reach": 96,
-   "avg_value": 96,
+   "avg_reach": 97,
+   "avg_value": 97,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "World",
    "posts": 7,
-   "avg_reach": 61,
-   "avg_value": 61,
+   "avg_reach": 62,
+   "avg_value": 62,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Tamil Nadu",
    "posts": 3,
-   "avg_reach": 44,
-   "avg_value": 44,
+   "avg_reach": 47,
+   "avg_value": 47,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Other",
    "posts": 2,
-   "avg_reach": 8,
-   "avg_value": 8,
+   "avg_reach": 24,
+   "avg_value": 24,
    "shares": 0,
    "saves": 0
   },
@@ -135,24 +135,24 @@
   {
    "name": "09-12",
    "posts": 3,
-   "avg_reach": 90,
-   "avg_value": 90,
+   "avg_reach": 91,
+   "avg_value": 91,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "12-15",
    "posts": 7,
-   "avg_reach": 82,
-   "avg_value": 82,
+   "avg_reach": 83,
+   "avg_value": 83,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "15-18",
    "posts": 5,
-   "avg_reach": 66,
-   "avg_value": 66,
+   "avg_reach": 74,
+   "avg_value": 74,
    "shares": 0,
    "saves": 0
   },
@@ -167,8 +167,8 @@
   {
    "name": "18-21",
    "posts": 3,
-   "avg_reach": 0,
-   "avg_value": 0,
+   "avg_reach": 2,
+   "avg_value": 2,
    "shares": 0,
    "saves": 0
   }
@@ -181,19 +181,31 @@
   "India & Pak summon diplomats"
  ],
  "weak_headlines": [
-  "CM C. Joseph Vijay announced an all‑party meeting for 28 December at K",
+  "Gold Rates Today Across Major Indian Cities",
   "Kohli and Gill hit twin tons as India seal ODI series",
   "Trump threatens to pull US troops from South Korea"
  ],
  "notes": [
-  "Breaking posts get 20.2x the response of others."
+  "Breaking posts get 6.3x the response of others."
  ],
- "competitor_lessons": [],
- "caption_style": "",
- "post_review_changes": [],
+ "competitor_lessons": [
+  "Post reels during the two peak windows (21‑24 IST and 06‑09 IST) that top competitors use, focusing on early‑morning and late‑night slots for maximum reach.",
+  "Keep captions concise (~100 characters), add 2‑3 emojis and limit hashtags to 1‑2, mirroring Sarath’s style that drives higher engagement.",
+  "Introduce a mix of formats: add occasional image or carousel posts alongside reels, since carousel content yields the highest likes for competitors.",
+  "Lead with a strong hook about breaking news—politics, crime, tech or sports—within the first line, matching competitor’s headline‑driven approach to capture scroll."
+ ],
+ "caption_style": "Use short, hook‑first captions with 2‑3 emojis, a single clear hashtag, and a conversational tone that feels urgent and relatable.",
+ "post_review_changes": [
+  "Schedule reels for 06‑09 IST or 21‑24 IST peak windows.",
+  "Schedule reels for 21‑24 IST or 06‑09 IST to boost reach",
+  "Post similar breaking cinema reels in peak windows (21‑24 IST) for even higher reach.",
+  "Post during 06‑09 IST early‑morning peak window",
+  "Schedule reels for peak windows 06‑09 IST or 21‑24 IST",
+  "Schedule reels for 06‑09 IST or 21‑24 IST peak windows"
+ ],
  "next_steps": [
-  "Post 3 short Tamil Nadu breaking news Reels between 6 PM and 9 PM to kickstart the Instagram algorithm with high-interest regional updates.",
-  "Add 5-8 targeted Tamil trending hashtags like #TamilNews and #Chennai to captions to boost discoverability on Explore for fresh accounts.",
-  "Publish 1 viral Kollywood cinema update with bold on-screen Tamil text in the first 2 seconds to hook viewers and increase Reel watch time."
+  "Post 2 extra Cinema Reels between 9 AM and 12 PM because that category and time window currently yield the highest average reach.",
+  "Reduce general World news posts and focus more on breaking local stories since breaking updates drive 6.3x more response from audiences.",
+  "Add 2 targeted local Tamil Nadu hashtags and concise 100-character captions to improve discovery while keeping the automated Reel format consistent."
  ]
 }
