@@ -76,7 +76,8 @@ def build_media(pid, card, img, focus, brk, credit):
         print(f"[reel] failed, card only: {e}")
         return None
 
-MIN_OUTLETS = int(os.environ.get("MIN_OUTLETS", "3"))   # a story must be covered by this many outlets
+MIN_OUTLETS = int(os.environ.get("MIN_OUTLETS", "3"))
+MIN_OUTLETS_TN = int(os.environ.get("MIN_OUTLETS_TN", "2"))  # local TN news is covered by fewer outlets; each fact still needs 2   # a story must be covered by this many outlets
 SKIPPED = os.path.join(ROOT, "state", "skipped.json")
 
 def remember_skip(p, now):
@@ -92,8 +93,8 @@ def make_card(p, now, hist):
     outlets = {e["source"] for e in ev}
     if p.get("manual"):                    # you sent this story yourself: your note counts as a source
         ev.append({"source": "Trendwala team", "title": p["title"], "snippet": p["title"]})
-    elif len(outlets) < MIN_OUTLETS:
-        print(f"[skip] {p['title']}: only {len(outlets)} outlet(s), need {MIN_OUTLETS}"); remember_skip(p, now); return None
+    elif len(outlets) < (MIN_OUTLETS_TN if (p.get("category") == "Tamil Nadu") else MIN_OUTLETS):
+        print(f"[skip] {p['title']}: only {len(outlets)} outlet(s), need {MIN_OUTLETS_TN if p.get('category') == 'Tamil Nadu' else MIN_OUTLETS}"); remember_skip(p, now); return None
     card = writer.write(p, ev, now.strftime("%d %b %Y"))
     if "skip" in card:
         print(f"[skip] {p['title']}: {card['skip']}"); remember_skip(p, now); return None
@@ -124,7 +125,7 @@ def make_card(p, now, hist):
             "focus": list(focus),
             "facts_checked": card.get("facts_checked", []), "created": now.isoformat()}
     save(os.path.join(PENDING, pid + ".json"), meta)
-    hist.append({"id": pid, "title": p["title"], "query": p["search_query"], "created": now.isoformat()})
+    hist.append({"id": pid, "title": p["title"], "query": p["search_query"], "category": card["category"], "created": now.isoformat()})
     print(f"[made] {pid} {p['title']}")
     return pid
 

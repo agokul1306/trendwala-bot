@@ -30,7 +30,7 @@ THRESHOLD = int(os.environ.get("BREAKING_SCORE", "70"))
 QUIET_DAY_THRESHOLD = int(os.environ.get("QUIET_DAY_SCORE", "55"))
 QUIET_DAY_HOURS = float(os.environ.get("QUIET_DAY_HOURS", "4"))
 MIN_GAP_MIN = int(os.environ.get("MIN_GAP_MIN", "40"))
-PRIORITY_BOOST = int(os.environ.get("TN_BOOST", "18"))    # Tamil Nadu is the page's main focus
+PRIORITY_BOOST = int(os.environ.get("TN_BOOST", "30"))    # Tamil Nadu is the page's main focus
 MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "16"))
 # Keep slots for the evening peak (best reach 6 PM - midnight): before 6 PM use at most this many
 DAYTIME_CAP = int(os.environ.get("DAYTIME_CAP", "9"))
@@ -125,6 +125,8 @@ def collect(now, memory):
 
     # 2. Google News sections: how widely covered and how fresh
     section_cat = {"tamil_nadu": "Tamil Nadu", "chennai": "Tamil Nadu", "tn_hindu": "Tamil Nadu",
+                   "tn_tamil": "Tamil Nadu", "chennai_tamil": "Tamil Nadu", "tn_districts": "Tamil Nadu",
+                   "tn_politics": "Tamil Nadu",
                    "india_top": None, "kollywood": "Cinema", "entertainment": "Cinema", "sports": "Sports",
                    "tech": "Tech", "business": "Business", "viral": "Viral", "world": "World"}
     for feed, cat in section_cat.items():
@@ -143,8 +145,7 @@ def collect(now, memory):
             elif age < 3: pts += 8
             if feed == "india_top": pts += 5            # top of India front page
             ecat = cat
-            if cat == "Tamil Nadu" or re.search(r"tamil nadu|chennai|madurai|coimbatore|trichy|salem|"
-                                                 r"tirunelveli|kollywood|stalin|vijay|tvk|dmk|aiadmk", title.lower()):
+            if cat == "Tamil Nadu" or TN_RE.search(title.lower()):
                 pts += PRIORITY_BOOST; ecat = ecat or "Tamil Nadu"
             if feed == "tn_hindu" and n_out == 1: pts += 15   # single-outlet feed: judge by freshness
             add(title, " ".join(list(words(title))[:6]) or title, pts,
@@ -158,6 +159,15 @@ def collect(now, memory):
         out.append({**f, "score": score})
     out.sort(key=lambda x: -x["score"])
     return out
+
+
+TN_RE = re.compile(r"tamil nadu|\btn\b|chennai|madurai|coimbatore|trichy|tiruchi|salem|tirunelveli|erode|vellore|"
+                   r"tiruppur|tirupur|thoothukudi|tuticorin|kanyakumari|nilgiris|ooty|kanchipuram|chengalpattu|"
+                   r"tambaram|hosur|cuddalore|thanjavur|karur|dindigul|puducherry|kollywood|stalin|udhayanidhi|"
+                   r"palaniswami|\beps\b|annamalai|seeman|\bntk\b|kanimozhi|vijay|\btvk\b|\bdmk\b|aiadmk|"
+                   r"தமிழ|சென்னை|மதுரை|கோவை|திருச்சி")
+TN_EVERY = int(os.environ.get("TN_EVERY", "2"))   # if the last TN_EVERY posts were not TN, a TN story gets priority
+TN_MARGIN = 15                                     # ...as long as it is within this many points of the bar
 
 
 def category_boost(cat):
@@ -209,6 +219,12 @@ def main():
         print(f"[radar] no card: {reason}"); return
 
     best = fresh[0]
+    recent_cats = [h.get("category") for h in sorted(hist, key=lambda h: h["created"])[-TN_EVERY:]]
+    if best.get("cat_hint") != "Tamil Nadu" and recent_cats and "Tamil Nadu" not in recent_cats:
+        tn = [c for c in fresh if c.get("cat_hint") == "Tamil Nadu" and c["score"] >= bar - TN_MARGIN]
+        if tn:
+            print(f"[radar] Tamil Nadu first: picking '{tn[0]['title'][:60]}' over '{best['title'][:60]}'")
+            best = tn[0]
     print(f"[radar] BREAKOUT {best['score']}: {best['title']}")
     out = os.environ.get("GITHUB_OUTPUT")
     payload = {"title": best["title"], "search_query": best["search_query"],

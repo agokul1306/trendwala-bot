@@ -7,11 +7,19 @@ GN = "hl=en-IN&gl=IN&ceid=IN:en"
 def _search(q):
     return f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:1d')}&{GN}"
 
+GN_TA = "hl=ta&gl=IN&ceid=IN:ta"   # Google News, Tamil edition
+def _search_ta(q):
+    return f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:1d')}&{GN_TA}"
+
 FEEDS = {
     "google_trends_in": "https://trends.google.com/trending/rss?geo=IN",
     "tamil_nadu": _search("Tamil Nadu"),
     "chennai": _search("Chennai"),
     "tn_hindu": "https://www.thehindu.com/news/national/tamil-nadu/feeder/default.rss",
+    "tn_tamil": _search_ta("தமிழ்நாடு"),
+    "chennai_tamil": _search_ta("சென்னை"),
+    "tn_districts": _search("Madurai OR Coimbatore OR Trichy OR Salem OR Tirunelveli OR Erode OR Vellore OR Tiruppur OR Thoothukudi"),
+    "tn_politics": _search("DMK OR AIADMK OR TVK OR Stalin OR Udhayanidhi OR Palaniswami OR Annamalai OR Seeman"),
     "kollywood": _search("Tamil cinema OR Kollywood"),
     "viral": _search("viral video India"),
     "india_top": f"https://news.google.com/rss?{GN}",
