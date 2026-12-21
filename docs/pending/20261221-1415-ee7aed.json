@@ -1,0 +1,200 @@
+{
+ "id": "20261221-1415-ee7aed",
+ "title": "Bangladesh Shields Army With Special Border Power Ahead Of Sheikh Hasina's Return",
+ "category": "World",
+ "score": 92,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 1.6h old",
+  "Google News world: 5+ outlets, 1.6h old"
+ ],
+ "caption": "Bangladesh has expanded the executive magistracy powers of army officers serving with its Border Guard forces, authorising them to arrest suspects and disperse unlawful crowds nationwide.\n\nThe decision comes after severe political violence erupted over the weekend in Gopalganj and Madaripur districts, leaving at least nine people dead and nearly a hundred injured as ousted Prime Minister Sheikh Hasina signals plans to return from exile.\n\nHow do you see this political crisis impacting regional stability in South Asia?\n\nSources: Hindustan Times, NDTV, Moneycontrol\n\n#trendwala #bangladesh #sheikhhasina #dhaka #worldnews #southasia #politics #borderguard #internationalnews",
+ "image": "docs/cards/20261221-1415-ee7aed.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "21 Dec 2026",
+  "sticker_label": "Killed in unrest",
+  "sticker_value": "9 Dead",
+  "headline": "Bangladesh grants [army border powers] amid Hasina return buzz",
+  "context": "Clashes between security forces and Hasina supporters killed nine people. Army officers now have arrest powers nationwide.",
+  "take": "Rising political unrest along the border presents a major security test for the region.",
+  "sources": "Hindustan Times, NDTV, Moneycontrol",
+  "template": "statement",
+  "statement": {
+   "who": "Bangladesh Government",
+   "point": "Granted executive magistracy powers to army officers in border forces to arrest and disperse crowds."
+  },
+  "score": {},
+  "poster": {},
+  "caption": "Bangladesh has expanded the executive magistracy powers of army officers serving with its Border Guard forces, authorising them to arrest suspects and disperse unlawful crowds nationwide.\n\nThe decision comes after severe political violence erupted over the weekend in Gopalganj and Madaripur districts, leaving at least nine people dead and nearly a hundred injured as ousted Prime Minister Sheikh Hasina signals plans to return from exile.\n\nHow do you see this political crisis impacting regional stability in South Asia?\n\nSources: Hindustan Times, NDTV, Moneycontrol\n\n#trendwala #bangladesh #sheikhhasina #dhaka #worldnews #southasia #politics #borderguard #internationalnews",
+  "image_prompt": "A high-angle press photograph of a quiet, heavily guarded border checkpoint area at dusk with floodlights illuminating metallic guard booths and steel barricades. Distant silhouettes of security personnel seen from behind. Shallow depth of field, natural lighting, realistic 35mm news photo style. No faces, no logos, no flags, no text.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Tensions rise in Bangladesh as the government grants sweeping magistracy powers to army border guards following clashes that left nine people dead. Follow Trendwala for more.",
+  "facts_checked": [
+   {
+    "fact": "Army officers serving with Border Guard Bangladesh granted executive magistracy powers nationwide",
+    "outlets": [
+     "Hindustan Times",
+     "Moneycontrol"
+    ]
+   },
+   {
+    "fact": "Weekend clashes between supporters and security forces killed at least nine people",
+    "outlets": [
+     "Hindustan Times",
+     "NDTV"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261221-1415-ee7aed.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Firstpost",
+   "title": "Bangladesh gives army powers to arrest, open fire at crowds as Hasina supporters take to the streets",
+   "published": "Mon, 21 Dec 2026 08:26:26 GMT",
+   "snippet": "Bangladesh gives army powers to arrest, open fire at crowds as Hasina supporters take to the streets Firstpost"
+  },
+  {
+   "source": "Times Now",
+   "title": "Bangladesh Unrest: Rahman Govt Grants Magistracy Powers To Paramilitary Forces Amid Hasina Return Buzz",
+   "published": "Mon, 21 Dec 2026 08:06:26 GMT",
+   "snippet": "Bangladesh Unrest: Rahman Govt Grants Magistracy Powers To Paramilitary Forces Amid Hasina Return Buzz Times Now"
+  },
+  {
+   "source": "News18",
+   "title": "Bangladesh Tightens Security, Expands Army Powers Amid Unrest Ahead Of Sheikh Hasina's Possible Return",
+   "published": "Mon, 21 Dec 2026 07:57:25 GMT",
+   "snippet": "Bangladesh Tightens Security, Expands Army Powers Amid Unrest Ahead Of Sheikh Hasina's Possible Return News18"
+  },
+  {
+   "source": "Business Recorder",
+   "title": "Kuhnemann hamstring adds to Australia's injury woes",
+   "published": "Mon, 21 Dec 2026 07:32:43 GMT",
+   "snippet": "Kuhnemann hamstring adds to Australia's injury woes Business Recorder"
+  },
+  {
+   "source": "NDTV",
+   "title": "Bangladesh Shields Army With Special Border Power Ahead Of Sheikh Hasina's Return",
+   "published": "Mon, 21 Dec 2026 07:08:47 GMT",
+   "snippet": "Bangladesh Shields Army With Special Border Power Ahead Of Sheikh Hasina's Return NDTV"
+  },
+  {
+   "source": "News9live",
+   "title": "Bangladesh unrest: Border Guard Bangladesh officers given sweeping powers amid fears of Sheikh Hasina’s return",
+   "published": "Mon, 21 Dec 2026 06:52:11 GMT",
+   "snippet": "Bangladesh unrest: Border Guard Bangladesh officers given sweeping powers amid fears of Sheikh Hasina’s return News9live"
+  },
+  {
+   "source": "Hiru News",
+   "title": "Bangladesh tightens security ahead of Hasina's possible return",
+   "published": "Mon, 21 Dec 2026 06:35:49 GMT",
+   "snippet": "Bangladesh tightens security ahead of Hasina's possible return Hiru News"
+  },
+  {
+   "source": "Internazionale",
+   "title": "Bangladesh tightens security ahead of Hasina’s possible return",
+   "published": "Mon, 21 Dec 2026 06:01:03 GMT",
+   "snippet": "Bangladesh tightens security ahead of Hasina’s possible return Internazionale"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Bangladesh unrest: Army officers serving with paramilitary BGB granted sweeping magistracy powers",
+   "published": "Mon, 21 Dec 2026 04:24:56 GMT",
+   "snippet": "Bangladesh unrest: Army officers serving with paramilitary BGB granted sweeping magistracy powers The Hindu"
+  },
+  {
+   "source": "Latin Times",
+   "title": "Deadly Bangladesh lockdown protests leave government and Hasina's camp offering sharply different accounts",
+   "published": "Mon, 21 Dec 2026 01:52:16 GMT",
+   "snippet": "Deadly Bangladesh lockdown protests leave government and Hasina's camp offering sharply different accounts Latin Times"
+  },
+  {
+   "source": "Moneycontrol",
+   "title": "Army gets sweeping powers, India border fortified after deadly clashses: How Bangladesh is preparing for Sheikh Hasina's return",
+   "published": "Mon, 21 Dec 2026 00:24:00 GMT",
+   "snippet": "Bangladesh has expanded the policing powers of army officers serving with its border force after deadly clashes involving Sheikh Hasina's supporters left at least nine people dead.",
+   "url": "https://www.moneycontrol.com/world/army-gets-sweeping-powers-india-border-fortified-after-deadly-clashses-how-bangladesh-is-preparing-for-sheikh-hasina-s-return-article-14108368.html"
+  },
+  {
+   "source": "NDTV on MSN",
+   "title": "Bangladesh shields army with special border power ahead of Sheikh Hasina's return",
+   "published": "Sun, 20 Dec 2026 23:11:47 GMT",
+   "snippet": "The move comes after clashes over the weekend between supporters of Hasina's Awami League and security forces in the districts of Gopalganj -- her political stronghold -- and neighbouring Madaripur ki ...",
+   "url": "https://www.msn.com/en-in/news/other/bangladesh-shields-army-with-special-border-power-ahead-of-sheikh-hasinas-return/ar-AA2k1kqu"
+  },
+  {
+   "source": "Business Recorder",
+   "title": "Pakistan’s strong rupee is weakening its trade balance",
+   "published": "Sun, 20 Dec 2026 22:12:09 GMT",
+   "snippet": "Pakistan’s strong rupee is weakening its trade balance Business Recorder"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Bangladesh tightens security ahead of Hasina's possible return",
+   "published": "Sun, 20 Dec 2026 21:56:00 GMT",
+   "snippet": "DHAKA, - Bangladesh has expanded the policing powers of army officers serving in its border force, as authorities tighten security after deadly clashes involving supporters of ousted Prime Minister ...",
+   "url": "https://www.hindustantimes.com/world-news/us-news/bangladesh-tightens-security-ahead-of-hasina-s-possible-return-101797832577554.html",
+   "article": "Bangladesh tightens security ahead of Hasina's possible return\nBANGLADESH-POLITICS/HASINA (PIX):Bangladesh tightens security ahead of Hasina's possible return\n* Army officers serving with BGB gain nationwide magistracy powers through June 19, 2027\n* Saturday clashes in Gopalganj and Madaripur kill at least 9 and injure nearly 100\n* Hasina says she intends to return by December 31 from India\nDHAKA, - Bangladesh has expanded the policing powers of army officers serving in its border force, as authorities tighten security after deadly clashes involving supporters of ousted Prime Minister Sheikh Hasina ahead of her possible return from India.\nThe move comes after clashes on Saturday between supporters of Hasina's Awami League and security forces in the districts of Gopalganj — her political stronghold — and neighbouring Madaripur killed at least 9 people and injured nearly 100, many with gunshot wounds, according to police and hospital officials.\nThe Ministry of Public Administration on Sunday issued a notification authorising army officers of the rank of captain and above serving with Border Guard Bangladesh to exercise executive magistracy powers nationwide from December 20 until June 19, 2027, according to a copy of the notice reviewed by Reuters.\nThe powers allow officers to order unlawful gatherings to disperse, use force if demonstrators refuse to comply, and arrest or detain those involved. Under the Code of Criminal Procedure, executive magistrates can also authorise the "
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "Bangladesh on edge as Hasina's return plans trigger deadly clashes, 9 killed",
+   "published": "Sun, 20 Dec 2026 20:50:23 GMT",
+   "snippet": "Sheikh Hasina has accused the Tarique Rahman government of orchestrating a 'massacre', as Bangladesh deploys additional border troops, expands security forces' powers amid a five-day nationwide ...",
+   "url": "https://www.msn.com/en-in/news/other/bangladesh-on-edge-as-hasinas-return-plans-trigger-deadly-clashes-9-killed/ar-AA2k1od5"
+  },
+  {
+   "source": "Zoom News",
+   "title": "Sheikh Hasina Issues Stern Warning to Government Over Recent Violent Clashes",
+   "published": "Sun, 20 Dec 2026 15:10:55 GMT",
+   "snippet": "Sheikh Hasina Issues Stern Warning to Government Over Recent Violent Clashes Zoom News"
+  },
+  {
+   "source": "https://www.indiagazette.com/",
+   "title": "Sheikh Hasina condemns Gopalganj, Madaripur violence, alleges 12 Awami League supporters killed",
+   "published": "Sun, 20 Dec 2026 10:42:00 GMT",
+   "snippet": "Sheikh Hasina condemns Gopalganj, Madaripur violence, alleges 12 Awami League supporters killed https://www.indiagazette.com/"
+  },
+  {
+   "source": "Outlook India",
+   "title": "Why Is Bangladesh Erupting Over Hasina’s Return? Clashes And Mass Arrests Explained",
+   "published": "Sun, 20 Dec 2026 10:37:00 GMT",
+   "snippet": "Deadly clashes, highway blockades, and 11,000 arrests have rocked Bangladesh as ousted PM Sheikh Hasina vows to return from India before December 31 without a passport.",
+   "url": "https://www.outlookindia.com/international/why-violence-spreading-bangladesh-sheikh-hasina-return-explainer",
+   "article": "Bangladesh has been rocked by street violence, road closures, and widespread arrests as supporters of the Awami League rally behind ousted leader Sheikh Hasina’s homecoming pledge.\nWith her passport revoked and a death penalty ruling hanging over her, Hasina lacks official clearance to fly home, while Dhaka insists she will only re-enter the country \"in handcuffs\".\nBangladesh has added extra troops and cameras at the border to stop a secret return, while Dhaka and India carefully handle talks over sending her back.\nPolitical violence has risen sharply across Bangladesh since November 2026 as former Prime Minister Sheikh Hasina’s promise to return from exile in India clashes with the government’s refusal to give her travel papers.\nThis standoff has triggered deadly street fights, highway blockades, and mass arrests. At least 17 people have died since November in unrest tied to her planned homecoming, raising fresh concerns about stability across the country and along the Indian border.\nRejected Passport And A Death Sentence\nThe latest wave of unrest began after Hasina’s party, the Awami League, called on supporters to take to the streets. The party has been banned from politics since Hasina fled to India during a student-led uprising in August 2024 that ended her 15-year rule.\nFollowing an 18-month interim administration led by Nobel laureate Muhammad Yunus, the Awami League was barred from contesting the February 2026 general election won by Tarique Rahman’s Bangladesh Nation"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Army officers serving with Border Guard Bangladesh granted executive magistracy powers nationwide",
+   "outlets": [
+    "Hindustan Times",
+    "Moneycontrol"
+   ]
+  },
+  {
+   "fact": "Weekend clashes between supporters and security forces killed at least nine people",
+   "outlets": [
+    "Hindustan Times",
+    "NDTV"
+   ]
+  }
+ ],
+ "created": "2026-12-21T14:15:46.987663+05:30"
+}
