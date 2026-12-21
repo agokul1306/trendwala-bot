@@ -1,0 +1,160 @@
+{
+ "id": "20261221-1615-a68e8d",
+ "title": "Flooding stalls recovery of missing miners after India coal mine blast",
+ "category": "India",
+ "score": 80,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.6h old"
+ ],
+ "caption": "At least 42 people have died in a coal mine blast in West Bengal. Rescue efforts are being hampered by flooding. \nWhat do you think can be done to prevent such tragedies? \nSources: Reuters, The Hindu, The New Indian Express\n#trendwala #minedisaster #india #westbengal",
+ "image": "docs/cards/20261221-1615-a68e8d.png",
+ "card": {
+  "category": "India",
+  "sensitive": true,
+  "date": "13 Dec 2026",
+  "sticker_label": "Death Toll",
+  "sticker_value": "42",
+  "headline": "[Mine Blast]",
+  "context": "Flooding hampers rescue efforts",
+  "take": "Rescue operations face challenges",
+  "sources": "Reuters, The Hindu",
+  "caption": "At least 42 people have died in a coal mine blast in West Bengal. Rescue efforts are being hampered by flooding. \nWhat do you think can be done to prevent such tragedies? \nSources: Reuters, The Hindu, The New Indian Express\n#trendwala #minedisaster #india #westbengal",
+  "image_prompt": "A coal mine with rescue workers and equipment in the background, under floodlights",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from West Bengal, forty-two people have died in a coal mine blast, follow Trendwala for more",
+  "template": "standard",
+  "facts_checked": [
+   {
+    "fact": "Death toll",
+    "outlets": [
+     "Reuters",
+     "The Hindu"
+    ]
+   },
+   {
+    "fact": "Flooding hampers rescue efforts",
+    "outlets": [
+     "The Hindu",
+     "The New Indian Express"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261221-1615-a68e8d.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The date in the post is incorrect, the blast occurred on December 13 but the evidence does not specify the post date, it only mentions the publication dates of the sources which are between December 20 and 21, 2026",
+   "The voiceover quote is not supported by the evidence, there is no such quote in the provided snippets or articles",
+   "The score field is null, but this is not necessarily a problem as it is not required to be filled",
+   "The poster and statement fields are null, but this is not necessarily a problem as they are not required to be filled",
+   "The evidence supports the death toll of 42, but also mentions that 36 bodies have been recovered, the post only mentions the death toll",
+   "The evidence mentions the rescue efforts are being hampered by flooding, toxic gases, and power restoration challenges, but the post only mentions flooding as a challenge"
+  ],
+  "by": "cloudflare"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "Reuters",
+   "title": "Flooding stalls recovery of missing miners after India coal mine blast",
+   "published": "Mon, 21 Dec 2026 10:10:39 GMT",
+   "snippet": "Flooding stalls recovery of missing miners after India coal mine blast Reuters"
+  },
+  {
+   "source": "The Independent",
+   "title": "Flooding halts search for missing workers as India mine blast toll reaches 50",
+   "published": "Mon, 21 Dec 2026 07:21:00 GMT",
+   "snippet": "Flooding halts search for missing workers as India mine blast toll reaches 50 The Independent"
+  },
+  {
+   "source": "Kyabram Free Press",
+   "title": "| Kyabram Free Press",
+   "published": "Mon, 21 Dec 2026 04:26:20 GMT",
+   "snippet": "| Kyabram Free Press Kyabram Free Press"
+  },
+  {
+   "source": "Internazionale",
+   "title": "Flooding stalls recovery of missing miners after India coal mine blast",
+   "published": "Mon, 21 Dec 2026 04:14:08 GMT",
+   "snippet": "Flooding stalls recovery of missing miners after India coal mine blast Internazionale"
+  },
+  {
+   "source": "TradingView",
+   "title": "Flooding stalls recovery of missing miners after India coal mine blast",
+   "published": "Mon, 21 Dec 2026 04:07:00 GMT",
+   "snippet": "Flooding stalls recovery of missing miners after India coal mine blast TradingView"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Bengal mine blast: 36 bodies brought to surface, 20 workers feared trapped as rescue enters ninth day",
+   "published": "Mon, 21 Dec 2026 00:07:00 GMT",
+   "snippet": "One more body was recovered from the blast-hit Chinakuri coal mine in West Bengal's Paschim Bardhaman district during overnight rescue operations, taking the nu ...",
+   "url": "https://www.newindianexpress.com/states/west-bengal/2026/Dec/21/bengal-mine-blast-36-bodies-brought-to-surface-20-workers-feared-trapped-as-rescue-enters-ninth-day",
+   "article": "The death toll in the Chinakuri coal mine blast in West Bengal's Paschim Bardhaman district rose to 36 on Monday after rescuers recovered another body during overnight operations, even as efforts continued to retrieve six more bodies from the underground mine, officials said.\nOf the 42 bodies located underground, 36 have been recovered so far, while 20 other workers are still feared trapped, they said. The rescue and recovery operation entered its ninth day on Monday, with waterlogging in the deeper sections continuing to hamper progress.\nSearch operations are being carried out with the assistance of the Army, the National Disaster Response Force (NDRF), the State Disaster Response Force (SDRF) and Coal India, according to an official bulletin issued at 8.30 am. Australian tunnel rescue expert Arnold Dix is also assisting the teams.\nRescuers have reached the bottommost section of the mine, raising hopes of accessing areas where the remaining workers are suspected to be trapped. However, accumulated water and damage to underground infrastructure have slowed further operations, officials said.\nSeven mine rescue teams are currently deployed underground, with another team on standby. A total of 156 rescue team deployments have been undertaken since the explosion.\nAt a morning briefing, Eastern Coalfields Ltd (ECL) Director (Technical-Operations) Chittranjan Kumar said power had been restored at one underground sub-station, while efforts were underway to energise two more. Restori"
+  },
+  {
+   "source": "The Print",
+   "title": "Flooding stalls recovery of missing miners after India coal mine blast",
+   "published": "Sun, 20 Dec 2026 20:29:00 GMT",
+   "snippet": "Flooding is hampering the search for miners missing for a ninth day after an explosion at an eastern Indian coal mine last week, with rescuers ...",
+   "url": "https://theprint.in/world/flooding-stalls-recovery-of-missing-miners-after-india-coal-mine-blast/3132151/",
+   "article": "By Jatindra Dash\nASANSOL, India, Dec 21 (Reuters) – Flooding is hampering the search for miners missing for a ninth day after an explosion at an eastern Indian coal mine last week, with rescuers probing the site’s deepest sections using underwater cameras on remote-controlled vehicles to locate them.\nRescuers have located 50 bodies and recovered 36 after the December 13 explosion at the Chinakuri No. 3 mine in West Bengal — possibly triggered by a methane buildup — left about 60 workers trapped.\nHowever, authorities at the sites have told families that those missing may have died amid a buildup of toxic carbon monoxide and methane gases underground and the groundwater flooding that has been a major hindrance to the rescue and recovery efforts.\nRescuers have sent samples of the floodwaters to the Indian School of Mines to test whether it is safe for Army and National Disaster Response Force divers to start searching, Chitranjan Kumar, a director at mine owner Eastern Coalfields Ltd (ECL), said late on Sunday.\nKumar said the search is proceeding cautiously as work is done to increase airflow and restore power to the mine’s underground chambers.\n“We are thoroughly searching every area where our colleagues may be,” he said.\nIf no one survives the blast at the Chinakuri No. 3 mine, the disaster would be India’s deadliest coal mine accident since 1995, when flooding killed 64 miners at a mine in what is now Jharkhand state, then part of Bihar.\nThe Chinakuri mines have had deadlier "
+  },
+  {
+   "source": "The Hindu",
+   "title": "West Bengal coal mine blast: One more body recovered, death toll remains 42",
+   "published": "Sun, 20 Dec 2026 19:43:00 GMT",
+   "snippet": "One more body has been recovered from the Chinakuri No. 3 underground coal mine in West Bengal, during overnight operations, bringing the total number of bodies recovered so far to 36. Meanwhile, the ...",
+   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-chinakuri-mine-tragedy/article71840003.ece",
+   "article": "One more body has been recovered from the Chinakuri No. 3 underground coal mine in West Bengal, during overnight operations, bringing the total number of bodies recovered so far to 36. Meanwhile, the death toll remained at 42, according to the latest information on Monday (December 21, 2026).\nAlso Read: What does the Chinakuri tragedy reveal about the state of mine safety in India? | Explained\nSearch and recovery operations are continuing with the active support of the Army and the National Disaster Response Force (NDRF), officials said.\nSeven Mine Rescue Teams are deployed underground, and one team is on standby. Mine Rescue Teams have been deployed 156 times for rescue and recovery work since the incident.\nAlso Read: At Asansol’s Chinakuri mine, cheap coal, cheaper lives\nThe remaining bodies are being retrieved gradually by multiple rescue teams, including personnel from the NDRF, defence forces and specialised mine rescue units. The operation involves navigating through damaged underground passages amid concerns over toxic gases and difficult working conditions.\nAbout 62 workers had gone missing when the explosion occurred on December 13 inside the mine owned by Eastern Coalfields Limited (ECL) and operated by a private company, Innovative Mining Private Projects Limited.\nIn the past seven days, more than 142 teams have gone into the underground mine so far, with seven teams currently deployed inside for the rescue and recovery of trapped miners, while another two are on t"
+  },
+  {
+   "source": "Mandurah Mail",
+   "title": "Flooding stalls recovery of missing miners in India",
+   "published": "Sun, 20 Dec 2026 16:00:00 GMT",
+   "snippet": "Flooding is hampering the search for miners missing for a ninth day after an explosion at an eastern Indian ‌coal mine, with rescuers probing the site's deepest sections using underwater cameras on ...",
+   "url": "https://www.mandurahmail.com.au/story/9412844/flooding-stalls-recovery-of-missing-miners-in-india/"
+  },
+  {
+   "source": "The Hindu",
+   "title": "As water hampers rescue efforts at Chinakuri coal mine, death toll remains at 42",
+   "published": "Sun, 20 Dec 2026 08:30:00 GMT",
+   "snippet": "Rescue efforts at Chinakuri Colliery face water flooding, gas risk, and power restoration challenges amid ongoing recoveries and investigations.",
+   "url": "https://www.thehindu.com/news/national/west-bengal/as-water-hampers-rescue-efforts-at-chinakuri-coal-mine-death-toll-remains-at-42/article71838827.ece"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "A week after Asansol blast: 35 bodies recovered, 130 rescue teams race against time as many still trapped in mine",
+   "published": "Sun, 20 Dec 2026 01:33:00 GMT",
+   "snippet": "The December 13 explosion at Chinakuri No. 3 colliery near Asansol initially left about 60 workers trapped. Rescuers have fought toxic gas and flooding.",
+   "url": "https://www.msn.com/en-in/news/India/a-week-after-asansol-blast-35-bodies-recovered-130-rescue-teams-race-against-time-as-many-still-trapped-in-mine/ar-AA2jXNon"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Death toll",
+   "outlets": [
+    "Reuters",
+    "The Hindu"
+   ]
+  },
+  {
+   "fact": "Flooding hampers rescue efforts",
+   "outlets": [
+    "The Hindu",
+    "The New Indian Express"
+   ]
+  }
+ ],
+ "created": "2026-12-21T16:15:53.537378+05:30"
+}
