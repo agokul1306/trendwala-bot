@@ -1,8 +1,173 @@
 {
- "updated": "2026-12-21T09:23:34.259152+05:30",
- "posts_analysed": 0,
+ "updated": "2026-12-21T12:23:28.344076+05:30",
+ "posts_analysed": 13,
+ "category_rank": [
+  "Cinema (2 posts)",
+  "India (3 posts)",
+  "World (4 posts)",
+  "Tamil Nadu (2 posts)",
+  "Politics (1 posts)",
+  "Cricket (1 posts)"
+ ],
+ "category_weight": {
+  "India": 1.23,
+  "World": 1.11
+ },
+ "best_hours_ist": [
+  "15-18",
+  "12-15",
+  "09-12"
+ ],
+ "formats": [
+  {
+   "name": "Reel",
+   "posts": 11,
+   "avg_reach": 87,
+   "avg_value": 87,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "Post",
+   "posts": 2,
+   "avg_reach": 0,
+   "avg_value": 0,
+   "shares": 0,
+   "saves": 0
+  }
+ ],
+ "templates": [
+  {
+   "name": "poster",
+   "posts": 2,
+   "avg_reach": 120,
+   "avg_value": 120,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "statement",
+   "posts": 3,
+   "avg_reach": 69,
+   "avg_value": 69,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "standard",
+   "posts": 8,
+   "avg_reach": 64,
+   "avg_value": 64,
+   "shares": 0,
+   "saves": 0
+  }
+ ],
+ "categories": [
+  {
+   "name": "Cinema",
+   "posts": 2,
+   "avg_reach": 120,
+   "avg_value": 120,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "India",
+   "posts": 3,
+   "avg_reach": 91,
+   "avg_value": 91,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "World",
+   "posts": 4,
+   "avg_reach": 82,
+   "avg_value": 82,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "Tamil Nadu",
+   "posts": 2,
+   "avg_reach": 58,
+   "avg_value": 58,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "Politics",
+   "posts": 1,
+   "avg_reach": 1,
+   "avg_value": 1,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "Cricket",
+   "posts": 1,
+   "avg_reach": 0,
+   "avg_value": 0,
+   "shares": 0,
+   "saves": 0
+  }
+ ],
+ "hours": [
+  {
+   "name": "15-18",
+   "posts": 3,
+   "avg_reach": 91,
+   "avg_value": 91,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "12-15",
+   "posts": 4,
+   "avg_reach": 88,
+   "avg_value": 88,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "09-12",
+   "posts": 3,
+   "avg_reach": 68,
+   "avg_value": 68,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "21-24",
+   "posts": 2,
+   "avg_reach": 66,
+   "avg_value": 66,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "18-21",
+   "posts": 1,
+   "avg_reach": 0,
+   "avg_value": 0,
+   "shares": 0,
+   "saves": 0
+  }
+ ],
+ "top_headlines": [
+  "Screen poll picks Lakshmi Priya for BB Tamil win",
+  "France deploys 70,000 police over living cost rallies",
+  "Tirunelveli Gangrape Case",
+  "India & Pak summon diplomats",
+  "Shots fired at Guru Randhawa's home"
+ ],
+ "weak_headlines": [
+  "Winter Session begins with 7 sittings set till Dec 30",
+  "Kohli and Gill hit twin tons as India seal ODI series",
+  "Trump threatens to pull US troops from South Korea"
+ ],
  "notes": [
-  "Not enough data yet."
+  "Still collecting data: insights become useful after about 15-20 posts."
  ],
  "competitor_lessons": [],
  "caption_style": "",
