@@ -1,0 +1,205 @@
+{
+ "id": "20261221-1716-9c900e",
+ "title": "Tamil Nadu MLAs to get up to ₹2 lakh a month for administrative, office expenses",
+ "category": "Tamil Nadu",
+ "score": 93,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 2.7h old",
+  "Google News tamil_nadu: 1+ outlets, 0.5h old",
+  "Google News tn_hindu: 1+ outlets, 2.7h old"
+ ],
+ "caption": "Tamil Nadu government has approved a monthly allowance of up to ₹2 lakh for each MLA to cover administrative and office expenses.\nThe fund comes from the MLA Constituency Development Scheme and can be claimed on self‑certification, aiming to help legislators handle growing public service demands.\nWhat do you think – is this a necessary support or an added burden on the exchequer?\nSources: The Hindu, Hindustan Times, Deccan Herald\n#trendwala #TamilNadu #MLA #politics #budget #government #news #India #policy #Chennai",
+ "image": "docs/cards/20261221-1716-9c900e.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "21 Dec 2026",
+  "sticker_label": "MLA office fund",
+  "sticker_value": "₹2 Lakh",
+  "headline": "[MLA allowance] Tamil Nadu MLAs get up to ₹2 lakh monthly",
+  "context": "The allowance is drawn from the MLA Constituency Development Scheme and requires only self‑certification, no bills.",
+  "take": "A fresh cash boost for legislators, but taxpayers will foot the bill.",
+  "sources": "The Hindu, Hindustan Times, Deccan Herald",
+  "caption": "Tamil Nadu government has approved a monthly allowance of up to ₹2 lakh for each MLA to cover administrative and office expenses.\nThe fund comes from the MLA Constituency Development Scheme and can be claimed on self‑certification, aiming to help legislators handle growing public service demands.\nWhat do you think – is this a necessary support or an added burden on the exchequer?\nSources: The Hindu, Hindustan Times, Deccan Herald\n#trendwala #TamilNadu #MLA #politics #budget #government #news #India #policy #Chennai",
+  "image_prompt": "A press‑photographer style shot of the Tamil Nadu Legislative Assembly building at dusk, floodlights illuminating the façade. In the foreground, a blurred silhouette of a person from behind walks past the steps, holding a folder. The main focus is the grand entrance, centered in the upper‑middle of the frame, with the sky turning deep blue.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – every Tamil Nadu MLA can now claim up to two lakh rupees a month for office expenses. The amount is taken from the constituency development fund and needs only self‑certification. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Tamil Nadu government",
+   "point": "allows each MLA to claim up to ₹2 lakh per month for administrative and office expenses"
+  },
+  "facts_checked": [
+   {
+    "fact": "MLAs can claim up to ₹2 lakh per month for office expenses",
+    "outlets": [
+     "The Hindu",
+     "The Print",
+     "Deccan Herald",
+     "Hindustan Times"
+    ]
+   },
+   {
+    "fact": "Claims are allowed on self‑certification without bills",
+    "outlets": [
+     "Deccan Herald",
+     "Hindustan Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261221-1716-9c900e.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Free Press Journal",
+   "title": "Annamalai Slams Vijay Govt Over Rs 2 Lakh Monthly Allowance For Tamil Nadu MLAs",
+   "published": "Mon, 21 Dec 2026 11:32:51 GMT",
+   "snippet": "Annamalai Slams Vijay Govt Over Rs 2 Lakh Monthly Allowance For Tamil Nadu MLAs Free Press Journal"
+  },
+  {
+   "source": "NYOOOZ",
+   "title": "Tamil Nadu MLAs can claim up to Rs 2 lakh monthly for office costs",
+   "published": "Mon, 21 Dec 2026 10:48:59 GMT",
+   "snippet": "Tamil Nadu MLAs can claim up to Rs 2 lakh monthly for office costs NYOOOZ"
+  },
+  {
+   "source": "Times Now",
+   "title": "Vijay Government's MLA Bonanza: Rs 2 Lakh Monthly Funds, No Bills Needed",
+   "published": "Mon, 21 Dec 2026 10:21:40 GMT",
+   "snippet": "Vijay Government's MLA Bonanza: Rs 2 Lakh Monthly Funds, No Bills Needed Times Now"
+  },
+  {
+   "source": "DT Next",
+   "title": "CPI, CPM oppose diversion of MLA constituency development funds for office expenses",
+   "published": "Mon, 21 Dec 2026 10:12:47 GMT",
+   "snippet": "CPI, CPM oppose diversion of MLA constituency development funds for office expenses DT Next"
+  },
+  {
+   "source": "ThePrint",
+   "title": "TN govt allows MLAs to draw up to Rs 2 lakh per month from constituency fund for office expenses",
+   "published": "Mon, 21 Dec 2026 09:47:11 GMT",
+   "snippet": "TN govt allows MLAs to draw up to Rs 2 lakh per month from constituency fund for office expenses ThePrint"
+  },
+  {
+   "source": "The Chenab Times",
+   "title": "Tamil Nadu MLAs Granted Additional Rs 2 Lakh Monthly for Office Expenses",
+   "published": "Mon, 21 Dec 2026 09:44:08 GMT",
+   "snippet": "Tamil Nadu MLAs Granted Additional Rs 2 Lakh Monthly for Office Expenses The Chenab Times"
+  },
+  {
+   "source": "Business Today",
+   "title": "'Is this the change that was promised?': Annamalai hits out at Vijay govt over Rs 3.8 lakh monthly package for MLAs",
+   "published": "Mon, 21 Dec 2026 09:36:38 GMT",
+   "snippet": "'Is this the change that was promised?': Annamalai hits out at Vijay govt over Rs 3.8 lakh monthly package for MLAs Business Today"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Tamil Nadu MLAs to get up to ₹2 lakh a month for administrative, office expenses",
+   "published": "Mon, 21 Dec 2026 09:04:30 GMT",
+   "snippet": "Tamil Nadu MLAs to get up to ₹2 lakh a month for administrative, office expenses The Hindu"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "TN Govt lets MLAs claim up to Rs 2 lakh a month for office expenses",
+   "published": "Mon, 21 Dec 2026 08:48:40 GMT",
+   "snippet": "TN Govt lets MLAs claim up to Rs 2 lakh a month for office expenses The New Indian Express"
+  },
+  {
+   "source": "DT Next",
+   "title": "Now, Tamil Nadu MLAs can spend Rs 2 lakh monthly for office expenses, public outreach",
+   "published": "Mon, 21 Dec 2026 06:36:42 GMT",
+   "snippet": "Now, Tamil Nadu MLAs can spend Rs 2 lakh monthly for office expenses, public outreach DT Next"
+  },
+  {
+   "source": "The Times of India",
+   "title": "After new SUVs and higher allowances, Vijay govt gives Tamil Nadu MLAs Rs 2 lakh a month for office expen",
+   "published": "Mon, 21 Dec 2026 06:32:00 GMT",
+   "snippet": "After new SUVs and higher allowances, Vijay govt gives Tamil Nadu MLAs Rs 2 lakh a month for office expen The Times of India"
+  },
+  {
+   "source": "The South First",
+   "title": "Tamil Nadu allocates up to Rs 2 lakh a month to each MLA for office expenses",
+   "published": "Mon, 21 Dec 2026 06:16:22 GMT",
+   "snippet": "Tamil Nadu allocates up to Rs 2 lakh a month to each MLA for office expenses The South First"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "₹2 lakh extra for office expenses: How much will Tamil Nadu MLAs now get every month?",
+   "published": "Mon, 21 Dec 2026 04:37:40 GMT",
+   "snippet": "₹2 lakh extra for office expenses: How much will Tamil Nadu MLAs now get every month? Mathrubhumi English"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "Tamil Nadu government allows MLAs to draw up to Rs 2 lakh per month from constituency fund for office expenses",
+   "published": "Mon, 21 Dec 2026 03:18:00 GMT",
+   "snippet": "Tamil Nadu amended MLACDS guidelines allowing legislators to claim monthly administrative expenses via self-certification.",
+   "url": "https://www.deccanherald.com/india/tamil-nadu/tamil-nadu-government-allows-mlas-to-draw-up-to-rs-2-lakh-per-month-from-constituency-fund-for-office-expenses-4262220",
+   "article": "Tamil Nadu Chief Minister Joseph Vijay speaks during the state Legislative Assembly session, in Chennai.\nCredit: PTI Photo\nChennai: The Tamil Nadu government has amended the guidelines of the Member of Legislative Assembly Constituency Development Scheme (MLACDS) to allow each MLA to utilise up to Rs 2 lakh per month for administrative and office expenses on a self-certification basis.\nAccording to a Government Order issued by the Rural Development and Panchayat Raj Department on December 4, the decision follows representations made by members of the State Legislature to the chief minister requesting a monthly recurring fund to meet office expenditure incurred while discharging public duties.\nThe government noted that the volume and complexity of public service demands have increased substantially in recent years due to expanding welfare schemes, digital governance initiatives, healthcare referrals, educational assistance requests, disaster relief coordination, and grievance redressal.\n\"Citizens increasingly approach their elected representatives not merely for legislative functions and grievance redressal but for assistance in accessing government services... This has significantly increased the expenditure incurred by them in maintaining citizen-accessible offices and support systems,\" the order stated.\nUnder the amended guidelines for the MLACDS (2026-27 to 2030-31), \"Grievance Redressal and Facilitation\" has been added to the 'Positive List of Works'.\nAs per the newly int"
+  },
+  {
+   "source": "Times Now on MSN",
+   "title": "Vijay Government's MLA Bonanza: Rs 2 Lakh Monthly Funds, No Bills Needed",
+   "published": "Mon, 21 Dec 2026 02:55:00 GMT",
+   "snippet": "The TVK government has announced Rs 2 lakh monthly office funds for every Tamil Nadu MLA, with claims allowed through self-certification, amid the free SUV controversy.",
+   "url": "https://www.msn.com/en-in/news/other/vijay-governments-mla-bonanza-rs-2-lakh-monthly-funds-no-bills-needed/ar-AA2k2wsO"
+  },
+  {
+   "source": "News Today",
+   "title": "TN MLAs get Rs 2 lakh monthly office allowance",
+   "published": "Mon, 21 Dec 2026 02:37:00 GMT",
+   "snippet": "The Tamil Nadu government has authorised legislators to spend up to ₹2 lakh per month for constituency office expenses and public outreach.",
+   "url": "https://newstodaynet.com/2026/12/21/tn-mlas-get-rs-2-lakh-monthly-office-allowance/"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "TN govt allows MLAs to draw up to ₹2 lakh per month from constituency fund for office expenses",
+   "published": "Mon, 21 Dec 2026 01:59:00 GMT",
+   "snippet": "As per the newly introduced Annexure-II, each MLA can draw a maximum of ₹ 2 lakh per month towards Administrative and Office Expenses to meet basic hospitality and logistical support for petitioners, ...",
+   "url": "https://www.hindustantimes.com/india-news/tn-govt-allows-mlas-to-draw-up-to-rs-2-lakh-per-month-from-constituency-fund-for-office-expenses-101797847175871.html",
+   "article": "TN govt allows MLAs to draw up to ₹2 lakh per month from constituency fund for office expenses\nTN govt allows MLAs to draw up to ₹2 lakh per month from constituency fund for office expenses\nChennai, The Tamil Nadu government has amended the guidelines of the Member of Legislative Assembly Constituency Development Scheme to allow each MLA to utilise up to ₹2 lakh per month for administrative and office expenses on a self-certification basis.\nAccording to a Government Order issued by the Rural Development and Panchayat Raj Department on December 4, the decision follows representations made by members of the State Legislature to the CM requesting a monthly recurring fund to meet office expenditure incurred while discharging public duties.\nThe government noted that the volume and complexity of public service demands have increased substantially in recent years due to expanding welfare schemes, digital governance initiatives, healthcare referrals, educational assistance requests, disaster relief coordination, and grievance redressal.\n\"Citizens increasingly approach their elected representatives not merely for legislative functions and grievance redressal but for assistance in accessing government services... This has significantly increased the expenditure incurred by them in maintaining citizen-accessible offices and support systems,\" the order stated.\nUnder the amended guidelines for the MLACDS , \"Grievance Redressal and Facilitation\" has been added to the 'Positive List of Work"
+  },
+  {
+   "source": "Business Today on MSN",
+   "title": "'Is this the change that was promised?': Annamalai hits out at Vijay govt over Rs 3.8 lakh monthly package for MLAs",
+   "published": "Mon, 21 Dec 2026 01:36:38 GMT",
+   "snippet": "The current salary and allowances for Tamil Nadu MLAs are among the highest in the country, says Annamalai ...",
+   "url": "https://www.msn.com/en-in/money/topstories/is-this-the-change-that-was-promised-annamalai-hits-out-at-vijay-govt-over-rs-38-lakh-monthly-package-for-mlas/ar-AA2k205C"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "MLAs can claim up to ₹2 lakh per month for office expenses",
+   "outlets": [
+    "The Hindu",
+    "The Print",
+    "Deccan Herald",
+    "Hindustan Times"
+   ]
+  },
+  {
+   "fact": "Claims are allowed on self‑certification without bills",
+   "outlets": [
+    "Deccan Herald",
+    "Hindustan Times"
+   ]
+  }
+ ],
+ "created": "2026-12-21T17:16:15.091348+05:30"
+}
