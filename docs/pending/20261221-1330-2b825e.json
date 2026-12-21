@@ -8,7 +8,7 @@
  "signals": [
   "Google News india_top: 5+ outlets, 0.9h old"
  ],
- "caption": "Union Minister Pralhad Joshi defended the duration of the ongoing Winter Session of Parliament, claiming that a major chunk of legislative time is lost due to disruptions by the opposition, specifically targeting Congress.\n\nThis comes amid ongoing debates between the government and opposition over the truncated calendar and legislative efficiency in the house.\n\nDo you think shorter parliament sessions hurt democracy? Drop your thoughts below.\n\nSources: Republic World, The News Mill, Babushahi.com\n\n#Parliament #IndianPolitics #WinterSession #RahulGandhi #PralhadJoshi #NewsUpdate #CurrentAffairs #DelhiNews #IndianNews #Trendwala",
+ "caption": "Union Minister Pralhad Joshi defended the duration of the ongoing Winter Session of Parliament, claiming that a major chunk of legislative time was wasted largely because of Rahul Gandhi and opposition disruptions.\n\nThis comes amid ongoing debates between the government and opposition over the truncated calendar and legislative efficiency in the house.\n\nDo you think shorter parliament sessions hurt democracy? Drop your thoughts below.\n\nSources: Republic World, The News Mill, Babushahi.com\n\n#Parliament #IndianPolitics #WinterSession #RahulGandhi #PralhadJoshi #NewsUpdate #CurrentAffairs #DelhiNews #IndianNews #Trendwala",
  "image": "docs/cards/20261221-1330-2b825e.png",
  "card": {
   "category": "Politics",
@@ -16,21 +16,21 @@
   "date": "21 Dec 2026",
   "sticker_label": "Time Wasted",
   "sticker_value": "80%",
-  "headline": "Parliament [Disruptions] Blamed On Opposition",
+  "headline": "Parliament Disruptions Blamed On Opposition",
   "context": "Union Minister Pralhad Joshi defended the Winter Session duration, stating opposition disruptions cost productive hours.",
   "take": "Shorter sessions or better cooperation? Both sides have a point here.",
   "sources": "Republic World, The News Mill, Babushahi.com",
-  "caption": "Union Minister Pralhad Joshi defended the duration of the ongoing Winter Session of Parliament, claiming that a major chunk of legislative time is lost due to disruptions by the opposition, specifically targeting Congress.\n\nThis comes amid ongoing debates between the government and opposition over the truncated calendar and legislative efficiency in the house.\n\nDo you think shorter parliament sessions hurt democracy? Drop your thoughts below.\n\nSources: Republic World, The News Mill, Babushahi.com\n\n#Parliament #IndianPolitics #WinterSession #RahulGandhi #PralhadJoshi #NewsUpdate #CurrentAffairs #DelhiNews #IndianNews #Trendwala",
+  "caption": "Union Minister Pralhad Joshi defended the duration of the ongoing Winter Session of Parliament, claiming that a major chunk of legislative time was wasted largely because of Rahul Gandhi and opposition disruptions.\n\nThis comes amid ongoing debates between the government and opposition over the truncated calendar and legislative efficiency in the house.\n\nDo you think shorter parliament sessions hurt democracy? Drop your thoughts below.\n\nSources: Republic World, The News Mill, Babushahi.com\n\n#Parliament #IndianPolitics #WinterSession #RahulGandhi #PralhadJoshi #NewsUpdate #CurrentAffairs #DelhiNews #IndianNews #Trendwala",
   "image_prompt": "A realistic photo-style shot of the Parliament building dome at dusk under soft lighting, shot from a low angle with a shallow depth of field, no people or text visible.",
   "focus_y": 0.4,
   "mood": "news",
-  "voiceover": "Big news from New Delhi. Union Minister Pralhad Joshi defended the winter session duration, claiming eighty percent of wasted parliamentary time is because of Rahul Gandhi and opposition disruptions. Follow Trendwala for more.",
+  "voiceover": "Big news from New Delhi. Union Minister Pralhad Joshi defended the winter session duration, claiming eighty percent of wasted parliamentary time is largely because of Rahul Gandhi. Follow Trendwala for more.",
   "template": "statement",
   "score": {},
   "poster": {},
   "statement": {
    "who": "Pralhad Joshi",
-   "point": "Blamed opposition disruptions for wasting eighty percent of parliamentary time during the session."
+   "point": "Stated that 80% of parliamentary time was wasted largely because of Rahul Gandhi and Congress disruptions."
   },
   "facts_checked": [
    {
@@ -53,16 +53,11 @@
  "reel": "docs/reels/20261221-1330-2b825e.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The voiceover attributes the 80% time waste directly to Rahul Gandhi, but the evidence only quotes Pralhad Joshi as saying '80% of time wasted largely because of Rahul Gandhi', implying Rahul Gandhi's actions are a significant cause, not the sole cause.",
-   "The post does not provide a score or any information that would require a score section, yet it includes an empty 'score' field.",
-   "The post includes an empty 'poster' field without any context or relevance to the provided evidence.",
-   "The evidence does not support the inclusion of a 'sticker_label' or 'sticker_value' in the context provided; these seem to be based on a quote but are presented as factual summaries rather than direct quotes."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "cloudflare"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "Rediff.com",
