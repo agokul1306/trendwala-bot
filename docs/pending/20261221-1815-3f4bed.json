@@ -1,0 +1,148 @@
+{
+ "id": "20261221-1815-3f4bed",
+ "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+ "category": "World",
+ "score": 70,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 1.3h old",
+  "Google News world: 5+ outlets, 1.3h old"
+ ],
+ "caption": "Netanyahu is framing the recent violent protests in Tel Aviv as a tool to pressure the new Eisenkot government and pave his way back to the premiership.\nIf the unrest sways public opinion, it could reshape Israel's political landscape ahead of upcoming elections.\nDo you think protests can be turned into a political advantage?\nSources: Al Jazeera, The Indian Express, Times of India\n#Israel #Netanyahu #Protests #Politics #WorldNews #MiddleEast #Trendwala #Breaking #News",
+ "image": "docs/cards/20261221-1815-3f4bed.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "21 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "[Netanyahu] uses protests to push for power comeback",
+  "context": "Violent protests erupted in Tel Aviv after Netanyahu was ousted, with his allies blaming the new government.",
+  "take": "Turning unrest into a campaign, Netanyahu hopes chaos fuels his return.",
+  "sources": "Al Jazeera, The Indian Express, Times of India",
+  "caption": "Netanyahu is framing the recent violent protests in Tel Aviv as a tool to pressure the new Eisenkot government and pave his way back to the premiership.\nIf the unrest sways public opinion, it could reshape Israel's political landscape ahead of upcoming elections.\nDo you think protests can be turned into a political advantage?\nSources: Al Jazeera, The Indian Express, Times of India\n#Israel #Netanyahu #Protests #Politics #WorldNews #MiddleEast #Trendwala #Breaking #News",
+  "image_prompt": "A night-time Tel Aviv street scene with burning trash bins and police barricades, distant silhouettes of protesters and police officers, floodlights casting long shadows, focus on the chaotic street in the upper middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the Middle East: violent protests have broken out in Tel Aviv after Benjamin Netanyahu was ousted. He is using the unrest to pressure the new government and aim for a comeback. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Benjamin Netanyahu",
+   "point": "leverages violent protests to pressure the new government and seek a return to power"
+  },
+  "facts_checked": [
+   {
+    "fact": "Violent protests erupted in Tel Aviv after Netanyahu was ousted",
+    "outlets": [
+     "Al Jazeera",
+     "Times of India"
+    ]
+   },
+   {
+    "fact": "Netanyahu is using the protests to push for a political comeback",
+    "outlets": [
+     "Al Jazeera",
+     "The Indian Express"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261221-1815-3f4bed.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Al Jazeera",
+   "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+   "published": "Mon, 21 Dec 2026 11:30:22 GMT",
+   "snippet": "Netanyahu’s strategy: Turn violent protests into a path back to power Al Jazeera"
+  },
+  {
+   "source": "Al Jazeera on MSN",
+   "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+   "published": "Mon, 21 Dec 2026 03:25:43 GMT",
+   "snippet": "As violence continues, analysts say Netanyahu seeks to vilify Arab alliance and topple Eisenkot.",
+   "url": "https://www.msn.com/en-us/news/other/netanyahu-s-strategy-turn-violent-protests-into-a-path-back-to-power/ar-AA2k2irK"
+  },
+  {
+   "source": "Iran International",
+   "title": "Katz urges Eisenkot to strike Iran now to prevent a bad deal with US",
+   "published": "Mon, 21 Dec 2026 01:39:00 GMT",
+   "snippet": "Former Israeli Defense Minister Israel Katz urged Prime Minister Gadi Eisenkot on Monday to strike Iran immediately, warning that failure to do so would pave the way for a US-Iran agreement ...",
+   "url": "https://www.iranintl.com/en/202612218569",
+   "article": "Supreme National Security Council Secretary Mohsen Rezaei said on December 14 that Iran could divert one million barrels of crude oil per day originally destined for export to more than 150 small refineries, claiming that processing the oil would increase its commercial value by 50 percent.\nAs a response to the blockade, Rezaei's proposal risks confusing a market access problem with a production problem.\nHow much more oil can Iran refine?\nRezaei's reference to more than 150 small refineries says little about how much additional crude Iran can actually process. Many of these facilities were originally built to handle surplus gas condensate rather than conventional crude oil.\nIn June 2026, Siamak Tavousi, an official at the National Iranian Oil Refining and Distribution Company (NIORDC), explained that most of these facilities lack the desalting equipment, specialized furnaces and treatment systems needed to process crude oil.\nTavousi estimated that small refineries participating in a government assessment could collectively process, at best, around 20,000 barrels per day, provided they met the necessary technical requirements. That is just 2 percent of Rezaei's target.\nAccording to Columbia University's Center on Global Energy Policy, Iran processed approximately 2.1 million barrels per day before the war, against an installed refining capacity of 2.4 million barrels per day.\nWith wartime damage placing further pressure on existing facilities, Iran cannot assume that its pre-w"
+  },
+  {
+   "source": "TASS Russian News Agency",
+   "title": "Russia-Canada relations unlikely to improve in foreseeable future — envoy",
+   "published": "Sun, 20 Dec 2026 23:58:00 GMT",
+   "snippet": "According to Oleg Stepanov, \"bilateral relations between Russia and Canada have been reduced to a minimum and are currently limited to diplomatic communication\" ...",
+   "url": "https://tass.com/politics/2238641",
+   "article": "WASHINGTON, December 21. /TASS/. There is no reason to expect relations between Moscow and Ottawa to improve in the foreseeable future, Russian Ambassador to Canada Oleg Stepanov said in an interview with TASS.\nAccording to the envoy, \"bilateral relations between Russia and Canada have been reduced to a minimum and are currently limited to diplomatic communication.\" \"Canada is responsible for the deterioration [of relations], having initiated the scaling back of interaction,\" the diplomat stressed.\nStepanov noted that \"Ottawa maintains a cross-party anti-Russian consensus.\" \"The 2025 change in political leadership did not lead to a review of this unfriendly policy. Moreover, the Canadian government continues to provide full support to the regime in Kiev,\" he said.\n\"Under these circumstances, opportunities for full-fledged intergovernmental engagement are extremely limited. There is no reason to expect our relations to stabilize in the foreseeable future,\" the Russian ambassador added."
+  },
+  {
+   "source": "TASS Russian News Agency",
+   "title": "Macron, Burnham fear Russia but deny its right to agency — Naryshkin",
+   "published": "Sun, 20 Dec 2026 19:35:00 GMT",
+   "snippet": "Sergey Naryshkin described this attitude as a philosophy rooted in a \"cult of Western superiority\" and the belief that other nations and peoples are inherently inferior ...",
+   "url": "https://tass.com/politics/2238779"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Why are thousands protesting against Gadi Eisenkot-led government in Israel",
+   "published": "Sun, 20 Dec 2026 18:25:00 GMT",
+   "snippet": "Thousands protested in Tel Aviv against PM Gadi Eisenkot, blocking a highway and clashing with police. Here is why, and what Netanyahu said.",
+   "url": "https://indianexpress.com/article/world/israel-elections-2026-netanyahu-thousands-protesting-against-israels-new-government-gadi-eisenkot-11013217/"
+  },
+  {
+   "source": "TFIGlobal",
+   "title": "Israel Protests Explained: Why Netanyahu Is Fighting Eisenkot’s New Government",
+   "published": "Sun, 20 Dec 2026 18:14:37 GMT",
+   "snippet": "Israel Protests Explained: Why Netanyahu Is Fighting Eisenkot’s New Government TFIGlobal"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Israel on boil: Netanyahu supporters torch vehicles, clash with police; 5 key points",
+   "published": "Sun, 20 Dec 2026 08:26:00 GMT",
+   "snippet": "Israel is witnessing a fresh wave of political turmoil barely days after Benjamin Netanyahu was ousted as prime minister, with thousands of his supporters taking to the streets to challenge the ...",
+   "url": "https://timesofindia.indiatimes.com/world/middle-east/israel-on-boil-netanyahu-supporters-torch-vehicles-clash-with-police-5-key-points/articleshow/136900295.cms"
+  },
+  {
+   "source": "Iran International",
+   "title": "Daily two-hour power cuts to continue in Iran until March, lawmaker says",
+   "published": "Sat, 19 Dec 2026 19:01:00 GMT",
+   "snippet": "Daily power cuts of around two hours will continue across Iran until the end of the Iranian calendar year in March due to gas shortages at power plants, the parliamentary energy committee spokesperson ...",
+   "url": "https://www.iranintl.com/en/202612205442"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Violent protests erupted in Tel Aviv after Netanyahu was ousted",
+   "outlets": [
+    "Al Jazeera",
+    "Times of India"
+   ]
+  },
+  {
+   "fact": "Netanyahu is using the protests to push for a political comeback",
+   "outlets": [
+    "Al Jazeera",
+    "The Indian Express"
+   ]
+  }
+ ],
+ "created": "2026-12-21T18:15:46.299658+05:30"
+}
