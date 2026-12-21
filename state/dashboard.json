@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-21T12:23:19.097929+05:30",
+ "updated": "2026-12-21T15:23:34.076212+05:30",
  "account": {
   "followers": 11,
-  "media_count": 16,
-  "reach": 1063,
-  "views": 1214,
+  "media_count": 19,
+  "reach": 832,
+  "views": 967,
   "profile_views": 0,
-  "accounts_engaged": 1,
-  "total_interactions": 1
+  "accounts_engaged": 2,
+  "total_interactions": 2
  },
  "summary": {
   "followers": 11,
   "followers_change_7d": 0,
-  "posts_24h": 7,
-  "posts_7d": 13,
-  "avg_reach_7d": 74,
+  "posts_24h": 6,
+  "posts_7d": 16,
+  "avg_reach_7d": 72,
   "best_category": "Cinema",
   "best_hours": "15-18",
   "formats": [
    {
     "name": "Reel",
-    "posts": 11,
-    "avg_reach": 87,
-    "avg_value": 87,
+    "posts": 14,
+    "avg_reach": 82,
+    "avg_value": 82,
     "shares": 0,
     "saves": 0
    },
@@ -47,32 +47,32 @@
    {
     "name": "India",
     "posts": 3,
-    "avg_reach": 91,
-    "avg_value": 91,
+    "avg_reach": 96,
+    "avg_value": 96,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "Politics",
+    "posts": 2,
+    "avg_reach": 72,
+    "avg_value": 72,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "World",
-    "posts": 4,
-    "avg_reach": 82,
-    "avg_value": 82,
+    "posts": 6,
+    "avg_reach": 60,
+    "avg_value": 60,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "Tamil Nadu",
     "posts": 2,
-    "avg_reach": 58,
-    "avg_value": 58,
-    "shares": 0,
-    "saves": 0
-   },
-   {
-    "name": "Politics",
-    "posts": 1,
-    "avg_reach": 1,
-    "avg_value": 1,
+    "avg_reach": 59,
+    "avg_value": 59,
     "shares": 0,
     "saves": 0
    },
@@ -96,17 +96,17 @@
    },
    {
     "name": "statement",
-    "posts": 3,
-    "avg_reach": 69,
-    "avg_value": 69,
+    "posts": 5,
+    "avg_reach": 72,
+    "avg_value": 72,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "standard",
-    "posts": 8,
-    "avg_reach": 64,
-    "avg_value": 64,
+    "posts": 9,
+    "avg_reach": 61,
+    "avg_value": 61,
     "shares": 0,
     "saves": 0
    }
@@ -114,13 +114,11 @@
   "top_headlines": [
    "Screen poll picks Lakshmi Priya for BB Tamil win",
    "France deploys 70,000 police over living cost rallies",
+   "Parliament Disruptions Blamed On Opposition",
    "Tirunelveli Gangrape Case",
-   "India & Pak summon diplomats",
-   "Shots fired at Guru Randhawa's home"
+   "India & Pak summon diplomats"
   ],
-  "notes": [
-   "Still collecting data: insights become useful after about 15-20 posts."
-  ],
+  "notes": [],
   "competitor_lessons": []
  },
  "days": [
@@ -142,29 +140,92 @@
   {
    "date": "2026-12-21",
    "followers": 11,
-   "media_count": 16,
-   "reach": 1063,
-   "views": 1214,
+   "media_count": 19,
+   "reach": 832,
+   "views": 967,
    "profile_views": 0,
-   "accounts_engaged": 1,
-   "total_interactions": 1
+   "accounts_engaged": 2,
+   "total_interactions": 2
   }
  ],
  "posts": [
+  {
+   "media_id": "17946280587401467",
+   "permalink": "https://www.instagram.com/reel/DhNFZuiBiXq/",
+   "posted": "2026-12-21T14:18:32+05:30",
+   "hour": 14,
+   "age_h": 1.1,
+   "format": "Reel",
+   "card_id": "20261221-1415-ee7aed",
+   "category": "World",
+   "breaking": true,
+   "template": "statement",
+   "headline": "Bangladesh grants army border powers amid Hasina return buzz",
+   "reach": 10,
+   "views": 23,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "review": null
+  },
+  {
+   "media_id": "18118205917946635",
+   "permalink": "https://www.instagram.com/reel/DhNA_GYRB2V/",
+   "posted": "2026-12-21T13:40:50+05:30",
+   "hour": 13,
+   "age_h": 1.7,
+   "format": "Reel",
+   "card_id": "20261221-1330-2b825e",
+   "category": "Politics",
+   "breaking": true,
+   "template": "statement",
+   "headline": "Parliament Disruptions Blamed On Opposition",
+   "reach": 110,
+   "views": 140,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "review": null
+  },
+  {
+   "media_id": "17899596843621463",
+   "permalink": "https://www.instagram.com/reel/DhM7St1F3Er/",
+   "posted": "2026-12-21T12:50:24+05:30",
+   "hour": 12,
+   "age_h": 2.6,
+   "format": "Reel",
+   "card_id": "20261221-1246-793d37",
+   "category": "World",
+   "breaking": true,
+   "template": "standard",
+   "headline": "Malaysia PM Loses Support",
+   "reach": 18,
+   "views": 21,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "review": null
+  },
   {
    "media_id": "18294267301294757",
    "permalink": "https://www.instagram.com/reel/DhMzIloHEpZ/",
    "posted": "2026-12-21T11:39:08+05:30",
    "hour": 11,
-   "age_h": 0.7,
+   "age_h": 3.7,
    "format": "Reel",
    "card_id": "20261221-1136-2c8c07",
    "category": "Politics",
    "breaking": true,
    "template": "statement",
    "headline": "Winter Session begins with 7 sittings set till Dec 30",
-   "reach": 1,
-   "views": 12,
+   "reach": 33,
+   "views": 54,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -177,7 +238,7 @@
    "permalink": "https://www.instagram.com/reel/DhKze6UsH6R/",
    "posted": "2026-12-20T17:04:13+05:30",
    "hour": 17,
-   "age_h": 19.3,
+   "age_h": 22.3,
    "format": "Reel",
    "card_id": "20261220-1700-c1cbf2",
    "category": "India",
@@ -198,15 +259,15 @@
    "permalink": "https://www.instagram.com/reel/DhKsstSP5r0/",
    "posted": "2026-12-20T16:04:12+05:30",
    "hour": 16,
-   "age_h": 20.3,
+   "age_h": 23.3,
    "format": "Reel",
    "card_id": "20261220-1600-2cc156",
    "category": "India",
    "breaking": true,
    "template": "standard",
    "headline": "Army divers join coal mine rescue",
-   "reach": 67,
-   "views": 72,
+   "reach": 81,
+   "views": 92,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -219,7 +280,7 @@
    "permalink": "https://www.instagram.com/reel/DhKnffLPL2z/",
    "posted": "2026-12-20T15:18:49+05:30",
    "hour": 15,
-   "age_h": 21.1,
+   "age_h": 24.1,
    "format": "Reel",
    "card_id": "20261220-1515-f0beee",
    "category": "World",
@@ -240,15 +301,15 @@
    "permalink": "https://www.instagram.com/reel/DhKgwZ4CEbC/",
    "posted": "2026-12-20T14:19:44+05:30",
    "hour": 14,
-   "age_h": 22.1,
+   "age_h": 25.1,
    "format": "Reel",
    "card_id": "20261220-1415-f03d7c",
    "category": "Tamil Nadu",
    "breaking": true,
    "template": "standard",
    "headline": "Tirunelveli Gang Rape",
-   "reach": 9,
-   "views": 11,
+   "reach": 12,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -261,7 +322,7 @@
    "permalink": "https://www.instagram.com/reel/DhKbjDUgxUx/",
    "posted": "2026-12-20T13:34:35+05:30",
    "hour": 13,
-   "age_h": 22.8,
+   "age_h": 25.8,
    "format": "Reel",
    "card_id": "20261220-1331-9ae49d",
    "category": "Cinema",
@@ -282,7 +343,7 @@
    "permalink": "https://www.instagram.com/reel/DhKWWiGFqei/",
    "posted": "2026-12-20T12:48:58+05:30",
    "hour": 12,
-   "age_h": 23.6,
+   "age_h": 26.6,
    "format": "Reel",
    "card_id": "20261220-1245-310580",
    "category": "Tamil Nadu",
@@ -303,7 +364,7 @@
    "permalink": "https://www.instagram.com/reel/DhKRCKXqfpp/",
    "posted": "2026-12-20T12:02:28+05:30",
    "hour": 12,
-   "age_h": 24.3,
+   "age_h": 27.4,
    "format": "Reel",
    "card_id": "20261220-1200-2eb68a",
    "category": "World",
@@ -324,7 +385,7 @@
    "permalink": "https://www.instagram.com/reel/DhKFNO2S7IS/",
    "posted": "2026-12-20T10:19:22+05:30",
    "hour": 10,
-   "age_h": 26.1,
+   "age_h": 29.1,
    "format": "Reel",
    "card_id": "20261220-1015-cfd310",
    "category": "Cinema",
@@ -345,7 +406,7 @@
    "permalink": "https://www.instagram.com/reel/DhKA4VxhSOR/",
    "posted": "2026-12-20T09:41:19+05:30",
    "hour": 9,
-   "age_h": 26.7,
+   "age_h": 29.7,
    "format": "Reel",
    "card_id": "20261220-0930-ccd700",
    "category": "India",
@@ -366,7 +427,7 @@
    "permalink": "https://www.instagram.com/reel/DhI7NE3wHJ7/",
    "posted": "2026-12-19T23:32:44+05:30",
    "hour": 23,
-   "age_h": 36.8,
+   "age_h": 39.8,
    "format": "Reel",
    "card_id": "20261219-2330-cf7c5d",
    "category": "World",
@@ -387,7 +448,7 @@
    "permalink": "https://www.instagram.com/p/DhI3Hp4DiUE/",
    "posted": "2026-12-19T22:56:22+05:30",
    "hour": 22,
-   "age_h": 37.4,
+   "age_h": 40.5,
    "format": "Post",
    "card_id": "20261219-2247-fd6890",
    "category": "Cricket",
@@ -408,7 +469,7 @@
    "permalink": "https://www.instagram.com/p/DhIgafDG24e/",
    "posted": "2026-12-19T19:37:57+05:30",
    "hour": 19,
-   "age_h": 40.8,
+   "age_h": 43.8,
    "format": "Post",
    "card_id": "20261219-1808-61d6af",
    "category": "World",
@@ -436,7 +497,7 @@
   "permalink": "https://www.instagram.com/reel/DhKbjDUgxUx/",
   "posted": "2026-12-20T13:34:35+05:30",
   "hour": 13,
-  "age_h": 22.8,
+  "age_h": 25.8,
   "format": "Reel",
   "card_id": "20261220-1331-9ae49d",
   "category": "Cinema",
@@ -452,31 +513,31 @@
   "total_interactions": 0
  },
  "learning": {
-  "updated": "2026-12-21T12:23:28.344076+05:30",
-  "posts_analysed": 13,
+  "updated": "2026-12-21T15:23:52.079019+05:30",
+  "posts_analysed": 16,
   "category_rank": [
    "Cinema (2 posts)",
    "India (3 posts)",
-   "World (4 posts)",
+   "Politics (2 posts)",
+   "World (6 posts)",
    "Tamil Nadu (2 posts)",
-   "Politics (1 posts)",
    "Cricket (1 posts)"
   ],
   "category_weight": {
-   "India": 1.23,
-   "World": 1.11
+   "India": 1.3,
+   "World": 0.84
   },
   "best_hours_ist": [
    "15-18",
-   "12-15",
-   "09-12"
+   "09-12",
+   "12-15"
   ],
   "formats": [
    {
     "name": "Reel",
-    "posts": 11,
-    "avg_reach": 87,
-    "avg_value": 87,
+    "posts": 14,
+    "avg_reach": 82,
+    "avg_value": 82,
     "shares": 0,
     "saves": 0
    },
@@ -500,17 +561,17 @@
    },
    {
     "name": "statement",
-    "posts": 3,
-    "avg_reach": 69,
-    "avg_value": 69,
+    "posts": 5,
+    "avg_reach": 72,
+    "avg_value": 72,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "standard",
-    "posts": 8,
-    "avg_reach": 64,
-    "avg_value": 64,
+    "posts": 9,
+    "avg_reach": 61,
+    "avg_value": 61,
     "shares": 0,
     "saves": 0
    }
@@ -527,32 +588,32 @@
    {
     "name": "India",
     "posts": 3,
-    "avg_reach": 91,
-    "avg_value": 91,
+    "avg_reach": 96,
+    "avg_value": 96,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "Politics",
+    "posts": 2,
+    "avg_reach": 72,
+    "avg_value": 72,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "World",
-    "posts": 4,
-    "avg_reach": 82,
-    "avg_value": 82,
+    "posts": 6,
+    "avg_reach": 60,
+    "avg_value": 60,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "Tamil Nadu",
     "posts": 2,
-    "avg_reach": 58,
-    "avg_value": 58,
-    "shares": 0,
-    "saves": 0
-   },
-   {
-    "name": "Politics",
-    "posts": 1,
-    "avg_reach": 1,
-    "avg_value": 1,
+    "avg_reach": 59,
+    "avg_value": 59,
     "shares": 0,
     "saves": 0
    },
@@ -569,24 +630,24 @@
    {
     "name": "15-18",
     "posts": 3,
-    "avg_reach": 91,
-    "avg_value": 91,
-    "shares": 0,
-    "saves": 0
-   },
-   {
-    "name": "12-15",
-    "posts": 4,
-    "avg_reach": 88,
-    "avg_value": 88,
+    "avg_reach": 96,
+    "avg_value": 96,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "09-12",
     "posts": 3,
-    "avg_reach": 68,
-    "avg_value": 68,
+    "avg_reach": 79,
+    "avg_value": 79,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "name": "12-15",
+    "posts": 7,
+    "avg_reach": 70,
+    "avg_value": 70,
     "shares": 0,
     "saves": 0
    },
@@ -610,18 +671,16 @@
   "top_headlines": [
    "Screen poll picks Lakshmi Priya for BB Tamil win",
    "France deploys 70,000 police over living cost rallies",
+   "Parliament Disruptions Blamed On Opposition",
    "Tirunelveli Gangrape Case",
-   "India & Pak summon diplomats",
-   "Shots fired at Guru Randhawa's home"
+   "India & Pak summon diplomats"
   ],
   "weak_headlines": [
-   "Winter Session begins with 7 sittings set till Dec 30",
+   "Bangladesh grants army border powers amid Hasina return buzz",
    "Kohli and Gill hit twin tons as India seal ODI series",
    "Trump threatens to pull US troops from South Korea"
   ],
-  "notes": [
-   "Still collecting data: insights become useful after about 15-20 posts."
-  ],
+  "notes": [],
   "competitor_lessons": [],
   "caption_style": "",
   "post_review_changes": [],
@@ -631,5 +690,5 @@
    "Publish 1 viral Kollywood cinema update with bold on-screen Tamil text in the first 2 seconds to hook viewers and increase Reel watch time."
   ]
  },
- "cards_made_today": 1
+ "cards_made_today": 4
 }
