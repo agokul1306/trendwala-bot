@@ -28,3 +28,13 @@ elif action == "groqtest":
     except Exception as e: print("GROQ models error:", e)
     try: print("GROQ reply:", writer._groq('Return {"ok": true, "model": "say hi"}')[:200])
     except Exception as e: print("GROQ error:", str(e)[:300])
+elif action == "bg":
+    # make background images for design samples: IDS = pending card ids
+    sys.path.insert(0, os.path.dirname(__file__)); import imagegen
+    root = os.path.join(os.path.dirname(__file__), "..")
+    os.makedirs(os.path.join(root, "docs", "samples"), exist_ok=True)
+    for i in ids:
+        m = json.load(open(os.path.join(root, "docs", "pending", i + ".json")))
+        img = imagegen.generate(m["card"]["image_prompt"])
+        open(os.path.join(root, "docs", "samples", i + "-bg.png"), "wb").write(img)
+        print("BG", i, len(img))
