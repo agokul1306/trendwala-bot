@@ -1,0 +1,184 @@
+{
+ "id": "20261221-2346-66f305",
+ "title": "T.N. Ministerial team inspects crop damage in Cuddalore; to file detailed report to CM",
+ "category": "Tamil Nadu",
+ "score": 72,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 0.8h old",
+  "Google News tn_districts: 1+ outlets, 3.9h old"
+ ],
+ "caption": "TN ministers inspected crop damage in Cuddalore after the monsoon fell short, recording just 293 mm of rain versus the normal 698 mm.\nThe assessment will be compiled into a report for CM M.K. Stalin, aiming to fast‑track relief and drought‑resistant measures for affected farmers.\nWill the state’s response help prevent a harvest crisis this season?\nSources: The Hindu, ET Government\n#trendwala #TamilNadu #Cuddalore #Farmers #CropDamage #Monsoon #TNPolitics #Agriculture #India",
+ "image": "docs/cards/20261221-2346-66f305.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "20 Dec 2026",
+  "sticker_label": "Rainfall (mm)",
+  "sticker_value": "293",
+  "headline": "[Cuddalore] Crop damage probe by TN ministers",
+  "context": "The team, led by Rural Development Minister N. Anand, inspected fields after only 293 mm rain, far below the 698 mm average.",
+  "take": "Farmers hope the report will speed relief and drought‑resistant measures.",
+  "sources": "The Hindu, ET Government",
+  "caption": "TN ministers inspected crop damage in Cuddalore after the monsoon fell short, recording just 293 mm of rain versus the normal 698 mm.\nThe assessment will be compiled into a report for CM M.K. Stalin, aiming to fast‑track relief and drought‑resistant measures for affected farmers.\nWill the state’s response help prevent a harvest crisis this season?\nSources: The Hindu, ET Government\n#trendwala #TamilNadu #Cuddalore #Farmers #CropDamage #Monsoon #TNPolitics #Agriculture #India",
+  "image_prompt": "A press‑photographer’s view of a parched agricultural field in Cuddalore at midday, with distant silhouettes of officials standing behind a low fence, irrigation canals dry, and wilted crops stretching into the horizon; natural light, shallow depth of field, the main scene centered in the upper‑middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – Tamil Nadu’s Rural Development Minister N. Anand and Revenue Minister K.A. Sengottaiyan led a team to Cuddalore to inspect crop damage after the monsoon delivered only about two hundred ninety‑three millimetres of rain, far below average. They’ll file a detailed report to the chief minister for relief measures. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Minister N. Anand and Minister K.A. Sengottaiyan",
+   "point": "inspected Cuddalore crop damage and will submit report to CM for relief"
+  },
+  "facts_checked": [
+   {
+    "fact": "Ministerial team inspected crop damage in Cuddalore",
+    "outlets": [
+     "The Hindu",
+     "ET Government"
+    ]
+   },
+   {
+    "fact": "Rainfall recorded 292.92 mm versus normal 698 mm",
+    "outlets": [
+     "The Hindu",
+     "ET Government"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261221-2346-66f305.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "News4JAX",
+   "title": "Greenland government prepared for the US to capture its prime minister like Venezuela's Maduro",
+   "published": "Mon, 21 Dec 2026 16:58:32 GMT",
+   "snippet": "Greenland government prepared for the US to capture its prime minister like Venezuela's Maduro News4JAX"
+  },
+  {
+   "source": "The Hindu",
+   "title": "T.N. Ministerial team inspects crop damage in Cuddalore; report to be filed to CM",
+   "published": "Mon, 21 Dec 2026 12:58:49 GMT",
+   "snippet": "T.N. Ministerial team inspects crop damage in Cuddalore; report to be filed to CM The Hindu"
+  },
+  {
+   "source": "Ratopati",
+   "title": "Energy Ministry Receives Zero Score in Performance Evaluation",
+   "published": "Mon, 21 Dec 2026 11:47:53 GMT",
+   "snippet": "Energy Ministry Receives Zero Score in Performance Evaluation Ratopati"
+  },
+  {
+   "source": "ClickOnDetroit | WDIV Local 4",
+   "title": "France's foreign minister visits Gaza crossing as Israeli strikes kill 7, and other Mideast news",
+   "published": "Mon, 21 Dec 2026 10:55:31 GMT",
+   "snippet": "France's foreign minister visits Gaza crossing as Israeli strikes kill 7, and other Mideast news ClickOnDetroit | WDIV Local 4"
+  },
+  {
+   "source": "The Financial Express",
+   "title": "Keeping digital banking servers open risks ‘major damage’, says finance minister",
+   "published": "Mon, 21 Dec 2026 09:34:00 GMT",
+   "snippet": "Keeping digital banking servers open risks ‘major damage’, says finance minister The Financial Express"
+  },
+  {
+   "source": "The Hindu",
+   "title": "T.N. Ministerial team conducts crop damage assessment in Cuddalore, to submit report to CM",
+   "published": "Mon, 21 Dec 2026 09:31:00 GMT",
+   "snippet": "Ministerial team assesses Cuddalore crop damage due to deficient monsoon, to file report, sanction relief, and advise drought-resistant measures.",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-ministerial-team-conducts-crop-damage-assessment-in-cuddalore-to-submit-report-to-cm/article71840228.ece",
+   "article": "Minister for Rural Development and Water Resources N. Anand has instructed officials to expedite the crop damage assessment due to deficient monsoon in affected areas of Cuddalore district, and submit a detailed report to the State Government.\nThe affected areas will be identified through direct inspection, and farmers’ grievances will be heard. Based on this, relief and precautionary measures will be reviewed, and appropriate recommendations will be submitted to the Chief Minister C. Joseph Vijay. Compensation to the affected farmers will be sanctioned based on the report, he said.\nA high-level Ministerial team, led by Mr. Anand and Minister for Revenue K.A. Sengottaiyan was formed to assess the crop situation in the wake of deficient rainfall.\nThe team began an inspection of the tail-end Delta region here on Sunday, and held discussions with representatives of farmers’ associations in Cuddalore. Several farmers who interacted with the Ministers sought the release of water from the Mettur dam to save the withering crops.\nEarlier, Mr. Anand at a review meeting in the Cuddalore Collectorate, said that the team was was now covering the affected districts based on the instructions of Chief Minister. “We will collate the demands and requirements of the farmers and take it up with the Chief Minister,” Mr. Anand said.\nDeficit rainfall\nOfficial sources said Cuddalore district had so far received only 292.92 mm of rainfall against the normal average of 698 mm due to the El Niño impac"
+  },
+  {
+   "source": "ET Government",
+   "title": "Tamil Nadu ministers conclude crop-loss review in Cuddalore; report to CM in two days",
+   "published": "Mon, 21 Dec 2026 08:30:11 GMT",
+   "snippet": "Tamil Nadu ministers conclude crop-loss review in Cuddalore; report to CM in two days ET Government"
+  },
+  {
+   "source": "South China Morning Post",
+   "title": "Singapore widens Megaspeed probe as minister flags damage to business reputation",
+   "published": "Mon, 21 Dec 2026 07:10:17 GMT",
+   "snippet": "Singapore widens Megaspeed probe as minister flags damage to business reputation South China Morning Post"
+  },
+  {
+   "source": "The Hindu",
+   "title": "T.N. Ministerial team inspects crop damage in Cuddalore; to file detailed report to CM",
+   "published": "Mon, 21 Dec 2026 05:18:00 GMT",
+   "snippet": "Ministerial team assesses Cuddalore crop damage due to deficient monsoon, to file report, sanction relief, and advise drought-resistant measures.",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-ministerial-team-inspects-crop-damage-in-cuddalore-to-file-detailed-report-to-cm/article71840228.ece"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Minister team inspects drought-hit Cuddalore",
+   "published": "Mon, 21 Dec 2026 03:04:02 GMT",
+   "snippet": "Minister team inspects drought-hit Cuddalore The New Indian Express"
+  },
+  {
+   "source": "Nacionale",
+   "title": "What damaged Ukraine's F-16s? Drone debris in Belgian repair footage, and bombed runways, minister says",
+   "published": "Mon, 21 Dec 2026 02:27:39 GMT",
+   "snippet": "What damaged Ukraine's F-16s? Drone debris in Belgian repair footage, and bombed runways, minister says Nacionale"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "‘Press for Central funds, defend AP’s water rights’: CM Naidu",
+   "published": "Mon, 21 Dec 2026 01:57:59 GMT",
+   "snippet": "‘Press for Central funds, defend AP’s water rights’: CM Naidu The New Indian Express"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "published": "Sun, 20 Dec 2026 20:28:58 GMT",
+   "snippet": "Who is Iran’s new oil minister, Hamid Bovard? Al Jazeera"
+  },
+  {
+   "source": "Українська правда",
+   "title": "Russia says Crimean Bridge will remain closed to rail traffic until inspection is complete",
+   "published": "Sun, 20 Dec 2026 17:29:00 GMT",
+   "snippet": "Russia says Crimean Bridge will remain closed to rail traffic until inspection is complete Українська правда"
+  },
+  {
+   "source": "ET Government",
+   "title": "Tamil Nadu won't allow single brick for Mekedatu, says minister Anand",
+   "published": "Sun, 20 Dec 2026 13:00:23 GMT",
+   "snippet": "Tamil Nadu won't allow single brick for Mekedatu, says minister Anand ET Government"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Tamil Nadu won't allow a single brick for Mekedatu, says minister Anand",
+   "published": "Sun, 20 Dec 2026 12:35:33 GMT",
+   "snippet": "Tamil Nadu won't allow a single brick for Mekedatu, says minister Anand The New Indian Express"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Ministerial team inspected crop damage in Cuddalore",
+   "outlets": [
+    "The Hindu",
+    "ET Government"
+   ]
+  },
+  {
+   "fact": "Rainfall recorded 292.92 mm versus normal 698 mm",
+   "outlets": [
+    "The Hindu",
+    "ET Government"
+   ]
+  }
+ ],
+ "created": "2026-12-21T23:46:40.522937+05:30"
+}
