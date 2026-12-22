@@ -1,0 +1,166 @@
+{
+ "id": "20261222-1030-538f1c",
+ "title": "Annamalai slams TVK-led government for hiking MLA salaries and allowances",
+ "category": "Tamil Nadu",
+ "score": 60,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 9.9h old",
+  "Google News tn_politics: 1+ outlets, 9.9h old"
+ ],
+ "caption": "Annamalai criticised the TVK‑led government for approving an extra ₹2 lakh per month for MLA office expenses, pushing total monthly perks to ₹3.8 lakh.\nThe move, seen as a boon for legislators, raises concerns over fiscal prudence and public perception ahead of the next elections.\nDo you think such perks are justified for elected officials?\nSources: The Hindu, Mint, Deccan Herald\n#trendwala #TamilNadu #Politics #MLAPay #VijayGovt #Annamalai #Budget #India #Policy #News",
+ "image": "docs/cards/20261222-1030-538f1c.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "21 Dec 2026",
+  "sticker_label": "Extra allowance",
+  "sticker_value": "2 Lakh",
+  "headline": "[MLA Pay] Annamalai slams TVK govt over salary hike",
+  "context": "The govt added a ₹2 lakh monthly office allowance, raising total MLA perks to ₹3.8 lakh per month.",
+  "take": "Opposition warns the hike could strain the state’s finances and set a costly precedent.",
+  "sources": "The Hindu, Mint, Deccan Herald",
+  "caption": "Annamalai criticised the TVK‑led government for approving an extra ₹2 lakh per month for MLA office expenses, pushing total monthly perks to ₹3.8 lakh.\nThe move, seen as a boon for legislators, raises concerns over fiscal prudence and public perception ahead of the next elections.\nDo you think such perks are justified for elected officials?\nSources: The Hindu, Mint, Deccan Herald\n#trendwala #TamilNadu #Politics #MLAPay #VijayGovt #Annamalai #Budget #India #Policy #News",
+  "image_prompt": "A wide shot of the Tamil Nadu Legislative Assembly hall, natural light streaming through high windows. In the foreground, a wooden desk with scattered papers and a pen, seen from behind; distant silhouettes of legislators seated in rows, no faces visible. The main focus is the desk, positioned in the upper‑middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai: the Tamil Nadu government has approved an extra two lakh rupees a month for each MLA’s office expenses, taking their total monthly perks to three point eight lakh. Opposition leader Annamalai says this is a reckless hike. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Annamalai",
+   "point": "criticises TVK govt’s ₹2 lakh monthly MLA allowance increase"
+  },
+  "facts_checked": [
+   {
+    "fact": "₹2 lakh monthly office allowance for MLAs",
+    "outlets": [
+     "Mint",
+     "Deccan Herald"
+    ]
+   },
+   {
+    "fact": "Total MLA perks now ₹3.8 lakh per month",
+    "outlets": [
+     "Mint",
+     "Mathrubhumi"
+    ]
+   },
+   {
+    "fact": "Annamalai criticised the allowance hike",
+    "outlets": [
+     "The Hindu",
+     "Business Today on MSN"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261222-1030-538f1c.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "Voiceover attributes a direct quote ('reckless hike') to Annamalai, but the provided evidence only shows him slamming/hitting out at the government without containing that specific quote."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "Annamalai slams TVK-led government for hiking MLA salaries and allowances",
+   "published": "Mon, 21 Dec 2026 19:05:42 GMT",
+   "snippet": "Annamalai slams TVK-led government for hiking MLA salaries and allowances The Hindu"
+  },
+  {
+   "source": "NewsBricks",
+   "title": "Tamil Nadu MLAs Get Rs 2Lakh More,After Cars and Salary Hike",
+   "published": "Mon, 21 Dec 2026 12:04:47 GMT",
+   "snippet": "Tamil Nadu MLAs Get Rs 2Lakh More,After Cars and Salary Hike NewsBricks"
+  },
+  {
+   "source": "Mint",
+   "title": "After new SUVs, Tamil Nadu MLAs’ salary rises from ₹1.8 lakh to ₹3.8 lakh — but what is the extra ₹ 2 lakh for?",
+   "published": "Mon, 21 Dec 2026 08:14:00 GMT",
+   "snippet": "With this increase, Tamil Nadu MLAs will have the highest monthly payout among legislators across the country, surpassing Telangana, where MLAs receive around ₹2.75 lakh a month, including travel and ...",
+   "url": "https://www.livemint.com/news/india/after-new-suvs-tamil-nadu-mlas-salary-rises-from-1-8-lakh-to-3-8-lakh-but-what-is-the-extra-2-lakh-for-11797867523361.html",
+   "article": "The Tamil Nadu government, led by Chief Minister C Joseph Vijay, has allowed MLAs to use an additional ₹2 lakh every month from their constituency development funds for office maintenance and administrative expenses. This will increase their total monthly cash allocation from ₹1.80 lakh to ₹3.80 lakh.\nWith this increase, Tamil Nadu MLAs will have the highest monthly payout among legislators across the country, surpassing Telangana, where MLAs receive around ₹2.75 lakh a month, including travel and other allowances. The decision comes days after Vijay handed over brand-new SUVs to MLAs for official travel, according to a Times of India (TOI) report.\nUnder a government order issued on December 4 by Rural Development Principal Secretary Dharmendra Pratap Yadav, MLAs can claim up to ₹2 lakh a month from the MLA Constituency Development Scheme (MLACDS). The money can be used for “basic hospitality,” minor furniture repairs and “social media updates”. The order was issued following representations made by MLAs to the Chief Minister.\nThe provision will remain in effect for five years, covering the period from 2026-27 to 2030-31.\nThe order does not require MLAs to submit bills or receipts to claim the money. According to Annexure-III, legislators only need to provide a one-paragraph self-certification form with fill-in-the-blank details, along with their signature and official seal.\nThey are not required to submit GST invoices or provide vendor details. This has raised questions abou"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "After SUVs, Tamil Nadu MLAs get Rs 2 lakh monthly perk without bills",
+   "published": "Mon, 21 Dec 2026 03:18:00 GMT",
+   "snippet": "Tamil Nadu government issues order allowing legislators to claim two lakh rupees monthly for office expenses using self-certification without submitting any bills or receipts, drawing sharp criticism.",
+   "url": "https://www.deccanherald.com/india/tamil-nadu/after-suvs-tamil-nadu-mlas-get-rs-2-lakh-monthly-perk-without-bills-4262220",
+   "article": "Tamil Nadu Chief Minister Joseph Vijay speaks during the state Legislative Assembly session, in Chennai.\nCredit: PTI Photo\nChennai: In yet another bonanza for legislators after providing them with a car, the Tamil Nadu government has issued a Government Order (GO) allowing each MLA to claim a reimbursement of Rs 2 lakh a month from their constituency development fund towards administrative and office expenses.\nExperience a more refined e-paper today\nThis pushes the total cash perks for MLAs in Tamil Nadu from the current Rs 1.80 lakh to Rs 3.80 lakh, making it one of the highest in the country — inviting criticism from opposition parties and raising questions over whether Chief Minister C Joseph Vijay is interested only in keeping the MLAs happy since his government is running on a wafer-thin majority.\nOne aspect of the new GO that drew severe criticism was that MLAs can claim the Rs 2 lakh based on self-certification, without submitting bills or receipts for the expenditure.\nThis is the second time that the TVK government, since assuming office in May 2026, has enhanced the perks given to MLAs. In August 2026, the government enhanced salaries and allowances from Rs 1.05 lakh to Rs 1.55 lakh per month, and an allowance of Rs 25,000 per month was sanctioned for hiring a driver or a secretary, taking the overall salary and allowance of an elected legislator to Rs 1.80 lakh per month.\nThe GO, though issued on December 4, was made public on Monday, just days after Chief Minister "
+  },
+  {
+   "source": "Business Today on MSN",
+   "title": "'Is this the change that was promised?': Annamalai hits out at Vijay govt over Rs 3.8 lakh monthly package for MLAs",
+   "published": "Mon, 21 Dec 2026 01:36:38 GMT",
+   "snippet": "The current salary and allowances for Tamil Nadu MLAs are among the highest in the country, says Annamalai ...",
+   "url": "https://www.msn.com/en-in/money/topstories/is-this-the-change-that-was-promised-annamalai-hits-out-at-vijay-govt-over-rs-38-lakh-monthly-package-for-mlas/ar-AA2k205C"
+  },
+  {
+   "source": "The Times of India",
+   "title": "After new SUVs and higher allowances, Vijay govt gives Tamil Nadu MLAs Rs 2 lakh a month for office expenses, taking monthly perks to Rs 3.8 lakh",
+   "published": "Sun, 20 Dec 2026 23:33:00 GMT",
+   "snippet": "In yet another bonanza for legislators, the TVK govt has allowed MLAs to divert Rs 2 lakh a month from their constituency development funds to meet office administration and maintenance expenses, ...",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/after-new-suvs-and-higher-allowances-vijay-govt-gives-tamil-nadu-mlas-rs-2-lakh-a-month-for-office-expenses/articleshow/136913066.cms"
+  },
+  {
+   "source": "The Financial Express",
+   "title": "8th Pay Commission: 30-40% salary hike for central govt employees? What estimates say",
+   "published": "Sun, 20 Dec 2026 22:32:00 GMT",
+   "snippet": "ICRA estimates a 30-40% rise in the government's salary and pension expenditure under the 8th Pay Commission. What could this mean for central government employees? Here's how previous fitment factors ...",
+   "url": "https://www.financialexpress.com/money/8th-pay-commission-30-40-salary-hike-for-central-govt-employees-what-estimates-say-4415746/"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "₹2 lakh extra for office expenses: How much will Tamil Nadu MLAs now get every month?",
+   "published": "Sun, 20 Dec 2026 21:46:00 GMT",
+   "snippet": "Chennai: Tamil Nadu MLAs are entitled to a monthly salary and allowance package of ₹1.8 lakh following a revision effective October 2026. The state government has now introduced an additional ...",
+   "url": "https://english.mathrubhumi.com/news/india/tamil-nadu-mla-salary-office-expenses-2026-cgexrk1d",
+   "article": "How much do Tamil Nadu MLAs earn? Legislators receive ₹1.8 lakh in monthly salary and allowances, apart from a new reimbursement provision of up to ₹2 lakh per month for administrative and office expenses.\nChennai: Tamil Nadu MLAs are entitled to a monthly salary and allowance package of ₹1.8 lakh following a revision effective October 2026. The state government has now introduced an additional provision allowing each legislator to claim up to ₹2 lakh per month towards administrative and office expenses.\nHere is a breakdown of their salary, vehicle and assistant allowances, constituency-related benefits and the new reimbursement arrangement.\nHow much do Tamil Nadu MLAs earn per month?\nMembers of the Tamil Nadu Legislative Assembly receive a combined monthly salary and allowance package of ₹1.8 lakh following a revision that came into effect on October 1, 2026.\n| Component | Amount |\n|---|---|\n| Salary + allowances per MLA | ₹1,80,000/month |\n| Office & administrative expenses | ₹2,00,000/month |\n| Total per MLA | ₹3,80,000/month |\n| Total for 234 MLAs | ₹8.89 crore/month |\n| Annual expenditure | ₹106.7 crore/year |\nThe revised package increased the monthly remuneration from ₹1.05 lakh to ₹1.8 lakh, representing an increase of approximately 71%.\nThe revised structure includes basic pay, vehicle allowance, constituency allowance, assistant allowance and other monthly allowances.\nHowever, a fresh government order has introduced another financial provision for legislators. Under "
+  },
+  {
+   "source": "The Commune",
+   "title": "Joseph Vijay Govt Sanctions Additional ₹2 Lakh Monthly For Every MLA’s Office Expenses, Over And Above Car And Allowances",
+   "published": "Sun, 20 Dec 2026 16:00:00 GMT",
+   "snippet": "The Joseph Vijay TVK government has sanctioned an additional ₹2 lakh per month to every Member of the Legislative Assembly (MLA) towards administrative and ...",
+   "url": "https://thecommunemag.com/joseph-vijay-govt-sanctions-additional-%E2%82%B92-lakh-monthly-for-every-mlas-office-expenses-over-and-above-car-and-allowances/",
+   "article": "The Joseph Vijay TVK government has sanctioned an additional ₹2 lakh per month to every Member of the Legislative Assembly (MLA) towards administrative and office expenses, taking the latest round of financial benefits extended to legislators further.\nThe provision was introduced through Government Order (G.O. Ms. No. 197), issued by the Rural Development and Panchayat Raj Department on 4 December 2026, amending the guidelines of the Member of Legislative Assembly Constituency Development Scheme (MLACDS).\nUnder the new provision, each MLA will be eligible for reimbursement of up to ₹2 lakh per month, amounting to ₹24 lakh annually, towards Administrative and Office Expenses (A&OE). The reimbursement will be made on a self-certification basis.\nAccording to the government order, the money can be utilised for basic hospitality and logistical support, public grievance redressal, welfare-oriented camps, constituency outreach activities and dissemination of information about government schemes through digital communication and social media.\nThe funds can also be used for minor repairs and maintenance of furniture and office equipment at MLA offices, besides providing seating arrangements for members of the public and petitioners visiting their offices.\nThe government has justified the additional expenditure by stating that MLAs serve as the primary interface between citizens and different levels of government. It cited the growing volume of public service demands, including request"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "₹2 lakh monthly office allowance for MLAs",
+   "outlets": [
+    "Mint",
+    "Deccan Herald"
+   ]
+  },
+  {
+   "fact": "Total MLA perks now ₹3.8 lakh per month",
+   "outlets": [
+    "Mint",
+    "Mathrubhumi"
+   ]
+  },
+  {
+   "fact": "Annamalai criticised the allowance hike",
+   "outlets": [
+    "The Hindu",
+    "Business Today on MSN"
+   ]
+  }
+ ],
+ "created": "2026-12-22T10:30:45.097999+05:30"
+}
