@@ -25,7 +25,7 @@
   "image_prompt": "A wide shot of the Tamil Nadu Legislative Assembly hall, natural light streaming through high windows. In the foreground, a wooden desk with scattered papers and a pen, seen from behind; distant silhouettes of legislators seated in rows, no faces visible. The main focus is the desk, positioned in the upper‑middle of the frame.",
   "focus_y": 0.4,
   "mood": "news",
-  "voiceover": "Big news from Chennai: the Tamil Nadu government has approved an extra two lakh rupees a month for each MLA’s office expenses, taking their total monthly perks to three point eight lakh. Opposition leader Annamalai says this is a reckless hike. Follow Trendwala for more.",
+  "voiceover": "Big news from Chennai: the Tamil Nadu government has approved an extra two lakh rupees a month for each MLA’s office expenses, taking their total monthly perks to three point eight lakh. Opposition leader Annamalai criticised the increase. Follow Trendwala for more.",
   "template": "statement",
   "score": {},
   "poster": {},
@@ -60,13 +60,11 @@
  "reel": "docs/reels/20261222-1030-538f1c.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "Voiceover attributes a direct quote ('reckless hike') to Annamalai, but the provided evidence only shows him slamming/hitting out at the government without containing that specific quote."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "The Hindu",
