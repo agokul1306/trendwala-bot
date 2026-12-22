@@ -1,0 +1,146 @@
+{
+ "id": "20261222-1900-7a15ee",
+ "title": "Stalin accuses T.N. government of becoming Governor’s ‘subservient administration’",
+ "category": "Tamil Nadu",
+ "score": 72,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 0.1h old",
+  "Google News tn_politics: 1+ outlets, 0.1h old"
+ ],
+ "caption": "DMK leader M K Stalin accused the C Joseph Vijay government of being a subservient administration to the Governor, saying courts are now running Tamil Nadu.\nHe linked the criticism to rising crime, frequent power cuts and a high‑profile harassment case involving a ruling‑party MLA, raising questions about governance.\nWhat impact will this political clash have on the state's development?\nSources: The Hindu, India Today, Deccan Herald\n#trendwala #TamilNadu #politics #Stalin #VijayGovt #Governance #CourtRun #Chennai #Breaking #News #India #TNUpdates",
+ "image": "docs/cards/20261222-1900-7a15ee.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "20 Dec 2026",
+  "sticker_label": "Govt vs Governor",
+  "sticker_value": "",
+  "headline": "[Subservient] admin claim as TN gov bows to governor",
+  "context": "Stalin said the Vijay administration is a ‘subservient administration’ to the Governor, blaming rising crime, power cuts and a harassment case.",
+  "take": "Political friction intensifies as opposition frames the govt as court‑run.",
+  "sources": "The Hindu, India Today, Deccan Herald",
+  "caption": "DMK leader M K Stalin accused the C Joseph Vijay government of being a subservient administration to the Governor, saying courts are now running Tamil Nadu.\nHe linked the criticism to rising crime, frequent power cuts and a high‑profile harassment case involving a ruling‑party MLA, raising questions about governance.\nWhat impact will this political clash have on the state's development?\nSources: The Hindu, India Today, Deccan Herald\n#trendwala #TamilNadu #politics #Stalin #VijayGovt #Governance #CourtRun #Chennai #Breaking #News #India #TNUpdates",
+  "image_prompt": "A realistic news‑photo of the Tamil Nadu Legislative Assembly exterior at dusk, with distant silhouettes of a microphone on a podium and faint crowd, natural light, shallow depth of field, main view centered in upper‑middle of frame, no recognizable faces or logos",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai: DMK chief M K Stalin slammed the Vijay government, calling it a subservient administration to the Governor and saying courts are now running the state. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "M K Stalin",
+   "point": "accused the Vijay government of being subservient to the Governor and run by courts"
+  },
+  "facts_checked": [
+   {
+    "fact": "Stalin accused TN govt of being subservient to Governor",
+    "outlets": [
+     "The Hindu",
+     "Rediff",
+     "India Today"
+    ]
+   },
+   {
+    "fact": "He cited rising crime, power cuts and stalled growth",
+    "outlets": [
+     "Mid-Day",
+     "Deccan Herald"
+    ]
+   },
+   {
+    "fact": "He mentioned officials shielding a ruling‑party MLA accused of harassing a woman IAS officer",
+    "outlets": [
+     "Rediff",
+     "India Today"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261222-1900-7a15ee.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "Stalin accuses T.N. government of becoming Governor’s ‘subservient administration’",
+   "published": "Tue, 22 Dec 2026 13:21:35 GMT",
+   "snippet": "Stalin accuses T.N. government of becoming Governor’s ‘subservient administration’ The Hindu"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "Stalin claims courts are running Tamil Nadu's TVK government",
+   "published": "Sun, 20 Dec 2026 22:58:00 GMT",
+   "snippet": "DMK president MK Stalin criticised Tamil Nadu chief minister C Joseph Vijays seven-month-old Tamilaga Vettri Kazhagam (TVK) government.On December 20, Sunday, he spoke at the ...",
+   "url": "https://www.rediff.com/news/commentary/2026/dec/21/stalin-claims-courts-are-running-tamil-nadus-tvk-government/858e24e0e248112ff19b7b26961a9ca4",
+   "article": "12:28\nImage: @CMOTamilnadu/ X\nDMK president MK Stalin criticised Tamil Nadu chief minister C Joseph Vijay's seven-month-old Tamilaga Vettri Kazhagam (TVK) government.\nOn December 20, Sunday, he spoke at the Manithaneya Magathuva Christmas Festival and alleged that rising crime, power cuts, and stalled growth are because of the current government.\nStalin accused the administration of winning power on a false image of change and moving at a tortoise pace.\nHe alleged that it is actually the courts that are running the government now because governance has deteriorated to the point where judges have to ask who is in charge.\nHe alleged that top officials spent 119 days shielding a ruling party legislator accused of sexually harassing a woman IAS officer before judicial intervention forced action.\nOn November 27, the police arrested Kallakurichi TVK MLA C Arul Vignesh after a complaint by the woman district collector and a Madras high court order for a senior-officer-supervised probe.\nThe state government also formed a four-member Internal Complaints Committee. On December 16, the HC granted Vignesh conditional bail, barring him from Kallakurichi for eight weeks.\nStalin also cited the Vandalur Zoo tiger escape, saying the court stayed a shoot-to-kill order.\nOn 8 December, the HC criticised a Wildlife (Protection) Act \"hunt\" order for the escaped tiger and ordered it captured alive.\nForest officials stated the term \"hunt\" was misread as an order to kill. The animal was tranquillised"
+  },
+  {
+   "source": "Mid-Day",
+   "title": "MK Stalin attacks Vijay govt over crime, power cuts, stalled growth and alleged governance failures",
+   "published": "Sun, 20 Dec 2026 21:17:00 GMT",
+   "snippet": "MK Stalin has accussed Vijay and his governmen of using their influence to power on a \"false image\" of change and running the state at a \"tortoise pace\" ...",
+   "url": "https://www.mid-day.com/news/india-news/article/mk-stalin-attacks-vijay-govt-over-crime-power-cuts-stalled-growth-and-alleged-governance-failures-23664948",
+   "article": "Home / News / India News / Article /\nMK Stalin attacks Vijay govt over crime, power cuts, stalled growth and alleged governance failures\nUpdated On: 21 December, 2026 10:47 AM IST | Tamil Nadu | PTI\nDMK president MK Stalin has targeted Vijay's government on various issues surrounding crime, power cuts, stalled growth and attempts by top officials to shield a ruling party MLA accused of harassing a woman IAS officer\nDMK Presidnt MK Stalin hits out at CM Vijay over his seven month tenure and that courts are running the government. File pic\nDMK president M K Stalin launched a scathing attack on Chief Minister C Joseph Vijay's seven-month-old administration, alleging rising crime, power cuts, stalled growth and attempts by top officials to shield a ruling party MLA accused of harassing a woman IAS officer.\nAddressing the Manithaneya Magathuva Christmas Festival here on Sunday, the former chief minister launched a sharp all-round attack on the Tamilaga Vettri Kazhagam (TVK) government, accusing it of coming to power on a \"false image\" of change and running the state at a \"tortoise pace\"."
+  },
+  {
+   "source": "India Today",
+   "title": "Stalin attacks Vijay government over crime, economy and court interventions",
+   "published": "Sun, 20 Dec 2026 20:17:00 GMT",
+   "snippet": "M K Stalin accused Chief Minister C Joseph Vijay's government of failures across governance and development. The criticism intensifies scrutiny of the TVK administration after seven months in office.",
+   "url": "https://www.indiatoday.in/india/law-news/story/stalin-attacks-vijay-tvk-government-crime-economy-favouritism-ptag-3065628-2026-12-21",
+   "article": "Stalin attacks Vijay government over crime, economy and court interventions\nM K Stalin accused Chief Minister C Joseph Vijay's government of failures across governance and development. The criticism intensifies scrutiny of the TVK administration after seven months in office.\nDMK president and former Tamil Nadu chief minister M K Stalin has accused Chief Minister C Joseph Vijay's seven-month-old government of failing to control crime, prevent power cuts and maintain the state's growth, news agency PTI reported. He also alleged that senior officials tried to shield a ruling party MLA accused of sexually harassing a woman IAS officer.\nSpeaking at the Manithaneya Magathuva Christmas Festival in Chennai on Sunday, Stalin targeted the Tamilaga Vettri Kazhagam government, alleging that it had come to power on a \"false image\" of change and was running the state at a \"tortoise pace\".\n\"In fact, it is the courts that are running this government now,\" Stalin said, claiming that governance in Tamil Nadu had deteriorated to a point where courts had to question who was in charge.\nReferring to the sexual harassment case involving a ruling party legislator and a woman district collector, Stalin alleged that senior officials had tried to shield the MLA for 119 days before judicial intervention forced action.\nAccording to PTI, Kallakurichi TVK MLA C Arul Vignesh was arrested on November 27 following a complaint by the woman IAS officer and days after the Madras High Court ordered an investigati"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "'Courts running Tamil Nadu': DMK chief M K Stalin launches broadside against TVK govt",
+   "published": "Sun, 20 Dec 2026 20:12:00 GMT",
+   "snippet": "DMK president M K Stalin slammed Chief Minister C Joseph Vijay over rising crime, stalled growth and shielding an accused MLA in Chennai.",
+   "url": "https://www.deccanherald.com/india/tamil-nadu/courts-running-tamil-nadu-dmk-chief-m-k-stalin-launches-broadside-against-tvk-govt-4261877",
+   "article": "An AI-generated image for representational purposes.\nChennai: DMK president M K Stalin launched a scathing attack on Chief Minister C Joseph Vijay's seven-month-old administration, alleging rising crime, power cuts, stalled growth and attempts by top officials to shield a ruling party MLA accused of harassing a woman IAS officer.\nExperience a more refined e-paper today\nAddressing the Manithaneya Magathuva Christmas Festival here on Sunday, the former chief minister launched a sharp all-round attack on the Tamilaga Vettri Kazhagam (TVK) government, accusing it of coming to power on a \"false image\" of change and running the state at a \"tortoise pace\".\n\"In fact, it is the courts that are running this government now,\" Stalin said, adding that Tamil Nadu's governance had deteriorated to the point where courts had to question who was in-charge.\nReferring to the sexual harassment case involving a ruling party legislator and a woman district collector, Stalin alleged that top officials tried for 119 days to shield the MLA before judicial intervention forced action.\nKallakurichi TVK MLA C Arul Vignesh was arrested on November 27 following a complaint by the woman IAS officer and days after the Madras High Court directed a senior-officer-supervised investigation; the state government also constituted a four-member Internal Complaints Committee. On December 16, the High Court granted him conditional bail, barring him from entering Kallakurichi for eight weeks.\nStalin further cited the r"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "'Courts are running TN': Stalin tears into Vijay govt over MLA harassment case, land row",
+   "published": "Sun, 20 Dec 2026 19:35:00 GMT",
+   "snippet": "DMK president M K Stalin on Sunday launched a sharp attack on Chief Minister C Joseph Vijay's seven-month-old government, alleging rising crime, power cuts, sta ...",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/20/courts-are-running-tn-stalin-tears-into-vijay-govt-over-mla-harassment-case-land-row"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Stalin accused TN govt of being subservient to Governor",
+   "outlets": [
+    "The Hindu",
+    "Rediff",
+    "India Today"
+   ]
+  },
+  {
+   "fact": "He cited rising crime, power cuts and stalled growth",
+   "outlets": [
+    "Mid-Day",
+    "Deccan Herald"
+   ]
+  },
+  {
+   "fact": "He mentioned officials shielding a ruling‑party MLA accused of harassing a woman IAS officer",
+   "outlets": [
+    "Rediff",
+    "India Today"
+   ]
+  }
+ ],
+ "created": "2026-12-22T19:00:50.673425+05:30"
+}
