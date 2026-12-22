@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22T03:23:30.713733+05:30",
+ "updated": "2026-12-22T06:23:25.890187+05:30",
  "posts_analysed": 22,
  "category_rank": [
   "Cinema (2 posts)",
   "Politics (2 posts)",
   "India (3 posts)",
   "World (7 posts)",
-  "Tamil Nadu (4 posts)",
   "Other (2 posts)",
+  "Tamil Nadu (4 posts)",
   "Business (1 posts)",
   "Cricket (1 posts)"
  ],
@@ -25,8 +25,8 @@
   {
    "name": "Reel",
    "posts": 20,
-   "avg_reach": 78,
-   "avg_value": 78,
+   "avg_reach": 79,
+   "avg_value": 79,
    "shares": 0,
    "saves": 0
   },
@@ -51,8 +51,8 @@
   {
    "name": "statement",
    "posts": 8,
-   "avg_reach": 79,
-   "avg_value": 79,
+   "avg_reach": 80,
+   "avg_value": 80,
    "shares": 0,
    "saves": 0
   },
@@ -77,8 +77,8 @@
   {
    "name": "Politics",
    "posts": 2,
-   "avg_reach": 102,
-   "avg_value": 102,
+   "avg_reach": 105,
+   "avg_value": 105,
    "shares": 0,
    "saves": 0
   },
@@ -93,24 +93,24 @@
   {
    "name": "World",
    "posts": 7,
-   "avg_reach": 71,
-   "avg_value": 71,
-   "shares": 0,
-   "saves": 0
-  },
-  {
-   "name": "Tamil Nadu",
-   "posts": 4,
-   "avg_reach": 52,
-   "avg_value": 52,
+   "avg_reach": 72,
+   "avg_value": 72,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Other",
    "posts": 2,
-   "avg_reach": 52,
-   "avg_value": 52,
+   "avg_reach": 54,
+   "avg_value": 54,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "Tamil Nadu",
+   "posts": 4,
+   "avg_reach": 53,
+   "avg_value": 53,
    "shares": 0,
    "saves": 0
   },
@@ -135,16 +135,16 @@
   {
    "name": "09-12",
    "posts": 3,
-   "avg_reach": 94,
-   "avg_value": 94,
+   "avg_reach": 96,
+   "avg_value": 96,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "12-15",
    "posts": 7,
-   "avg_reach": 92,
-   "avg_value": 92,
+   "avg_reach": 93,
+   "avg_value": 93,
    "shares": 0,
    "saves": 0
   },
@@ -159,16 +159,16 @@
   {
    "name": "21-24",
    "posts": 4,
-   "avg_reach": 46,
-   "avg_value": 46,
+   "avg_reach": 48,
+   "avg_value": 48,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "18-21",
    "posts": 3,
-   "avg_reach": 3,
-   "avg_value": 3,
+   "avg_reach": 5,
+   "avg_value": 5,
    "shares": 0,
    "saves": 0
   }
@@ -186,7 +186,7 @@
   "Trump threatens to pull US troops from South Korea"
  ],
  "notes": [
-  "Breaking posts get 3.1x the response of others."
+  "Breaking posts get 3.0x the response of others."
  ],
  "competitor_lessons": [],
  "caption_style": "",
