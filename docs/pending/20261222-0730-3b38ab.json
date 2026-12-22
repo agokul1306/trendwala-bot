@@ -10,7 +10,7 @@
   "Google News india_top: 5+ outlets, 1.6h old",
   "Google News world: 5+ outlets, 1.6h old"
  ],
- "caption": "Iran’s Revolutionary Guard claims drones and missiles struck the US‑linked Ali Al Salem air base in Kuwait.\nThe strike targeted a Patriot missile‑defence system, prompting Kuwait’s air defences to fire and sirens to sound across the city.\nWhat does this mean for regional security?\nSources: News On AIR, NDTV, The Tribune\n#Iran #Kuwait #USBase #MiddleEast #Geopolitics #BreakingNews #trendwala #WorldNews #Defense #PatriotSystem",
+ "caption": "Iran’s Revolutionary Guard claims drones and missiles struck the US‑linked Ali Al Salem air base in Kuwait.\nThe strike targeted a Patriot missile‑defence system, prompting Kuwait’s air defences to fire and sirens were reported in the country.\nWhat does this mean for regional security?\nSources: News On AIR, NDTV, The Tribune\n#Iran #Kuwait #USBase #MiddleEast #Geopolitics #BreakingNews #trendwala #WorldNews #Defense #PatriotSystem",
  "image": "docs/cards/20261222-0730-3b38ab.png",
  "card": {
   "category": "Tamil Nadu",
@@ -22,11 +22,11 @@
   "context": "Iran's IRGC says it hit the Patriot defence system at Ali Al Salem Air Base; Kuwait reports intercepts and sirens.",
   "take": "Tensions rise as Iran says it hit US‑linked defence site in Kuwait.",
   "sources": "News On AIR, NDTV, The Tribune",
-  "caption": "Iran’s Revolutionary Guard claims drones and missiles struck the US‑linked Ali Al Salem air base in Kuwait.\nThe strike targeted a Patriot missile‑defence system, prompting Kuwait’s air defences to fire and sirens to sound across the city.\nWhat does this mean for regional security?\nSources: News On AIR, NDTV, The Tribune\n#Iran #Kuwait #USBase #MiddleEast #Geopolitics #BreakingNews #trendwala #WorldNews #Defense #PatriotSystem",
-  "image_prompt": "A dusk view of Ali Al Salem Air Base in Kuwait, with distant silhouettes of missile launchers and anti‑aircraft radars under a cloudy sky, faint plumes of smoke rising, no recognizable faces or logos, main focus in upper‑middle of frame.",
+  "caption": "Iran’s Revolutionary Guard claims drones and missiles struck the US‑linked Ali Al Salem air base in Kuwait.\nThe strike targeted a Patriot missile‑defence system, prompting Kuwait’s air defences to fire and sirens were reported in the country.\nWhat does this mean for regional security?\nSources: News On AIR, NDTV, The Tribune\n#Iran #Kuwait #USBase #MiddleEast #Geopolitics #BreakingNews #trendwala #WorldNews #Defense #PatriotSystem",
+  "image_prompt": "A dusk view of Ali Al Salem Air Base in Kuwait, with distant silhouettes of missile launchers and anti‑air‑craft radars under a cloudy sky, faint plumes of smoke rising, no recognizable faces or logos, main focus in upper‑middle of frame.",
   "focus_y": 0.4,
   "mood": "news",
-  "voiceover": "Big news from the Gulf – Iran’s Revolutionary Guard says it launched drones and missiles at the US‑linked Ali Al Salem air base in Kuwait, hitting a Patriot defence system. Kuwait’s military reports intercepts and sirens across the city. Follow Trendwala for more.",
+  "voiceover": "Big news from the Gulf – Iran’s Revolutionary Guard says it launched drones and missiles at the US‑linked Ali Al Salem air base in Kuwait, hitting a Patriot defence system. Kuwait’s military reports intercepts and sirens were reported. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
@@ -51,13 +51,11 @@
  "reel": "docs/reels/20261222-0730-3b38ab.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The evidence states that 'sirens were reported in the country', not that Kuwait's military reported sirens 'across the city'."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "News On AIR",
