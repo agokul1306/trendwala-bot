@@ -1,0 +1,201 @@
+{
+ "id": "20261222-0730-3b38ab",
+ "title": "Iran claims responsibility for drone attack on Ali Al Salem Air Base in Kuwait",
+ "category": "Tamil Nadu",
+ "score": 74,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_districts: 1+ outlets, 0.3h old",
+  "Google News india_top: 5+ outlets, 1.6h old",
+  "Google News world: 5+ outlets, 1.6h old"
+ ],
+ "caption": "Iran’s Revolutionary Guard claims drones and missiles struck the US‑linked Ali Al Salem air base in Kuwait.\nThe strike targeted a Patriot missile‑defence system, prompting Kuwait’s air defences to fire and sirens to sound across the city.\nWhat does this mean for regional security?\nSources: News On AIR, NDTV, The Tribune\n#Iran #Kuwait #USBase #MiddleEast #Geopolitics #BreakingNews #trendwala #WorldNews #Defense #PatriotSystem",
+ "image": "docs/cards/20261222-0730-3b38ab.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "21 Dec 2026",
+  "sticker_label": "IRGC claim",
+  "sticker_value": "",
+  "headline": "[Iran Claim] Drone strike hits US base in Kuwait",
+  "context": "Iran's IRGC says it hit the Patriot defence system at Ali Al Salem Air Base; Kuwait reports intercepts and sirens.",
+  "take": "Tensions rise as Iran says it hit US‑linked defence site in Kuwait.",
+  "sources": "News On AIR, NDTV, The Tribune",
+  "caption": "Iran’s Revolutionary Guard claims drones and missiles struck the US‑linked Ali Al Salem air base in Kuwait.\nThe strike targeted a Patriot missile‑defence system, prompting Kuwait’s air defences to fire and sirens to sound across the city.\nWhat does this mean for regional security?\nSources: News On AIR, NDTV, The Tribune\n#Iran #Kuwait #USBase #MiddleEast #Geopolitics #BreakingNews #trendwala #WorldNews #Defense #PatriotSystem",
+  "image_prompt": "A dusk view of Ali Al Salem Air Base in Kuwait, with distant silhouettes of missile launchers and anti‑aircraft radars under a cloudy sky, faint plumes of smoke rising, no recognizable faces or logos, main focus in upper‑middle of frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the Gulf – Iran’s Revolutionary Guard says it launched drones and missiles at the US‑linked Ali Al Salem air base in Kuwait, hitting a Patriot defence system. Kuwait’s military reports intercepts and sirens across the city. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Iran claimed responsibility for the drone attack on Ali Al Salem Air Base in Kuwait",
+    "outlets": [
+     "News On AIR",
+     "NDTV"
+    ]
+   },
+   {
+    "fact": "The target was a Patriot missile‑defence system at the base",
+    "outlets": [
+     "The Tribune",
+     "NDTV"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261222-0730-3b38ab.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The evidence states that 'sirens were reported in the country', not that Kuwait's military reported sirens 'across the city'."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "News On AIR",
+   "title": "Iran claims responsibility for drone attack on Ali Al Salem Air Base in Kuwait",
+   "published": "Tue, 22 Dec 2026 01:40:00 GMT",
+   "snippet": "Iran claims responsibility for drone attack on Ali Al Salem Air Base in Kuwait News On AIR"
+  },
+  {
+   "source": "cwibc.co.id",
+   "title": "Iran Claims Kuwait Strike as Air Defenses Intercept Missiles",
+   "published": "Tue, 22 Dec 2026 01:32:49 GMT",
+   "snippet": "Iran Claims Kuwait Strike as Air Defenses Intercept Missiles cwibc.co.id"
+  },
+  {
+   "source": "bsinews.id",
+   "title": "Iran Claims Kuwait Air Base Attack as Iraq Strike Kills Four",
+   "published": "Tue, 22 Dec 2026 01:27:41 GMT",
+   "snippet": "Iran Claims Kuwait Air Base Attack as Iraq Strike Kills Four bsinews.id"
+  },
+  {
+   "source": "News18",
+   "title": "Iran Claims Drone, Missile Attack On US Patriot Defence System At Kuwait Air Base",
+   "published": "Tue, 22 Dec 2026 01:25:35 GMT",
+   "snippet": "Iran Claims Drone, Missile Attack On US Patriot Defence System At Kuwait Air Base News18"
+  },
+  {
+   "source": "India TV News",
+   "title": "Iran claims attack on US missile defence system deployed at Kuwait airbase amid escalating tensions",
+   "published": "Tue, 22 Dec 2026 01:23:56 GMT",
+   "snippet": "Iran claims attack on US missile defence system deployed at Kuwait airbase amid escalating tensions India TV News"
+  },
+  {
+   "source": "ABP Live English",
+   "title": "Iran Targets US Military Base In Kuwait With Drones, Missiles As Gulf Tensions Rise",
+   "published": "Tue, 22 Dec 2026 01:21:09 GMT",
+   "snippet": "Iran Targets US Military Base In Kuwait With Drones, Missiles As Gulf Tensions Rise ABP Live English"
+  },
+  {
+   "source": "The News Pakistan",
+   "title": "Iran targets US military-linked airbase in Kuwait, claims IRGC",
+   "published": "Tue, 22 Dec 2026 01:13:57 GMT",
+   "snippet": "Iran targets US military-linked airbase in Kuwait, claims IRGC The News Pakistan"
+  },
+  {
+   "source": "Periskopi",
+   "title": "Iran’s IRGC Claims It Targeted U.S. Base, Patriot Positions in Kuwait",
+   "published": "Tue, 22 Dec 2026 00:43:53 GMT",
+   "snippet": "Iran’s IRGC Claims It Targeted U.S. Base, Patriot Positions in Kuwait Periskopi"
+  },
+  {
+   "source": "NDTV",
+   "title": "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military",
+   "published": "Tue, 22 Dec 2026 00:23:23 GMT",
+   "snippet": "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military NDTV"
+  },
+  {
+   "source": "Fox News",
+   "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+   "published": "Tue, 22 Dec 2026 00:18:08 GMT",
+   "snippet": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait Fox News"
+  },
+  {
+   "source": "TradingView",
+   "title": "Global oil market may not be as oversupplied as thought, Goldman Sachs says",
+   "published": "Tue, 22 Dec 2026 00:15:00 GMT",
+   "snippet": "Global oil market may not be as oversupplied as thought, Goldman Sachs says TradingView"
+  },
+  {
+   "source": "BNO News",
+   "title": "Iran claims it fired missiles at air base housing U.S. troops in Kuwait",
+   "published": "Tue, 22 Dec 2026 00:07:49 GMT",
+   "snippet": "Iran claims it fired missiles at air base housing U.S. troops in Kuwait BNO News"
+  },
+  {
+   "source": "WTOP News",
+   "title": "Iran says it’s behind a drone attack on air base in Kuwait used by US forces, and other Mideast news",
+   "published": "Mon, 21 Dec 2026 22:49:35 GMT",
+   "snippet": "Iran says it’s behind a drone attack on air base in Kuwait used by US forces, and other Mideast news WTOP News"
+  },
+  {
+   "source": "ABP News on MSN",
+   "title": "Iran targets US military base in Kuwait with drones, missiles as Gulf tensions rise",
+   "published": "Mon, 21 Dec 2026 17:21:09 GMT",
+   "snippet": "Iran has claimed responsibility for fresh attacks targeting a US military installation in Kuwait, escalating tensions across the Gulf as the war between Iran, the United States and Israel continues.",
+   "url": "https://www.msn.com/en-in/news/other/iran-targets-us-military-base-in-kuwait-with-drones-missiles-as-gulf-tensions-rise/ar-AA2k5Cwf"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "Iran claims responsibility for drone attack on Kuwait air base used by US forces",
+   "published": "Mon, 21 Dec 2026 17:15:00 GMT",
+   "snippet": "Iran claimed responsibility for a drone attack on a Kuwait air base used by US forces, as conflict and regional tensions escalate across the Middle East.",
+   "url": "https://english.mathrubhumi.com/news/world/iran-drone-attack-kuwait-air-base-us-forces-pti32d4yzkj",
+   "article": "Dubai: Iran claimed responsibility for a drone attack Monday on an air base in Kuwait used by the US military, the latest in a string of attacks against Gulf Arab nations allied with the United States since the US-Israel war against Iran began in February.\nYemen's Iran-backed Houthi rebels said an airstrike hit a hospital in the rebel-held Red Sea province of Hodeida, killing at least seven people and wounding nine. They blamed Saudi Arabia for the attack. Israel's new government of Gadi Eisenkot voted to establish a state commission of inquiry into security failings around the Hamas-led attack on Israel on Oct 7, 2023, in which 1,200 people were killed and more than 250 were taken hostage.\nHere is the latest news from the Middle East on Monday. Read our full coverage here.\nIran says it targeted a military base in Kuwait\nIran's paramilitary Revolutionary Guard said it targeted a \"radio command-and-control centre for American drones supporting oil smuggling\" at the Ali Al Salem Air Base in Kuwait, Iran's state-run IRNA news agency reported.\nThe Kuwaiti military said it was responding to a hostile drone attack but did not offer further details. The site is a Kuwaiti military base west of Kuwait City.\nKuwait's Foreign Ministry denounced the attack as a violation of its sovereignty and a \"dangerous escalation that threatens regional security and stability.\"\nIRNA said the attack came after the US military reportedly launched an airstrike late Sunday on a telecommunications tower o"
+  },
+  {
+   "source": "The Tribune",
+   "title": "IRGC claims missile strike on patriot defence system at Kuwait's Ali Al-Salem air base",
+   "published": "Mon, 21 Dec 2026 16:53:00 GMT",
+   "snippet": "Iran’s Islamic Revolutionary Guard Corps (IRGC) on Monday said it hit a Patriot missile defence system at Kuwait’s Ali Al-Salem Air Base with surface-to-surface missiles, Press TV reported.",
+   "url": "https://www.tribuneindia.com/news/world/irgc-claims-missile-strike-on-patriot-defence-system-at-kuwaits-ali-al-salem-air-base/",
+   "article": "Tehran [Iran], December 22 (ANI): Iran’s Islamic Revolutionary Guard Corps (IRGC) on Monday said it hit a Patriot missile defence system at Kuwait’s Ali Al-Salem Air Base with surface-to-surface missiles, Press TV reported.\nThe IRGC claimed that the strike was carried out in response to the violation of Iran’s airspace and a \"failed\" US attack on positions in the Jask region.\nIran had stepped up attacks on Kuwait and neighbouring Bahrain during November as it sought to assert control over the Strait of Hormuz amid its war with Washington.\nKuwait’s military said earlier that its air defences were responding to hostile missile and drone attacks, and sirens were reported in the country. Its statement did not say who was behind the attacks.\nIn November, Iran's Revolutionary Guards targeted a communications centre used to guide US drones at Kuwait's Ali Al Salem air base, according to a report by state news agency IRNA.\nThe reported attack occurred hours after Kuwait's army announced that its air defence systems were engaging \"hostile\" drone threats, though the military withheld further details regarding the drones or the location of the threat.\nThe wider conflict, which began with US-Israeli strikes on Iran in late February, has pulled Gulf countries into the hostilities, leaving American military installations and energy infrastructure across the region exposed to strikes.\nCiting the Islamic Revolutionary Guard Corps (IRGC), Iran's state broadcaster Press TV reported that the fo"
+  },
+  {
+   "source": "Fox News on MSN",
+   "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+   "published": "Mon, 21 Dec 2026 16:18:08 GMT",
+   "snippet": "Kuwait's military says its air defenses shot down enemy missiles and drones as Iran's Revolutionary Guard Corps claimed it targeted a U.S. base in Kuwait.",
+   "url": "https://www.msn.com/en-us/news/other/iran-claims-missile-drone-barrage-targeted-us-air-base-patriot-defenses-in-kuwait/ar-AA2k5EAV"
+  },
+  {
+   "source": "Diplomat News Network",
+   "title": "Iran Claims Strike on US Defence System in Kuwait",
+   "published": "Mon, 21 Dec 2026 05:03:00 GMT",
+   "snippet": "Iran's Islamic Revolutionary Guard Corps (IRGC) on Tuesday claimed responsibility for a missile strike targeting a US Patriot air defence system at Ali Al Salem Air Base in Kuwait, as the Kuwaiti ...",
+   "url": "https://diplomat.so/articles/1675/Iran-Claims-Strike-on-US-Defence-System-in-Kuwait",
+   "article": "Kuwait City (Diplomat.so) – Iran's Islamic Revolutionary Guard Corps (IRGC) on Tuesday claimed responsibility for a missile strike targeting a US Patriot air defence system at Ali Al Salem Air Base in Kuwait, as the Kuwaiti military reported intercepting hostile missiles and drones.\nIn a statement, the IRGC said its Aerospace Force launched surface-to-surface missiles at a position housing the Patriot missile defence system at the air base. It described the operation as retaliation for what it called a violation of Iranian airspace and an unsuccessful US attack on sites in the Jask area of southern Iran.\nThe Iranian force said it had identified and tracked the source of the alleged aggression before carrying out the strike. It described the operation as part of its response to military actions against Iranian territory and national interests.\nThe IRGC did not provide independently verifiable evidence of the strike's impact or disclose whether the targeted system had been destroyed or damaged. The claim could not be independently confirmed.\nSeparately, Kuwait’s General Staff said its air defence systems were responding to hostile missile and drone attacks, according to the Kuwait News Agency (KUNA).\nThe military said any explosions heard by residents were likely to result from air defence systems intercepting incoming threats. It urged the public to comply with safety and security instructions issued by the relevant authorities.\nThe Kuwaiti statement did not identify the origi"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Iran claimed responsibility for the drone attack on Ali Al Salem Air Base in Kuwait",
+   "outlets": [
+    "News On AIR",
+    "NDTV"
+   ]
+  },
+  {
+   "fact": "The target was a Patriot missile‑defence system at the base",
+   "outlets": [
+    "The Tribune",
+    "NDTV"
+   ]
+  }
+ ],
+ "created": "2026-12-22T07:30:52.298961+05:30"
+}
