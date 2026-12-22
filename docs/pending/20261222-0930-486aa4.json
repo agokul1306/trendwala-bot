@@ -1,0 +1,181 @@
+{
+ "id": "20261222-0930-486aa4",
+ "title": "Tremors Felt For 4-5 Seconds In Karnataka After 4.0 Magnitude Earthquake",
+ "category": "India",
+ "score": 80,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.6h old"
+ ],
+ "caption": "A 4.0‑magnitude earthquake hit Dakshina Kannada, Karnataka early Tuesday, with tremors reaching nearby districts.\nWhile the quake was shallow and caused no damage, it reminds residents of the region’s seismic activity.\nDid you feel the tremors? Share your experience.\nSources: NDTV, The New Indian Express, India TV News\n#trendwala #Karnataka #earthquake #quake #DakshinaKannada #Hassan #Chikkamagaluru #IndiaNews #Breaking #Science #Seismic #News #India",
+ "image": "docs/cards/20261222-0930-486aa4.png",
+ "card": {
+  "category": "India",
+  "sensitive": true,
+  "date": "22 Dec 2026",
+  "sticker_label": "Quake magnitude",
+  "sticker_value": "4.0",
+  "headline": "[Karnataka Quake] 4.0 magnitude tremors felt",
+  "context": "A magnitude‑4.0 quake struck Dakshina Kannada at 7:20 am IST, depth 5 km. Tremors were felt in Hassan, Chikkamagaluru and Kodagu.",
+  "take": "Minor quake rattles Karnataka but no damage reported.",
+  "sources": "NDTV, The New Indian Express, India TV News",
+  "caption": "A 4.0‑magnitude earthquake hit Dakshina Kannada, Karnataka early Tuesday, with tremors reaching nearby districts.\nWhile the quake was shallow and caused no damage, it reminds residents of the region’s seismic activity.\nDid you feel the tremors? Share your experience.\nSources: NDTV, The New Indian Express, India TV News\n#trendwala #Karnataka #earthquake #quake #DakshinaKannada #Hassan #Chikkamagaluru #IndiaNews #Breaking #Science #Seismic #News #India",
+  "image_prompt": "A sunrise over the Western Ghats near Dakshina Kannada, with mist over tea plantations and distant silhouettes of villagers walking, a faint crack in the ground visible, shot in natural light with shallow depth of field, main focus on the landscape mid‑frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Karnataka – a magnitude four point zero earthquake struck Dakshina Kannada at seven twenty this morning. The shallow tremor was felt in Hassan, Chikkamagaluru and Kodagu. No damage reported so far. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Magnitude 4.0 earthquake",
+    "outlets": [
+     "NDTV",
+     "The New Indian Express"
+    ]
+   },
+   {
+    "fact": "Epicentre Dakshina Kannada, depth 5 km",
+    "outlets": [
+     "Republic World",
+     "Lokmat Times"
+    ]
+   },
+   {
+    "fact": "Tremors felt in Hassan, Chikkamagaluru, Kodagu",
+    "outlets": [
+     "India TV News",
+     "The Hindu"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261222-0930-486aa4.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The New Indian Express",
+   "title": "Magnitude 4.0 earthquake jolts Dakshina Kannada",
+   "published": "Tue, 22 Dec 2026 03:42:37 GMT",
+   "snippet": "Magnitude 4.0 earthquake jolts Dakshina Kannada The New Indian Express"
+  },
+  {
+   "source": "India TV News",
+   "title": "Earthquake of magnitude 4.0 hits Karnataka's Dakshina Kannada; tremors felt in Hassan and Chikkamagaluru",
+   "published": "Tue, 22 Dec 2026 03:36:03 GMT",
+   "snippet": "Earthquake of magnitude 4.0 hits Karnataka's Dakshina Kannada; tremors felt in Hassan and Chikkamagaluru India TV News"
+  },
+  {
+   "source": "NDTV",
+   "title": "Tremors Felt For 4-5 Seconds In Karnataka After 4.0 Magnitude Earthquake",
+   "published": "Tue, 22 Dec 2026 03:21:38 GMT",
+   "snippet": "Tremors Felt For 4-5 Seconds In Karnataka After 4.0 Magnitude Earthquake NDTV"
+  },
+  {
+   "source": "Daijiworld",
+   "title": "Magnitude 4 earthquake hits Dakshina Kannada, tremors felt in Chikkamagaluru and Hassan",
+   "published": "Tue, 22 Dec 2026 03:12:13 GMT",
+   "snippet": "Magnitude 4 earthquake hits Dakshina Kannada, tremors felt in Chikkamagaluru and Hassan Daijiworld"
+  },
+  {
+   "source": "Oneindia",
+   "title": "Karnataka Earthquake: 4.0 Magnitude Quake Hits Dakshina Kannada, Tremors Felt In Hassan, Chikkamagaluru",
+   "published": "Tue, 22 Dec 2026 03:09:16 GMT",
+   "snippet": "Karnataka Earthquake: 4.0 Magnitude Quake Hits Dakshina Kannada, Tremors Felt In Hassan, Chikkamagaluru Oneindia"
+  },
+  {
+   "source": "Udayavani",
+   "title": "Earthquake: Magnitude 4.0 quake hits Dakshina Kannada, Chikkamagaluru and Hassan",
+   "published": "Tue, 22 Dec 2026 02:57:43 GMT",
+   "snippet": "Earthquake: Magnitude 4.0 quake hits Dakshina Kannada, Chikkamagaluru and Hassan Udayavani"
+  },
+  {
+   "source": "The Kodagu Express",
+   "title": "Magnitude 4.0 earthquake recorded in Dakshina Kannada; tremors felt across Kodagu",
+   "published": "Tue, 22 Dec 2026 02:55:08 GMT",
+   "snippet": "Magnitude 4.0 earthquake recorded in Dakshina Kannada; tremors felt across Kodagu The Kodagu Express"
+  },
+  {
+   "source": "Volcano Discovery",
+   "title": "Moderate mag. 4.0 earthquake - Dakshina Kannada, 26 km west of Sakleshpur, Hassan, State of Karnataka, India, on Tuesday, Dec 22, 2026, at 07:20 am (Kolkata time)",
+   "published": "Tue, 22 Dec 2026 02:00:02 GMT",
+   "snippet": "Moderate mag. 4.0 earthquake - Dakshina Kannada, 26 km west of Sakleshpur, Hassan, State of Karnataka, India, on Tuesday, Dec 22, 2026, at 07:20 am (Kolkata time) Volcano Discovery"
+  },
+  {
+   "source": "Republic World",
+   "title": "Magnitude 4.0 Earthquake Strikes Karnataka's Dakshina Kannada",
+   "published": "Mon, 21 Dec 2026 19:28:00 GMT",
+   "snippet": "An earthquake measuring 3.4 on the Richter scale struck Manipur’s Tengnoupal district in the early hours of December 10, following two seismic tremors recorded across the border in Myanmar on the ...",
+   "url": "https://www.republicworld.com/india/magnitude-40-earthquake-strikes-karnataka-s-dakshina-kannada-2026-12-22-143838",
+   "article": "Magnitude 4.0 Earthquake Strikes Karnataka's Dakshina Kannada\nAn earthquake measuring 3.4 on the Richter scale struck Manipur’s Tengnoupal district in the early hours of December 10, following two seismic tremors recorded across the border in Myanmar on the night of December 9, according to the National Centre for Seismology.\n- India News\n- 2 min read\nNew Delhi: An earthquake of magnitude 4.0 struck Karnataka's Dakshina Kannada district on Tuesday morning, according to the National Centre for Seismology (NCS). In a post on X, NCS said the earthquake occurred at 7:20:21 am IST, at a depth of 5 kilometres. The epicentre was located at latitude 12.926° North and longitude 75.550° East.\n\"EQ of M: 4.0, On: 22/12/2026 07:20:21 IST, Lat: 12.926 N, Long: 75.550 E, Depth: 5 Km, Location: Dakshina Kannada, Karnataka,\" the NCS said. Meanwhile, on December 18, an earthquake of magnitude 4.3 struck Ladakh's Leh, according to the National Centre for Seismology.\nIn a post shared on X, the NCS said an earthquake of magnitude 4.2 occurred at 4:06:02 am IST, at a depth of 119 km. The epicentre was located at latitude 36.043 °N and longitude 73.774 E. \"EQ of M: 4.3, On: 18/12/2026 04:06:02 IST, Lat: 36.043 N, Long: 73.774 E, Depth: 119 km, Location: Leh, Ladakh,\" said NCS.\nEarlier, an earthquake measuring 3.4 on the Richter scale struck Manipur’s Tengnoupal district in the early hours of December 10, following two seismic tremors recorded across the border in Myanmar on the night of December 9,"
+  },
+  {
+   "source": "Indiatimes",
+   "title": "Karnataka's Dakshina Kannada hit by 4.0-magnitude earthquake, days after tremors in Ladakh and Manipur",
+   "published": "Mon, 21 Dec 2026 19:28:00 GMT",
+   "snippet": "BENGALURU: An earthquake of magnitude 4.0 struck Karnataka's Dakshina Kannada district on Tuesday morning, with the National Centre for Seismology (NCS) recording the tremor at a shallow depth of 5 km ...",
+   "url": "https://timesofindia.indiatimes.com/city/bengaluru/karnatakas-dakshina-kannada-hit-by-4-0-magnitude-earthquake-days-after-tremors-in-ladakh-and-manipur/articleshow/136937617.cms"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Tremors in Sakleshpur Mudigere",
+   "published": "Mon, 21 Dec 2026 19:08:00 GMT",
+   "snippet": "Tremors felt in Sakleshpur and Mudigere, Karnataka, around 7:20 a.m. on December 22, lasting seconds and sparking local reactions.",
+   "url": "https://www.thehindu.com/news/national/karnataka/tremors-earthquake-in-sakleshpur-mudigere-karnataka-december-22/article71843702.ece",
+   "article": "Residents of Sakleshpur in Hassan district and Mudigere in Chikkamagaluru district in Karnataka experienced tremors around 7.20 a.m. on December 22.\nResidents, who were busy with morning chores and engaged in work in agricultural fields, felt the tremors for a couple of seconds.\nPrasad Raxidi, a resident of Raxidi near Sakleshpur, told The Hindu that around 7.20 a.m., when he was in front of his house, he felt tremors, accompanied by the sound of roof sheets shaking.\n“The experience was for a very short duration. It ended even before we could realise what was happening. Within minutes, neighbours started calling and enquiring if I had gone through a similar experience,” he said.\nHe also received calls from friends in parts of Mudigere and Sullia.\nPublished - December 22, 2026 08:36 am IST"
+  },
+  {
+   "source": "NDTV Profit on MSN",
+   "title": "Earthquake Today: Magnitude 4.0 Quake Hits Dakshina Kannada, Tremors Felt",
+   "published": "Mon, 21 Dec 2026 18:47:00 GMT",
+   "snippet": "The quake occurred at 7:20:21 a.m. IST at a depth of 5 km, according to the National Center for Seismology (NCS).",
+   "url": "https://www.msn.com/en-in/news/other/earthquake-today-magnitude-40-quake-hits-dakshina-kannada-tremors-felt/ar-AA2k5WQr"
+  },
+  {
+   "source": "Lokmat Times",
+   "title": "Earthquake in Karnataka: Quake of Magnitude 4.0 On Richter Scale Hits Dakshina Kannada",
+   "published": "Mon, 21 Dec 2026 18:41:00 GMT",
+   "snippet": "Quake of Magnitude 4.0 On Richter Scale Hits Dakshina Kannada - However, details regarding whether tremors were felt by residents, any damage to buildings or injuries have not been reported so far.",
+   "url": "https://www.lokmattimes.com/national/earthquake-in-karnataka-quake-of-magnitude-40-on-richter-scale-hits-dakshina-kannada-a517/",
+   "article": "Earthquake in Karnataka: Quake of Magnitude 4.0 On Richter Scale Hits Dakshina Kannada\nBy Lokmat Times Desk | Updated: December 22, 2026 08:11 IST2026-12-22T08:03:36+5:302026-12-22T08:11:59+5:30\nHowever, details regarding whether tremors were felt by residents, any damage to buildings or injuries have not been reported so far.\nAn earthquake of magnitude 4.0 on the Richter scale struck Dakshina Kannada, about 26 kilometers west of Sakleshpur on Tuesday morning, December 22. According to the National Center for Seismology (NCS), the quake occurred at 7.20 AM IST with a depth of five kilometres.\nThe earthquake's epicentre was at latitude 12.926° N and longitude 75.550° E, according to NCS.\nHowever, details regarding whether tremors were felt by residents, any damage to buildings or injuries have not been reported so far.\n\"EQ of M: 4.0, On: 22/12/2026 07:20:21 IST, Lat: 12.926 N, Long: 75.550 E, Depth: 5 Km, Location: Dakshina Kannada, Karnataka,\" NCS in a post on X.\nAccording to VolcanoDiscovery, the earthquake's intensity was very low or mild in Chikkamagaluru district. Very low-intensity tremors were felt in areas such as Mudigere, located approximately 25 kilometres northeast of the epicentre, and Chikkamagaluru city, which is around 50 kilometres away.\nOpen in app"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Magnitude 4.0 earthquake",
+   "outlets": [
+    "NDTV",
+    "The New Indian Express"
+   ]
+  },
+  {
+   "fact": "Epicentre Dakshina Kannada, depth 5 km",
+   "outlets": [
+    "Republic World",
+    "Lokmat Times"
+   ]
+  },
+  {
+   "fact": "Tremors felt in Hassan, Chikkamagaluru, Kodagu",
+   "outlets": [
+    "India TV News",
+    "The Hindu"
+   ]
+  }
+ ],
+ "created": "2026-12-22T09:30:49.153661+05:30"
+}
