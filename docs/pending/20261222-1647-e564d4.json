@@ -1,0 +1,187 @@
+{
+ "id": "20261222-1647-e564d4",
+ "title": "Gold Rate Today in Chennai, 22 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+ "category": "Tamil Nadu",
+ "score": 88,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News chennai: 1+ outlets, 2.5h old",
+  "Google News chennai: 1+ outlets, 6.0h old",
+  "Google News business: 5+ outlets, 8.7h old"
+ ],
+ "caption": "Gold prices slipped in Chennai on 22 Dec 2026. 22‑carat gold was quoted at about ₹11,540 per gram, while 24‑carat hovered around ₹12,600.\n\nLower rates can ease the cost of wedding jewellery and festive purchases, a key concern for many Tamil families.\n\nWill you time your gold buying now or wait for further drops?\nSources: The Hindu BusinessLine, Times Now, The Open Press\n#trendwala #Chennai #GoldRates #Gold #TamilNadu #Finance #Jewellery #MarketUpdate #India #Economy #Breaking #LiveRates",
+ "image": "docs/cards/20261222-1647-e564d4.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "22 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "[Gold] Chennai rates dip, 22K around ₹11.5K/gram",
+  "context": "Gold prices fell in Chennai on Dec 22, with 22‑carat gold trading near ₹11,540 per gram, down from yesterday.",
+  "take": "A dip gives buyers a breather before the festive rush.",
+  "sources": "The Hindu BusinessLine, Times Now, The Open Press",
+  "caption": "Gold prices slipped in Chennai on 22 Dec 2026. 22‑carat gold was quoted at about ₹11,540 per gram, while 24‑carat hovered around ₹12,600.\n\nLower rates can ease the cost of wedding jewellery and festive purchases, a key concern for many Tamil families.\n\nWill you time your gold buying now or wait for further drops?\nSources: The Hindu BusinessLine, Times Now, The Open Press\n#trendwala #Chennai #GoldRates #Gold #TamilNadu #Finance #Jewellery #MarketUpdate #India #Economy #Breaking #LiveRates",
+  "image_prompt": "A busy Chennai jewellery market street in daylight, gold trays and ornaments displayed on shop counters, silhouettes of shoppers browsing, the focus on gleaming gold pieces in the upper‑middle of the frame, natural light, shallow depth of field, no visible faces or logos.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – gold prices slipped today. 22‑carat gold is around eleven thousand five hundred rupees per gram, and 24‑carat near twelve thousand six hundred. This could help buyers ahead of the festive season. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Gold prices fell in Chennai on 22 Dec 2026",
+    "outlets": [
+     "The Hindu BusinessLine",
+     "Times Now"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261222-1647-e564d4.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "Voiceover claim '24-carat near twelve thousand six hundred' is not supported by the evidence for Chennai (Hindu BusinessLine states Chennai 24K is ₹12,117 per gram)."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "https://ascendants.in/",
+   "title": "Gold Rate Today, December 22: 24K Gold at ₹1.26 Lakh per 10 Grams, Check City-Wise Prices",
+   "published": "Tue, 22 Dec 2026 06:09:52 GMT",
+   "snippet": "Gold Rate Today, December 22: 24K Gold at ₹1.26 Lakh per 10 Grams, Check City-Wise Prices https://ascendants.in/"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Gold rate today, December 22, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, M",
+   "published": "Tue, 22 Dec 2026 05:13:54 GMT",
+   "snippet": "Gold rate today, December 22, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, M The Economic Times"
+  },
+  {
+   "source": "The Hans India",
+   "title": "Petrol and diesel prices today in Hyderabad, Delhi, Chennai and Mumbai on 22 Dec 2026",
+   "published": "Tue, 22 Dec 2026 04:53:03 GMT",
+   "snippet": "Petrol and diesel prices today in Hyderabad, Delhi, Chennai and Mumbai on 22 Dec 2026 The Hans India"
+  },
+  {
+   "source": "The Hans India",
+   "title": "Gold and silver rates today, 22 Dec, 2026 slashes in Bengaluru and Chennai, check gold prices of 18K,...",
+   "published": "Tue, 22 Dec 2026 04:50:37 GMT",
+   "snippet": "Gold and silver rates today, 22 Dec, 2026 slashes in Bengaluru and Chennai, check gold prices of 18K,... The Hans India"
+  },
+  {
+   "source": "News18",
+   "title": "Gold, Silver Rates Today: Check 24K, 22K Gold Prices In Delhi, Mumbai, Chennai And Other Cities On December",
+   "published": "Tue, 22 Dec 2026 04:49:19 GMT",
+   "snippet": "Gold, Silver Rates Today: Check 24K, 22K Gold Prices In Delhi, Mumbai, Chennai And Other Cities On December News18"
+  },
+  {
+   "source": "The Hans India",
+   "title": "Gold and silver rates slashes today, 22 Dec, 2026 in Delhi, Mumbai, check gold prices of 18K, 22K, 24K",
+   "published": "Tue, 22 Dec 2026 04:49:18 GMT",
+   "snippet": "Gold and silver rates slashes today, 22 Dec, 2026 in Delhi, Mumbai, check gold prices of 18K, 22K, 24K The Hans India"
+  },
+  {
+   "source": "Kotak Neo",
+   "title": "Gold Rate Today in Chennai, 22 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "published": "Tue, 22 Dec 2026 03:47:16 GMT",
+   "snippet": "Gold Rate Today in Chennai, 22 Dec 2026 - Live 18K, 22K & 24K Gold Prices Kotak Neo"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "Gold and Silver Rates Today, December 22: City-wise prices across India",
+   "published": "Tue, 22 Dec 2026 02:56:34 GMT",
+   "snippet": "Gold and Silver Rates Today, December 22: City-wise prices across India Mathrubhumi English"
+  },
+  {
+   "source": "Livemint",
+   "title": "Gold, silver prices today, 22 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi",
+   "published": "Tue, 22 Dec 2026 02:30:34 GMT",
+   "snippet": "Gold, silver prices today, 22 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi Livemint"
+  },
+  {
+   "source": "Jagran Josh",
+   "title": "Gold Rate Today in India, December 22: 22K Gold Gets Cheaper By ₹3,650 In 15 Days! Check Prices In Chennai, Delhi, Mumbai, Bengaluru And Other Cities",
+   "published": "Tue, 22 Dec 2026 01:35:43 GMT",
+   "snippet": "Gold Rate Today in India, December 22: 22K Gold Gets Cheaper By ₹3,650 In 15 Days! Check Prices In Chennai, Delhi, Mumbai, Bengaluru And Other Cities Jagran Josh"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Gold Rate Today, December 22: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+   "published": "Mon, 21 Dec 2026 20:57:00 GMT",
+   "snippet": "Today's 18, 22 and 24 Carat Gold Prices in Chennai, Bangalore, Hyderabad, Mumbai, Delhi: The gold price in India today stands at Rs 12,589 per gram for 24 carat gold, Rs 11,540 per gram for 22 carat ...",
+   "url": "https://indianexpress.com/article/india/gold-rate-today-december-22-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11015899/"
+  },
+  {
+   "source": "Times Now on MSN",
+   "title": "Gold rate today (December 22, 2026): Gold prices extend losses; check 24K, 22K and 18K rates in Delhi, Mumbai, Chennai, Kolkata and other cities",
+   "published": "Mon, 21 Dec 2026 20:11:53 GMT",
+   "snippet": "Gold prices extended losses on December 22, 2026 amid pressure from a stronger US dollar and shifting interest-rate expectations ...",
+   "url": "https://www.msn.com/en-in/money/economy/gold-rate-today-december-22-2026-gold-prices-extend-losses-check-24k-22k-and-18k-rates-in-delhi-mumbai-chennai-kolkata-and-other-cities/ar-AA2k5L85"
+  },
+  {
+   "source": "theopenpress",
+   "title": "Gold Rate Today in Chennai, December 22: 22K Gold at ₹11,645 per Gram, One Sovereign Costs ₹93,160",
+   "published": "Mon, 21 Dec 2026 18:44:00 GMT",
+   "snippet": "K gold at ₹11,645 per gram, 24K at ₹12,704 and one sovereign at ₹93,160. Check T. Nagar and Sowcarpet market rates, GST and making charges.",
+   "url": "https://theopenpress.in/article/gold-rate-today-in-chennai-december-22-2026",
+   "article": "Gold prices in Chennai held steady on Tuesday, December 22, 2026, giving jewellery buyers in the city a clear reference rate before they step into the market. The 22K gold rate in Chennai is ₹11,645 per gram, while 24K gold is priced at ₹12,704 per gram. For families in Tamil Nadu who plan purchases by the sovereign, one sovereign of 22K gold — that is 8 grams — works out to ₹93,160 at today's rate, before GST and making charges are added to the bill.\nThe 18K gold rate in Chennai is ₹9,528 per gram. These are reference rates for the metal, and the final amount at a jewellery counter will be higher once the 3 per cent GST, making charges and any wastage charges are included. Buyers should therefore treat the per-gram rate as the starting point of the calculation, not the final price of a necklace, chain or pair of bangles.\n| Purity | 1 Gram | 8 Grams (1 Sovereign) | 10 Grams |\n| 24K Gold | ₹12,704 | ₹1,01,632 | ₹1,27,040 |\n| 22K Gold | ₹11,645 | ₹93,160 | ₹1,16,450 |\n| 18K Gold | ₹9,528 | ₹76,224 | ₹95,280 |\nChennai is one of India's biggest gold jewellery markets, and its local trade follows its own rhythm. T. Nagar's Usman Road is the city's best-known jewellery hub, where large showrooms line both sides of the street and wedding shopping crowds build up through the season. Sowcarpet, around NSC Bose Road, is the older bullion and jewellery quarter, where smaller shops and wholesalers have traded for generations. Rates quoted across these markets generally track the city ben"
+  },
+  {
+   "source": "Mint on MSN",
+   "title": "Gold, silver prices today, 22 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi",
+   "published": "Mon, 21 Dec 2026 18:31:00 GMT",
+   "snippet": "Gold, silver prices today, 22 December 2026: Check retail prices of 18K, 22K and 24K gold and 999 Fine silver in your cities — Delhi, Chennai, Ahmedabad, Mumbai, Bengaluru, Hyderabad, Kolkata and ...",
+   "url": "https://www.msn.com/en-in/news/other/gold-silver-prices-today-22-december-check-retail-rates-of-24k-22k-18k-gold-999-fine-silver-chennai-mumbai-delhi/ar-AA2k5lFC"
+  },
+  {
+   "source": "The Hindu BusinessLine",
+   "title": "Today’s Gold Rate in India December 22: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+   "published": "Mon, 21 Dec 2026 17:41:00 GMT",
+   "snippet": "Gold prices in India today were ₹11,620 for 1 gram of 22-carat gold (down by ₹105) and ₹92,960 for 8 grams of 22-carat gold (down by ₹840).",
+   "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-22-2026/article71844266.ece",
+   "article": "Gold prices declined across most metro cities today compared to yesterday. Below is a detailed breakdown of gold prices in these cities.\nGold rates in India:\nGold prices in India today were ₹11,620 for 1 gram of 22-carat gold (down by ₹105) and ₹92,960 for 8 grams of 22-carat gold (down by ₹840).\n22 Carat: The gold prices in Delhi today were ₹11,640 for 1 gram of 22-carat gold (down by ₹105) and ₹93,120 for 8 grams of 22-carat gold (down by ₹840).\n24 Carat: The gold prices in Delhi today were ₹12,222 for 1 gram of 24-carat gold (down by ₹110) and ₹97,776 for 8 grams of 24-carat gold (down by ₹880).\n22 Carat: The gold prices in Mumbai today were ₹11,590 for 1 gram of 22-carat gold (down by ₹105) and ₹92,720 for 8 grams of 22-carat gold (down by ₹840).\n24 Carat: The gold prices in Mumbai today were ₹12,170 for 1 gram of 24-carat gold (down by ₹110) and ₹97,360 for 8 grams of 24-carat gold (down by ₹880).\n22 Carat: The gold prices in Kolkata today were ₹11,690 for 1 gram of 22-carat gold (down by ₹105) and ₹93,520 for 8 grams of 22-carat gold (down by ₹840).\n24 Carat: The gold prices in Kolkata today were ₹12,275 for 1 gram of 24-carat gold (down by ₹110) and ₹98,200 for 8 grams of 24-carat gold (down by ₹880).\n22 Carat: The gold prices in Chennai today were ₹11,540 for 1 gram of 22-carat gold (down by ₹105) and ₹92,320 for 8 grams of 22-carat gold (down by ₹840).\n24 Carat: The gold prices in Chennai today were ₹12,117 for 1 gram of 24-carat gold (down by ₹110) and ₹96,936 for 8"
+  },
+  {
+   "source": "theopenpress",
+   "title": "Gold Rate Today in Chennai and Bengaluru: Check 22K, 24K and 18K Prices on December 21",
+   "published": "Mon, 21 Dec 2026 06:23:00 GMT",
+   "snippet": "Gold prices in Chennai and Bengaluru are drawing attention from jewellery buyers, with a noticeable difference in the rates of 22-carat and 18-carat gold ...",
+   "url": "https://theopenpress.in/article/gold-rate-today-chennai-bengaluru-december-21-2026"
+  },
+  {
+   "source": "https://ascendants.in/",
+   "title": "Gold Price Today, December 21: Check 22K, 24K And 18K Rates",
+   "published": "Mon, 21 Dec 2026 05:35:40 GMT",
+   "snippet": "Gold Price Today, December 21: Check 22K, 24K And 18K Rates https://ascendants.in/"
+  },
+  {
+   "source": "NDTV Profit",
+   "title": "Gold Rate Today in Kohima: 22K & 24K Gold Rates | 21 December 2026",
+   "published": "Mon, 21 Dec 2026 05:25:47 GMT",
+   "snippet": "Gold Rate Today in Kohima: 22K & 24K Gold Rates | 21 December 2026 NDTV Profit"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Gold prices fell in Chennai on 22 Dec 2026",
+   "outlets": [
+    "The Hindu BusinessLine",
+    "Times Now"
+   ]
+  }
+ ],
+ "created": "2026-12-22T16:47:06.024108+05:30"
+}
