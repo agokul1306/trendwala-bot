@@ -1,0 +1,190 @@
+{
+ "id": "20261222-1330-4490f5",
+ "title": "NIA conducts searches at 13 locations across Tamil Nadu in online indoctrination, secessionist radicalisation case",
+ "category": "Tamil Nadu",
+ "score": 70,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 2.3h old",
+  "Google News tamil_nadu: 1+ outlets, 3.0h old",
+  "Google News tamil_nadu: 1+ outlets, 2.3h old",
+  "Google News tamil_nadu: 1+ outlets, 0.8h old"
+ ],
+ "caption": "The National Investigation Agency carried out raids at 13 sites in 10 districts of Tamil Nadu on Tuesday, seizing electronic devices linked to alleged secessionist propaganda.\nThe probe targets online indoctrination by groups claiming ties to the Tamil Nadu Liberation Army and the LTTE, raising concerns over youth radicalisation and security.\nWhat impact will these raids have on online extremist networks in the state?\nSources: Deccan Chronicle, ANI News, The Statesman\n#trendwala #TamilNadu #NIA #Security #Radicalisation #TNLA #LTTE #Chennai #IndiaNews #Breaking #Youth #OnlineSafety",
+ "image": "docs/cards/20261222-1330-4490f5.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "22 Dec 2026",
+  "sticker_label": "Searches",
+  "sticker_value": "13",
+  "headline": "[NIA] raids 13 sites in Tamil Nadu",
+  "context": "NIA searched 13 locations across 10 districts over alleged online indoctrination by TNLA and LTTE.",
+  "take": "Security agencies clamp down on alleged online radicalisation targeting youth.",
+  "sources": "Deccan Chronicle, ANI News, The Statesman",
+  "caption": "The National Investigation Agency carried out raids at 13 sites in 10 districts of Tamil Nadu on Tuesday, seizing electronic devices linked to alleged secessionist propaganda.\nThe probe targets online indoctrination by groups claiming ties to the Tamil Nadu Liberation Army and the LTTE, raising concerns over youth radicalisation and security.\nWhat impact will these raids have on online extremist networks in the state?\nSources: Deccan Chronicle, ANI News, The Statesman\n#trendwala #TamilNadu #NIA #Security #Radicalisation #TNLA #LTTE #Chennai #IndiaNews #Breaking #Youth #OnlineSafety",
+  "image_prompt": "A police raid scene in a Tamil Nadu neighbourhood: officers in uniform entering a modest house, laptops and phones visible on a table, distant silhouettes of residents, natural daylight, shallow depth of field, upper‑middle focus.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – the NIA has raided 13 locations across Tamil Nadu today, targeting alleged online secessionist content linked to the TNLA and LTTE. Seized phones and laptops point to youth indoctrination. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "NIA conducted searches at 13 locations across Tamil Nadu",
+    "outlets": [
+     "Deccan Chronicle",
+     "ANI News",
+     "The Statesman"
+    ]
+   },
+   {
+    "fact": "Searches covered 10 districts including Trichy, Virudhunagar, Madurai, Thanjavur, Theni, Thoothukudi, Salem, Villupuram, Tiruvannamalai, Cuddalore",
+    "outlets": [
+     "Deccan Chronicle",
+     "The Statesman"
+    ]
+   },
+   {
+    "fact": "Case involves alleged online indoctrination and secessionist radicalisation linked to TNLA and LTTE",
+    "outlets": [
+     "Deccan Chronicle",
+     "Lokmat Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261222-1330-4490f5.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Statesman",
+   "title": "NIA conducts searches at 13 locations in Tamil Nadu over alleged TNLA, LTTE radicalisation",
+   "published": "Tue, 22 Dec 2026 07:11:00 GMT",
+   "snippet": "NIA conducts searches at 13 locations in Tamil Nadu over alleged TNLA, LTTE radicalisation The Statesman"
+  },
+  {
+   "source": "Asianet Newsable",
+   "title": "NIA Conducts Searches Across 13 Locations in Tamil Nadu Amid Terror Probe",
+   "published": "Tue, 22 Dec 2026 06:00:03 GMT",
+   "snippet": "NIA Conducts Searches Across 13 Locations in Tamil Nadu Amid Terror Probe Asianet Newsable"
+  },
+  {
+   "source": "The News Mill",
+   "title": "NIA raids 13 locations in Tamil Nadu over online secession case",
+   "published": "Tue, 22 Dec 2026 05:48:24 GMT",
+   "snippet": "NIA raids 13 locations in Tamil Nadu over online secession case The News Mill"
+  },
+  {
+   "source": "ANI News",
+   "title": "NIA conducts searches at 13 locations across Tamil Nadu in online indoctrination, secessionist radicalisation case",
+   "published": "Tue, 22 Dec 2026 05:43:00 GMT",
+   "snippet": "NIA conducts searches at 13 locations across Tamil Nadu in online indoctrination, secessionist radicalisation case ANI News"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "NIA Conducts Searches at 13 Areas across Tamil Nadu",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+   "snippet": "Hyderabad: The National Investigation Agency (NIA) is conducting searches at 13 places in Tamil Nadu including three in Trichy and two in Virudhunagar in connection with a case registered in Chennai.",
+   "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/nia-conducts-searches-at-13-areas-across-tamil-nadu-2016332",
+   "article": "NIA Conducts Searches at 13 Areas across Tamil Nadu\nThe case was registered under Sections Unlawful Activities (Prevention) Act and Sections 152 and 196 of BNS\nHyderabad: The National Investigation Agency (NIA) is conducting searches at 13 places in Tamil Nadu including three in Trichy and two in Virudhunagar in connection with a case registered in Chennai.\nThe case is related to mooting secessionism by calling the like-minded individuals to work for the liberation of a separate sovereign Tamil nation from India comprising Tamil Nadu and northern Lanka (Eelam).\nThe case was registered under Sections Unlawful Activities (Prevention) Act and Sections 152 and 196 of BNS. The sleuths of NIA are carrying out searches at Madurai, Thanjavur, Theni, Thoothukudi, Salem, Villupuram, Tiruvannamalai and Cuddalore apart from Trichy and Virudhunagar.\n( Source : Deccan Chronicle )\nNext Story"
+  },
+  {
+   "source": "Times Now on MSN",
+   "title": "Massive NIA Raids Across 13 Locations In Tamil Nadu Over Alleged TNLA Links",
+   "published": "Mon, 21 Dec 2026 23:44:00 GMT",
+   "snippet": "Massive NIA Raids Across 13 Locations In Tamil Nadu Over Alleged TNLA Links ...",
+   "url": "https://www.msn.com/en-in/news/other/massive-nia-raids-across-13-locations-in-tamil-nadu-over-alleged-tnla-links/ar-AA2k5WsH"
+  },
+  {
+   "source": "The Statesman on MSN",
+   "title": "NIA conducts searches at 13 locations in Tamil Nadu over alleged TNLA, LTTE radicalisation",
+   "published": "Mon, 21 Dec 2026 23:11:46 GMT",
+   "snippet": "Officials have seized laptops, mobile phones and documents from a residence in Cuddalore as part of the investigation.",
+   "url": "https://www.msn.com/en-in/news/India/nia-conducts-searches-at-13-locations-in-tamil-nadu-over-alleged-tnla-ltte-radicalisation/ar-AA2k6I90"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "NIA searches 13 places in Tamil Nadu to probe secessionist content supporting LTTE",
+   "published": "Mon, 21 Dec 2026 22:12:00 GMT",
+   "snippet": "New Delhi, Dec 22 (PTI) The National Investigation Agency (NIA) on Tuesday conducted searches at 13 locations across Tamil Nadu to probe the propagation of secessionism online in support of the banned ...",
+   "url": "https://www.msn.com/en-in/news/other/nia-searches-13-places-in-tamil-nadu-to-probe-secessionist-content-supporting-ltte/ar-AA2k65V4"
+  },
+  {
+   "source": "thehawk",
+   "title": "NIA raids 13 locations in TN over suspected links to banned LTTE",
+   "published": "Mon, 21 Dec 2026 22:04:00 GMT",
+   "snippet": "NIA raids 13 locations across Tamil Nadu over suspected links to the banned LTTE, seizing laptops, phones and documents for investigation.",
+   "url": "https://www.thehawk.in/news/states-and-uts/tamil-nadu/nia-raids-13-locations-in-tn-over-suspected-links-to-banned-ltte"
+  },
+  {
+   "source": "Asianet Newsable on MSN",
+   "title": "NIA Conducts Searches Across 13 Locations in Tamil Nadu Amid Terror Probe",
+   "published": "Mon, 21 Dec 2026 22:00:03 GMT",
+   "snippet": "The NIA is raiding 13 locations in Tamil Nadu to investigate online radicalization and secessionist activities linked to TNLA and LTTE cadres, taking over the case from state police after allegations ...",
+   "url": "https://www.msn.com/en-in/news/other/nia-conducts-searches-across-13-locations-in-tamil-nadu-amid-terror-probe/ar-AA2k6svC"
+  },
+  {
+   "source": "Lokmat Times",
+   "title": "NIA Conducts Searches Across 13 Locations in Tamil Nadu Over Online Indoctrination and Secessionist Radicalisation Case",
+   "published": "Mon, 21 Dec 2026 21:50:00 GMT",
+   "snippet": "NIA Conducts Searches Across 13 Locations in Tamil Nadu Over Online Indoctrination and Secessionist Radicalisation Case - The National Investigation Agency is conducting searches at 13 locations ...",
+   "url": "https://www.lokmattimes.com/national/nia-conducts-searches-across-13-locations-in-tamil-nadu-over-online-indoctrination-and-secessionist-radicalisation-case-a001-w01/",
+   "article": "NIA Conducts Searches Across 13 Locations in Tamil Nadu Over Online Indoctrination and Secessionist Radicalisation Case\nBy ANI | Updated: December 22, 2026 11:21 IST2026-12-22T11:13:03+5:302026-12-22T11:21:05+5:30\nThe National Investigation Agency is conducting searches at 13 locations across Tamil Nadu in connection with a case involving ...\nThe National Investigation Agency is conducting searches at 13 locations across Tamil Nadu in connection with a case involving alleged online indoctrination and secessionist radicalisation activities by cadres of the Tamil Nadu Liberation Army and the Liberation Tigers of Tamil Eelam.\nThe searches are being carried out at three locations in Tiruchirappalli, two in Virudhunagar, and one each in Madurai, Thanjavur, Theni, Thoothukudi, Salem, Villupuram, Tiruvannamalai, and Cuddalore.\nThe case is being investigated by the agency's Chennai branch and concerns allegations of online indoctrination and secessionist radicalisation by cadres associated with the Tamil Nadu Liberation Army and the Liberation Tigers of Tamil Eelam.\nThere is an allegation of misguiding youth toward secessionist indoctrination through multiple Instagram accounts and a Facebook page.\nThe case was re-registered from a Tamil Nadu Police First Information Report filed on February 4 this year at Thiruverambur Police Station in the state's Tiruchirappalli district.\nThe National Investigation Agency subsequently re-registered the case and took over the investigation from the"
+  },
+  {
+   "source": "The Times of India",
+   "title": "NIA conducts searches at 13 locations in 10 Tamil Nadu districts over alleged bid to revive Tamil Nadu Liberation Army",
+   "published": "Mon, 21 Dec 2026 21:37:00 GMT",
+   "snippet": "The National Investigation Agency (NIA) on Tuesday conducted searches at 13 locations across 10 districts in Tamil Nadu as part of an investigation into alleged attempts to revive the proscribed Tamil ...",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/nia-conducts-searches-at-13-locations-in-10-tamil-nadu-districts-over-alleged-bid-to-revive-tamil-nadu-liberation-army/articleshow/136940456.cms"
+  },
+  {
+   "source": "Awaz The Voice",
+   "title": "NIA raids 13 locations in Tamil Nadu in radicalisation case",
+   "published": "Mon, 21 Dec 2026 16:00:00 GMT",
+   "snippet": "The National Investigation Agency (NIA) is conducting searches at 13 locations across Tamil Nadu in connection with a case involving alleged online indoctrination and secessionist radicalisation ...",
+   "url": "https://www.awazthevoice.in/india-news/nia-raids-locations-in-tamil-nadu-in-radicalisation-case-72933.html",
+   "article": "New Delhi\nThe National Investigation Agency (NIA) is conducting searches at 13 locations across Tamil Nadu in connection with a case involving alleged online indoctrination and secessionist radicalisation activities by cadres of the Tamil Nadu Liberation Army (TNLA) and the Liberation Tigers of Tamil Eelam (LTTE).\nThe searches are being conducted at three locations in Tiruchirappalli, two in Virudhunagar and one each in Madurai, Thanjavur, Theni, Thoothukudi, Salem, Villupuram, Tiruvannamalai and Cuddalore.\nThe case is being investigated by the NIA's Chennai branch and concerns allegations of online indoctrination and secessionist radicalisation by cadres associated with the TNLA and LTTE.\nThere is an allegation of misguiding youth toward secessionist indoctrination through multiple Instagram accounts and a Facebook page.\nREAD MORE: Dr Al Issa says diversity is Allah-made and accepting it is key to harmony\nThe case was re-registered from the Tamil Nadu Police First Information Report (FIR) filed on February 4 this year at Thiruverambur Police Station in Tamil Nadu's Tiruchirappalli district.\nThe NIA subsequently re-registered the case and took over the investigation from the state police on August 11 following orders from the Ministry of Home Affairs."
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "NIA conducted searches at 13 locations across Tamil Nadu",
+   "outlets": [
+    "Deccan Chronicle",
+    "ANI News",
+    "The Statesman"
+   ]
+  },
+  {
+   "fact": "Searches covered 10 districts including Trichy, Virudhunagar, Madurai, Thanjavur, Theni, Thoothukudi, Salem, Villupuram, Tiruvannamalai, Cuddalore",
+   "outlets": [
+    "Deccan Chronicle",
+    "The Statesman"
+   ]
+  },
+  {
+   "fact": "Case involves alleged online indoctrination and secessionist radicalisation linked to TNLA and LTTE",
+   "outlets": [
+    "Deccan Chronicle",
+    "Lokmat Times"
+   ]
+  }
+ ],
+ "created": "2026-12-22T13:30:49.064017+05:30"
+}
