@@ -1,0 +1,218 @@
+{
+ "id": "20261222-1230-f750c2",
+ "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+ "category": "World",
+ "score": 85,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 1.9h old",
+  "Google News world: 5+ outlets, 1.9h old"
+ ],
+ "caption": "President Donald Trump will host Israel’s new prime minister Gadi Eisenkot at Mar‑a‑Lago on Tuesday, 22 December. \nThe talks aim to address Iran’s nuclear programme, the Gaza situation and broader regional security, signalling a potential shift in US‑Israel cooperation. \nWhat impact could this high‑level meeting have on the Middle‑East dynamics?\nSources: Al Jazeera, WSLS 10 News, Economic Times\n#trendwala #worldnews #Israel #USA #Trump #Eisenkot #MiddleEast #politics #news #breaking",
+ "image": "docs/cards/20261222-1230-f750c2.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "22 Dec 2026",
+  "sticker_label": "US-Israel Talk",
+  "sticker_value": "1",
+  "headline": "[Trump‑Eisenkot] Meet at Mar‑a‑Lago",
+  "context": "The meeting is set for 22 Dec 2026 at Trump’s Mar‑a‑Lago resort, focusing on Iran’s nuclear threat, Gaza and regional security.",
+  "take": "A rare US‑Israel face‑to‑face could shape Middle‑East diplomacy.",
+  "sources": "Al Jazeera, WSLS 10 News, Economic Times",
+  "caption": "President Donald Trump will host Israel’s new prime minister Gadi Eisenkot at Mar‑a‑Lago on Tuesday, 22 December. \nThe talks aim to address Iran’s nuclear programme, the Gaza situation and broader regional security, signalling a potential shift in US‑Israel cooperation. \nWhat impact could this high‑level meeting have on the Middle‑East dynamics?\nSources: Al Jazeera, WSLS 10 News, Economic Times\n#trendwala #worldnews #Israel #USA #Trump #Eisenkot #MiddleEast #politics #news #breaking",
+  "image_prompt": "Exterior view of Mar‑a‑Lago resort in Florida at dusk, palm trees silhouetted against the sky, a distant pair of figures in suits walking towards the entrance, no faces visible, natural lighting, shallow depth of field, subject positioned in upper‑middle of frame",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the US: President Donald Trump will host Israel’s new prime minister Gadi Eisenkot at Mar‑a‑Lago on Tuesday, 22 December. They’ll talk Iran’s nuclear programme, Gaza and regional security. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Donald Trump and Israeli PM Gadi Eisenkot",
+   "point": "First face‑to‑face meeting to discuss Iran, Gaza and regional security"
+  },
+  "facts_checked": [
+   {
+    "fact": "Meeting scheduled for 22 Dec 2026 at Mar‑a‑Lago, Florida",
+    "outlets": [
+     "Al Jazeera",
+     "WSLS 10 News"
+    ]
+   },
+   {
+    "fact": "Gadi Eisenkot is Israel's new prime minister, took office Dec 10",
+    "outlets": [
+     "Economic Times",
+     "ABC (Australia)"
+    ]
+   },
+   {
+    "fact": "Agenda includes Iran nuclear threat, Gaza and regional security",
+    "outlets": [
+     "WSLS 10 News",
+     "Outlook India"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261222-1230-f750c2.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Yeni Safak English",
+   "title": "Eisenkot to Urge Trump to Extend US Military Aid to 2028 | America News",
+   "published": "Tue, 22 Dec 2026 06:32:51 GMT",
+   "snippet": "Eisenkot to Urge Trump to Extend US Military Aid to 2028 | America News Yeni Safak English"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+   "published": "Tue, 22 Dec 2026 05:04:18 GMT",
+   "snippet": "Trump to meet Israel’s Eisenkot in Florida: What to expect Al Jazeera"
+  },
+  {
+   "source": "NewsCord",
+   "title": "Eisenkot Heads to Florida for First Trump Meeting on Iran: 20 outlets compared",
+   "published": "Tue, 22 Dec 2026 04:40:36 GMT",
+   "snippet": "Eisenkot Heads to Florida for First Trump Meeting on Iran: 20 outlets compared NewsCord"
+  },
+  {
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "title": "Why Israel's new PM is heading to the White House",
+   "published": "Tue, 22 Dec 2026 03:58:19 GMT",
+   "snippet": "Why Israel's new PM is heading to the White House ABC News & Headlines – Australian Broadcasting Corporation"
+  },
+  {
+   "source": "Telangana Today",
+   "title": "Eisenkot leaves for Trump talks",
+   "published": "Tue, 22 Dec 2026 03:09:12 GMT",
+   "snippet": "Eisenkot leaves for Trump talks Telangana Today"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Incoming Israeli PM Gadi Eisenkot heads to US for first Trump meeting, with Iran and Gaza on agenda",
+   "published": "Tue, 22 Dec 2026 01:58:09 GMT",
+   "snippet": "Incoming Israeli PM Gadi Eisenkot heads to US for first Trump meeting, with Iran and Gaza on agenda The Economic Times"
+  },
+  {
+   "source": "Haaretz",
+   "title": "Ahead of Trump meet, Eisenkot faces a 'Mission Near Impossible' in the U.S.",
+   "published": "Mon, 21 Dec 2026 23:52:00 GMT",
+   "snippet": "Ahead of Trump meet, Eisenkot faces a 'Mission Near Impossible' in the U.S. Haaretz"
+  },
+  {
+   "source": "Time Magazine",
+   "title": "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
+   "published": "Mon, 21 Dec 2026 21:54:40 GMT",
+   "snippet": "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister Time Magazine"
+  },
+  {
+   "source": "Al Jazeera on MSN",
+   "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+   "published": "Mon, 21 Dec 2026 21:00:41 GMT",
+   "snippet": "Israel’s new prime minister faces the challenge of repairing a relationship strained by US political divisions.",
+   "url": "https://www.msn.com/en-us/news/world/trump-to-meet-israel-s-eisenkot-in-florida-what-to-expect/ar-AA2k5XRg"
+  },
+  {
+   "source": "WSLS 10 News",
+   "title": "Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+   "published": "Mon, 21 Dec 2026 16:03:00 GMT",
+   "snippet": "President Donald Trump is set to meet face to face for the first time with new Israeli Prime Minister Gadi Eisenkot.",
+   "url": "https://www.wsls.com/news/world/2026/12/22/trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/",
+   "article": "WASHINGTON – President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza, Syria and Lebanon when the leaders meet face to face for the first time Tuesday.\nEisenkot, who took office Dec. 10, is looking to get on solid footing with Trump during the sit-down at the president's Mar-a-Lago residence. The U.S. leader had endorsed former Prime Minister Benjamin Netanyahu in Israel's October election but has said he's on the “same wavelength” with Eisenkot when it comes to their approach to Iran.\nRecommended Videos\nEisenkot, who leads the center-right Yashar party, said he expected Tuesday's meeting to be short and focused.\n“We will discuss aspects of Israel’s national security, regional relations, and the significance of joint action by the United States and Israel in order to advance our shared interests and strengthen the security of the State of Israel,” Eisenkot said just before boarding the plane for Washington.\nThe prime minister has signaled a less hard-line tone than Netanyahu, a longtime ally of Trump who nevertheless at times frustrated the Republican president.\nStill, Trump plans to use the moment to get a better understanding of Eisenkot's vision — particularly on preventing Iran from obtaining a nuclear weapon — and to gauge the new Israeli government's willingness to accept Trump’s 20-point peace plan for Gaza, according to a White House official familiar with the administration"
+  },
+  {
+   "source": "ABC (Australian Broadcasting Corporation)",
+   "title": "Israel's new PM Gadi Eisenkot will meet US President Donald Trump. Here's what we know",
+   "published": "Mon, 21 Dec 2026 16:00:00 GMT",
+   "snippet": "Gadi Eisenkot will hold his first face-to-face meeting with US President Donald Trump. What can we expect, and could this be the beginning of a new US-Israeli relationship?",
+   "url": "https://www.abc.net.au/news/2026-12-22/eisenkot-trump-meeting-explainer/107525590",
+   "article": "Israel's new PM Gadi Eisenkot will meet US President Donald Trump. Here's what we know\nIsrael's new prime minister is acting fast to establish himself on the world stage, with plans to meet US President Donald Trump face-to-face just days before Christmas.\nGadi Eisenkot was sworn in two weeks ago after cobbling together an unlikely coalition.\nThe new government is seeking to restore Israel's global standing after military campaigns across the region.\nBut Mr Eisenkot has not foreshadowed a dramatic departure from many of his predecessor's policy positions.\nSo, will Mr Eisenkot usher in a new era for Israel?\nWhat to expect from the meeting\nMr Eisenkot will meet Mr Trump at Mar-a-Lago in Florida on Tuesday local time.\nHis office described it as a \"flash visit for the purpose of an introductory work meeting\".\nMr Trump had endorsed Mr Eisenkot's election rival, Benjamin Netanyahu, but has appeared to warm to him now he has won, calling him a \"great warrior\".\nMr Trump said he had a \"very constructive\" discussion with Mr Eisenkot in early December, and they were on \"the same wavelength\" regarding the war in Iran.\n\"Those views are that you can't let Iran have a nuclear weapon,\" he said following their call.\nMr Eisenkot believes a nuclear-armed Iran would be an existential threat to Israel but has been more cautious than his predecessor in the urgency for renewed military action.\nThe timing of the meeting could prove significant, as Mr Eisenkot hopes to secure Washington's continued s"
+  },
+  {
+   "source": "Israel National News",
+   "title": "Eisenkot departs for meeting with Trump: Israel's greatest friend",
+   "published": "Mon, 21 Dec 2026 16:00:00 GMT",
+   "snippet": "The Prime Minister departs for his first diplomatic visit to Florida. \"We will discuss Israel's national security and regional relations.\" ...",
+   "url": "https://www.israelnationalnews.com/news/439225",
+   "article": "Prime Minister Gadi Eisenkot departed overnight Monday for Florida on his first diplomatic visit since taking office. Eisenkot will meet on Tuesday with US President Donald Trump at his Mar-a-Lago estate.\nBefore departing, Eisenkot told reporters, “First trip to the US for a meeting with the greatest friend of the State of Israel, President Trump. We will discuss aspects of Israel's national security and regional relations and the significance of the joint activity of the US and Israel to advance common interests and strengthen Israel's security.\"\nBefore takeoff, the Prime Minister spoke with Defense Minister Avigdor Liberman, who will serve as acting Prime Minister during the flight.\nAhead of Eisenkot's departure for the United States, an official in the Prime Minister's Office on Monday evening outlined the issues that will be at the center of the talks and made clear that Israel is prepared to resume military operations in the Gaza Strip if Hamas fails to disarm.\nAsked by Arutz Sheva-Israel National News whether Israel would resume fighting in Gaza if Hamas' disarmament is not achieved, the official replied, \"If there is no disarmament, we also have military plans that would lead to military action in Gaza, yes.\"\nAccording to the official, Eisenkot is determined to advance a practical plan with clear timelines for dismantling Hamas' rule and destroying its military and governing capabilities, while remaining fully committed to President Trump's 20-point plan.\nThe official "
+  },
+  {
+   "source": "Pakistan Matters",
+   "title": "Gadi Eisenkot to Meet Trump in Florida Tomorrow, What Is on the Agenda?",
+   "published": "Mon, 21 Dec 2026 15:04:39 GMT",
+   "snippet": "Gadi Eisenkot to Meet Trump in Florida Tomorrow, What Is on the Agenda? Pakistan Matters"
+  },
+  {
+   "source": "PBS",
+   "title": "Israel's Eisenkot heads to Florida to rebuild U.S. support at high-stakes meeting with Trump",
+   "published": "Mon, 21 Dec 2026 14:27:40 GMT",
+   "snippet": "Israel's Eisenkot heads to Florida to rebuild U.S. support at high-stakes meeting with Trump PBS"
+  },
+  {
+   "source": "Time on MSN",
+   "title": "What to Expect From Trump’s First Meeting With Israel’s New Prime Minister",
+   "published": "Mon, 21 Dec 2026 13:54:40 GMT",
+   "snippet": "From Iran to Gaza, Trump has a new negotiating partner as he looks to deliver on his campaign pledge of lasting peace in the Middle East.",
+   "url": "https://www.msn.com/en-us/news/other/what-to-expect-from-trump-s-first-meeting-with-israel-s-new-prime-minister/ar-AA2k5atA"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "'Won't make promises I can't keep,' Israel PM Eisenkot ‘plans’ to tell Trump in Florida | World News",
+   "published": "Mon, 21 Dec 2026 11:52:34 GMT",
+   "snippet": "'Won't make promises I can't keep,' Israel PM Eisenkot ‘plans’ to tell Trump in Florida | World News Hindustan Times"
+  },
+  {
+   "source": "Outlook India",
+   "title": "Trump-Eisenkot Meeting: Gaza, Iran And The Making Of A New Regional Order",
+   "published": "Mon, 21 Dec 2026 11:43:00 GMT",
+   "snippet": "Trump meets Israel's new Prime Minister Gadi Eisenkot as Gaza, Iran, Saudi-Israel normalisation and Israeli military presence in Lebanon and Syria dominate the agenda ...",
+   "url": "https://www.outlookindia.com/international/donald-trump-gadi-eisenkot-meeting-gaza-iran-explained",
+   "article": "Trump and Eisenkot meet as Gaza and Iran remain unresolved.\nThe talks will also test US plans for regional diplomacy.\nWarm public remarks may not translate into major policy changes.\nDonald Trump has called Gadi Eisenkot a 'great warrior' and said the two share similar views on key issues. But warm words will only go so far when the new Israeli prime minister sits down with the US president on Tuesday.\nGaza is still far from a lasting peace as Israeli strikes continue to kill, Iran continues to pose a major security concern for Israel, and Washington wants progress on regional diplomatic agreements.\nWith several disagreements still unresolved, the meeting will offer an early glimpse of how Trump and Eisenkot plan to work together and whether their public show of goodwill can translate into policy changes.\nTrump-Eisenkot Meeting: What Is On The Agenda?\nThe meeting will take place at Trump's Mar-a-Lago resort in Palm Beach, Florida, at 4 pm local time. Eisenkot's office has described it as a brief introductory working meeting, after which the Israeli prime minister will return to Israel.\nThe two leaders have already spoken over the phone. Their first conversation, on December 1, covered Iran, Hamas's disarmament, expanding the Abraham Accords and other strategic issues.\nTrump had openly supported Netanyahu ahead of Israel's October election and maintained a close relationship with the former prime minister. However, after Eisenkot's victory in the elections, he moved quickly to"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Israel's new PM Eisenkot discusses Gaza peace plan before trip to US for meeting with Trump",
+   "published": "Mon, 21 Dec 2026 10:33:00 GMT",
+   "snippet": "JERUSALEM: New Israeli Prime Minister Gadi Eisenkot carries the weight of his country's battered reputation into his meeting Tuesday with U.S. President Donald ...",
+   "url": "https://www.newindianexpress.com/world/2026/Dec/21/israels-new-pm-eisenkot-discusses-gaza-peace-plan-before-trip-to-us-for-meeting-with-trump"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Meeting scheduled for 22 Dec 2026 at Mar‑a‑Lago, Florida",
+   "outlets": [
+    "Al Jazeera",
+    "WSLS 10 News"
+   ]
+  },
+  {
+   "fact": "Gadi Eisenkot is Israel's new prime minister, took office Dec 10",
+   "outlets": [
+    "Economic Times",
+    "ABC (Australia)"
+   ]
+  },
+  {
+   "fact": "Agenda includes Iran nuclear threat, Gaza and regional security",
+   "outlets": [
+    "WSLS 10 News",
+    "Outlook India"
+   ]
+  }
+ ],
+ "created": "2026-12-22T12:30:48.365855+05:30"
+}
