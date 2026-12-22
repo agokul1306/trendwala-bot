@@ -1,33 +1,34 @@
 {
- "updated": "2026-12-22T09:23:30.864117+05:30",
- "posts_analysed": 24,
+ "updated": "2026-12-22T12:23:47.660311+05:30",
+ "posts_analysed": 26,
  "category_rank": [
   "Cinema (2 posts)",
   "Politics (2 posts)",
   "India (3 posts)",
+  "Other (4 posts)",
   "World (8 posts)",
-  "Other (2 posts)",
   "Tamil Nadu (5 posts)",
   "Business (1 posts)",
   "Cricket (1 posts)"
  ],
  "category_weight": {
-  "India": 1.3,
-  "World": 0.95,
-  "Tamil Nadu": 0.8
+  "India": 1.26,
+  "Other": 1.03,
+  "World": 1.02,
+  "Tamil Nadu": 0.82
  },
  "best_hours_ist": [
+  "06-09",
   "09-12",
-  "12-15",
-  "15-18"
+  "12-15"
  ],
  "formats": [
   {
    "name": "Reel",
-   "posts": 22,
-   "avg_reach": 76,
-   "avg_value": 76,
-   "shares": 0,
+   "posts": 24,
+   "avg_reach": 86,
+   "avg_value": 87,
+   "shares": 12,
    "saves": 0
   },
   {
@@ -59,8 +60,8 @@
   {
    "name": "standard",
    "posts": 12,
-   "avg_reach": 54,
-   "avg_value": 54,
+   "avg_reach": 71,
+   "avg_value": 71,
    "shares": 0,
    "saves": 0
   }
@@ -77,8 +78,8 @@
   {
    "name": "Politics",
    "posts": 2,
-   "avg_reach": 112,
-   "avg_value": 112,
+   "avg_reach": 114,
+   "avg_value": 114,
    "shares": 0,
    "saves": 0
   },
@@ -91,34 +92,34 @@
    "saves": 0
   },
   {
-   "name": "World",
-   "posts": 8,
-   "avg_reach": 66,
-   "avg_value": 66,
-   "shares": 0,
+   "name": "Other",
+   "posts": 4,
+   "avg_reach": 74,
+   "avg_value": 83,
+   "shares": 12,
    "saves": 0
   },
   {
-   "name": "Other",
-   "posts": 2,
-   "avg_reach": 58,
-   "avg_value": 58,
+   "name": "World",
+   "posts": 8,
+   "avg_reach": 82,
+   "avg_value": 82,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Tamil Nadu",
    "posts": 5,
-   "avg_reach": 50,
-   "avg_value": 50,
+   "avg_reach": 66,
+   "avg_value": 66,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Business",
    "posts": 1,
-   "avg_reach": 10,
-   "avg_value": 10,
+   "avg_reach": 11,
+   "avg_value": 11,
    "shares": 0,
    "saves": 0
   },
@@ -133,11 +134,19 @@
  ],
  "hours": [
   {
-   "name": "09-12",
-   "posts": 3,
-   "avg_reach": 101,
-   "avg_value": 101,
+   "name": "06-09",
+   "posts": 2,
+   "avg_reach": 126,
+   "avg_value": 126,
    "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "09-12",
+   "posts": 5,
+   "avg_reach": 94,
+   "avg_value": 102,
+   "shares": 12,
    "saves": 0
   },
   {
@@ -159,34 +168,26 @@
   {
    "name": "21-24",
    "posts": 4,
-   "avg_reach": 49,
-   "avg_value": 49,
-   "shares": 0,
-   "saves": 0
-  },
-  {
-   "name": "06-09",
-   "posts": 2,
-   "avg_reach": 27,
-   "avg_value": 27,
+   "avg_reach": 50,
+   "avg_value": 50,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "18-21",
    "posts": 3,
-   "avg_reach": 7,
-   "avg_value": 7,
+   "avg_reach": 12,
+   "avg_value": 12,
    "shares": 0,
    "saves": 0
   }
  ],
  "top_headlines": [
+  "A 4.0‑magnitude earthquake hit Dakshina Kannada, Karnataka early Tuesd",
+  "Patriot Iran Guards claim strike on US system",
   "Screen poll picks Lakshmi Priya for BB Tamil win",
   "France deploys 70,000 police over living cost rallies",
-  "Bangladesh grants army border powers amid Hasina return buzz",
-  "Parliament Disruptions Blamed On Opposition",
-  "Tirunelveli Gangrape Case"
+  "Bangladesh grants army border powers amid Hasina return buzz"
  ],
  "weak_headlines": [
   "Netanyahu uses protests to push for power comeback",
@@ -194,7 +195,7 @@
   "Trump threatens to pull US troops from South Korea"
  ],
  "notes": [
-  "Breaking posts get 2.7x the response of others."
+  "Breaking posts get 1.6x the response of others."
  ],
  "competitor_lessons": [],
  "caption_style": "",
