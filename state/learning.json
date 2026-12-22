@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-23T00:23:44.994349+05:30",
+ "updated": "2026-12-23T03:23:38.673883+05:30",
  "posts_analysed": 32,
  "category_rank": [
   "Cinema (2 posts)",
   "Politics (2 posts)",
   "India (3 posts)",
+  "Sports (1 posts)",
   "Other (5 posts)",
   "World (9 posts)",
   "Tamil Nadu (8 posts)",
-  "Sports (1 posts)",
   "Business (1 posts)",
   "Cricket (1 posts)"
  ],
  "category_weight": {
   "India": 1.3,
   "Other": 1.1,
-  "World": 1.02,
+  "World": 0.98,
   "Tamil Nadu": 0.8
  },
  "best_hours_ist": [
@@ -27,8 +27,8 @@
   {
    "name": "Reel",
    "posts": 30,
-   "avg_reach": 77,
-   "avg_value": 78,
+   "avg_reach": 80,
+   "avg_value": 82,
    "shares": 12,
    "saves": 0
   },
@@ -53,16 +53,16 @@
   {
    "name": "statement",
    "posts": 10,
-   "avg_reach": 74,
-   "avg_value": 74,
+   "avg_reach": 76,
+   "avg_value": 76,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "standard",
    "posts": 15,
-   "avg_reach": 65,
-   "avg_value": 65,
+   "avg_reach": 69,
+   "avg_value": 69,
    "shares": 0,
    "saves": 0
   }
@@ -93,10 +93,18 @@
    "saves": 0
   },
   {
+   "name": "Sports",
+   "posts": 1,
+   "avg_reach": 97,
+   "avg_value": 97,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "name": "Other",
    "posts": 5,
-   "avg_reach": 73,
-   "avg_value": 81,
+   "avg_reach": 76,
+   "avg_value": 84,
    "shares": 12,
    "saves": 0
   },
@@ -111,16 +119,8 @@
   {
    "name": "Tamil Nadu",
    "posts": 8,
-   "avg_reach": 57,
-   "avg_value": 57,
-   "shares": 0,
-   "saves": 0
-  },
-  {
-   "name": "Sports",
-   "posts": 1,
-   "avg_reach": 40,
-   "avg_value": 40,
+   "avg_reach": 60,
+   "avg_value": 60,
    "shares": 0,
    "saves": 0
   },
@@ -145,48 +145,48 @@
   {
    "name": "06-09",
    "posts": 2,
-   "avg_reach": 136,
-   "avg_value": 136,
+   "avg_reach": 137,
+   "avg_value": 137,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "09-12",
    "posts": 5,
-   "avg_reach": 107,
-   "avg_value": 115,
+   "avg_reach": 110,
+   "avg_value": 117,
    "shares": 12,
    "saves": 0
   },
   {
    "name": "15-18",
    "posts": 6,
-   "avg_reach": 81,
-   "avg_value": 81,
+   "avg_reach": 82,
+   "avg_value": 82,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "12-15",
    "posts": 9,
-   "avg_reach": 76,
-   "avg_value": 76,
+   "avg_reach": 77,
+   "avg_value": 77,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "21-24",
    "posts": 6,
-   "avg_reach": 40,
-   "avg_value": 40,
+   "avg_reach": 51,
+   "avg_value": 51,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "18-21",
    "posts": 4,
-   "avg_reach": 23,
-   "avg_value": 23,
+   "avg_reach": 27,
+   "avg_value": 27,
    "shares": 0,
    "saves": 0
   }
@@ -199,7 +199,7 @@
   "Bangladesh grants army border powers amid Hasina return buzz"
  ],
  "weak_headlines": [
-  "Anbumani Ramadoss says the Tamil Nadu cabinet has given in to the Gove",
+  "Netanyahu uses protests to push for power comeback",
   "Kohli and Gill hit twin tons as India seal ODI series",
   "Trump threatens to pull US troops from South Korea"
  ],
