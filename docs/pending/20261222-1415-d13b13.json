@@ -1,0 +1,91 @@
+{
+ "id": "20261222-1415-d13b13",
+ "title": "DVAC conducts searches at former DMK Minister Sakkarapani’s residence in disproportionate assets case",
+ "category": "Tamil Nadu",
+ "score": 74,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 0.6h old",
+  "Google News tn_tamil: 1+ outlets, 1.2h old"
+ ],
+ "caption": "DVAC raided former DMK minister R. Sakkarapani's home and several linked sites on Dec 22 as part of a disproportionate assets case.\n\nThe move signals intensified checks on politicians' wealth ahead of upcoming elections.\n\nWhat impact will this have on Tamil Nadu's political landscape?\nSources: The Hindu, tennews.in, Dynamite News\n#trendwala #TamilNadu #politics #DVAC #raids #assets #DMK #news #India #breaking",
+ "image": "docs/cards/20261222-1415-d13b13.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "22 Dec 2026",
+  "sticker_label": "RAID COUNT",
+  "sticker_value": "",
+  "headline": "[Sakkarapani Raid] DVAC searches former minister's home",
+  "context": "DVAC searched the residence of ex‑DMK minister R. Sakkarapani and linked properties in a disproportionate assets probe.",
+  "take": "A high‑profile raid underscores tightening scrutiny on political assets.",
+  "sources": "The Hindu, tennews.in, Dynamite News",
+  "caption": "DVAC raided former DMK minister R. Sakkarapani's home and several linked sites on Dec 22 as part of a disproportionate assets case.\n\nThe move signals intensified checks on politicians' wealth ahead of upcoming elections.\n\nWhat impact will this have on Tamil Nadu's political landscape?\nSources: The Hindu, tennews.in, Dynamite News\n#trendwala #TamilNadu #politics #DVAC #raids #assets #DMK #news #India #breaking",
+  "image_prompt": "A dimly lit Tamil Nadu government building at dusk, police tape and officers in uniform standing near the entrance, a silhouette of a house in the background, natural floodlight, shallow depth of field, 35mm style, main focus in upper‑middle of frame",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – the DVAC has raided former DMK minister R Sakkarapani's house and nearby properties in a disproportionate assets case. Officials say the search is part of a wider probe into political wealth. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "R. Sakkarapani, former DMK minister",
+   "point": "DVAC searched his residence and linked properties in a disproportionate assets investigation"
+  },
+  "facts_checked": [
+   {
+    "fact": "DVAC conducted searches at former DMK minister R Sakkarapani's residence",
+    "outlets": [
+     "The Hindu",
+     "tennews.in"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261222-1415-d13b13.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "Voiceover states 'Big news from Chennai', but none of the evidence mentions Chennai."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "DVAC conducts searches at former DMK Minister Sakkarapani’s residence in disproportionate assets case",
+   "published": "Tue, 22 Dec 2026 08:08:55 GMT",
+   "snippet": "DVAC conducts searches at former DMK Minister Sakkarapani’s residence in disproportionate assets case The Hindu"
+  },
+  {
+   "source": "tennews.in",
+   "title": "DVAC raids 27 locations linked to ex-TN Minister Sakkarapani in disproportionate assets case",
+   "published": "Tue, 22 Dec 2026 05:56:37 GMT",
+   "snippet": "DVAC raids 27 locations linked to ex-TN Minister Sakkarapani in disproportionate assets case tennews.in"
+  },
+  {
+   "source": "Dynamite News",
+   "title": "DVAC Raids Former DMK Minister R Sakkarapani: 26 Locations Under Scanner in Tamil Nadu",
+   "published": "Tue, 22 Dec 2026 05:39:26 GMT",
+   "snippet": "DVAC Raids Former DMK Minister R Sakkarapani: 26 Locations Under Scanner in Tamil Nadu Dynamite News"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "DVAC conducted searches at former DMK minister R Sakkarapani's residence",
+   "outlets": [
+    "The Hindu",
+    "tennews.in"
+   ]
+  }
+ ],
+ "created": "2026-12-22T14:15:48.856710+05:30"
+}
