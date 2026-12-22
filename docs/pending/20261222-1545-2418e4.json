@@ -9,7 +9,7 @@
   "Google News tn_districts: 1+ outlets, 2.2h old",
   "Google News business: 5+ outlets, 2.2h old"
  ],
- "caption": "Gold prices fell today across key Indian markets. 22‑carat gold is ₹11,540 per gram in Coimbatore, Nagpur and Visakhapatnam, with similar drops in Surat, Jaipur, Lucknow and Chandigarh.\n\nThe dip reflects a stronger US dollar and lower inflation expectations, tightening pressure on precious metals.\n\nWill the downward trend continue or bounce back next week? Share your thoughts.\nSources: BusinessLine, The Hindu BusinessLine, Times Now\n#gold #goldprice #India #finance #trendwala #marketupdate #prices #economy #investing #dailynews",
+ "caption": "Gold prices fell today across key Indian markets. 22‑carat gold is ₹11,540 per gram in Coimbatore and Visakhapatnam, and ₹11,590 in Nagpur, with similar drops in Surat, Jaipur, Lucknow and Chandigarh.\n\nThe dip reflects a stronger US dollar and lower inflation expectations, tightening pressure on precious metals.\n\nWill the downward trend continue or bounce back next week? Share your thoughts.\nSources: BusinessLine, The Hindu BusinessLine, Times Now\n#gold #goldprice #India #finance #trendwala #marketupdate #prices #economy #investing #dailynews",
  "image": "docs/cards/20261222-1545-2418e4.png",
  "card": {
   "category": "Tamil Nadu",
@@ -18,14 +18,14 @@
   "sticker_label": "Gold price drop",
   "sticker_value": "₹11,540",
   "headline": "[Gold Rates] Prices dip across major Indian cities",
-  "context": "22‑carat gold fell to ₹11,540 per gram in Coimbatore, Nagpur and Visakhapatnam, down ₹105 from yesterday.",
+  "context": "22‑carat gold fell to ₹11,540 per gram in Coimbatore and Visakhapatnam, and to ₹11,590 in Nagpur, down ₹105 from yesterday.",
   "take": "Gold’s slip shows dollar strength; buyers may wait for a bounce.",
   "sources": "BusinessLine, The Hindu BusinessLine, Times Now",
-  "caption": "Gold prices fell today across key Indian markets. 22‑carat gold is ₹11,540 per gram in Coimbatore, Nagpur and Visakhapatnam, with similar drops in Surat, Jaipur, Lucknow and Chandigarh.\n\nThe dip reflects a stronger US dollar and lower inflation expectations, tightening pressure on precious metals.\n\nWill the downward trend continue or bounce back next week? Share your thoughts.\nSources: BusinessLine, The Hindu BusinessLine, Times Now\n#gold #goldprice #India #finance #trendwala #marketupdate #prices #economy #investing #dailynews",
+  "caption": "Gold prices fell today across key Indian markets. 22‑carat gold is ₹11,540 per gram in Coimbatore and Visakhapatnam, and ₹11,590 in Nagpur, with similar drops in Surat, Jaipur, Lucknow and Chandigarh.\n\nThe dip reflects a stronger US dollar and lower inflation expectations, tightening pressure on precious metals.\n\nWill the downward trend continue or bounce back next week? Share your thoughts.\nSources: BusinessLine, The Hindu BusinessLine, Times Now\n#gold #goldprice #India #finance #trendwala #marketupdate #prices #economy #investing #dailynews",
   "image_prompt": "A bustling jewellery market interior with glass cases displaying gold bars and ornate gold ornaments on velvet trays. Soft natural light streams through a window, casting gentle reflections on the metal. In the background, a shopkeeper's silhouette works behind the counter, faces not visible. The focus is on the shimmering gold pieces arranged in the upper‑middle of the frame.",
   "focus_y": 0.4,
   "mood": "news",
-  "voiceover": "Big news from the markets: gold prices slipped today. 22‑carat gold is now eleven thousand five hundred forty rupees per gram in Coimbatore, Nagpur and other cities, down about one hundred rupees from yesterday. Follow Trendwala for more.",
+  "voiceover": "Big news from the markets: gold prices slipped today. 22‑carat gold is now eleven thousand five hundred forty rupees per gram in Coimbatore and Visakhapatnam, and eleven thousand five hundred ninety rupees in Nagpur, down about one hundred rupees (₹105) from yesterday. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
@@ -50,16 +50,11 @@
  "reel": "docs/reels/20261222-1545-2418e4.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The evidence does not support the claim that 22-carat gold fell to ₹11,540 per gram in both Nagpur and Visakhapatnam, as the price in Nagpur is ₹11,590 according to The Hindu BusinessLine.",
-   "The evidence does not support the claim that 22-carat gold fell by ₹105 from yesterday in all three cities, as the decrease is consistent but the initial price is not specified.",
-   "The voiceover mentions 'down about one hundred rupees from yesterday', but the actual decrease is ₹105 according to The Hindu BusinessLine, not 'about one hundred rupees'.",
-   "The voiceover mentions 'other cities', but the evidence only specifies Coimbatore, Nagpur, and Visakhapatnam, not a broader category of 'other cities'."
-  ],
-  "by": "cloudflare"
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "Business Today",
