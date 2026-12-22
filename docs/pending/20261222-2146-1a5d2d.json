@@ -1,0 +1,106 @@
+{
+ "id": "20261222-2146-1a5d2d",
+ "title": "Tamil Nadu government has succumbed to pressure from Governor, says Anbumani",
+ "category": "Tamil Nadu",
+ "score": 72,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.2h old",
+  "Google News tn_hindu: 1+ outlets, 0.2h old"
+ ],
+ "caption": "Anbumani Ramadoss says the Tamil Nadu cabinet has given in to the Governor’s demands, notably agreeing to add a UGC representative to university VC search committees.\nIf true, it signals a shift in the state’s autonomy and could reshape higher‑education appointments.\nWhat do you think – is this a necessary compromise or a loss of state power?\nSources: The Hindu, PTI\n#trendwala #TamilNadu #Politics #Governor #HigherEducation #TNNews #Anbumani #Stalin #UGC #Govt #Breaking #India",
+ "image": "docs/cards/20261222-2146-1a5d2d.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "22 Dec 2026",
+  "sticker_label": "Govt Yield",
+  "sticker_value": "",
+  "headline": "[Governor] Pressure Forces TN Govt to Yield, says Anbumani",
+  "context": "Anbumani Ramadoss says the state cabinet gave in to the Governor’s demands over the university VC search committee.",
+  "take": "State politics heat up as the govt is accused of bowing to the Governor’s influence.",
+  "sources": "The Hindu, PTI",
+  "caption": "Anbumani Ramadoss says the Tamil Nadu cabinet has given in to the Governor’s demands, notably agreeing to add a UGC representative to university VC search committees.\nIf true, it signals a shift in the state’s autonomy and could reshape higher‑education appointments.\nWhat do you think – is this a necessary compromise or a loss of state power?\nSources: The Hindu, PTI\n#trendwala #TamilNadu #Politics #Governor #HigherEducation #TNNews #Anbumani #Stalin #UGC #Govt #Breaking #India",
+  "image_prompt": "A press‑photographer’s view of the Tamil Nadu Legislative Assembly building at dusk, floodlights illuminating the façade, with distant silhouettes of officials seen from behind near the entrance, no faces or logos visible.",
+  "focus_y": 0.5,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – Anbumani Ramadoss says the Tamil Nadu government has bowed to the Governor’s pressure, agreeing to let a UGC member sit on university vice‑chancellor panels. This could change how state universities are run. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Anbumani Ramadoss",
+   "point": "states TN government yielded to Governor’s pressure over UGC representative in VC search committee"
+  },
+  "facts_checked": [
+   {
+    "fact": "Anbumani said the Tamil Nadu government succumbed to Governor pressure",
+    "outlets": [
+     "The Hindu",
+     "PTI"
+    ]
+   },
+   {
+    "fact": "Government agreed to include a UGC representative in VC search committees",
+    "outlets": [
+     "The Hindu",
+     "PTI"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261222-2146-1a5d2d.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "Tamil Nadu government has succumbed to pressure from Governor, says Anbumani",
+   "published": "Tue, 22 Dec 2026 16:03:41 GMT",
+   "snippet": "Tamil Nadu government has succumbed to pressure from Governor, says Anbumani The Hindu"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Stalin accuses T.N. government of becoming Governor’s ‘subservient administration’",
+   "published": "Tue, 22 Dec 2026 05:21:00 GMT",
+   "snippet": "DMK president M.K. Stalin comes down heavily on the TVK-led government, accuses it of \"dancing to the Governor's tune\" ...",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-accuses-tn-government-of-becoming-governors-subservient-administration/article71845144.ece",
+   "article": "DMK president M.K. Stalin on Tuesday came down heavily on the Chief Minister C. Joseph Vijay-led government, accusing it of becoming the Governor’s “subservient administration”.\nHis remarks came against the backdrop of reports that the State government had agreed to include a nominee of the University Grants Commission (UGC) in the search committees for selecting Vice-Chancellors of State universities.\n“By agreeing to include a UGC representative in the Vice-Chancellor search committee, Chief Minister [C. Joseph] Vijay has once again shamelessly exposed his cowardice. This will be followed by the entry of Navodaya schools into Tamil Nadu, implementation of the National Education Policy, and the complete transfer of university administration to the Governor. Is this the TVK’s plan?” Mr. Stalin asked in a post on X.\n“Not only is this government surrendering the rights that we fought for and protected over the years, but it is also giving up the rights secured during the previous Dravidian Model government through a legal battle against the Governor’s overreach. The TVK-led government is giving all these rights away. During the previous government, we established that the Governor was merely a ceremonial figure, and when a legislature comprising elected representatives passed a Bill, the Governor was bound to give assent to it. We showed the way for the entire country,” he said.\nTVK’s allies\nMr. Stalin accused the Chief Minister of “submitting” to the Governor. Without directly "
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "Stalin, Anbumani slam Vijay govt over UGC representative in VC panel",
+   "published": "Mon, 21 Dec 2026 23:13:00 GMT",
+   "snippet": "Chennai, Dec 22 (PTI) DMK president M K Stalin and PMK chief Anbumani Ramadoss on Tuesday flayed the Tamil Nadu government's decision to include a UGC representative in the search committee for ...",
+   "url": "https://www.msn.com/en-in/news/other/stalin-anbumani-slam-vijay-govt-over-ugc-representative-in-vc-panel/ar-AA2k8SXt"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.5
+ ],
+ "facts_checked": [
+  {
+   "fact": "Anbumani said the Tamil Nadu government succumbed to Governor pressure",
+   "outlets": [
+    "The Hindu",
+    "PTI"
+   ]
+  },
+  {
+   "fact": "Government agreed to include a UGC representative in VC search committees",
+   "outlets": [
+    "The Hindu",
+    "PTI"
+   ]
+  }
+ ],
+ "created": "2026-12-22T21:46:40.526208+05:30"
+}
