@@ -1,0 +1,198 @@
+{
+ "id": "20261222-0830-89f6f1",
+ "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+ "category": "World",
+ "score": 83,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 2.3h old",
+  "Google News world: 5+ outlets, 2.3h old"
+ ],
+ "caption": "Iran's Revolutionary Guards have announced they struck a US Patriot missile defence system at Kuwait's Ali Al Salem airbase.\n\nThe claim escalates regional tensions, with Kuwait reporting missile and drone interceptions, underscoring the fragile security balance in the Gulf.\n\nWhat impact could this have on US‑Kuwait ties and broader Middle‑East stability?\nSources: NST Online, The National, The Economic Times\n#trendwala #Iran #Kuwait #Patriot #MiddleEast #Defense #Breaking #WorldNews #Geopolitics #News #Gulf #US",
+ "image": "docs/cards/20261222-0830-89f6f1.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "22 Dec 2026",
+  "sticker_label": "Patriot strike",
+  "sticker_value": "",
+  "headline": "[Patriot] Iran Guards claim strike on US system",
+  "context": "Iran's IRGC says it hit the US Patriot missile defence at Kuwait's Ali Al Salem airbase; Kuwait said it intercepted missiles and drones.",
+  "take": "Tensions rise as Iran targets US defence assets in the Gulf.",
+  "sources": "NST Online, The National, The Economic Times",
+  "caption": "Iran's Revolutionary Guards have announced they struck a US Patriot missile defence system at Kuwait's Ali Al Salem airbase.\n\nThe claim escalates regional tensions, with Kuwait reporting missile and drone interceptions, underscoring the fragile security balance in the Gulf.\n\nWhat impact could this have on US‑Kuwait ties and broader Middle‑East stability?\nSources: NST Online, The National, The Economic Times\n#trendwala #Iran #Kuwait #Patriot #MiddleEast #Defense #Breaking #WorldNews #Geopolitics #News #Gulf #US",
+  "image_prompt": "A night‑time view of Kuwait's Ali Al Salem airbase under floodlights, with distant silhouettes of aircraft on the tarmac and a faint plume of smoke, captured by a press photographer, shallow depth of field, focus on the runway, no recognizable faces or logos.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from the Gulf: Iran's Revolutionary Guards say they hit a US Patriot missile defence system at Kuwait's Ali Al Salem airbase. Kuwait reports intercepting missiles and drones. Tensions are heating up. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Iran's IRGC claimed strike on US Patriot system at Kuwait's Ali Al Salem airbase",
+    "outlets": [
+     "NST Online",
+     "The National",
+     "The Economic Times"
+    ]
+   },
+   {
+    "fact": "Kuwait reported intercepting missiles and drones in response to the attack",
+    "outlets": [
+     "NST Online",
+     "The National",
+     "The Tribune"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261222-0830-89f6f1.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "NST Online",
+   "title": "Kuwait intercepts missile attack as Iran's Guards say targeted US Patriot system",
+   "published": "Tue, 22 Dec 2026 02:46:24 GMT",
+   "snippet": "Kuwait intercepts missile attack as Iran's Guards say targeted US Patriot system NST Online"
+  },
+  {
+   "source": "The National",
+   "title": "Iran's Revolutionary Guards say they struck US Patriot system at Kuwait airbase",
+   "published": "Tue, 22 Dec 2026 02:37:21 GMT",
+   "snippet": "Iran's Revolutionary Guards say they struck US Patriot system at Kuwait airbase The National"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Iran claims strike on Patriot missile system at US air base in Kuwait",
+   "published": "Tue, 22 Dec 2026 02:26:03 GMT",
+   "snippet": "Iran claims strike on Patriot missile system at US air base in Kuwait The Economic Times"
+  },
+  {
+   "source": "The Business Standard",
+   "title": "4 killed in drone strike in Iraq as Iran claims attack on US Patriot system at Kuwait airbase",
+   "published": "Tue, 22 Dec 2026 02:06:29 GMT",
+   "snippet": "4 killed in drone strike in Iraq as Iran claims attack on US Patriot system at Kuwait airbase The Business Standard"
+  },
+  {
+   "source": "Nacionale",
+   "title": "What is Ali Al Salem air base in Kuwait, and why does Iran keep attacking it?",
+   "published": "Tue, 22 Dec 2026 02:05:19 GMT",
+   "snippet": "What is Ali Al Salem air base in Kuwait, and why does Iran keep attacking it? Nacionale"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base",
+   "published": "Tue, 22 Dec 2026 01:45:00 GMT",
+   "snippet": "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base The Times of India"
+  },
+  {
+   "source": "News18",
+   "title": "Iran Claims Drone, Missile Attack On US Patriot Defence System At Kuwait Air Base",
+   "published": "Tue, 22 Dec 2026 01:25:35 GMT",
+   "snippet": "Iran Claims Drone, Missile Attack On US Patriot Defence System At Kuwait Air Base News18"
+  },
+  {
+   "source": "SRN News",
+   "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+   "published": "Tue, 22 Dec 2026 01:12:37 GMT",
+   "snippet": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system SRN News"
+  },
+  {
+   "source": "The Tribune",
+   "title": "IRGC claims missile strike on patriot defence system at Kuwaits Ali Al-Salem air base",
+   "published": "Tue, 22 Dec 2026 00:52:14 GMT",
+   "snippet": "IRGC claims missile strike on patriot defence system at Kuwaits Ali Al-Salem air base The Tribune"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Iran’s Revolutionary Guards says US base in Kuwait hit, Patriot missile system targeted",
+   "published": "Tue, 22 Dec 2026 00:42:04 GMT",
+   "snippet": "Iran’s Revolutionary Guards says US base in Kuwait hit, Patriot missile system targeted The Indian Express"
+  },
+  {
+   "source": "India Today",
+   "title": "Iran claims strike on Kuwait air base housing US Patriot missile system",
+   "published": "Tue, 22 Dec 2026 00:11:09 GMT",
+   "snippet": "Iran claims strike on Kuwait air base housing US Patriot missile system India Today"
+  },
+  {
+   "source": "investingLive",
+   "title": "Iran says it fired missiles at US Patriot site in Kuwait, raising oil supply risks",
+   "published": "Mon, 21 Dec 2026 23:58:44 GMT",
+   "snippet": "Iran says it fired missiles at US Patriot site in Kuwait, raising oil supply risks investingLive"
+  },
+  {
+   "source": "Anadolu Ajansı",
+   "title": "Iran says it targeted Patriot missile defense system at Kuwaiti air base",
+   "published": "Mon, 21 Dec 2026 23:36:50 GMT",
+   "snippet": "Iran says it targeted Patriot missile defense system at Kuwaiti air base Anadolu Ajansı"
+  },
+  {
+   "source": "ThePrint",
+   "title": "Iran’s Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+   "published": "Mon, 21 Dec 2026 23:30:03 GMT",
+   "snippet": "Iran’s Revolutionary Guards says they struck US Patriot system at Kuwait airbase ThePrint"
+  },
+  {
+   "source": "Howl.link",
+   "title": "IRGC says missile strike on Patriot air defense system at Kuwait air base",
+   "published": "Mon, 21 Dec 2026 23:19:54 GMT",
+   "snippet": "IRGC says missile strike on Patriot air defense system at Kuwait air base Howl.link"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "Iran’s IRGC claims strike on US Patriot missile defence system at Kuwait military base",
+   "published": "Mon, 21 Dec 2026 17:45:00 GMT",
+   "snippet": "According to the Iranian force, surface-to-surface missiles were used in the attack in retaliation for what it called a US breach of Iranian airspace.",
+   "url": "https://www.msn.com/en-in/news/world/iran-s-irgc-claims-strike-on-us-patriot-missile-defence-system-at-kuwait-military-base/ar-AA2k5ppo"
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "Iran claims it struck US missile defence site at Kuwait's Ali Al Salem base",
+   "published": "Mon, 21 Dec 2026 17:33:00 GMT",
+   "snippet": "Iran's IRGC claimed it struck a US Patriot missile defence system at Kuwait's Ali Al Salem airbase using surface-to-surface missiles. Kuwait's army reported responding to hostile drone and missile ...",
+   "url": "https://www.msn.com/en-in/news/other/iran-claims-it-struck-us-missile-defence-site-at-kuwaits-ali-al-salem-base/ar-AA2k5wUv"
+  },
+  {
+   "source": "Republic World",
+   "title": "Iran's IRGC Claims It Targeted US Patriot Missile Defence System At Kuwait's Ali Al Salem Airbase",
+   "published": "Mon, 21 Dec 2026 16:51:00 GMT",
+   "snippet": "Iran's IRGC claimed it targeted a US Patriot missile defence system at Kuwait's Ali Al Salem airbase with surface-to-surface missiles, as Kuwait's military responded to hostile drone and missile ...",
+   "url": "https://www.republicworld.com/global-news/iran-s-irgc-claims-it-targeted-us-patriot-missile-defence-system-at-kuwait-s-ali-al-salem-airbase-2026-12-22-143822",
+   "article": "Iran's IRGC Claims It Targeted US Patriot Missile Defence System At Kuwait's Ali Al Salem Airbase\nIran's IRGC claimed it targeted a US Patriot missile defence system at Kuwait's Ali Al Salem airbase with surface-to-surface missiles, as Kuwait's military responded to hostile drone and missile threats.\n- Global News\n- 4 min read\nKuwait City: A US Patriot missile defence system at Kuwait's Ali Al Salem airbase was targeted by Iran's Islamic Revolutionary Guard Corps (IRGC), the force claimed on Tuesday, amid escalating regional tensions. Meanwhile, Kuwait's military stated that it was responding to hostile drone and missile threats.\nThe Iranian force claimed that surface-to-surface missiles were used to strike the Patriot missile defence site. The IRGC termed the attack retaliation for an alleged US violation of Iranian airspace. It also linked the strike to a failed incursion near Iran's southern Jask region.\nEarlier, Kuwait's army stated that the forces were responding to \"hostile drone and missile threats\", while sirens sounded across the country, the state news agency reported.\nHowever, the military did not identify the source of the threats. It also did not provide details about possible damage or casualties.\nAdvertisement\nThe latest development comes amid the escalating conflict involving Iran, the United States and Israel, which began on February 28. The conflict has had repercussions across the Gulf region. Tehran has carried out strikes against Gulf Arab states hosting "
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Iran's IRGC claimed strike on US Patriot system at Kuwait's Ali Al Salem airbase",
+   "outlets": [
+    "NST Online",
+    "The National",
+    "The Economic Times"
+   ]
+  },
+  {
+   "fact": "Kuwait reported intercepting missiles and drones in response to the attack",
+   "outlets": [
+    "NST Online",
+    "The National",
+    "The Tribune"
+   ]
+  }
+ ],
+ "created": "2026-12-22T08:30:53.510324+05:30"
+}
