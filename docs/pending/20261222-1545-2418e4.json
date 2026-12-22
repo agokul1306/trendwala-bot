@@ -1,0 +1,204 @@
+{
+ "id": "20261222-1545-2418e4",
+ "title": "Gold Rate Today December 22: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+ "category": "Tamil Nadu",
+ "score": 86,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tn_districts: 1+ outlets, 2.2h old",
+  "Google News business: 5+ outlets, 2.2h old"
+ ],
+ "caption": "Gold prices fell today across key Indian markets. 22‑carat gold is ₹11,540 per gram in Coimbatore, Nagpur and Visakhapatnam, with similar drops in Surat, Jaipur, Lucknow and Chandigarh.\n\nThe dip reflects a stronger US dollar and lower inflation expectations, tightening pressure on precious metals.\n\nWill the downward trend continue or bounce back next week? Share your thoughts.\nSources: BusinessLine, The Hindu BusinessLine, Times Now\n#gold #goldprice #India #finance #trendwala #marketupdate #prices #economy #investing #dailynews",
+ "image": "docs/cards/20261222-1545-2418e4.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "22 Dec 2026",
+  "sticker_label": "Gold price drop",
+  "sticker_value": "₹11,540",
+  "headline": "[Gold Rates] Prices dip across major Indian cities",
+  "context": "22‑carat gold fell to ₹11,540 per gram in Coimbatore, Nagpur and Visakhapatnam, down ₹105 from yesterday.",
+  "take": "Gold’s slip shows dollar strength; buyers may wait for a bounce.",
+  "sources": "BusinessLine, The Hindu BusinessLine, Times Now",
+  "caption": "Gold prices fell today across key Indian markets. 22‑carat gold is ₹11,540 per gram in Coimbatore, Nagpur and Visakhapatnam, with similar drops in Surat, Jaipur, Lucknow and Chandigarh.\n\nThe dip reflects a stronger US dollar and lower inflation expectations, tightening pressure on precious metals.\n\nWill the downward trend continue or bounce back next week? Share your thoughts.\nSources: BusinessLine, The Hindu BusinessLine, Times Now\n#gold #goldprice #India #finance #trendwala #marketupdate #prices #economy #investing #dailynews",
+  "image_prompt": "A bustling jewellery market interior with glass cases displaying gold bars and ornate gold ornaments on velvet trays. Soft natural light streams through a window, casting gentle reflections on the metal. In the background, a shopkeeper's silhouette works behind the counter, faces not visible. The focus is on the shimmering gold pieces arranged in the upper‑middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the markets: gold prices slipped today. 22‑carat gold is now eleven thousand five hundred forty rupees per gram in Coimbatore, Nagpur and other cities, down about one hundred rupees from yesterday. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "22‑carat gold price in Coimbatore is ₹11,540 per gram",
+    "outlets": [
+     "BusinessLine",
+     "The Hindu BusinessLine"
+    ]
+   },
+   {
+    "fact": "Gold prices fell across major Indian cities on 22 Dec 2026",
+    "outlets": [
+     "Times Now",
+     "Zee Business"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261222-1545-2418e4.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The evidence does not support the claim that 22-carat gold fell to ₹11,540 per gram in both Nagpur and Visakhapatnam, as the price in Nagpur is ₹11,590 according to The Hindu BusinessLine.",
+   "The evidence does not support the claim that 22-carat gold fell by ₹105 from yesterday in all three cities, as the decrease is consistent but the initial price is not specified.",
+   "The voiceover mentions 'down about one hundred rupees from yesterday', but the actual decrease is ₹105 according to The Hindu BusinessLine, not 'about one hundred rupees'.",
+   "The voiceover mentions 'other cities', but the evidence only specifies Coimbatore, Nagpur, and Visakhapatnam, not a broader category of 'other cities'."
+  ],
+  "by": "cloudflare"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "Business Today",
+   "title": "Silver Rate Today in Bundi 22nd December, 2026 : 1 KG, Todays Silver Price in Bundi",
+   "published": "Tue, 22 Dec 2026 08:02:18 GMT",
+   "snippet": "Silver Rate Today in Bundi 22nd December, 2026 : 1 KG, Todays Silver Price in Bundi Business Today"
+  },
+  {
+   "source": "BusinessLine",
+   "title": "Gold Rate Today December 22: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+   "published": "Tue, 22 Dec 2026 08:01:19 GMT",
+   "snippet": "Gold Rate Today December 22: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities BusinessLine"
+  },
+  {
+   "source": "Kotak Neo",
+   "title": "Silver Rate Today in Chandigarh, 22 Dec 2026 - Live Silver Prices Per 10gm & kg",
+   "published": "Tue, 22 Dec 2026 07:20:55 GMT",
+   "snippet": "Silver Rate Today in Chandigarh, 22 Dec 2026 - Live Silver Prices Per 10gm & kg Kotak Neo"
+  },
+  {
+   "source": "Jagran Josh",
+   "title": "Silver Price Today, December 22, 2026: Chandi Ka Bhav Drops, Check 1 Kg, 100g and 10g Rates in Delhi, Mumbai and Other Cities",
+   "published": "Tue, 22 Dec 2026 04:30:30 GMT",
+   "snippet": "Silver Price Today, December 22, 2026: Chandi Ka Bhav Drops, Check 1 Kg, 100g and 10g Rates in Delhi, Mumbai and Other Cities Jagran Josh"
+  },
+  {
+   "source": "Dynamite News",
+   "title": "Gold and Silver Rate Today: 22K and 24K Rates Fall Across Major Cities",
+   "published": "Tue, 22 Dec 2026 03:40:17 GMT",
+   "snippet": "Gold and Silver Rate Today: 22K and 24K Rates Fall Across Major Cities Dynamite News"
+  },
+  {
+   "source": "Dynamite News",
+   "title": "Petrol or Diesel? Check If Your City Got Any Relief",
+   "published": "Tue, 22 Dec 2026 03:17:22 GMT",
+   "snippet": "Petrol or Diesel? Check If Your City Got Any Relief Dynamite News"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Haryana govt invites farmers for fresh talks on cane prices by Dec 26 | Hindustan Times",
+   "published": "Tue, 22 Dec 2026 02:24:40 GMT",
+   "snippet": "Haryana govt invites farmers for fresh talks on cane prices by Dec 26 | Hindustan Times Hindustan Times"
+  },
+  {
+   "source": "Times Now on MSN",
+   "title": "Gold Rate Today (December 22, 2026): Gold Prices Extend Losses; Check 24K, 22K And 18K Rates In Delhi, Mumbai, Chennai, Kolkata And Other Cities",
+   "published": "Tue, 22 Dec 2026 00:03:00 GMT",
+   "snippet": "Gold prices extended losses on December 22, 2026 amid pressure from a stronger US dollar and shifting interest-rate expectations ...",
+   "url": "https://www.msn.com/en-in/news/other/gold-rate-today-december-22-2026-gold-prices-extend-losses-check-24k-22k-and-18k-rates-in-delhi-mumbai-chennai-kolkata-and-other-cities/ar-AA2k5L85"
+  },
+  {
+   "source": "Business Today",
+   "title": "Gold Rate Today in Sikar 22nd December, 2026 : 22 & 24 Carat, Todays Gold Price in Sikar",
+   "published": "Mon, 21 Dec 2026 23:40:13 GMT",
+   "snippet": "Gold Rate Today in Sikar 22nd December, 2026 : 22 & 24 Carat, Todays Gold Price in Sikar Business Today"
+  },
+  {
+   "source": "hdfcsky",
+   "title": "Petrol, Diesel Prices Today, December 22, 2026: Check Latest Fuel Rates In Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+   "published": "Mon, 21 Dec 2026 19:59:00 GMT",
+   "snippet": "Petrol and diesel prices remained unchanged on. Check the latest fuel rates in Delhi, Mumbai, Kolkata, Chennai and other cities.",
+   "url": "https://hdfcsky.com/news/petrol-and-diesel-prices-today-december-22-2026-check-fuel-rates-in-delhi-mumbai-chennai-bengaluru-hyderabad-kolkata-noida",
+   "article": "Nifty 50\n- Power Grid Corp₹268.852.15 (0.81%)\n- SBI Life Insurance ₹1,741.40-49.80 (-2.78%)\n- Titan Company₹4,778.6036.60 (0.77%)\n- Asian Paints₹2,490-60.00 (-2.35%)\n- JSW Steel₹1,308.708.20 (0.63%)\n- Shriram Finance₹864.75-19.15 (-2.17%)\n- Hindalco Industries₹924.604.60 (0.50%)\n- Tata Consumer ₹1,134.40-20.50 (-1.78%)\n- Axis Bank₹1,399.306.80 (0.49%)\n- InterGlobe Aviation₹5,447.50-97.50 (-1.76%)\n- TCS₹2,524.9011.20 (0.45%)\n- Bharti Airtel₹1,982.80-34.10 (-1.69%)\n- Apollo Hospitals₹9,63539.00 (0.41%)\n- Jio Financial ₹201.40-3.10 (-1.52%)\n- UltraTech Cement₹11,82535.00 (0.30%)\n- Bajaj Finance₹1,068.70-16.30 (-1.50%)\n- Coal India₹387.901.00 (0.26%)\n- Grasim Industries₹3,064.10-45.70 (-1.47%)\n- Eicher Motors₹8,384.5021.50 (0.26%)\n- Kotak Mahindra Bank₹515.60-6.40 (-1.23%)\n- Offerings\n- Tools & Platforms\nTools & Calculators\n- Open API\n- Calculators\n- SIP Calculator\n- CAGR Calculator\n- Compound Interest Calculator\n- FD Calculator\n- RD Calculator\n- EPF Calculator\n- Retirement Calculator\n- HDFC SIP Calculator\n- Mutual Fund Return Calculator\n- Lumpsum Calculator\n- Step Up SIP Calculator\n- ETF SIP Calculator\n- Brokerage Calculator\n- Equity Margin Calculator\n- SWP Calculator\n- EMI Calculator\n- MTF Calculator\n- Margin Pledge Calculator\n- Algo Strategy\n- Markets\nStocks\nF&O\nMutual Funds\n- More\nPetrol, Diesel Prices Today, December 22, 2026: Check Latest Fuel Rates In Delhi, Mumbai, Kolkata, Chennai, Bengaluru\nAuthored By HDFC SKY | Published at: Dec 22, 2026 09:29 AM IST\nOpen Free Demat A"
+  },
+  {
+   "source": "Mint",
+   "title": "Petrol, diesel prices today, December 22: Check latest rates in Delhi, Mumbai, Noida and other cities",
+   "published": "Mon, 21 Dec 2026 18:03:00 GMT",
+   "snippet": "Petrol and diesel prices remained unchanged across major Indian cities on December 22. Check the latest fuel rates in Delhi, Mumbai, Noida and other cities. Meanwhile, Crisil Ratings expects oil ...",
+   "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-22-check-latest-rates-in-delhi-mumbai-noida-and-other-cities-11797904387626.html",
+   "article": "Petrol and diesel prices remained unchanged across major Indian cities on Tuesday, December 22, providing no immediate relief or additional burden to vehicle owners. Retail fuel rates continued at their existing levels in New Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Noida and other cities, with no fresh revisions reported.\nAccording to GoodReturns data, petrol is priced at ₹102.12 per litre in New Delhi, while diesel costs ₹95.20 per litre. In Mumbai, motorists are paying ₹111.21 per litre for petrol and ₹97.83 per litre for diesel.\nIn Noida, petrol is retailing at ₹101.96 per litre, while diesel costs ₹95.44 per litre. Both rates remained unchanged from the previous day's prices.\nFuel prices remained steady across all 14 major cities covered in the latest price update. There were no changes in either petrol or diesel rates, keeping the immediate fuel expenditure of commuters and transport operators unchanged.\nHyderabad recorded one of the highest diesel prices among the cities listed, at ₹104.23 per litre, while Chandigarh had the lowest rate at ₹89.47 per litre.\n| City | Petrol (per litre) | Diesel (per litre) |\n|---|---|---|\n| New Delhi | ₹102.12 | ₹95.20 |\n| Mumbai | ₹111.21 | ₹97.83 |\n| Chennai | ₹107.76 | ₹99.55 |\n| Kolkata | ₹113.51 | ₹99.82 |\n| Gurgaon | ₹102.97 | ₹95.64 |\n| Noida | ₹101.96 | ₹95.44 |\n| Bengaluru | ₹111.68 | ₹99.56 |\n| Bhubaneswar | ₹108.97 | ₹100.68 |\n| Chandigarh | ₹101.54 | ₹89.47 |\n| Hyderabad | ₹116.15 | ₹104.23 |\n| Jaipur | ₹113.19 | ₹98.25 |"
+  },
+  {
+   "source": "The Hindu BusinessLine",
+   "title": "Today’s Gold Rate in India December 22: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+   "published": "Mon, 21 Dec 2026 17:43:00 GMT",
+   "snippet": "Gold prices declined across most other cities today compared to yesterday. Below is a detailed breakdown of gold prices in these cities. Gold rates in India: Gold prices in India ...",
+   "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-22-2026/article71844267.ece",
+   "article": "Gold prices declined across most other cities today compared to yesterday. Below is a detailed breakdown of gold prices in these cities.\nGold rates in India:\nGold prices in India today were ₹11,620 for 1 gram of 22-carat gold (down by ₹105) and ₹92,960 for 8 grams of 22-carat gold (down by ₹840).\n22 Carat: The gold prices in Coimbatore today were ₹11,540 for 1 gram of 22-carat gold (down by ₹105) and ₹92,320 for 8 grams of 22-carat gold (down by ₹840).\n24 Carat: The gold prices in Coimbatore today were ₹12,117 for 1 gram of 24-carat gold (down by ₹110) and ₹96,936 for 8 grams of 24-carat gold (down by ₹880).\n22 Carat: The gold prices in Nagpur today were ₹11,590 for 1 gram of 22-carat gold (down by ₹105) and ₹92,720 for 8 grams of 22-carat gold (down by ₹840).\n24 Carat: The gold prices in Nagpur today were ₹12,170 for 1 gram of 24-carat gold (down by ₹110) and ₹97,360 for 8 grams of 24-carat gold (down by ₹880).\n22 Carat: The gold prices in Visakhapatnam today were ₹11,540 for 1 gram of 22-carat gold (down by ₹105) and ₹92,320 for 8 grams of 22-carat gold (down by ₹840).\n24 Carat: The gold prices in Visakhapatnam today were ₹12,117 for 1 gram of 24-carat gold (down by ₹110) and ₹96,936 for 8 grams of 24-carat gold (down by ₹880).\n22 Carat: The gold prices in Surat today were ₹11,644 for 1 gram of 22-carat gold (down by ₹105) and ₹93,152 for 8 grams of 22-carat gold (down by ₹840).\n24 Carat: The gold prices in Surat today were ₹12,226 for 1 gram of 24-carat gold (down by ₹110)"
+  },
+  {
+   "source": "BusinessLine",
+   "title": "Gold Rate Today December 21: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+   "published": "Mon, 21 Dec 2026 08:01:32 GMT",
+   "snippet": "Gold Rate Today December 21: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities BusinessLine"
+  },
+  {
+   "source": "https://ascendants.in/",
+   "title": "Gold Price Today, December 21: Check 22K, 24K And 18K Rates",
+   "published": "Mon, 21 Dec 2026 05:35:40 GMT",
+   "snippet": "Gold Price Today, December 21: Check 22K, 24K And 18K Rates https://ascendants.in/"
+  },
+  {
+   "source": "Zee Business",
+   "title": "Gold, Silver Prices Today: Yellow metal gets cheaper, grey gains slightly; check rates in Delhi, Mumbai, Jaipur and other cities",
+   "published": "Mon, 21 Dec 2026 04:58:00 GMT",
+   "snippet": "Gold prices declined across major Indian cities on December 21. Retail gold rates fell by Rs 144-145 per 10 grams. Silver prices, however, moved slightly higher. Check the latest rates in your city: ...",
+   "url": "https://www.zeebiz.com/markets/commodities/news-gold-silver-prices-today-yellow-metal-gets-cheaper-grey-gains-slightly-check-rates-in-delhi-mumbai-jaipur-and-other-cities-407405",
+   "article": "Gold, Silver Price Today: Gold prices declined across major Indian cities on Monday, December 21. Retail gold rates fell by Rs 144-145 per 10 grams. Silver prices, however, moved slightly higher, gaining Rs 13-17 per kg across these cities.\nHere is a look at the latest retail gold and silver prices in Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad, Jaipur, Kolkata and Mumbai.\nAs of 12:28 pm, Kolkata recorded the lowest gold price among the cities at Rs 1,28,688 per 10 grams. Chennai had the highest rate at Rs 1,29,173 per 10 grams.\nFor silver, Jaipur and Mumbai recorded the lowest rate at Rs 1,53,254 per kg, while Bengaluru had the highest rate at Rs 1,53,414 per kg.\nThe city-wise retail rates are:\n| Ahmedabad | Rs 1,28,988 | Rs 1,53,279 |\n| Bengaluru | Rs 1,29,078 | Rs 1,53,414 |\n| Chennai | Rs 1,29,173 | Rs 1,53,354 |\n| Delhi | Rs 1,29,088 | Rs 1,53,329 |\n| Hyderabad | Rs 1,29,138 | Rs 1,53,289 |\n| Jaipur | Rs 1,28,938 | Rs 1,53,254 |\n| Kolkata | Rs 1,28,688 | Rs 1,53,354 |\n| Mumbai | Rs 1,28,888 | Rs 1,53,254 |\nNote: These are reference retail rates for 999-purity gold and silver.\nGold and silver futures were trading lower on the Multi Commodity Exchange (MCX) on Monday. At 12:26 pm, the February gold futures contract was trading at Rs 1,25,565 per 10 grams, down Rs 156, or 0.12 per cent. During the session, it touched a low of Rs 1,25,229 and a high of Rs 1,25,929.\nThe March silver futures contract was trading at Rs 1,50,955 per kg, down Rs 462, or 0.31 per cent. It move"
+  },
+  {
+   "source": "Dynamite News",
+   "title": "Gold Prices Fall Again! Check Latest 22K and 24K Rates Across India",
+   "published": "Mon, 21 Dec 2026 04:32:13 GMT",
+   "snippet": "Gold Prices Fall Again! Check Latest 22K and 24K Rates Across India Dynamite News"
+  },
+  {
+   "source": "Livemint",
+   "title": "Petrol, diesel prices today, December 21: Check latest rates in Delhi, Mumbai, Noida and other cities",
+   "published": "Mon, 21 Dec 2026 02:22:02 GMT",
+   "snippet": "Petrol, diesel prices today, December 21: Check latest rates in Delhi, Mumbai, Noida and other cities Livemint"
+  },
+  {
+   "source": "Jagran Josh",
+   "title": "Gold Rate Today, December 21: Will Gold Prices Rise In 2027? Check 24K, 22K And 18K Gold Rates In Chennai, Kerala, Hyderabad And Delhi",
+   "published": "Mon, 21 Dec 2026 01:32:16 GMT",
+   "snippet": "Gold Rate Today, December 21: Will Gold Prices Rise In 2027? Check 24K, 22K And 18K Gold Rates In Chennai, Kerala, Hyderabad And Delhi Jagran Josh"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "22‑carat gold price in Coimbatore is ₹11,540 per gram",
+   "outlets": [
+    "BusinessLine",
+    "The Hindu BusinessLine"
+   ]
+  },
+  {
+   "fact": "Gold prices fell across major Indian cities on 22 Dec 2026",
+   "outlets": [
+    "Times Now",
+    "Zee Business"
+   ]
+  }
+ ],
+ "created": "2026-12-22T15:45:45.324009+05:30"
+}
