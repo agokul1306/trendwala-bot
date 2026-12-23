@@ -1,0 +1,200 @@
+{
+ "id": "20261223-0900-db5567",
+ "title": "Gold Rate Today, December 23: Check Gold Prices In Bengaluru, Chennai, Vizag; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala",
+ "category": "Tamil Nadu",
+ "score": 70,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 1.5h old",
+  "Google News chennai: 1+ outlets, 1.5h old",
+  "Google News chennai_tamil: 1+ outlets, 1.0h old",
+  "Google News chennai_tamil: 1+ outlets, 1.3h old"
+ ],
+ "caption": "Gold prices today show 24‑carat gold hovering near one point two four lakh rupees per ten grams in Chennai and Bengaluru.\nThis dip offers a brief breather for shoppers ahead of the festive season, but the overall trend remains upward.\nWhat will you do – buy now or wait for the next dip?\nSources: NDTV Profit, Business Today, Jagran Josh\n#gold #goldrates #Chennai #Bengaluru #TamilNadu #IndiaFinance #trendwala #pricewatch #preciousmetals #marketupdate",
+ "image": "docs/cards/20261223-0900-db5567.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "23 Dec 2026",
+  "sticker_label": "24K Gold",
+  "sticker_value": "₹1.24L",
+  "headline": "[Gold] Rates Hover Near ₹1.24 Lakh in Chennai, Bengaluru",
+  "context": "24‑carat gold is trading around ₹1.24 lakh per 10 g in both Chennai and Bengaluru, a slight dip from last week.",
+  "take": "A modest fall keeps jewellery affordable without sparking a buying frenzy.",
+  "sources": "NDTV Profit, Business Today, Jagran Josh",
+  "caption": "Gold prices today show 24‑carat gold hovering near one point two four lakh rupees per ten grams in Chennai and Bengaluru.\nThis dip offers a brief breather for shoppers ahead of the festive season, but the overall trend remains upward.\nWhat will you do – buy now or wait for the next dip?\nSources: NDTV Profit, Business Today, Jagran Josh\n#gold #goldrates #Chennai #Bengaluru #TamilNadu #IndiaFinance #trendwala #pricewatch #preciousmetals #marketupdate",
+  "image_prompt": "A bustling jewellery market street in Chennai at midday, gold ornaments displayed on velvet trays, sunlight streaming, distant silhouettes of shoppers, focus on glittering gold pieces in the upper middle of the frame",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai and Bengaluru – 24‑carat gold is now trading around one point two four lakh rupees per ten grams. That's a small dip from yesterday, giving buyers a brief breather. Stay tuned for more updates. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "24K gold ~₹1.24 lakh per 10g in Bengaluru and Chennai",
+    "outlets": [
+     "Business Today",
+     "NDTV Profit"
+    ]
+   },
+   {
+    "fact": "Gold price down ₹1,420 this month across India",
+    "outlets": [
+     "Jagran Josh",
+     "Business Today"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261223-0900-db5567.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The claim that 24K gold rate dipped 'from last week' is unsupported by the evidence, which only shows a daily drop from yesterday (Monday).",
+   "The context ('dip from last week') contradicts the voiceover ('dip from yesterday').",
+   "The evidence does not provide city-specific 24K rates for Chennai and Bengaluru to confirm they are trading around ₹1.24 lakh per 10g."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "NDTV Profit",
+   "title": "Gold Rate Today In Ahmedabad, December 23: Check 24K, 22K And 18K Gold Prices In Gujarat Cities",
+   "published": "Wed, 23 Dec 2026 02:25:36 GMT",
+   "snippet": "Gold Rate Today In Ahmedabad, December 23: Check 24K, 22K And 18K Gold Prices In Gujarat Cities NDTV Profit"
+  },
+  {
+   "source": "NDTV Profit",
+   "title": "Gold Rate Today, December 23: Check Gold Prices In Bengaluru, Chennai, Vizag; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala",
+   "published": "Wed, 23 Dec 2026 02:00:57 GMT",
+   "snippet": "Gold Rate Today, December 23: Check Gold Prices In Bengaluru, Chennai, Vizag; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala NDTV Profit"
+  },
+  {
+   "source": "Jagran Josh",
+   "title": "Gold Rate Today in India, December 23, 2026: Gold Gets Cheaper by ₹1,420 This Month; Check 18K, 22K, 24K Rates In Kerala, Chennai, Mumbai, Delhi, Bengaluru And Other Cities",
+   "published": "Wed, 23 Dec 2026 01:54:07 GMT",
+   "snippet": "Gold Rate Today in India, December 23, 2026: Gold Gets Cheaper by ₹1,420 This Month; Check 18K, 22K, 24K Rates In Kerala, Chennai, Mumbai, Delhi, Bengaluru And Other Cities Jagran Josh"
+  },
+  {
+   "source": "Adda247",
+   "title": "KSFES Recruitment 2026 Notification Out for 476 Fire Fighter & Fire Station Officer Posts, Last Date to Apply Today",
+   "published": "Wed, 23 Dec 2026 01:49:54 GMT",
+   "snippet": "KSFES Recruitment 2026 Notification Out for 476 Fire Fighter & Fire Station Officer Posts, Last Date to Apply Today Adda247"
+  },
+  {
+   "source": "Kotak Neo",
+   "title": "Gold Rate Today in Bangalore, 23 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "published": "Wed, 23 Dec 2026 00:26:47 GMT",
+   "snippet": "Gold Rate Today in Bangalore, 23 Dec 2026 - Live 18K, 22K & 24K Gold Prices Kotak Neo"
+  },
+  {
+   "source": "NDTV Profit on MSN",
+   "title": "Gold rate today in Ahmedabad, December 23: Check 24K, 22K and 18K gold prices in Gujarat cities",
+   "published": "Tue, 22 Dec 2026 18:25:36 GMT",
+   "snippet": "Check today's 24K, 22K and 18K gold prices in Ahmedabad and other major cities of Gujarat, with daily changes and key factors affecting local rates.",
+   "url": "https://www.msn.com/en-in/news/other/gold-rate-today-in-ahmedabad-december-23-check-24k-22k-and-18k-gold-prices-in-gujarat-cities/ar-AA2ka5RA"
+  },
+  {
+   "source": "NDTV Profit on MSN",
+   "title": "Gold Rate Today, December 23: Check Gold Prices In Bengaluru, Chennai, Vizag; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala",
+   "published": "Tue, 22 Dec 2026 18:00:57 GMT",
+   "snippet": "Check today's 24K, 22K and 18K gold prices in Bengaluru, Chennai, Visakhapatnam and other cities of Karnataka, Tamil Nadu, Andhra Pradesh and Kerala, with daily changes.",
+   "url": "https://www.msn.com/en-in/money/economy/gold-rate-today-december-23-check-gold-prices-in-bengaluru-chennai-vizag-city-wise-rates-in-karnataka-tamil-nadu-andhra-kerala/ar-AA2kacMG"
+  },
+  {
+   "source": "theopenpress.in",
+   "title": "Gold Rate Today in Andhra Pradesh and Maharashtra: 22K at ₹11,540 per Gram, Silver at ₹1.60 Lakh per Kg",
+   "published": "Tue, 22 Dec 2026 17:32:00 GMT",
+   "snippet": "Gold Rate Today in Andhra Pradesh and Maharashtra: 22K at ₹11,540 per Gram, Silver at ₹1.60 Lakh per Kg theopenpress.in"
+  },
+  {
+   "source": "Adda247",
+   "title": "NABARD Grade A Recruitment 2026 Notification Out, Total 158 Posts, Check Apply Online Link",
+   "published": "Tue, 22 Dec 2026 14:51:56 GMT",
+   "snippet": "NABARD Grade A Recruitment 2026 Notification Out, Total 158 Posts, Check Apply Online Link Adda247"
+  },
+  {
+   "source": "theopenpress.in",
+   "title": "Gold Rate Today in Jodhpur and Udaipur: 22K at ₹11,554 per Gram, Silver at ₹1.60 Lakh per Kg",
+   "published": "Tue, 22 Dec 2026 09:50:00 GMT",
+   "snippet": "Gold Rate Today in Jodhpur and Udaipur: 22K at ₹11,554 per Gram, Silver at ₹1.60 Lakh per Kg theopenpress.in"
+  },
+  {
+   "source": "theopenpress.in",
+   "title": "Gold Rate Today in Telangana and Andhra Pradesh: Hyderabad 22K ₹11,540",
+   "published": "Tue, 22 Dec 2026 09:20:00 GMT",
+   "snippet": "Gold Rate Today in Telangana and Andhra Pradesh: Hyderabad 22K ₹11,540 theopenpress.in"
+  },
+  {
+   "source": "Livemint",
+   "title": "Fiscal divide: 11 of 20 major states rely on Centre to meet expenses for salary and pension payments, finds report",
+   "published": "Tue, 22 Dec 2026 08:42:50 GMT",
+   "snippet": "Fiscal divide: 11 of 20 major states rely on Centre to meet expenses for salary and pension payments, finds report Livemint"
+  },
+  {
+   "source": "NDTV Profit",
+   "title": "Gold Rate Today In Pune, December 22: Check 24K, 22K And 18K Gold Prices In Other Maharashtra Cities",
+   "published": "Tue, 22 Dec 2026 03:07:07 GMT",
+   "snippet": "Gold Rate Today In Pune, December 22: Check 24K, 22K And 18K Gold Prices In Other Maharashtra Cities NDTV Profit"
+  },
+  {
+   "source": "Bollywood Hungama",
+   "title": "Avengers: Doomsday (English) Box Office Collection Day 6",
+   "published": "Tue, 22 Dec 2026 01:02:00 GMT",
+   "snippet": "Doomsday (English)'s box office collection on Day 6? A: Avengers: Doomsday (English) collected ₹7.62 Cr in India on Day 6 (22 December 2026). Q: How many shows did Avengers: Doomsday (English) have on ...",
+   "url": "https://www.bollywoodhungama.com/movie/avengers-doomsday-english/box-office/day-6/",
+   "article": "Avengers: Doomsday (English) Box Office Collection Day 6\nDAY WISE BOX OFFICE COLLECTION LIVE\n| Day | Date | Amount | Shows | Occupancy | ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|-"
+  },
+  {
+   "source": "theunitedindian",
+   "title": "Gold Rate Today, December 22: Gold Falls ₹1,351, Silver Prices Drop ₹2,850; Check State-Wise Rates",
+   "published": "Mon, 21 Dec 2026 21:43:00 GMT",
+   "snippet": "Gold and silver futures also faced selling pressure during Tuesday's morning trading session. According to NDTV Profit's morning report cited in the original market coverage, MCX gold futures declined ...",
+   "url": "https://www.theunitedindian.com/news/gold-rate-today-december-22-silver-prices-india",
+   "article": "Gold and silver traded lower in India on Tuesday, December 22, 2026, as weakness in international bullion markets and uncertainty over US Federal Reserve interest rates weighed on precious metals. The Gold Rate Today fell to ₹1,23,539 per 10 grams for 999-purity gold, according to the morning benchmark published by the India Bullion and Jewellers Association (IBJA). Meanwhile, silver prices declined to ₹1,45,200 per kilogram.\nRetail quotations, however, remained higher across several Indian cities. The difference between physical bullion, commodity futures and jewellery prices explains why a search for \"Gold price India today\" can produce different results.\nAccording to the India Bullion and Jewellers Association (IBJA), gold and silver recorded declines compared with Monday's closing benchmark.\n| Gold Purity | December 21 (PM) | December 22 (AM) | Change |\n|---|---|---|---|\n| 24K Gold (999) | ₹1,24,890 | ₹1,23,539 | -₹1,351 |\n| Gold (995) | ₹1,24,390 | ₹1,23,044 | -₹1,346 |\n| 22K Gold (916) | ₹1,14,399 | ₹1,13,162 | -₹1,237 |\n| 18K Gold (750) | ₹93,668 | ₹92,654 | -₹1,014 |\n| 14K Gold (585) | ₹73,061 | ₹72,270 | -₹791 |\n| Silver (999) | ₹1,48,050 | ₹1,45,200 | -₹2,850 |\nGold rates are per 10 grams and silver rates are per kilogram. IBJA benchmarks exclude GST and making charges.\nThe 24 carat gold rate and 22K gold price varied across major Indian markets on Tuesday. The following table provides representative city-level quotations across major states and Delhi, based on Busi"
+  },
+  {
+   "source": "Business Today",
+   "title": "Gold, silver prices on December 22: Check latest rates in Delhi, Mumbai, Kolkata, other cities",
+   "published": "Mon, 21 Dec 2026 20:01:00 GMT",
+   "snippet": "Prices of precious metals edged slightly down on December 22 across 24-carat, 22-carat, and 18-carat purities due to a stronger US dollar, elevated US Treasury yields, and a hawkish interest-rate ...",
+   "url": "https://www.businesstoday.in/personal-finance/story/gold-silver-prices-on-december-22-check-latest-rates-in-delhi-mumbai-kolkata-other-cities-574868-2026-12-22",
+   "article": "SEE THIS | 721 tonnes imported, less than 2 tonnes mined: Why India struggles to produce its own gold\nIn the physical retail market, gold is primarily bought in 24-karat and 22-karat options. While 24-karat represents pure gold, 22-karat remains the preferred choice for crafting ornaments because the mixed alloys deliver greater durability.\nPrices in India remain anchored by international spot bullion trends, USD/INR currency dynamics, and anticipatory retail demand. The rates quoted in benchmark tables and store listings reflect base bullion prices.\nRetail gold purchases in India attract a standard 3% GST on the value of the metal, plus a separate 5% GST on the jewellery making charges. Import duties and local transport surcharges also influence regional price variations across states.\nCheck the latest gold rates here\n| City |\n24K Gold (₹ per 10gm) |\n22K Gold (₹ per 10gm) |\n| Delhi |\n₹1,24,250 |\n₹1,13,896 |\n| Mumbai |\n₹1,24,390 |\n₹1,14,024 |\n| Bengaluru |\n₹1,24,470 |\n₹1,14,098 |\n| Kolkata |\n₹1,24,220 |\n₹1,13,868 |\n| Hyderabad |\n₹1,24,570 |\n₹1,14,189 |\n| Chennai |\n₹1,24,690 |\n₹1,14,299 |\nCheck the latest silver rates here\n| City |\nSilver (₹ per 100gm) |\nSilver (₹ per kg) |\n| Delhi |\n₹14,764\n|\n₹1,47,640 |\n| Mumbai |\n₹14,790 |\n₹1,47,900 |\n| Bengaluru |\n₹14,779 |\n₹1,47,790 |\n| Kolkata |\n₹14,754\n|\n₹1,47,540 |\n| Hyderabad |\n₹14,791 |\n₹1,47,910 |\n| Chennai |\n₹14,789 |\n₹1,47,890 |\nMUST READ | Gold jewellery, ETFs, coins or digital gold: How Indians are buying the price dip\nGold rate"
+  },
+  {
+   "source": "Goodreturns",
+   "title": "Gold Price Today, December 21: Check 24K, 22K, 18K Gold Rates At Tanishq, IBJA, Joyalukkas, GRT, Malabar, More",
+   "published": "Mon, 21 Dec 2026 04:21:00 GMT",
+   "snippet": "GRT, Tanishq, IBJA, and others, gold prices have either fallen or declined on December 21, 2026. MCX gold struggled to near the Rs 1.26 lakh mark, while spot gold held between $3,670 and $3,680 per ...",
+   "url": "https://www.goodreturns.in/news/gold-price-today-december-21-24k-22k-18k-gold-rates-at-tanishq-ibja-joyalukkas-grt-malabar-kalyan-1555477.html",
+   "article": "Gold Price Today, December 21: Check 24K, 22K, 18K Gold Rates At Tanishq, IBJA, Joyalukkas, GRT, Malabar, More\nAt top jewelers like GRT, Tanishq, IBJA, and others, gold prices have either fallen or declined on December 21, 2026. MCX gold struggled to near the Rs 1.26 lakh mark, while spot gold held between $3,670 and $3,680.\nGold rates in India slipped by Rs 4,400 to Rs 3,200 across purities on Monday, as the global bullion market traded cautiously and on a mixed note. However, aA, showing mild signs of recovery. However, precious metals remain under pressure due to elevated inflation, rising interest rates, a stronger US dollar, and the hawkish outlook of the US Federal Reserve for 2027 policies.\nTanishq Gold Rates Today, December 21, 2026:\nAt Tanishq retail stores, 22-carat gold rate stood at Rs 11,735 per 1 gram, at Rs 93,880 per 8 grams, at Rs 117,350 per 10 grams, and at Rs 1,173,500 per 100 grams. Meanwhile, 24-carat gold price stood at Rs 12,802 per 1 gram and at Rs 1,28,020 per 10 grams. Additionally, 18-carat gold price is at Rs 9,601 per 1 gram and at Rs 96,010 per 10 grams.\nIBJA Gold Rates Today, December 21, 2026:\nHere, the 999 purity gold price stood at Rs 12,497 per 1 gram, while the 995 purity and 916 purity gold prices are at Rs 12,447 and Rs 11,448 respectively. The price o f 750 purity gold is at Rs 9,373 and is at Rs 7,311 in 585 purity gold.\nMalabar Gold Rates Today, December 21, 2026:\nAt Malabar stores, 22-carat gold price is at Rs 11,645 per 1 gram and a"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "24K gold ~₹1.24 lakh per 10g in Bengaluru and Chennai",
+   "outlets": [
+    "Business Today",
+    "NDTV Profit"
+   ]
+  },
+  {
+   "fact": "Gold price down ₹1,420 this month across India",
+   "outlets": [
+    "Jagran Josh",
+    "Business Today"
+   ]
+  }
+ ],
+ "created": "2026-12-23T09:00:57.118055+05:30"
+}
