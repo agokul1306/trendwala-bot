@@ -1,0 +1,197 @@
+{
+ "id": "20261223-1445-1ef046",
+ "title": "ஜனவரி 2027 RBI வங்கி விடுமுறை பட்டியல் : தமிழ்நாடு -புதுச்சேரியில் எத்தனை நாட்கள் விடுமுறை ? முழு விவரம்",
+ "category": "Tamil Nadu",
+ "score": 70,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tn_tamil: 1+ outlets, 6.3h old",
+  "Google News india_top: 5+ outlets, 5.0h old",
+  "Google News tech: 5+ outlets, 2.9h old"
+ ],
+ "caption": "The RBI has published the 2027 bank holiday schedule, listing the dates when branches will be closed in Tamil Nadu and Puducherry.\nKnowing these dates helps you avoid inconvenience for transactions, payments and cash withdrawals.\nDo you have any banking plans that need rescheduling?\nSources: Moneycontrol, Livemint\n#trendwala #RBI #bankholidays #TamilNadu #Puducherry #2027 #banking #finance #India #news #updates #holidaylist",
+ "image": "docs/cards/20261223-1445-1ef046.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "23 Dec 2026",
+  "sticker_label": "RBI holidays",
+  "sticker_value": "",
+  "headline": "[RBI] 2027 holiday list for Tamil Nadu",
+  "context": "RBI released the official bank holiday calendar for 2027, detailing branch closures across Tamil Nadu and Puducherry.",
+  "take": "Plan your banking ahead – many days off in 2027 across the state.",
+  "sources": "Moneycontrol, Livemint",
+  "caption": "The RBI has published the 2027 bank holiday schedule, listing the dates when branches will be closed in Tamil Nadu and Puducherry.\nKnowing these dates helps you avoid inconvenience for transactions, payments and cash withdrawals.\nDo you have any banking plans that need rescheduling?\nSources: Moneycontrol, Livemint\n#trendwala #RBI #bankholidays #TamilNadu #Puducherry #2027 #banking #finance #India #news #updates #holidaylist",
+  "image_prompt": "A busy street in Chennai with a prominent bank building; its front door has a closed sign and a banner showing a calendar page with dates highlighted. The scene is captured in natural light, shallow depth of field, the building occupies the upper‑middle of the frame, distant silhouettes of pedestrians pass by, no faces or logos visible.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Tamil Nadu – the RBI just released the 2027 bank holiday calendar. It shows all the days branches will be closed in Tamil Nadu and Puducherry. Mark your calendars and stay ahead. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "RBI released the 2027 bank holiday calendar",
+    "outlets": [
+     "Moneycontrol",
+     "Livemint"
+    ]
+   },
+   {
+    "fact": "The calendar includes Tamil Nadu and Puducherry branch closures",
+    "outlets": [
+     "Moneycontrol",
+     "Livemint"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261223-1445-1ef046.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The evidence sources (Moneycontrol, Livemint) discuss city-wise branch closures and the 2027 bank holiday calendar in India generally, but do not specifically support the claim that the calendar details branch closures across Tamil Nadu and Puducherry."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "FACTLY",
+   "title": "RBI has not announced that existing CTS cheque books will become invalid from 01 January 2027",
+   "published": "Wed, 23 Dec 2026 08:56:42 GMT",
+   "snippet": "RBI has not announced that existing CTS cheque books will become invalid from 01 January 2027 FACTLY"
+  },
+  {
+   "source": "Career Power",
+   "title": "RBI Grade A Apply Online 2026 Last Date 24 December, Only 2 Days Left to Apply for 40 Posts",
+   "published": "Wed, 23 Dec 2026 07:35:10 GMT",
+   "snippet": "RBI Grade A Apply Online 2026 Last Date 24 December, Only 2 Days Left to Apply for 40 Posts Career Power"
+  },
+  {
+   "source": "Moneycontrol.com",
+   "title": "Bank holidays 2027 in India: Check complete RBI holiday calendar, dates and city-wise branch closures",
+   "published": "Wed, 23 Dec 2026 06:44:59 GMT",
+   "snippet": "Bank holidays 2027 in India: Check complete RBI holiday calendar, dates and city-wise branch closures Moneycontrol.com"
+  },
+  {
+   "source": "TradingView",
+   "title": "Key facts: RBI's Addiko bid gains approvals; expects Q1 2027 gain; plans to keep units",
+   "published": "Wed, 23 Dec 2026 06:00:00 GMT",
+   "snippet": "Key facts: RBI's Addiko bid gains approvals; expects Q1 2027 gain; plans to keep units TradingView"
+  },
+  {
+   "source": "Legal Wires",
+   "title": "RBI Issues Asset Reconstruction Companies Second Amendment Directions 2026",
+   "published": "Wed, 23 Dec 2026 05:02:15 GMT",
+   "snippet": "RBI Issues Asset Reconstruction Companies Second Amendment Directions 2026 Legal Wires"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "RBI bars lenders from linking key officers’ pay to profitability",
+   "published": "Wed, 23 Dec 2026 00:49:17 GMT",
+   "snippet": "RBI bars lenders from linking key officers’ pay to profitability The Economic Times"
+  },
+  {
+   "source": "BW Businessworld",
+   "title": "RBI May Hold Rates Until Budget 2027, Shift To Neutral: SBI Research",
+   "published": "Tue, 22 Dec 2026 23:12:43 GMT",
+   "snippet": "RBI May Hold Rates Until Budget 2027, Shift To Neutral: SBI Research BW Businessworld"
+  },
+  {
+   "source": "Moneycontrol",
+   "title": "Bank holidays 2027 in India: Check complete RBI holiday calendar, dates and city-wise branch closures",
+   "published": "Tue, 22 Dec 2026 22:47:00 GMT",
+   "snippet": "Even when bank branches are closed, customers can continue to use net banking, mobile banking apps, UPI, ATMs and other digital channels ...",
+   "url": "https://www.moneycontrol.com/news/business/banks/bank-holidays-2027-check-complete-rbi-holiday-calendar-dates-and-city-wise-branch-closures-14109870.html"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "On the alert! Banks, RBI talk one format for OTPs, SMSes",
+   "published": "Tue, 22 Dec 2026 19:36:51 GMT",
+   "snippet": "On the alert! Banks, RBI talk one format for OTPs, SMSes The Economic Times"
+  },
+  {
+   "source": "The Hindu BusinessLine",
+   "title": "SEBI eyes mid-2027 for completing corporate bond tokenisation pilot",
+   "published": "Tue, 22 Dec 2026 18:20:00 GMT",
+   "snippet": "Secondary trading infrastructure expected by March; discussions on with RBI for retail CBDC wallets after ₹1,025 crore issuances ...",
+   "url": "https://www.thehindubusinessline.com/markets/sebi-eyes-mid-2027-for-completing-corporate-bond-tokenisation-pilot/article71848151.ece",
+   "article": "The Securities and Exchange Board of India (SEBI) is targeting June-July 2027 to complete its pilot project on tokenised corporate bonds, with infrastructure for secondary market trading expected to be ready by March.\nThe regulator is also in discussions with the Reserve Bank of India (RBI) to enable individual investors to purchase and trade these securities using retail central bank digital currency (CBDC) wallets.\nSEBI Chairman Tuhin Kanta Pandey, speaking after the regulator’s board meeting on Tuesday, said facilities for pledging and re-pledging tokenised bonds could be in place by May-June.\n“So hopefully we should be able to see that by June-July, we should be able to see the complete chain of tokenised corporate bonds in all its different aspects,” Pandey said.\nLaunched jointly by SEBI and RBI in September, the Demat 2.0 pilot has facilitated three corporate bond issuances aggregating ₹1,025 crore. REC and Larsen & Toubro raised ₹500 crore each, while IIFL raised ₹25 crore.\nUnder the framework, bonds are issued as digital tokens using distributed ledger technology, enabling the simultaneous transfer of securities and funds. Interest payments and redemptions can also be automated, potentially reducing settlement risks and operational costs.\nWhile the pilot has so far used wholesale CBDC for settlement, extending it to retail investors would require integration with retail digital rupee wallets.\nInvestors will be able to participate through their existing demat accounts "
+  },
+  {
+   "source": "The Financial Express",
+   "title": "RBI mandate under close scrutiny as inflation may not cool in H1 2027",
+   "published": "Tue, 22 Dec 2026 15:13:40 GMT",
+   "snippet": "RBI mandate under close scrutiny as inflation may not cool in H1 2027 The Financial Express"
+  },
+  {
+   "source": "bfsi.economictimes.indiatimes.com",
+   "title": "RBI strengthens bank control functions; CROs, CCOs to report directly to Board",
+   "published": "Tue, 22 Dec 2026 12:40:27 GMT",
+   "snippet": "RBI strengthens bank control functions; CROs, CCOs to report directly to Board bfsi.economictimes.indiatimes.com"
+  },
+  {
+   "source": "Newschecker",
+   "title": "Current CTS Cheques To Be Invalid From Jan 1, 2027? Here's What RBI Says About ‘New Cheque Book Rules’",
+   "published": "Tue, 22 Dec 2026 12:37:07 GMT",
+   "snippet": "Current CTS Cheques To Be Invalid From Jan 1, 2027? Here's What RBI Says About ‘New Cheque Book Rules’ Newschecker"
+  },
+  {
+   "source": "YouTube",
+   "title": "📢 1 January 2027 New Rules Explained | Banking, RBI Fraud, GST & ITR Updates",
+   "published": "Tue, 22 Dec 2026 12:31:21 GMT",
+   "snippet": "📢 1 January 2027 New Rules Explained | Banking, RBI Fraud, GST & ITR Updates YouTube"
+  },
+  {
+   "source": "Business Standard",
+   "title": "RBI tightens oversight of lenders' risk, compliance and audit functions",
+   "published": "Tue, 22 Dec 2026 11:27:13 GMT",
+   "snippet": "RBI tightens oversight of lenders' risk, compliance and audit functions Business Standard"
+  },
+  {
+   "source": "Livemint",
+   "title": "Bank holidays in 2027: Check full list of RBI holidays next year; see dates and cities wherein branches will be closed",
+   "published": "Tue, 22 Dec 2026 10:39:05 GMT",
+   "snippet": "Bank holidays in 2027: Check full list of RBI holidays next year; see dates and cities wherein branches will be closed Livemint"
+  },
+  {
+   "source": "NewsBytes",
+   "title": "RBI tightens oversight of credit information companies from July 2027",
+   "published": "Tue, 22 Dec 2026 09:49:00 GMT",
+   "snippet": "The Reserve Bank of India has mandated independent compliance and audit functions for credit information companies, enhancing governance and internal controls to mitigate risks.",
+   "url": "https://www.newsbytesapp.com/news/business/rbi-tightens-oversight-of-credit-information-companies-from-july-2027/tldr"
+  },
+  {
+   "source": "FXStreet",
+   "title": "What a hawkish RBI and more Fed hikes in 2027 mean for the Indian Rupee",
+   "published": "Tue, 22 Dec 2026 07:31:17 GMT",
+   "snippet": "What a hawkish RBI and more Fed hikes in 2027 mean for the Indian Rupee FXStreet"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "RBI released the 2027 bank holiday calendar",
+   "outlets": [
+    "Moneycontrol",
+    "Livemint"
+   ]
+  },
+  {
+   "fact": "The calendar includes Tamil Nadu and Puducherry branch closures",
+   "outlets": [
+    "Moneycontrol",
+    "Livemint"
+   ]
+  }
+ ],
+ "created": "2026-12-23T14:45:52.927738+05:30"
+}
