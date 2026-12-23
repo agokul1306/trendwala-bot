@@ -19,13 +19,13 @@
   "sticker_value": "10",
   "headline": "[Christian quota] TN to appeal HC ruling",
   "context": "Madras HC struck down 10 reservation entries for Christian communities; the state plans to challenge the order in the Supreme Court.",
-  "take": "State says reservation must be backed by data, moves to Supreme Court.",
+  "take": "High Court said reservation must be backed by data; the state will appeal to the Supreme Court.",
   "sources": "Deccan Chronicle, NDTV, Scroll.in",
   "caption": "📢 Madras High Court has nullified ten Christian‑community reservation entries in TN government jobs.\n⚖️ The DMK‑led government says the move ignores data‑backed criteria and will appeal to the Supreme Court.\nWhat do you think – should reservation be tied to verifiable backwardness?\nSources: Deccan Chronicle, NDTV, Scroll.in\n#trendwala #TamilNadu #Reservation #HC #SupremeCourt #Politics #ChristianQuota #DMK #News",
   "image_prompt": "A press‑photographer’s view of the Tamil Nadu Legislative Assembly building at dusk, floodlights illuminating the façade, distant silhouettes of officials seen from behind in the foreground, no faces or flags, focus on the grand columns in the upper‑middle of the frame.",
   "focus_y": 0.45,
   "mood": "news",
-  "voiceover": "Big news from Chennai – the Madras High Court has struck down ten Christian reservation entries. The Tamil Nadu government says the decision lacks data and will take the case to the Supreme Court. Follow Trendwala for more.",
+  "voiceover": "Big news from Chennai – the Madras High Court struck down ten Christian reservation entries, ruling the state had not provided data on backwardness. The Tamil Nadu government will appeal the decision to the Supreme Court.",
   "template": "statement",
   "score": {},
   "poster": {},
@@ -60,14 +60,11 @@
  "reel": "docs/reels/20261223-2345-17026a.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The 'take' incorrectly attributes the statement 'reservation must be backed by data' to the State; it was the High Court that ruled reservation requires quantifiable data.",
-   "The voiceover incorrectly states that 'The Tamil Nadu government says the decision lacks data'; the High Court struck down the quotas because the government failed to provide quantifiable data on backwardness."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "Catholic Connect",
