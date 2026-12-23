@@ -1,0 +1,210 @@
+{
+ "id": "20261223-2101-a9ac07",
+ "title": "Tamil Nadu declares 24 districts drought-hit, allocates Rs 1,000 crore for relief",
+ "category": "Tamil Nadu",
+ "score": 76,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 9.6h old",
+  "Google News tamil_nadu: 1+ outlets, 11.2h old",
+  "Google News tamil_nadu: 1+ outlets, 0.2h old"
+ ],
+ "caption": "Tamil Nadu announced that 24 of its 38 districts are officially drought‑affected and approved an initial ₹1,000 crore relief package for farmers.\nThe northeast monsoon fell short, threatening crops, drinking water and livestock; the fund aims to cover irrigation, fodder, water‑body restoration and convert short‑term loans.\nHow will this aid impact your community’s farms?\nSources: The Hindu, Times of India, News18\n#trendwala #TamilNadu #droughtrelief #farmers #monsoon #agriculture #TNnews #India #relief #water #crops",
+ "image": "docs/cards/20261223-2101-a9ac07.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "23 Dec 2026",
+  "sticker_label": "Drought relief",
+  "sticker_value": "1000Cr",
+  "headline": "[Drought-hit] 24 districts get ₹1,000 crore aid",
+  "context": "The deficient northeast monsoon left 24 districts dry; the fund will cover water, fodder, loan relief and restoration work.",
+  "take": "A ₹1,000‑crore lifeline as the monsoon lets down the fields.",
+  "sources": "The Hindu, Times of India, News18",
+  "caption": "Tamil Nadu announced that 24 of its 38 districts are officially drought‑affected and approved an initial ₹1,000 crore relief package for farmers.\nThe northeast monsoon fell short, threatening crops, drinking water and livestock; the fund aims to cover irrigation, fodder, water‑body restoration and convert short‑term loans.\nHow will this aid impact your community’s farms?\nSources: The Hindu, Times of India, News18\n#trendwala #TamilNadu #droughtrelief #farmers #monsoon #agriculture #TNnews #India #relief #water #crops",
+  "image_prompt": "A wide‑angle shot of a parched agricultural field in Tamil Nadu under a grey sky, cracked soil dominating the frame, a distant silhouette of a farmer walking along a dry furrow, natural light, shallow depth of field, main focus on the cracked ground in the upper‑middle of the image.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – Tamil Nadu has declared 24 districts drought‑hit after a weak northeast monsoon. Chief Minister C Joseph Vijay has unlocked one thousand crore rupees to help farmers with water, fodder and loan relief. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Chief Minister C. Joseph Vijay",
+   "point": "declared 24 districts drought‑hit and sanctioned ₹1,000 crore first‑phase relief for farmers"
+  },
+  "facts_checked": [
+   {
+    "fact": "24 districts declared drought‑hit",
+    "outlets": [
+     "The Hindu",
+     "Times of India",
+     "News18"
+    ]
+   },
+   {
+    "fact": "₹1,000 crore allocated for relief",
+    "outlets": [
+     "The Hindu",
+     "Times of India",
+     "BusinessLine"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261223-2101-a9ac07.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "ET Government",
+   "title": "Tamil Nadu govt declares 24 districts drought-hit, allocates ₹1,000 crore relief",
+   "published": "Wed, 23 Dec 2026 15:20:29 GMT",
+   "snippet": "Tamil Nadu govt declares 24 districts drought-hit, allocates ₹1,000 crore relief ET Government"
+  },
+  {
+   "source": "India Today",
+   "title": "Tamil Nadu declares 24 districts drought-affected and allocates relief funds for farmers - India Today",
+   "published": "Wed, 23 Dec 2026 14:32:00 GMT",
+   "snippet": "Tamil Nadu declares 24 districts drought-affected and allocates relief funds for farmers - India Today India Today"
+  },
+  {
+   "source": "India Today",
+   "title": "Naseeruddin Shah's Dhurandhar remarks row: Film bodies demand unconditional apology - India Today",
+   "published": "Wed, 23 Dec 2026 14:24:41 GMT",
+   "snippet": "Naseeruddin Shah's Dhurandhar remarks row: Film bodies demand unconditional apology - India Today India Today"
+  },
+  {
+   "source": "DT Next",
+   "title": "DT Next News Recap: What are the top headlines of today, December 23, 2026?",
+   "published": "Wed, 23 Dec 2026 12:47:12 GMT",
+   "snippet": "DT Next News Recap: What are the top headlines of today, December 23, 2026? DT Next"
+  },
+  {
+   "source": "Mena FN",
+   "title": "TN Govt Declares 24 Districts Drought-Hit CM Vijay Sanctions Rs 1,000 Crore For Relief",
+   "published": "Wed, 23 Dec 2026 12:07:40 GMT",
+   "snippet": "TN Govt Declares 24 Districts Drought-Hit CM Vijay Sanctions Rs 1,000 Crore For Relief Mena FN"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Tamil Nadu govt declares 24 districts drought-hit, allocates Rs 1,000 crore for farmers’ relief",
+   "published": "Wed, 23 Dec 2026 06:41:00 GMT",
+   "snippet": "Tamil Nadu govt on Wednesday declared 24 districts drought-hit following a deficient northeast monsoon and earmarked Rs 1,000 crore for the first phase of relief and compensation to affected farmers.",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-govt-declares-24-districts-drought-hit-allocates-rs-1000-crore-for-farmers-relief/articleshow/136987801.cms"
+  },
+  {
+   "source": "News18 on MSN",
+   "title": "TN govt declares 24 districts drought-hit, allocates Rs 1,000 cr relief",
+   "published": "Wed, 23 Dec 2026 06:30:02 GMT",
+   "snippet": "Chennai, Dec 23 (PTI) The Tamil Nadu government on Wednesday declared 24 districts drought-hit due to deficient northeast monsoon rainfall and sanctioned an initial allocation of Rs 1,000 crore to ...",
+   "url": "https://www.msn.com/en-in/weather/general/tn-govt-declares-24-districts-drought-hit-allocates-rs-1-000-cr-relief/ar-AA2kd5Wc"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "Tamil Nadu drought crisis: 24 of 38 districts affected, ₹1,000 crore allocated",
+   "published": "Wed, 23 Dec 2026 05:19:14 GMT",
+   "snippet": "Tamil Nadu drought crisis: 24 of 38 districts affected, ₹1,000 crore allocated Mathrubhumi English"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Northeast monsoon deficit: 24 Tamil Nadu districts declared drought-affected; CM Vijay orders ₹1,000-crore relief to farmers",
+   "published": "Wed, 23 Dec 2026 04:50:00 GMT",
+   "snippet": "Tamil Nadu declares 24 districts drought-affected due to Northeast monsoon deficit; CM allocates ₹1,000 crore relief for farmers.",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-24-tamil-nadu-districts-declared-drought-affected-cm-vijay-orders-1000-crore-relief-to-farmers/article71847659.ece",
+   "article": "The Tamil Nadu government on Wednesday (December 23, 2026) declared 24 of the 38 districts in the State as drought-affected due to the Northeast monsoon deficit. Chief Minister C. Joseph Vijay ordered the allocation of ₹1,000 crore in the first phase as relief to farmers affected in these districts.\nThe announcement came following inspections by a delegation of Ministers in several districts since the beginning of December to assess the rainfall deficit and crop damage. The team of Ministers visited Chengalpattu and Villupuram districts on December 3, and Tiruchi, Thanjavur, Tiruvarur, Mayiladuthurai, Nagapattinam and Cuddalore districts on December 19 and 20.\nThe government of India’s Manual for Drought Management prescribes specific scientific and technical parameters for declaring an area drought-affected. These include deficient rainfall, dry weather conditions, satellite-monitored crop condition indices such as the Normalised Difference Vegetation Index (NDVI) and Normalised Difference Water Index (NDWI), and indices relating to soil moisture.\nBased on these parameters prescribed in the manual, the State government has been conducting detailed assessments of drought conditions in various regions of Tamil Nadu, said an official release.\nAs of now, 24 districts have not received adequate rainfall during the Northeast monsoon season. Consequently, these districts have fulfilled the scientific and technical criteria required for being declared drought-affected.\nBased on this"
+  },
+  {
+   "source": "Asianet Newsable",
+   "title": "Tamil Nadu Declares 24 Districts Drought-Hit With Rs 1000 Crore Relief",
+   "published": "Wed, 23 Dec 2026 04:30:04 GMT",
+   "snippet": "Tamil Nadu Declares 24 Districts Drought-Hit With Rs 1000 Crore Relief Asianet Newsable"
+  },
+  {
+   "source": "The Hindu BusinessLine",
+   "title": "Tamil Nadu declares 24 out of 38 districts as drought hit; allocates ₹1,000 crore",
+   "published": "Wed, 23 Dec 2026 03:58:00 GMT",
+   "snippet": "The districts announced as drought-affected include Ariyalur, Cuddalore, Dharmapuri, Erode, Chengalpattu, Mayiladuthurai, Salem, Pudukottai, Tiruppur, Tiruvallur, among others.",
+   "url": "https://www.thehindubusinessline.com/news/national/tamil-nadu-declares-24-out-of-38-districts-as-drought-hit-allocates-rs-1000-crore/article71847792.ece",
+   "article": "The Tamil Nadu government on Wednesday declared 24 out of the total 38 districts in the State as ‘drought-affected’ due to a deficit in the Northeast monsoon.\nA government statement noted that Chief Minister C. Joseph Vijay has also approved an initial allocation of ₹1,000 crore in the first phase as relief to the farmers affected in these districts.\nThe districts announced as drought-affected include Ariyalur, Cuddalore, Dharmapuri, Erode, Chengalpattu, Mayiladuthurai, Salem, Pudukottai, Tiruppur, Tiruvallur, among others.\nThe State Government noted that steps are being taken to expeditiously carry out crop damage assessments in the districts declared drought-affected, provide appropriate relief to farmers and mitigate the impact of drought.\nThe heads of the departments concerned have also been instructed to submit proposals on financial requirements relating to drinking water needs in urban and rural areas, livestock fodder, restoration of water bodies, details of crop damage, and conversion of short-term loans into medium-term loans, to the State Relief Commissioner/Commissioner of Revenue Administration within 15 days, it added.\nThe Government of Tamil Nadu continues to closely monitor the impact caused by the rainfall deficit and is also taking steps to provide the necessary relief and assistance to affected farmers, it said.\nAfter the conclusion of the Northeast monsoon season (December 31, 2026), the necessary assessments will be undertaken in the remaining districts a"
+  },
+  {
+   "source": "News9 Live on MSN",
+   "title": "Tamil Nadu declares 24 districts drought-hit, CM Vijay allocates Rs 1,000 crore for relief",
+   "published": "Wed, 23 Dec 2026 03:42:00 GMT",
+   "snippet": "Tamil Nadu has declared 24 districts drought-affected following a significant rainfall deficit during the northeast monsoon. Chief Minister C Joseph Vijay has announced an initial Rs 1,000 crore ...",
+   "url": "https://www.msn.com/en-in/news/other/tamil-nadu-declares-24-districts-drought-hit-cm-vijay-allocates-rs-1000-crore-for-relief/ar-AA2kb5bB"
+  },
+  {
+   "source": "Newsable Asianet News on MSN",
+   "title": "Tamil Nadu Declares 24 Districts Drought-Hit With Rs 1000 Crore Relief",
+   "published": "Wed, 23 Dec 2026 03:17:00 GMT",
+   "snippet": "Tamil Nadu CM Joseph Vijay has declared 24 districts drought-affected, allocating Rs 1,000 crore for relief measures. The government is addressing crop loss, drinking water shortages, and livestock ...",
+   "url": "https://www.msn.com/en-in/weather/extreme-weather-events/tamil-nadu-declares-24-districts-drought-hit-with-rs-1000-crore-relief/ar-AA2kaHMA"
+  },
+  {
+   "source": "NewsBytes",
+   "title": "Tamil Nadu declares drought in 24 districts, allocates ₹1,000 crore",
+   "published": "Wed, 23 Dec 2026 02:04:00 GMT",
+   "snippet": "The Tamil Nadu government has declared 24 districts as drought-affected due to a Northeast monsoon deficit, with CM Vijay allocating ₹1,000 crore for farmer relief.",
+   "url": "https://www.newsbytesapp.com/news/india/tamil-nadu-declares-drought-in-24-districts-allocates-rs1000-crore/tldr"
+  },
+  {
+   "source": "News Today",
+   "title": "TN declares 24 districts drought-hit, Rs1,000 cr relief",
+   "published": "Tue, 22 Dec 2026 23:59:00 GMT",
+   "snippet": "The Tamil Nadu government on Wednesday declared 24 districts drought-affected following deficient rainfall during the 2026 northeast monsoon, with Chief Minister C. Joseph Vijay announcing an initial ...",
+   "url": "https://newstodaynet.com/2026/12/23/tn-declares-24-districts-drought-hit-rs1000-cr-relief/",
+   "article": "Chennai, Dec 23:\nThe Tamil Nadu government on Wednesday declared 24 districts drought-affected following deficient rainfall during the 2026 northeast monsoon, with Chief Minister C. Joseph Vijay announcing an initial allocation of ₹1,000 crore for relief and support measures.\nThe decision follows a high-level review meeting chaired by the Chief Minister at the Secretariat on November 27 to assess rainfall deficits, water storage in dams and lakes, groundwater levels, and the extent of agricultural and horticultural cultivation.\nFollowing field inspections conducted by ministers and senior officials, the government directed department heads to submit funding proposals within 15 days.\nThe initial ₹1,000-crore package will cover drinking water supply, cattle fodder, restoration of water bodies, crop damage assessments, and the conversion of short-term agricultural loans into medium-term loans.\nOfficials stated that surveys of the remaining districts are due to be completed after the northeast monsoon formally ends."
+  },
+  {
+   "source": "The New Indian Express on MSN",
+   "title": "Tamil Nadu declares 24 districts drought-hit, allocates Rs 1,000 crore for relief",
+   "published": "Tue, 22 Dec 2026 21:54:33 GMT",
+   "snippet": "CHENNAI: The Tamil Nadu Government has declared 24 districts drought-affected due to deficient rainfall during the north-east monsoon season and allocated Rs 1,000 crore as the first instalment to ...",
+   "url": "https://www.msn.com/en-in/money/government-support-and-welfare/tamil-nadu-declares-24-districts-drought-hit-allocates-rs-1-000-crore-for-relief/ar-AA2kaPKz"
+  },
+  {
+   "source": "ANI News",
+   "title": "Adapting agricultural practices to changing climate conditions essential to protecting farmers: TDP MP Putta Mahesh Kumar ahead of Kisan Diwas",
+   "published": "Tue, 22 Dec 2026 17:32:00 GMT",
+   "snippet": "Adapting agricultural practices to changing climate conditions essential to protecting farmers: TDP MP Putta Mahesh Kumar ahead of Kisan Diwas ANI News"
+  },
+  {
+   "source": "ANI News",
+   "title": "IAF to induct HTT-40 trainer aircraft 'Ankur' at Tambaram today",
+   "published": "Tue, 22 Dec 2026 04:15:00 GMT",
+   "snippet": "IAF to induct HTT-40 trainer aircraft 'Ankur' at Tambaram today ANI News"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "24 districts declared drought‑hit",
+   "outlets": [
+    "The Hindu",
+    "Times of India",
+    "News18"
+   ]
+  },
+  {
+   "fact": "₹1,000 crore allocated for relief",
+   "outlets": [
+    "The Hindu",
+    "Times of India",
+    "BusinessLine"
+   ]
+  }
+ ],
+ "created": "2026-12-23T21:01:06.709442+05:30"
+}
