@@ -1,0 +1,151 @@
+{
+ "id": "20261223-1808-3d56ef",
+ "title": "Innuendo Row: Udhayanidhi Stalin Says He Did Not Speak In 'Wrong Sense,' Expresses Regret",
+ "category": "Tamil Nadu",
+ "score": 76,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_politics: 1+ outlets, 0.3h old",
+  "Google News tn_politics: 1+ outlets, 2.6h old",
+  "Google News tn_politics: 1+ outlets, 3.7h old"
+ ],
+ "caption": "DMK leader Udhayanidhi Stalin has expressed regret following controversy over comments he made regarding Congress MLA Tharahai Cuthbert. He clarified that his remarks were not intended in a wrong sense or meant to insult anyone.\n\nThe issue arose after Cuthbert criticised the remarks, raising concerns over public rhetoric and the depiction of women legislators. Following the reaction, Udhayanidhi stated that if the legislator was hurt in any way, he expressed sincere regret.\n\nHow do you see leaders addressing criticism over public remarks? Tell us in the comments.\n\nSources: PTI, The New Indian Express, DT Next\n\n#trendwala #tamilnadu #tnpolitics #chennai #udhayanidhistalin #dmk #congress #tamilnadunews",
+ "image": "docs/cards/20261223-1808-3d56ef.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "23 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "Udhayanidhi [expresses regret] over MLA remark row",
+  "context": "The DMK leader stated he had no intention to cause insult after Congress MLA Tharahai Cuthbert objected to his recent remarks.",
+  "take": "Public statements carry weight, and a prompt clarification helps defuse political friction.",
+  "sources": "PTI, The New Indian Express, DT Next",
+  "caption": "DMK leader Udhayanidhi Stalin has expressed regret following controversy over comments he made regarding Congress MLA Tharahai Cuthbert. He clarified that his remarks were not intended in a wrong sense or meant to insult anyone.\n\nThe issue arose after Cuthbert criticised the remarks, raising concerns over public rhetoric and the depiction of women legislators. Following the reaction, Udhayanidhi stated that if the legislator was hurt in any way, he expressed sincere regret.\n\nHow do you see leaders addressing criticism over public remarks? Tell us in the comments.\n\nSources: PTI, The New Indian Express, DT Next\n\n#trendwala #tamilnadu #tnpolitics #chennai #udhayanidhistalin #dmk #congress #tamilnadunews",
+  "image_prompt": "A wide press conference room in Chennai with empty rows of microphones on a dark wooden podium under soft indoor lighting, journalists seated in silhouette in the foreground, shallow depth of field, realistic 35mm news photography style.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big political update from Chennai. Udhayanidhi Stalin has expressed regret over remarks concerning Congress MLA Tharahai Cuthbert, clarifying that he intended no insult after criticism over his speech. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Udhayanidhi Stalin",
+   "point": "Clarified remarks regarding MLA Tharahai Cuthbert, stating no insult was meant and expressing regret"
+  },
+  "facts_checked": [
+   {
+    "fact": "Udhayanidhi Stalin stated he did not speak in a wrong sense and expressed regret regarding remarks involving MLA Tharahai Cuthbert",
+    "outlets": [
+     "PTI",
+     "The New Indian Express",
+     "DT Next"
+    ]
+   },
+   {
+    "fact": "Congress MLA Tharahai Cuthbert had criticized the remarks as objectifying women",
+    "outlets": [
+     "Free Press Journal",
+     "DT Next"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261223-1808-3d56ef.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "groq"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "ETV Bharat",
+   "title": "Innuendo Row: Udhayanidhi Stalin Says He Did Not Speak In 'Wrong Sense,' Expresses Regret",
+   "published": "Wed, 23 Dec 2026 12:13:37 GMT",
+   "snippet": "Innuendo Row: Udhayanidhi Stalin Says He Did Not Speak In 'Wrong Sense,' Expresses Regret ETV Bharat"
+  },
+  {
+   "source": "Free Press Journal",
+   "title": "Innuendo Row: Udhayanidhi Stalin Says He Did Not Speak In Wrong Sense, Expresses Regret Over Remarks",
+   "published": "Wed, 23 Dec 2026 11:16:02 GMT",
+   "snippet": "Innuendo Row: Udhayanidhi Stalin Says He Did Not Speak In Wrong Sense, Expresses Regret Over Remarks Free Press Journal"
+  },
+  {
+   "source": "The Tribune",
+   "title": "Innuendo row: Udhayanidhi Stalin says he did not speak in wrong sense, expresses regret",
+   "published": "Wed, 23 Dec 2026 10:35:34 GMT",
+   "snippet": "Innuendo row: Udhayanidhi Stalin says he did not speak in wrong sense, expresses regret The Tribune"
+  },
+  {
+   "source": "Press Trust of India",
+   "title": "'Vijender Gupta BJP's speaker, not of Delhi Assembly': AAP holds protest over MLAs suspension",
+   "published": "Wed, 23 Dec 2026 10:27:31 GMT",
+   "snippet": "'Vijender Gupta BJP's speaker, not of Delhi Assembly': AAP holds protest over MLAs suspension Press Trust of India"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "Innuendo row: Udhayanidhi Stalin says he did not speak in 'wrong sense,' expresses regret",
+   "published": "Wed, 23 Dec 2026 09:55:44 GMT",
+   "snippet": "Innuendo row: Udhayanidhi Stalin says he did not speak in 'wrong sense,' expresses regret Deccan Herald"
+  },
+  {
+   "source": "ThePrint",
+   "title": "Innuendo row: Udhayanidhi Stalin says he did not speak in ‘wrong sense,’ expresses regret",
+   "published": "Wed, 23 Dec 2026 08:47:27 GMT",
+   "snippet": "Innuendo row: Udhayanidhi Stalin says he did not speak in ‘wrong sense,’ expresses regret ThePrint"
+  },
+  {
+   "source": "DT Next",
+   "title": "Udhayanidhi Stalin expresses regret over remarks against Congress MLA Tharahai Cuthbert",
+   "published": "Wed, 23 Dec 2026 07:42:05 GMT",
+   "snippet": "Udhayanidhi Stalin expresses regret over remarks against Congress MLA Tharahai Cuthbert DT Next"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Udhayanidhi denies insult, conveys regret if Congress MLA Tharahai Cuthbert was hurt",
+   "published": "Wed, 23 Dec 2026 07:39:40 GMT",
+   "snippet": "Udhayanidhi denies insult, conveys regret if Congress MLA Tharahai Cuthbert was hurt The New Indian Express"
+  },
+  {
+   "source": "Free Press Journal",
+   "title": "Innuendo Row: Udhayanidhi Stalin Says He Did Not Speak In 'Wrong Sense', Expresses Regret Over Remarks Involving Congress MLA Tharahai Cuthbert | VIDEO",
+   "published": "Wed, 23 Dec 2026 03:16:00 GMT",
+   "snippet": "DMK leader Udhayanidhi Stalin expressed regret to Congress MLA Cuthbert over remarks about her after she criticised them as objectifying women. He said he did not intend an insult, while Law Minister ...",
+   "url": "https://www.freepressjournal.in/india/innuendo-row-udhayanidhi-stalin-says-he-did-not-speak-in-wrong-sense-expresses-regret-over-remarks-involving-congress-mla-tharahai-cuthbert-video",
+   "article": "Chennai, December 23: Leader of the Opposition Udhayanidhi Stalin on Wednesday said he did not speak in a \"wrong sense\" when he commented about Chief Minister C Joseph Vijay driving the new car allotted to woman MLA Tharahai Cuthbert and expressed regret if it had hurt her.\nDescribing the Congress legislator as \"sister\", Udhayanidhi said he had already mentioned in his speech that the \"vulgar warriors\" of the TVK would make it a controversy, and that is what has now happened.\nUdhayanidhi Stalin Expresses Regret\nIn a statement, Udhayanidhi said he did not speak with the intention of insulting anyone or in a \"wrong sense.\"\nHowever, \"if Cuthbert was hurt in any way due to my speech, I express my sincere regret for it,\" he said.\nRecalling that he had campaigned for Cuthbert twice when Congress was in the DMK alliance, he said he had a lot of respect for her.\nCongress MLA Condemns Udhayanidhi’s Remarks\nThe DMK leader expressed regret after Cuthbert said the DMK leader's comment showed his immaturity and created doubt about whether he viewed women through the prism of objectification. Condemning it, she said that the DMK had even targeted late party supremo Indira Gandhi.\nLaw Minister R Nirmal Kumar dubbed Udhayanidhi's comments \"filthy language which is not new to them; we know what the DMK's culture is.\" Such a mindset of using such language against women has been followed for about seven decades by the DMK, Kumar alleged and maintained that this was why AIADMK icons MG Ramachand"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "Innuendo row: Udhayanidhi Stalin says he did not speak in 'wrong sense,' expresses regret",
+   "published": "Wed, 23 Dec 2026 02:35:00 GMT",
+   "snippet": "Chennai, Dec 23 (PTI) Leader of the Opposition Udhayanidhi Stalin on Wednesday said he did not speak in a \"wrong sense\" when he commented about Chief Minister C Joseph Vijay driving the new car allott ...",
+   "url": "https://www.msn.com/en-in/news/other/innuendo-row-udhayanidhi-stalin-says-he-did-not-speak-in-wrong-sense-expresses-regret/ar-AA2kbz7D"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Udhayanidhi Stalin stated he did not speak in a wrong sense and expressed regret regarding remarks involving MLA Tharahai Cuthbert",
+   "outlets": [
+    "PTI",
+    "The New Indian Express",
+    "DT Next"
+   ]
+  },
+  {
+   "fact": "Congress MLA Tharahai Cuthbert had criticized the remarks as objectifying women",
+   "outlets": [
+    "Free Press Journal",
+    "DT Next"
+   ]
+  }
+ ],
+ "created": "2026-12-23T18:08:38.698121+05:30"
+}
