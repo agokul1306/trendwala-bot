@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T18:23:49.406281+05:30",
- "posts_analysed": 41,
+ "updated": "2026-12-23T21:23:53.256689+05:30",
+ "posts_analysed": 42,
  "category_rank": [
   "Cinema (2 posts)",
   "Politics (2 posts)",
   "Sports (1 posts)",
   "Other (5 posts)",
   "India (4 posts)",
-  "Tamil Nadu (14 posts)",
+  "Tamil Nadu (15 posts)",
   "World (11 posts)",
   "Business (1 posts)",
   "Cricket (1 posts)"
@@ -15,7 +15,7 @@
  "category_weight": {
   "Other": 1.3,
   "India": 1.3,
-  "Tamil Nadu": 0.89,
+  "Tamil Nadu": 0.88,
   "World": 0.8
  },
  "best_hours_ist": [
@@ -26,7 +26,7 @@
  "formats": [
   {
    "name": "Reel",
-   "posts": 39,
+   "posts": 40,
    "avg_reach": 79,
    "avg_value": 80,
    "shares": 13,
@@ -51,19 +51,19 @@
    "saves": 0
   },
   {
-   "name": "statement",
-   "posts": 12,
-   "avg_reach": 70,
-   "avg_value": 70,
-   "shares": 0,
+   "name": "standard",
+   "posts": 22,
+   "avg_reach": 71,
+   "avg_value": 71,
+   "shares": 1,
    "saves": 0
   },
   {
-   "name": "standard",
-   "posts": 22,
-   "avg_reach": 70,
-   "avg_value": 70,
-   "shares": 1,
+   "name": "statement",
+   "posts": 13,
+   "avg_reach": 68,
+   "avg_value": 68,
+   "shares": 0,
    "saves": 0
   }
  ],
@@ -95,8 +95,8 @@
   {
    "name": "Other",
    "posts": 5,
-   "avg_reach": 96,
-   "avg_value": 103,
+   "avg_reach": 97,
+   "avg_value": 104,
    "shares": 12,
    "saves": 0
   },
@@ -110,9 +110,9 @@
   },
   {
    "name": "Tamil Nadu",
-   "posts": 14,
-   "avg_reach": 68,
-   "avg_value": 68,
+   "posts": 15,
+   "avg_reach": 67,
+   "avg_value": 67,
    "shares": 0,
    "saves": 0
   },
@@ -145,8 +145,8 @@
   {
    "name": "06-09",
    "posts": 4,
-   "avg_reach": 114,
-   "avg_value": 114,
+   "avg_reach": 116,
+   "avg_value": 116,
    "shares": 0,
    "saves": 0
   },
@@ -161,8 +161,8 @@
   {
    "name": "12-15",
    "posts": 11,
-   "avg_reach": 77,
-   "avg_value": 77,
+   "avg_reach": 78,
+   "avg_value": 78,
    "shares": 0,
    "saves": 0
   },
@@ -176,17 +176,17 @@
   },
   {
    "name": "21-24",
-   "posts": 6,
-   "avg_reach": 64,
-   "avg_value": 64,
+   "posts": 7,
+   "avg_reach": 56,
+   "avg_value": 56,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "18-21",
    "posts": 5,
-   "avg_reach": 30,
-   "avg_value": 30,
+   "avg_reach": 39,
+   "avg_value": 39,
    "shares": 0,
    "saves": 0
   }
