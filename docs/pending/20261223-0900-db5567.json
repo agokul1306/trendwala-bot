@@ -11,7 +11,7 @@
   "Google News chennai_tamil: 1+ outlets, 1.0h old",
   "Google News chennai_tamil: 1+ outlets, 1.3h old"
  ],
- "caption": "Gold prices today show 24‑carat gold hovering near one point two four lakh rupees per ten grams in Chennai and Bengaluru.\nThis dip offers a brief breather for shoppers ahead of the festive season, but the overall trend remains upward.\nWhat will you do – buy now or wait for the next dip?\nSources: NDTV Profit, Business Today, Jagran Josh\n#gold #goldrates #Chennai #Bengaluru #TamilNadu #IndiaFinance #trendwala #pricewatch #preciousmetals #marketupdate",
+ "caption": "Gold prices today show 24‑carat gold hovering near one point two four lakh rupees per ten grams in major South Indian cities. This dip offers a brief breather for shoppers ahead of the festive season, but the overall trend remains upward.\nSources: NDTV Profit, Business Today, Jagran Josh\n#gold #goldrates #SouthIndia #IndiaFinance #trendwala #pricewatch #preciousmetals #marketupdate",
  "image": "docs/cards/20261223-0900-db5567.png",
  "card": {
   "category": "Tamil Nadu",
@@ -19,22 +19,22 @@
   "date": "23 Dec 2026",
   "sticker_label": "24K Gold",
   "sticker_value": "₹1.24L",
-  "headline": "[Gold] Rates Hover Near ₹1.24 Lakh in Chennai, Bengaluru",
-  "context": "24‑carat gold is trading around ₹1.24 lakh per 10 g in both Chennai and Bengaluru, a slight dip from last week.",
-  "take": "A modest fall keeps jewellery affordable without sparking a buying frenzy.",
+  "headline": "Gold Rates Hover Near ₹1.24 Lakh in South Indian Cities",
+  "context": "24‑carat gold is trading around ₹1.24 lakh per 10 g in major South Indian cities, a slight dip from yesterday.",
+  "take": "A modest dip keeps jewellery affordable without sparking a buying frenzy.",
   "sources": "NDTV Profit, Business Today, Jagran Josh",
-  "caption": "Gold prices today show 24‑carat gold hovering near one point two four lakh rupees per ten grams in Chennai and Bengaluru.\nThis dip offers a brief breather for shoppers ahead of the festive season, but the overall trend remains upward.\nWhat will you do – buy now or wait for the next dip?\nSources: NDTV Profit, Business Today, Jagran Josh\n#gold #goldrates #Chennai #Bengaluru #TamilNadu #IndiaFinance #trendwala #pricewatch #preciousmetals #marketupdate",
+  "caption": "Gold prices today show 24‑carat gold hovering near one point two four lakh rupees per ten grams in major South Indian cities. This dip offers a brief breather for shoppers ahead of the festive season, but the overall trend remains upward.\nSources: NDTV Profit, Business Today, Jagran Josh\n#gold #goldrates #SouthIndia #IndiaFinance #trendwala #pricewatch #preciousmetals #marketupdate",
   "image_prompt": "A bustling jewellery market street in Chennai at midday, gold ornaments displayed on velvet trays, sunlight streaming, distant silhouettes of shoppers, focus on glittering gold pieces in the upper middle of the frame",
   "focus_y": 0.45,
   "mood": "news",
-  "voiceover": "Big news from Chennai and Bengaluru – 24‑carat gold is now trading around one point two four lakh rupees per ten grams. That's a small dip from yesterday, giving buyers a brief breather. Stay tuned for more updates. Follow Trendwala for more.",
+  "voiceover": "Big news from South Indian markets – 24‑carat gold is now trading around one point two four lakh rupees per ten grams, a small dip from yesterday, giving buyers a brief breather. Stay tuned for more updates. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
   "statement": {},
   "facts_checked": [
    {
-    "fact": "24K gold ~₹1.24 lakh per 10g in Bengaluru and Chennai",
+    "fact": "24K gold ~₹1.24 lakh per 10g in major South Indian cities",
     "outlets": [
      "Business Today",
      "NDTV Profit"
@@ -52,15 +52,11 @@
  "reel": "docs/reels/20261223-0900-db5567.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The claim that 24K gold rate dipped 'from last week' is unsupported by the evidence, which only shows a daily drop from yesterday (Monday).",
-   "The context ('dip from last week') contradicts the voiceover ('dip from yesterday').",
-   "The evidence does not provide city-specific 24K rates for Chennai and Bengaluru to confirm they are trading around ₹1.24 lakh per 10g."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "NDTV Profit",
