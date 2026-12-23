@@ -1,0 +1,236 @@
+{
+ "id": "20261223-1115-e2b6e6",
+ "title": "12 killed, 20 injured as Pakistan strikes civilian homes in Afghanistan",
+ "category": "World",
+ "score": 84,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 1.9h old",
+  "Google News world: 5+ outlets, 1.9h old"
+ ],
+ "caption": "Pakistani airstrikes on three civilian houses in Afghanistan’s Paktika province killed 12 people and injured 20, most of them women and children.\nThe attack deepens tensions between Afghanistan and Pakistan, with the Taliban government condemning it as a war crime and promising retaliation.\nWhat impact could this escalation have on regional stability?\nSources: The Hindu, NDTV, The Times of India\n#trendwala #worldnews #Afghanistan #Pakistan #borderstrike #civiliancasualties #Taliban #SouthAsia #breaking #news",
+ "image": "docs/cards/20261223-1115-e2b6e6.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "22 Dec 2026",
+  "sticker_label": "Casualties",
+  "sticker_value": "12",
+  "headline": "[Pak Airstrike] 12 killed, 20 injured in Afghanistan",
+  "context": "The strike hit three homes in Paktika province, killing mostly women and children; the Taliban vows retaliation.",
+  "take": "Cross‑border strikes raise fears of wider conflict in the region.",
+  "sources": "The Hindu, NDTV, The Times of India",
+  "caption": "Pakistani airstrikes on three civilian houses in Afghanistan’s Paktika province killed 12 people and injured 20, most of them women and children.\nThe attack deepens tensions between Afghanistan and Pakistan, with the Taliban government condemning it as a war crime and promising retaliation.\nWhat impact could this escalation have on regional stability?\nSources: The Hindu, NDTV, The Times of India\n#trendwala #worldnews #Afghanistan #Pakistan #borderstrike #civiliancasualties #Taliban #SouthAsia #breaking #news",
+  "image_prompt": "A war‑torn village in Paktika province, Afghanistan, with three damaged mud houses smoldering, smoke rising, distant silhouettes of people standing behind rubble, natural daylight, shallow depth of field, 35mm look, main focus on the ruined homes in the upper‑middle of the frame",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the Afghanistan‑Pakistan border. Pakistani airstrikes hit three civilian homes in Paktika province, killing twelve and injuring twenty, most of them women and children. The Taliban has condemned the attack and vowed retaliation. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "12 civilians killed",
+    "outlets": [
+     "The Hindu",
+     "The Times of India"
+    ]
+   },
+   {
+    "fact": "20 injured",
+    "outlets": [
+     "Moneycontrol",
+     "News18"
+    ]
+   },
+   {
+    "fact": "Strike hit three homes in Paktika province",
+    "outlets": [
+     "The Pioneer",
+     "The Tribune"
+    ]
+   },
+   {
+    "fact": "Victims mostly women and children",
+    "outlets": [
+     "NDTV",
+     "News18"
+    ]
+   },
+   {
+    "fact": "Taliban vows retaliation",
+    "outlets": [
+     "The Pioneer",
+     "India Today"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261223-1115-e2b6e6.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "OpIndia",
+   "title": "Pakistani airstrike in Afghanistan kills 12 civilians, Taliban says",
+   "published": "Wed, 23 Dec 2026 05:06:21 GMT",
+   "snippet": "Pakistani airstrike in Afghanistan kills 12 civilians, Taliban says OpIndia"
+  },
+  {
+   "source": "The Pioneer",
+   "title": "Taliban vow retaliation after alleged Pakistani airstrike kills 12 in Paktika",
+   "published": "Wed, 23 Dec 2026 05:05:44 GMT",
+   "snippet": "Taliban vow retaliation after alleged Pakistani airstrike kills 12 in Paktika The Pioneer"
+  },
+  {
+   "source": "The Hindu",
+   "title": "At least 12 killed in Pakistani airstrikes on civilian homes in Afghanistan",
+   "published": "Wed, 23 Dec 2026 05:02:37 GMT",
+   "snippet": "At least 12 killed in Pakistani airstrikes on civilian homes in Afghanistan The Hindu"
+  },
+  {
+   "source": "United News of Bangladesh",
+   "title": "Pakistani airstrikes kill 12 in eastern Afghanistan, mostly women and children",
+   "published": "Wed, 23 Dec 2026 04:54:29 GMT",
+   "snippet": "Pakistani airstrikes kill 12 in eastern Afghanistan, mostly women and children United News of Bangladesh"
+  },
+  {
+   "source": "KSAT",
+   "title": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children",
+   "published": "Wed, 23 Dec 2026 04:43:13 GMT",
+   "snippet": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children KSAT"
+  },
+  {
+   "source": "The Tribune",
+   "title": "12 civilians, mostly women and children, killed in Pakistani airstrike in Paktika-Afghanistan",
+   "published": "Wed, 23 Dec 2026 04:37:14 GMT",
+   "snippet": "12 civilians, mostly women and children, killed in Pakistani airstrike in Paktika-Afghanistan The Tribune"
+  },
+  {
+   "source": "Moneycontrol.com",
+   "title": "12 killed, 20 injured as Afghanistan accuses Pakistan of striking civilian homes",
+   "published": "Wed, 23 Dec 2026 04:33:55 GMT",
+   "snippet": "12 killed, 20 injured as Afghanistan accuses Pakistan of striking civilian homes Moneycontrol.com"
+  },
+  {
+   "source": "Firstpost",
+   "title": "Pakistani airstrikes kill 12 in Afghanistan, Taliban say children and women among victims",
+   "published": "Wed, 23 Dec 2026 04:32:36 GMT",
+   "snippet": "Pakistani airstrikes kill 12 in Afghanistan, Taliban say children and women among victims Firstpost"
+  },
+  {
+   "source": "News18",
+   "title": "12 Killed, 20 Injured As Pakistan Strikes Three Civilian Homes In Afghanistan; Women, Children Among Victim",
+   "published": "Wed, 23 Dec 2026 04:28:01 GMT",
+   "snippet": "12 Killed, 20 Injured As Pakistan Strikes Three Civilian Homes In Afghanistan; Women, Children Among Victim News18"
+  },
+  {
+   "source": "NDTV",
+   "title": "12, Including Children, Killed In New Pak Strikes In Afghanistan: Taliban",
+   "published": "Wed, 23 Dec 2026 04:17:34 GMT",
+   "snippet": "12, Including Children, Killed In New Pak Strikes In Afghanistan: Taliban NDTV"
+  },
+  {
+   "source": "NewsBytes",
+   "title": "Pakistan airstrike allegedly kills 12 civilians amid Afghanistan border clashes",
+   "published": "Wed, 23 Dec 2026 04:12:58 GMT",
+   "snippet": "Pakistan airstrike allegedly kills 12 civilians amid Afghanistan border clashes NewsBytes"
+  },
+  {
+   "source": "India Today",
+   "title": "Children among 12 killed in Pak airstrikes in Afghanistan, Taliban vow revenge",
+   "published": "Wed, 23 Dec 2026 03:51:31 GMT",
+   "snippet": "Children among 12 killed in Pak airstrikes in Afghanistan, Taliban vow revenge India Today"
+  },
+  {
+   "source": "The Times of India",
+   "title": "12 killed, 20 injured as Pakistan strikes civilian homes in Afghanistan",
+   "published": "Wed, 23 Dec 2026 03:50:00 GMT",
+   "snippet": "12 killed, 20 injured as Pakistan strikes civilian homes in Afghanistan The Times of India"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+   "published": "Wed, 23 Dec 2026 03:26:19 GMT",
+   "snippet": "Pakistani airstrike in Afghanistan kills 12, Taliban government says The Economic Times"
+  },
+  {
+   "source": "Internazionale",
+   "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+   "published": "Wed, 23 Dec 2026 03:22:55 GMT",
+   "snippet": "Pakistani airstrike in Afghanistan kills 12, Taliban government says Internazionale"
+  },
+  {
+   "source": "Business Standard",
+   "title": "12 killed, 20 injured after Pakistan strikes civilian homes in Afghanistan",
+   "published": "Tue, 22 Dec 2026 21:35:00 GMT",
+   "snippet": "The strikes come a day after Pakistan's military said it had evidence of Afghanistan's involvement in the December ‌4 attack on the Reko Diq ​copper-gold mine that killed ​eight ...",
+   "url": "https://www.business-standard.com/world-news/12-killed-20-injured-after-pakistan-strikes-civilian-homes-in-afghanistan-126122300277_1.html"
+  },
+  {
+   "source": "India TV News",
+   "title": "'Will not go unanswered': Taliban condemns Pakistan strikes that killed 12 civilians, calls it 'war crime'",
+   "published": "Tue, 22 Dec 2026 21:26:00 GMT",
+   "snippet": "At least 12 civilians are reported killed and around 20 injured in alleged Pakistani airstrikes on residential homes in Afghanistan's Paktika province. The Taliban administration condemns the attack ...",
+   "url": "https://www.indiatvnews.com/news/world/taliban-condemns-pakistan-strikes-that-killed-12-civilians-calls-it-war-crime-2026-12-23-1062610"
+  },
+  {
+   "source": "NewsX",
+   "title": "WATCH VIDEO: Pakistan Airstrike on Afghanistan: 12 Killed, 20 Injured in Strikes on Civilian Sites",
+   "published": "Tue, 22 Dec 2026 21:25:00 GMT",
+   "snippet": "At least 12 people were killed and 20 injured in Pakistani air strikes on three civilian houses in Afghanistan, with women and children among the victims. The Taliban government condemned the attack ...",
+   "url": "https://www.newsx.com/world/watch-video-pakistan-airstrike-on-afghanistan-12-killed-20-injured-in-strikes-on-civilian-sites-300754/",
+   "article": "At least 12 people were killed and 20 others injured after Pakistani forces allegedly struck three civilian houses in Afghanistan, with women and children making up most of the casualties, according to the Afghan Taliban government. The reported attack has further escalated tensions between the two neighbours, with Kabul condemning the strikes as an act of aggression and warning that those responsible would be held accountable.\nPakistan Carried Out Airstrike in Afghanistan’s Paktika Province Afghanistan Confirms 12 Killed, 20 Injured in Airstrikes Most of the victims were children. Afghan authorities have vowed to retaliate over the attack. https://t.co/atYwqi9lFz\n— India Sentinel Network (@ISN_report) December 23, 2026\nAfghanistan reports civilian casualties in air strikes\nDeputy spokesperson for the Afghan Taliban government, Hamdullah Fitra, said most of those killed and wounded were women and children. Condemning the operation in a post on X, he said, “The Islamic Emirate of Afghanistan considers this aggression and atrocity an act that runs contrary to all humanitarian principles.”\n“The perpetrators will be held accountable for this cowardly act,” Fitra added. Hafiz Maiwand, spokesperson for the governor of Paktika, also confirmed the casualties, saying those killed included “four or five girls, two boys”. The Taliban government described the strikes as aggression and a crime against humanity.\nAfghanistan-Pakistan tensions escalate over Reko Diq attack\nThe latest inciden"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "12 civilians killed",
+   "outlets": [
+    "The Hindu",
+    "The Times of India"
+   ]
+  },
+  {
+   "fact": "20 injured",
+   "outlets": [
+    "Moneycontrol",
+    "News18"
+   ]
+  },
+  {
+   "fact": "Strike hit three homes in Paktika province",
+   "outlets": [
+    "The Pioneer",
+    "The Tribune"
+   ]
+  },
+  {
+   "fact": "Victims mostly women and children",
+   "outlets": [
+    "NDTV",
+    "News18"
+   ]
+  },
+  {
+   "fact": "Taliban vows retaliation",
+   "outlets": [
+    "The Pioneer",
+    "India Today"
+   ]
+  }
+ ],
+ "created": "2026-12-23T11:15:59.771776+05:30"
+}
