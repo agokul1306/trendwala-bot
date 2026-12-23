@@ -1,0 +1,208 @@
+{
+ "id": "20261223-1530-8f4e2d",
+ "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+ "category": "World",
+ "score": 72,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 2.0h old",
+  "Google News world: 5+ outlets, 2.0h old"
+ ],
+ "caption": "Pakistan launched an airstrike in Afghanistan’s Paktika province, killing 12 civilians and injuring 20, according to the Taliban government.\nThe attack hits already tense relations and raises concerns about civilian safety in the border region.\nWhat impact could this have on the peace talks between the two neighbours?\nSources: Reuters, The Indian Express, ABC News\n#trendwala #worldnews #Afghanistan #Pakistan #borderconflict #civiliancasualties #politics #breaking #news #Asia",
+ "image": "docs/cards/20261223-1530-8f4e2d.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "23 Dec 2026",
+  "sticker_label": "Civilians killed",
+  "sticker_value": "12",
+  "headline": "[Pakistani strike] 12 civilians killed in Afghanistan",
+  "context": "Airstrike hit three homes in Dangar Lagad, Barmal district, Paktika. Taliban says 12 dead, mostly women and children, 20 injured.",
+  "take": "Cross‑border strikes risk further escalation as civilians bear the cost.",
+  "sources": "Reuters, The Indian Express, ABC News",
+  "caption": "Pakistan launched an airstrike in Afghanistan’s Paktika province, killing 12 civilians and injuring 20, according to the Taliban government.\nThe attack hits already tense relations and raises concerns about civilian safety in the border region.\nWhat impact could this have on the peace talks between the two neighbours?\nSources: Reuters, The Indian Express, ABC News\n#trendwala #worldnews #Afghanistan #Pakistan #borderconflict #civiliancasualties #politics #breaking #news #Asia",
+  "image_prompt": "A smoldering village in Paktika province, Afghanistan, with burnt thatched houses and dust clouds under early morning light; distant silhouettes of people stand behind the ruins, no faces visible, the ruined homes occupy the upper middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the Afghanistan‑Pakistan border. Pakistan’s airstrike hit three homes in Dangar Lagad, Barmal district, leaving twelve civilians dead, most of them women and children, and about twenty injured. The Taliban government has condemned the attack. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "12 civilians killed",
+    "outlets": [
+     "Reuters",
+     "The Indian Express"
+    ]
+   },
+   {
+    "fact": "20 injured",
+    "outlets": [
+     "Reuters",
+     "The Indian Express"
+    ]
+   },
+   {
+    "fact": "Strike hit three homes in Dangar Lagad, Barmal district, Paktika",
+    "outlets": [
+     "Reuters",
+     "thedailyjagran.com"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261223-1530-8f4e2d.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Deshabhimani",
+   "title": "12 Civilians Killed in Pakistani Air Strike in Afghanistan",
+   "published": "Wed, 23 Dec 2026 09:38:03 GMT",
+   "snippet": "12 Civilians Killed in Pakistani Air Strike in Afghanistan Deshabhimani"
+  },
+  {
+   "source": "ClashReport",
+   "title": "Pakistan Strikes Paktika, Taliban Says 12 Afghan Civilians Killed",
+   "published": "Wed, 23 Dec 2026 08:28:00 GMT",
+   "snippet": "Pakistan Strikes Paktika, Taliban Says 12 Afghan Civilians Killed ClashReport"
+  },
+  {
+   "source": "Modern Diplomacy",
+   "title": "Pakistani Airstrikes in Afghanistan Kill 12, Taliban Government Claims, Escalating Cross-Border Tensions",
+   "published": "Wed, 23 Dec 2026 08:19:36 GMT",
+   "snippet": "Pakistani Airstrikes in Afghanistan Kill 12, Taliban Government Claims, Escalating Cross-Border Tensions Modern Diplomacy"
+  },
+  {
+   "source": "The Jerusalem Post",
+   "title": "Taliban says civilians killed in Pakistani airstrike on Afghani homes",
+   "published": "Wed, 23 Dec 2026 08:14:34 GMT",
+   "snippet": "Taliban says civilians killed in Pakistani airstrike on Afghani homes The Jerusalem Post"
+  },
+  {
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "title": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children",
+   "published": "Wed, 23 Dec 2026 07:58:55 GMT",
+   "snippet": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children ABC News - Breaking News, Latest News and Videos"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Pakistan launches deadly air raids on Afghanistan",
+   "published": "Wed, 23 Dec 2026 07:14:13 GMT",
+   "snippet": "Pakistan launches deadly air raids on Afghanistan Al Jazeera"
+  },
+  {
+   "source": "Gujarat Samachar",
+   "title": "Pakistan Airstrikes in Afghanistan Kill 12, Including Women and Children; 20 Injured, Taliban Says",
+   "published": "Wed, 23 Dec 2026 06:58:05 GMT",
+   "snippet": "Pakistan Airstrikes in Afghanistan Kill 12, Including Women and Children; 20 Injured, Taliban Says Gujarat Samachar"
+  },
+  {
+   "source": "Türkiye Today",
+   "title": "Pakistani airstrikes kill 12 in eastern Afghanistan, Taliban says",
+   "published": "Wed, 23 Dec 2026 06:37:16 GMT",
+   "snippet": "Pakistani airstrikes kill 12 in eastern Afghanistan, Taliban says Türkiye Today"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "At least 12 killed, 20 injured after Pakistani airstrike in Afghanistan, says Taliban",
+   "published": "Wed, 23 Dec 2026 06:29:09 GMT",
+   "snippet": "At least 12 killed, 20 injured after Pakistani airstrike in Afghanistan, says Taliban The Indian Express"
+  },
+  {
+   "source": "Punjab Newsline",
+   "title": "Pakistan airstrike in Afghanistan kills 12, injures 20; Taliban warns of retaliation",
+   "published": "Wed, 23 Dec 2026 06:19:14 GMT",
+   "snippet": "Pakistan airstrike in Afghanistan kills 12, injures 20; Taliban warns of retaliation Punjab Newsline"
+  },
+  {
+   "source": "شفق نيوز",
+   "title": "Shafaq News..Pakistani airstrike in Afghanistan kills 12, Taliban says",
+   "published": "Wed, 23 Dec 2026 06:17:06 GMT",
+   "snippet": "Shafaq News..Pakistani airstrike in Afghanistan kills 12, Taliban says شفق نيوز"
+  },
+  {
+   "source": "OpIndia",
+   "title": "Pakistani airstrike in Afghanistan kills 12 civilians, Taliban says",
+   "published": "Wed, 23 Dec 2026 05:06:21 GMT",
+   "snippet": "Pakistani airstrike in Afghanistan kills 12 civilians, Taliban says OpIndia"
+  },
+  {
+   "source": "Reuters",
+   "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+   "published": "Wed, 23 Dec 2026 04:09:26 GMT",
+   "snippet": "Pakistani airstrike in Afghanistan kills 12, Taliban government says Reuters"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Pakistani airstrike in Afghanistan kills 12 civilians, Taliban government says",
+   "published": "Wed, 23 Dec 2026 03:26:19 GMT",
+   "snippet": "Pakistani airstrike in Afghanistan kills 12 civilians, Taliban government says The Economic Times"
+  },
+  {
+   "source": "Internazionale",
+   "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+   "published": "Wed, 23 Dec 2026 03:22:55 GMT",
+   "snippet": "Pakistani airstrike in Afghanistan kills 12, Taliban government says Internazionale"
+  },
+  {
+   "source": "thedailyjagran.com",
+   "title": "Pakistan Fresh Airstrike On Afghanistan: 12 Killed, 20 Injured After Islamabad Bombs Civilian Sites",
+   "published": "Wed, 23 Dec 2026 01:11:00 GMT",
+   "snippet": "At least 12 people got killed and 20 others got injured after Pakistan bombed civilian homes in Afghanistan, the Taliban government informed.",
+   "url": "https://www.thedailyjagran.com/world/news/pakistan-fresh-airstrike-on-afghanistan-several-killed-multiple-injured-after-islamabad-bombs-civilian-sites-taliban-10340963",
+   "article": "- Pakistan's airstrike killed 12 civilians, injured 20 in Afghanistan.\n- Most casualties were women and children in Paktika province.\n- Taliban government condemned attack, vowed to avenge killings.\nPakistan Fresh Airstrike On Afghanistan: At least 12 people got killed and 20 others got injured after Pakistan bombed civilian homes in Afghanistan, the Taliban government informed. While providing details, spokesperson Hamdullah Fitrat, in a post on X, informed that most of those killed are women and children.\n\"Twelve civilians have been martyred...the majority of whom are women and children,\" the spokesperson stated in his post. \"Up to 20 other civilians have also sustained injuries,\" he added.\nجريمة حرب قصف النظام العسكري الباكستاني مجدداً ثلاثة منازل سكنية للمدنيين في منطقة \"دنغر لغد\" بمديرية برمل التابعة لولاية بكتيكا. إنا لله وإنا إليه راجعون. أسفرت هذه الجريمة النكراء والمنافية للإنسانية عن استشهاد 12 شخصاً، معظمهم من النساء والأطفال. كما أُصيب حوالي 20 مدنياً آخرين، غالبيتهم أيضاً من النساء والأطفال. إن إمارة أفغانستان الإسلامية تعتبر هذا العدوان وهذه الجريمة عملاً إجرامياً يتنافى مع جميع المبادئ الإنسانية. وسيُؤخذ ثأر هذا العمل الجبان من المجرمين، إن شاء الله.\n— Hamdullah Fitratحمدالله فطرت (@FitratHamd) December 23, 2026\nFitrat informed that three civilian homes were targeted in the Dangar Lagad area of Barmal District. While criticizing the bombings, he asserted that Afghanistan will avenge the killings of its citizens.\nALSO READ: Kamal Kishore Sharma Firing Case: Key "
+  },
+  {
+   "source": "The Jerusalem Post on MSN",
+   "title": "Pakistani airstrike in Afghanistan kills a dozen people, Taliban says civilians killed",
+   "published": "Wed, 23 Dec 2026 00:14:34 GMT",
+   "snippet": "The strike comes a day after Pakistan's military said it had evidence of Afghanistan's involvement in the December 4 attack on the Reko Diq copper-gold mine that killed eight people.",
+   "url": "https://www.msn.com/en-us/news/other/pakistani-airstrike-in-afghanistan-kills-a-dozen-people-taliban-says-civilians-killed/ar-AA2kbzGx"
+  },
+  {
+   "source": "Khaleej Times on MSN",
+   "title": "12 killed in Pakistani airstrike on Afghanistan, Taliban govt says",
+   "published": "Wed, 23 Dec 2026 00:14:13 GMT",
+   "snippet": "UPDATE 1-Pakistani airstrike in Afghanistan kills 12, Taliban government says ...",
+   "url": "https://www.msn.com/en-ae/news/world/12-killed-in-pakistani-airstrike-on-afghanistan-taliban-govt-says/ar-AA2kbCkk"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "12 civilians killed",
+   "outlets": [
+    "Reuters",
+    "The Indian Express"
+   ]
+  },
+  {
+   "fact": "20 injured",
+   "outlets": [
+    "Reuters",
+    "The Indian Express"
+   ]
+  },
+  {
+   "fact": "Strike hit three homes in Dangar Lagad, Barmal district, Paktika",
+   "outlets": [
+    "Reuters",
+    "thedailyjagran.com"
+   ]
+  }
+ ],
+ "created": "2026-12-23T15:30:53.100544+05:30"
+}
