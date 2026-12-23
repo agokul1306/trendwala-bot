@@ -1,0 +1,116 @@
+{
+ "id": "20261223-1315-370dc7",
+ "title": "Udhayanidhi denies insult, conveys regret if Congress MLA Tharahai Cuthbert was hurt",
+ "category": "Tamil Nadu",
+ "score": 92,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_politics: 1+ outlets, 0.1h old",
+  "Google News tn_politics: 1+ outlets, 0.2h old",
+  "Google News india_top: 5+ outlets, 8.5h old"
+ ],
+ "caption": "Udhayanidhi Stalin, the DMK leader of opposition, said he did not intend to insult Congress MLA Tharahai Cuthbert and expressed regret if his words hurt her.\n\nThe clarification comes after his remarks at a DMK Christmas event sparked a political row, highlighting tensions between parties in Tamil Nadu.\n\nWhat do you think – was the apology enough?\nSources: The New Indian Express, Deccan Chronicle, Times Now\n#trendwala #TamilNadu #Politics #Udhayanidhi #Congress #MLA #DMK #Chennai #News #India #Election #Debate",
+ "image": "docs/cards/20261223-1315-370dc7.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "22 Dec 2026",
+  "sticker_label": "Political row",
+  "sticker_value": "",
+  "headline": "[Udhayanidhi] denies insult, says regret if MLA hurt",
+  "context": "He denied insulting Congress MLA Tharahai Cuthbert and said he regrets any hurt his remarks may have caused.",
+  "take": "Apology without admission keeps the debate alive.",
+  "sources": "The New Indian Express, Deccan Chronicle, Times Now",
+  "caption": "Udhayanidhi Stalin, the DMK leader of opposition, said he did not intend to insult Congress MLA Tharahai Cuthbert and expressed regret if his words hurt her.\n\nThe clarification comes after his remarks at a DMK Christmas event sparked a political row, highlighting tensions between parties in Tamil Nadu.\n\nWhat do you think – was the apology enough?\nSources: The New Indian Express, Deccan Chronicle, Times Now\n#trendwala #TamilNadu #Politics #Udhayanidhi #Congress #MLA #DMK #Chennai #News #India #Election #Debate",
+  "image_prompt": "A festive indoor hall in Chennai with decorative lights, a podium with a microphone at centre, distant silhouettes of politicians seen from behind, no faces, focus on the empty podium in the upper middle of the frame",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – Udhayanidhi Stalin says he never meant to insult Congress MLA Tharahai Cuthbert and regrets any hurt caused by his comments. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Udhayanidhi Stalin",
+   "point": "Denies insulting Congress MLA Tharahai Cuthbert and says he regrets any hurt caused by his remarks"
+  },
+  "facts_checked": [
+   {
+    "fact": "Udhayanidhi denied insulting MLA Tharahai Cuthbert",
+    "outlets": [
+     "The New Indian Express",
+     "Deccan Chronicle"
+    ]
+   },
+   {
+    "fact": "He expressed regret if his remarks hurt her",
+    "outlets": [
+     "The New Indian Express",
+     "Times Now"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261223-1315-370dc7.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "Voiceover mentions 'Big news from Chennai', but the evidence does not specify Chennai as the location of his statement (it mentions a Christmas event in Thiru Vi Ka Nagar)."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The New Indian Express",
+   "title": "Udhayanidhi denies insult, conveys regret if Congress MLA Tharahai Cuthbert was hurt",
+   "published": "Wed, 23 Dec 2026 07:39:40 GMT",
+   "snippet": "Udhayanidhi denies insult, conveys regret if Congress MLA Tharahai Cuthbert was hurt The New Indian Express"
+  },
+  {
+   "source": "ABP News",
+   "title": "'Big Sanghi': Udhayanidhi Targets Vijay, Repeats Sanatan Dharma Stand; MLA's SUV Remarks Trigger Row",
+   "published": "Tue, 22 Dec 2026 23:42:00 GMT",
+   "snippet": "At Tuesday's Christmas event in Thiru Vi Ka Nagar, Udhayanidhi also criticised the state government's decision to provide cars to MLAs using public funds. Referring to Congress MLA Tharahai Cuthbert, ...",
+   "url": "https://news.abplive.com/news/udhayanidhi-targets-vijay-repeats-sanatan-dharma-stand-mla-suv-remarks-trigger-row-big-sanghi-tharahai-cuthbert-1881372",
+   "article": "'Big Sanghi': Udhayanidhi Targets Vijay, Repeats Sanatan Dharma Stand; MLA's SUV Remarks Trigger Row\nUdhayanidhi Stalin called CM Vijay a \"big Sanghi\" and faced backlash over remarks about Congress MLA Tharahai Cuthbert's SUV.\nTamil Nadu Leader of the Opposition Udhayanidhi Stalin has once again reiterated his call for the eradication of Sanatan Dharma, while referring to Chief Minister C Joseph Vijay as a \"big Sanghi\". Speaking at a DMK Christmas celebration on Tuesday, Udhayanidhi said people associated with the Sangh ideology had begun making their presence felt in Tamil Nadu. He asserted that he would continue to express his ideological position on Sanatan Dharma.\n'Big Sanghi': Udhayanidhi's Remark On Vijay\n\"Sanghis have started coming here. A big Sanghi is ruling CM (Joseph Vijay) today. I will openly express my ideology and remain firm in my ideological principles on Sanatan Dharma,\" he said.\n\"Thiruvalluvar is again being painted saffron, as today's ruler is a Sanghi. I reiterate that we will eradicate Sanatanam, which creates division among people,\" he added, as quoted by ANI.\nUdhayanidhi's Sanatan Dharma Row\nUdhayanidhi has faced criticism over his remarks on Sanatan Dharma in the past, particularly his call for its eradication, which triggered a political controversy and legal proceedings.\nAddressing the Tamil Nadu Assembly in May, Udhayanidhi had said, \"Sanatan, which separated people, should be eradicated.\"\nThe remarks drew strong criticism from the BJP. Party spok"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "Udhayanidhi Stalin Expresses Regret Over Remarks Against Congress MLA Tharahai Cuthbert",
+   "published": "Tue, 22 Dec 2026 23:35:00 GMT",
+   "snippet": "Clarifying his remarks, Udhayanidhi said he had neither intended to insult anyone nor made the comments in an inappropriate sense. He also referred to his earlier prediction that the remarks would ...",
+   "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/udhayanidhi-stalin-expresses-regret-over-remarks-against-congress-mla-tharahai-cuthbert-2016681"
+  },
+  {
+   "source": "Times Now on MSN",
+   "title": "Udhayanidhi Says Sorry Over 'Double Meaning' Jibe At Congress MLA Tharahai Cuthbert",
+   "published": "Tue, 22 Dec 2026 23:25:00 GMT",
+   "snippet": "Tamil Nadu LoP Udhayanidhi Stalin has expressed regret over his controversial remarks against Congress MLA Tharahai Cuthbert, saying he did not intend to insult anyone.",
+   "url": "https://www.msn.com/en-in/news/other/udhayanidhi-says-sorry-over-double-meaning-jibe-at-congress-mla-tharahai-cuthbert/ar-AA2k9NPm"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Udhayanidhi denied insulting MLA Tharahai Cuthbert",
+   "outlets": [
+    "The New Indian Express",
+    "Deccan Chronicle"
+   ]
+  },
+  {
+   "fact": "He expressed regret if his remarks hurt her",
+   "outlets": [
+    "The New Indian Express",
+    "Times Now"
+   ]
+  }
+ ],
+ "created": "2026-12-23T13:15:49.334395+05:30"
+}
