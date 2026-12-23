@@ -1,0 +1,171 @@
+{
+ "id": "20261223-1000-0fedce",
+ "title": "'Fight operations for all airlines hit': Air India issues travel advisory amid dense fog in Delhi",
+ "category": "India",
+ "score": 80,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.8h old"
+ ],
+ "caption": "Delhi's Indira Gandhi International Airport saw flights grounded as dense fog cut visibility to just 75 metres.\nWith take‑offs limited to one runway, airlines urged passengers to verify flight status and consider delays.\nHow are you adjusting your travel plans?\nSources: Mathrubhumi English, Times of India, News18\n#trendwala #DelhiFog #TravelAdvisory #AirIndia #IndiGo #FlightDelays #IndiaNews #Weather #TravelTips #Breaking #News #India",
+ "image": "docs/cards/20261223-1000-0fedce.png",
+ "card": {
+  "category": "India",
+  "sensitive": false,
+  "date": "23 Dec 2026",
+  "sticker_label": "Visibility",
+  "sticker_value": "75m",
+  "headline": "[Delhi fog] Flights hit as visibility drops",
+  "context": "Dense fog in Delhi reduced runway visibility to as low as 75 metres, forcing take‑offs on a single runway.",
+  "take": "Travel plans on hold; check airline updates before heading to the airport.",
+  "sources": "Mathrubhumi English, Times of India, News18",
+  "caption": "Delhi's Indira Gandhi International Airport saw flights grounded as dense fog cut visibility to just 75 metres.\nWith take‑offs limited to one runway, airlines urged passengers to verify flight status and consider delays.\nHow are you adjusting your travel plans?\nSources: Mathrubhumi English, Times of India, News18\n#trendwala #DelhiFog #TravelAdvisory #AirIndia #IndiGo #FlightDelays #IndiaNews #Weather #TravelTips #Breaking #News #India",
+  "image_prompt": "A misty view of Delhi's Indira Gandhi International Airport runway shrouded in dense fog, with distant silhouettes of aircraft and airport lights faintly glowing, captured in natural light, shallow depth of field, no recognizable faces or logos, main focus on the fog‑filled runway in the upper‑middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Delhi – dense fog has slammed visibility down to about seventy‑five metres at the airport. Take‑offs are now limited to a single runway and airlines have issued travel advisories. Passengers, check your flight status before you head out. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Visibility dropped to as low as 75 metres",
+    "outlets": [
+     "Mathrubhumi English",
+     "Times of India"
+    ]
+   },
+   {
+    "fact": "Take‑offs limited to one runway, departures suspended",
+    "outlets": [
+     "News18",
+     "Hindustan Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261223-1000-0fedce.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Times of India",
+   "title": "Sara Ali Khan ditches the basic LBD for a corset dress with a sculptural bubble hem",
+   "published": "Wed, 23 Dec 2026 04:10:00 GMT",
+   "snippet": "Sara Ali Khan ditches the basic LBD for a corset dress with a sculptural bubble hem The Times of India"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "Delhi fog disrupts flight schedules: IndiGo, Air India issue travel advisories",
+   "published": "Wed, 23 Dec 2026 04:08:31 GMT",
+   "snippet": "Delhi fog disrupts flight schedules: IndiGo, Air India issue travel advisories Mathrubhumi English"
+  },
+  {
+   "source": "The Times of India",
+   "title": "OICL AO Recruitment 2026: Short notice released for 596 vacancies, applications open December 29",
+   "published": "Wed, 23 Dec 2026 04:07:00 GMT",
+   "snippet": "OICL AO Recruitment 2026: Short notice released for 596 vacancies, applications open December 29 The Times of India"
+  },
+  {
+   "source": "The Times of India",
+   "title": "'Fight operations for all airlines hit': Air India issues travel advisory amid dense fog in Delhi",
+   "published": "Wed, 23 Dec 2026 03:40:00 GMT",
+   "snippet": "'Fight operations for all airlines hit': Air India issues travel advisory amid dense fog in Delhi The Times of India"
+  },
+  {
+   "source": "Geo News",
+   "title": "US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations",
+   "published": "Tue, 22 Dec 2026 21:41:50 GMT",
+   "snippet": "US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations Geo News"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "Delhi fog disrupts airport operations: Take-offs suspended, only one runway resumes departures",
+   "published": "Tue, 22 Dec 2026 20:10:00 GMT",
+   "snippet": "Dense fog and low visibility over Delhi may disrupt flight schedules. Delhi Airport, IndiGo and Air India have urged passengers to check flight status before travelling.",
+   "url": "https://english.mathrubhumi.com/news/india/delhi-fog-disrupts-flight-schedules-airport-indigo-and-air-india-issue-passenger-advisories-h8s7w22o",
+   "article": "Dense fog and low visibility over Delhi may disrupt flight schedules. Delhi Airport, IndiGo and Air India have urged passengers to check flight status before travelling.\nNew Delhi: Dense fog disrupted flight operations at Delhi's Indira Gandhi International Airport on Wednesday, with visibility dropping to as low as 75 metres and affecting both arriving and departing aircraft.\nDepartures were temporarily suspended before being allowed to resume on a single runway, while incoming flights operated under CAT III low-visibility procedures. The disruption coincided with an orange alert for dense fog issued by the India Meteorological Department (IMD) for the national capital.\nIndia Today, quoting sources, reported that visibility across the airport's runways fluctuated between 75 metres and 175 metres. Take-offs were initially put on hold as visibility fell below the prescribed limits. Departures were subsequently permitted from a runway where visibility had improved to around 175 metres.\nThe minimum runway visual range required for take-offs under CAT III operations is 125 metres.\nDelhi Airport issues passenger advisory\nDelhi Airport issued a passenger advisory on Wednesday morning, warning that dense fog could affect flight schedules. In its 8.30 am update on X, the airport asked passengers to check live flight information and contact their respective airlines for the latest updates.\nThe airport also said Low Visibility Procedures were in progress and that it was coordinating wi"
+  },
+  {
+   "source": "News18 on MSN",
+   "title": "Dense Fog Disrupts Flight Operations At Delhi Airport; Air India, IndiGo Warn Of Delays",
+   "published": "Tue, 22 Dec 2026 20:06:09 GMT",
+   "snippet": "Dense fog and poor visibility disrupted flight operations at Delhi’s Indira Gandhi International (IGI) Airport on Wednesday, December 23, with Air India and IndiGo issuing travel advisories warning ...",
+   "url": "https://www.msn.com/en-in/news/other/dense-fog-disrupts-flight-operations-at-delhi-airport-air-india-indigo-warn-of-delays/ar-AA2kaxhK"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "Delhi airport operations hit as dense fog engulfs Capital, airlines issue advisories",
+   "published": "Tue, 22 Dec 2026 20:00:00 GMT",
+   "snippet": "The reduced visibility has caused airport authorities and airlines to issue advisories for passengers.",
+   "url": "https://www.msn.com/en-in/news/India/delhi-airport-operations-hit-as-dense-fog-engulfs-capital-airlines-issue-advisories/ar-AA2kaEY2"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "US flight chaos: Hundreds of flights delayed or cancelled ahead of Christmas; check airports likely to be affected and airlines' advisories",
+   "published": "Tue, 22 Dec 2026 06:08:00 GMT",
+   "snippet": "Hundreds of US flights have been delayed or cancelled ahead of Christmas. Check American Airlines, Delta, Southwest and Alaska Airlines travel advisories and rebooking rules.",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/us-flight-chaos-hundreds-of-flights-delayed-or-cancelled-ahead-of-christmas-check-airports-likely-to-be-affected-and-airlines-advisories/articleshow/136953812.cms"
+  },
+  {
+   "source": "Kashmir Life",
+   "title": "Srinagar Airport Issues Passenger Advisory Amid Adverse Weather Conditions",
+   "published": "Mon, 21 Dec 2026 18:21:04 GMT",
+   "snippet": "Srinagar Airport Issues Passenger Advisory Amid Adverse Weather Conditions Kashmir Life"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "WATCH: Fire erupts on Seattle airport tarmac as travel chaos deepens amid winter storm; over 500 flights cancelled | Hindustan Times",
+   "published": "Mon, 21 Dec 2026 14:19:45 GMT",
+   "snippet": "WATCH: Fire erupts on Seattle airport tarmac as travel chaos deepens amid winter storm; over 500 flights cancelled | Hindustan Times Hindustan Times"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "NHAI steps up safety measures on national highways amid fog alert",
+   "published": "Mon, 21 Dec 2026 12:57:00 GMT",
+   "snippet": "NHAI steps up safety measures on national highways amid fog alert The Economic Times"
+  },
+  {
+   "source": "Dainik Jagran MP CG",
+   "title": "Sonamarg Snow Slide Triggers Panic; Dense Fog Hits 7 States, Disrupts Trains and Flights",
+   "published": "Mon, 21 Dec 2026 10:15:20 GMT",
+   "snippet": "Sonamarg Snow Slide Triggers Panic; Dense Fog Hits 7 States, Disrupts Trains and Flights Dainik Jagran MP CG"
+  },
+  {
+   "source": "Indiatimes",
+   "title": "Weather tomorrow, December 22: Dense fog alert across several states, when will rain and snowfall return?",
+   "published": "Mon, 21 Dec 2026 10:02:00 GMT",
+   "snippet": "Dense fog is expected to remain a key weather concern on December 22, with warnings continuing across several states and extending into the following days. The IMD is also monitoring a low-pressure ...",
+   "url": "https://economictimes.indiatimes.com/news/new-updates/weather-tomorrow-today-december-22-dense-fog-alert-across-several-states-when-will-rain-and-snowfall-return/articleshow/136930226.cms"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Visibility dropped to as low as 75 metres",
+   "outlets": [
+    "Mathrubhumi English",
+    "Times of India"
+   ]
+  },
+  {
+   "fact": "Take‑offs limited to one runway, departures suspended",
+   "outlets": [
+    "News18",
+    "Hindustan Times"
+   ]
+  }
+ ],
+ "created": "2026-12-23T10:00:45.723965+05:30"
+}
