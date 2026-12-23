@@ -1,0 +1,133 @@
+{
+ "id": "20261223-1201-299d29",
+ "title": "Heavy rain forecast in 15 Tamil Nadu districts, Chennai may receive evening showers",
+ "category": "Tamil Nadu",
+ "score": 56,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 3.6h old",
+  "Google News chennai: 1+ outlets, 3.6h old",
+  "Google News chennai_tamil: 1+ outlets, 4.0h old",
+  "Google News chennai_tamil: 1+ outlets, 3.1h old"
+ ],
+ "caption": "Heavy rain is forecast across Tamil Nadu tonight, and Chennai could see evening showers, according to the IMD.\n\nThe rain may disrupt travel and outdoor plans, so stay prepared and drive safely.\n\nDid you check your umbrella? Share how you're getting ready.\nSources: DD News, LiveChennai\n#trendwala #TamilNadu #Chennai #Weather #RainAlert #Monsoon #TNUpdates #IndiaWeather #StaySafe #RainyEvening #News #Breaking #WeatherAlert",
+ "image": "docs/cards/20261223-1201-299d29.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "23 Dec 2026",
+  "sticker_label": "Rain Alert",
+  "sticker_value": "",
+  "headline": "[Heavy Rain] Forecast for TN, Chennai may get showers",
+  "context": "The IMD predicts heavy rain across several Tamil Nadu districts tonight, with possible evening showers in Chennai.",
+  "take": "Carry an umbrella tonight – the monsoon is picking up.",
+  "sources": "DD News, LiveChennai",
+  "caption": "Heavy rain is forecast across Tamil Nadu tonight, and Chennai could see evening showers, according to the IMD.\n\nThe rain may disrupt travel and outdoor plans, so stay prepared and drive safely.\n\nDid you check your umbrella? Share how you're getting ready.\nSources: DD News, LiveChennai\n#trendwala #TamilNadu #Chennai #Weather #RainAlert #Monsoon #TNUpdates #IndiaWeather #StaySafe #RainyEvening #News #Breaking #WeatherAlert",
+  "image_prompt": "A wet Chennai street at dusk, streetlights reflecting on puddles, distant silhouettes of commuters with umbrellas, a faint rain cloud overhead, shot in natural light with shallow depth of field, main focus on the rain-soaked road in the upper-middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – heavy rain is expected across Tamil Nadu tonight, with evening showers possible in the city. Keep your umbrellas handy and drive safely. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Heavy rain forecast across Tamil Nadu districts tonight",
+    "outlets": [
+     "DD News",
+     "LiveChennai"
+    ]
+   },
+   {
+    "fact": "Evening showers possible in Chennai",
+    "outlets": [
+     "DD News",
+     "LiveChennai"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261223-1201-299d29.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "LiveChennai",
+   "title": "Heavy Rains Lash Chennai and Northern Tamil Nadu Districts",
+   "published": "Wed, 23 Dec 2026 03:49:39 GMT",
+   "snippet": "Heavy Rains Lash Chennai and Northern Tamil Nadu Districts LiveChennai"
+  },
+  {
+   "source": "Social News XYZ",
+   "title": "Dry weather to prevail across TN, heavy rain likely in Ramanathapuram",
+   "published": "Wed, 23 Dec 2026 03:03:21 GMT",
+   "snippet": "Dry weather to prevail across TN, heavy rain likely in Ramanathapuram Social News XYZ"
+  },
+  {
+   "source": "DD News",
+   "title": "Heavy rain forecast in 15 Tamil Nadu districts, Chennai may receive evening showers",
+   "published": "Wed, 23 Dec 2026 02:55:15 GMT",
+   "snippet": "Heavy rain forecast in 15 Tamil Nadu districts, Chennai may receive evening showers DD News"
+  },
+  {
+   "source": "LiveChennai",
+   "title": "IMD Predicts Heavy Rain in Three Tamil Nadu Districts on July 2",
+   "published": "Wed, 23 Dec 2026 02:40:33 GMT",
+   "snippet": "IMD Predicts Heavy Rain in Three Tamil Nadu Districts on July 2 LiveChennai"
+  },
+  {
+   "source": "LiveChennai",
+   "title": "Northeast Monsoon Begins to Show Signs Across Tamil Nadu; Weatherman Advises People to Keep Umbrellas Ready",
+   "published": "Wed, 23 Dec 2026 02:21:08 GMT",
+   "snippet": "Northeast Monsoon Begins to Show Signs Across Tamil Nadu; Weatherman Advises People to Keep Umbrellas Ready LiveChennai"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Washington DC weather: Quiet today before heavy rain and a storm threaten travel on Dec. 24",
+   "published": "Tue, 22 Dec 2026 12:00:00 GMT",
+   "snippet": "Washington DC weather: Quiet today before heavy rain and a storm threaten travel on Dec. 24 The Times of India"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Weather today, Dec 22: Heavy rain expected in Tamil Nadu and Kerala as Bay of Bengal low pressure may turn",
+   "published": "Tue, 22 Dec 2026 01:54:58 GMT",
+   "snippet": "Weather today, Dec 22: Heavy rain expected in Tamil Nadu and Kerala as Bay of Bengal low pressure may turn The Economic Times"
+  },
+  {
+   "source": "Asianet Newsable on MSN",
+   "title": "Chennai Weather LATEST Update: Rain Alert For Southern Districts, Chennai To Remain Dry",
+   "published": "Mon, 21 Dec 2026 19:35:44 GMT",
+   "snippet": "Chennai Weather LATEST Update: Tamil Nadu is likely to witness scattered rainfall across southern coastal districts on December 22, while Chennai, Kanchipuram and Chengalpattu are expected to remain l ...",
+   "url": "https://www.msn.com/en-in/news/other/chennai-weather-latest-update-rain-alert-for-southern-districts-chennai-to-remain-dry/ar-AA2k5Iqo"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Heavy rain forecast across Tamil Nadu districts tonight",
+   "outlets": [
+    "DD News",
+    "LiveChennai"
+   ]
+  },
+  {
+   "fact": "Evening showers possible in Chennai",
+   "outlets": [
+    "DD News",
+    "LiveChennai"
+   ]
+  }
+ ],
+ "created": "2026-12-23T12:01:16.862814+05:30"
+}
