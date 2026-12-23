@@ -10,7 +10,7 @@
   "Google News tn_politics: 1+ outlets, 0.2h old",
   "Google News india_top: 5+ outlets, 8.5h old"
  ],
- "caption": "Udhayanidhi Stalin, the DMK leader of opposition, said he did not intend to insult Congress MLA Tharahai Cuthbert and expressed regret if his words hurt her.\n\nThe clarification comes after his remarks at a DMK Christmas event sparked a political row, highlighting tensions between parties in Tamil Nadu.\n\nWhat do you think – was the apology enough?\nSources: The New Indian Express, Deccan Chronicle, Times Now\n#trendwala #TamilNadu #Politics #Udhayanidhi #Congress #MLA #DMK #Chennai #News #India #Election #Debate",
+ "caption": "Udhayanidhi Stalin, the DMK leader of opposition, said he did not intend to insult Congress MLA Tharahai Cuthbert and expressed regret if his words hurt her.\n\nThe clarification comes after his remarks at a DMK Christmas event sparked a political row, highlighting tensions between parties in Tamil Nadu.\n\nWhat do you think – was the apology enough?\nSources: The New Indian Express, Deccan Chronicle, Times Now\n#trendwala #TamilNadu #Politics #Udhayanidhi #Congress #MLA #DMK #News #India #Election #Debate",
  "image": "docs/cards/20261223-1315-370dc7.png",
  "card": {
   "category": "Tamil Nadu",
@@ -22,11 +22,11 @@
   "context": "He denied insulting Congress MLA Tharahai Cuthbert and said he regrets any hurt his remarks may have caused.",
   "take": "Apology without admission keeps the debate alive.",
   "sources": "The New Indian Express, Deccan Chronicle, Times Now",
-  "caption": "Udhayanidhi Stalin, the DMK leader of opposition, said he did not intend to insult Congress MLA Tharahai Cuthbert and expressed regret if his words hurt her.\n\nThe clarification comes after his remarks at a DMK Christmas event sparked a political row, highlighting tensions between parties in Tamil Nadu.\n\nWhat do you think – was the apology enough?\nSources: The New Indian Express, Deccan Chronicle, Times Now\n#trendwala #TamilNadu #Politics #Udhayanidhi #Congress #MLA #DMK #Chennai #News #India #Election #Debate",
-  "image_prompt": "A festive indoor hall in Chennai with decorative lights, a podium with a microphone at centre, distant silhouettes of politicians seen from behind, no faces, focus on the empty podium in the upper middle of the frame",
+  "caption": "Udhayanidhi Stalin, the DMK leader of opposition, said he did not intend to insult Congress MLA Tharahai Cuthbert and expressed regret if his words hurt her.\n\nThe clarification comes after his remarks at a DMK Christmas event sparked a political row, highlighting tensions between parties in Tamil Nadu.\n\nWhat do you think – was the apology enough?\nSources: The New Indian Express, Deccan Chronicle, Times Now\n#trendwala #TamilNadu #Politics #Udhayanidhi #Congress #MLA #DMK #News #India #Election #Debate",
+  "image_prompt": "A festive indoor hall with decorative lights, a podium with a microphone at centre, distant silhouettes of politicians seen from behind, no faces, focus on the empty podium in the upper middle of the frame",
   "focus_y": 0.45,
   "mood": "news",
-  "voiceover": "Big news from Chennai – Udhayanidhi Stalin says he never meant to insult Congress MLA Tharahai Cuthbert and regrets any hurt caused by his comments. Follow Trendwala for more.",
+  "voiceover": "Big news from the DMK Christmas event – Udhayanidhi Stalin says he never meant to insult Congress MLA Tharahai Cuthbert and regrets any hurt caused by his comments. Follow Trendwala for more.",
   "template": "statement",
   "score": {},
   "poster": {},
@@ -54,13 +54,11 @@
  "reel": "docs/reels/20261223-1315-370dc7.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "Voiceover mentions 'Big news from Chennai', but the evidence does not specify Chennai as the location of his statement (it mentions a Christmas event in Thiru Vi Ka Nagar)."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "The New Indian Express",
