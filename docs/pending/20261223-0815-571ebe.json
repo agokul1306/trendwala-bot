@@ -1,0 +1,173 @@
+{
+ "id": "20261223-0815-571ebe",
+ "title": "Special Report | Chennai | Water | அடியோடு ஏமாற்றிய பருவமழை.. | சென்னை ஏரிகளின் தற்போதைய நிலை?",
+ "category": "Tamil Nadu",
+ "score": 70,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google Trends 100+ searches",
+  "Google News chennai: 1+ outlets, 0.2h old",
+  "Google News chennai: 1+ outlets, 10.1h old",
+  "Google News chennai_tamil: 1+ outlets, 0.2h old",
+  "Google News chennai_tamil: 1+ outlets, 0.6h old"
+ ],
+ "caption": "Chennai’s drinking‑water reserves have fallen to just about 30% of capacity, enough for only two more months, Mayor Priya warned on 22 Dec 2026.\nWith the north‑east monsoon failing, the city’s lakes and reservoirs are drying up, threatening households and industries alike.\nHow will Chennai cope if the water runs out? Share your thoughts.\nSources: Daily Thanthi, News18 Tamil Nadu, ETV Bharat\n#trendwala #Chennai #WaterCrisis #TamilNadu #MayorPriya #DryMonsoon #UrbanWater #IndiaNews #Breaking #StayInformed",
+ "image": "docs/cards/20261223-0815-571ebe.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "22 Dec 2026",
+  "sticker_label": "Water left",
+  "sticker_value": "2 mo",
+  "headline": "[Chennai] Water crisis: only 2 months left",
+  "context": "Mayor Priya says Chennai’s drinking‑water reservoirs are down to about 30% capacity, enough for roughly two months.",
+  "take": "A dry monsoon turns Chennai’s taps into a ticking clock.",
+  "sources": "Daily Thanthi, News18 Tamil Nadu, ETV Bharat",
+  "caption": "Chennai’s drinking‑water reserves have fallen to just about 30% of capacity, enough for only two more months, Mayor Priya warned on 22 Dec 2026.\nWith the north‑east monsoon failing, the city’s lakes and reservoirs are drying up, threatening households and industries alike.\nHow will Chennai cope if the water runs out? Share your thoughts.\nSources: Daily Thanthi, News18 Tamil Nadu, ETV Bharat\n#trendwala #Chennai #WaterCrisis #TamilNadu #MayorPriya #DryMonsoon #UrbanWater #IndiaNews #Breaking #StayInformed",
+  "image_prompt": "A wide shot of a large Chennai reservoir at sunset, water level visibly low with cracked dry banks, distant silhouettes of municipal workers standing near a fence, no faces visible, natural light, shallow depth of field, the water surface occupies the upper‑middle of the frame",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – the city’s drinking‑water reserves have slumped to just about thirty percent, enough for only two months, says Mayor Priya. The failed north‑east monsoon has left lakes drying up, putting households at risk. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Water reserves down to about 30% capacity",
+    "outlets": [
+     "ETV Bharat",
+     "News18 Tamil Nadu"
+    ]
+   },
+   {
+    "fact": "Enough for only two months",
+    "outlets": [
+     "Daily Thanthi",
+     "News18 Tamil Nadu"
+    ]
+   },
+   {
+    "fact": "Mayor Priya announced the shortage",
+    "outlets": [
+     "Daily Thanthi",
+     "ETV Bharat"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261223-0815-571ebe.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "தினமலர்",
+   "title": "வறண்ட ஏரிகளால் குடிநீர் தட்டுப்பாடு அபாயம்",
+   "published": "Tue, 22 Dec 2026 16:01:00 GMT",
+   "snippet": "ஏரிகள் வறண்டதால் ஆழ்துளை கிணறு மற்றும் திறந்தவெளி கிணறுகளில் நீர்மட்டம் குறைந்துள்ளது. சாகுபடி செய்த பயிர்களுக்கு போதிய தண்ணீர் பாய்ச்ச முடிவதில்லை என்று, விவசாயிகள் வேதனை தெரிவிக்கின்றனர். இதனால் ...",
+   "url": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/drinking-water-scarcity-threatened-by-dry-lakes/4411138",
+   "article": "ADDED : டிச 23, 2026 07:17 AM · 1 நிமிட வாசிப்பு\nஅ நிறம் | அளவு\nஅந்தியூர்:அந்தியூர் பகுதியில் விவசாயம் மற்றும் மக்களின் குடிநீர் தேவையை பூர்த்தி செய்வதில் ஏரிகள் முக்கிய பங்கு வகிக்கின்றன.\nகுறிப்பாக கெட்டிசமுத்திரம் ஏரி, பெரிய ஏரி, சந்தியபாளையம் ஏரி, வேம்பத்தி ஏரி, எண்ணமங்கலம் ஏரி, ராசாங்குளம் ஏரி ஆகியன, ஆயிரக்கணக்கான ஏக்கர் விளை நிலங்களுக்கு பாசன ஆதாரமாகவும், கிராம மக்களின் குடிநீர் ஆதாரமாகவும் விளங்குகின்றன.பருவமழை பெய்யாததால், 98 சதவீத பரப்பளவு தண்ணீரின்றி வறண்டு, ஏரிகளில் வெடிப்பு ஏற்பட்டுள்ளது. இதே நிலை நீடித்தால் இரண்டு மாதங்களில் முற்றிலும் வறண்டு விடும். அதேசமயம் கால்நடைகளின் மேய்ச்சல் நிலமாக இவை மாறியுள்ளன.\nஏரிகள் வறண்டதால் ஆழ்துளை கிணறு மற்றும் திறந்தவெளி கிணறுகளில் நீர்மட்டம் குறைந்துள்ளது. சாகுபடி செய்த பயிர்களுக்கு போதிய தண்ணீர் பாய்ச்ச முடிவதில்லை என்று, விவசாயிகள் வேதனை தெரிவிக்கின்றனர். இதனால் குடிநீர் தட்டுப்பாடு அபாயம் அதிகரித்துள்ளது. கோடை\nகாலத்தில் தண்ணீர் பஞ்சம் தீவிரமடையும் என்றும் மக்கள் அச்சம் தெரிவித்துள்ளனர்."
+  },
+  {
+   "source": "தினத்தந்தி",
+   "title": "சென்னையில் இன்னும் 2 மாதங்களுக்கு மட்டுமே குடிநீர் இருப்பு ...",
+   "published": "Tue, 22 Dec 2026 09:42:00 GMT",
+   "snippet": "சென்னை,தமிழகத்தில் வடகிழக்குப் பருவமழை எதிர்பார்த்த அளவுக்குப் பெய்யாததால், சென்னையின் முக்கிய ஏரிகளில் நீர் இருப்பு குறைந்துள்ளது. இதனால் கடந்த 10-ந்தேதி முதல் ...",
+   "url": "https://www.dailythanthi.com/news/tamilnadu/drinking-water-reserves-in-chennai-will-last-for-only-another-2-months-informs-mayor-priya",
+   "article": "சென்னை,\nதமிழகத்தில் வடகிழக்குப் பருவமழை எதிர்பார்த்த அளவுக்குப் பெய்யாததால், சென்னையின் முக்கிய ஏரிகளில் நீர் இருப்பு குறைந்துள்ளது. இதனால் கடந்த 10-ந்தேதி முதல் சென்னையில் ஒருநாள் விட்டு ஒருநாள் குடிநீர் விநியோகம் செய்யும் நடைமுறையை சென்னை குடிநீர் வாரியம் மேற்கொண்டு வருகிறது. வரும் ஜூலை மாதம் வரை குடிநீர் தட்டுப்பாடு ஏற்படாது என்று குடிநீர் வாரியம் ஏற்கனவே தெரிவித்திருந்தது.சென்னையில் அடுத்த 2 மாதங்களுக்கு மட்டுமே குடிநீர் வழங்கும் அளவுக்கு நீர் இருப்பு உள்ளதாக மேயர் பிரியா தெரிவித்துள்ளார். இதுகுறித்து செய்தியாளர்களிடம் அவர் கூறியதாவது:-\nசென்னையில் அடுத்த 2 மாதங்களுக்கு மட்டுமே குடிநீர் கிடைக்கும் வகையில் நீர் இருப்பு உள்ளது. குடிநீர் வாரிய அதிகாரிகள் ஒவ்வொரு மாமன்ற கூட்டத்திலும் பங்கேற்க அழைப்பு விடுக்கப்படுகிறது. ஆனால், அண்மையில் நடைபெற்ற மாமன்ற கூட்டத்தில் குடிநீர் வாரிய அதிகாரிகள் பங்கேற்கவில்லை.\nமாமன்ற கூட்டத்திற்கு அழைப்பு விடுத்தும் அதிகாரிகள் பங்கேற்காதது ஏன் என்பது குறித்து அவர்களிடம் உரிய விளக்கம் கேட்கப்படும். இதுதொடர்பாக விளக்கம் அளிக்கக்கோரி கடிதம் அனுப்பப்படும்.\nஇவ்வாறு மேயர் பிரியா தெரிவித்தார்."
+  },
+  {
+   "source": "News18 தமிழ்நாடு",
+   "title": "“2 மாதங்களுக்கு மட்டுமே சென்னைக்கு குடிநீர் இருக்கிறது” – மேயர் ...",
+   "published": "Tue, 22 Dec 2026 07:20:00 GMT",
+   "snippet": "தமிழ்நாட்டில் வடகிழக்குப் பருவமழை எதிர்பார்த்த அளவுக்குப் பெய்யாததால், சென்னையின் முக்கிய ஏரிகளில் நீர் இருப்பு 35 சதவீதமாக சரிந்துள்ளது. இதனால் கடந்த 10ஆம் தேதி முதல் சென்னையில் ஒருநாள் விட்டு ஒருநாள ...",
+   "url": "https://tamil.news18.com/tamil-nadu/drinking-water-for-chennai-for-only-two-months-mayor-priya-information-nw-azt-ws-bl-2281112.html"
+  },
+  {
+   "source": "ETV Bharat",
+   "title": "\"சென்னைக்கான குடிநீர் இருப்பு 30% மட்டுமே உள்ளது\"- மேயர் பிரியா ...",
+   "published": "Tue, 22 Dec 2026 06:38:00 GMT",
+   "snippet": "என்ன தான் சிறுக சிறுக தண்ணீரை சேமித்து வைத்தாலும், இரண்டு மாதத்திற்கு தான் தாக்குப்பிடிக்க முடியும். தமிழ்நாடு அரசு துரிதமான நடவடிக்கையை எடுக்க வேண்டும் என மேயர் பிரியா வலியுறுத்தினார்.",
+   "url": "https://www.etvbharat.com/ta/state/chennai-drinking-water-reserves-30-percentage-only-says-mayor-priya-tns26122207161",
+   "article": "\"சென்னைக்கான குடிநீர் இருப்பு 30% மட்டுமே உள்ளது\"- மேயர் பிரியா பேட்டி\nஎன்ன தான் சிறுக சிறுக தண்ணீரை சேமித்து வைத்தாலும், இரண்டு மாதத்திற்கு தான் தாக்குப்பிடிக்க முடியும். தமிழ்நாடு அரசு துரிதமான நடவடிக்கையை எடுக்க வேண்டும் என மேயர் பிரியா வலியுறுத்தினார்.\nPublished : December 22, 2026 at 8:08 PM IST\nசென்னை: சென்னைக்கான குடிநீர் இருப்பு 30% மட்டுமே உள்ளது. இந்த தண்ணீர் பிப்ரவரி வரை வந்தாலே பெரிய விஷயம் தான் என்று மேயர் பிரியா தெரிவித்தார்.\nபெருநகர சென்னை மாநகராட்சியின் மாமன்றக் கூட்டம் மாநகராட்சி மேயர் பிரியா தலைமையில் இன்று (டிச.22) ரிப்பன் கட்டட மாமன்றக் கூட்டரங்கில் நடைபெற்றது. இந்த கூட்டத்தில் துணை மேயர் மகேஷ் குமார், மாநகராட்சி இணை ஆணையாளர் சரவணன், நிலைக்குழுத் தலைவர்கள், மண்டலக் குழுத் தலைவர்கள், மாமன்ற உறுப்பினர்கள் மற்றும் அலுவலர்கள் உள்ளிட்டோர் கலந்து கொண்டனர்.\nகூட்டத்திற்கு பின்னர் செய்தியாளர்களுக்கு பேட்டியளித்த மாநகராட்சி மேயர் பிரியா, \"சென்னையில் தண்ணீர் பஞ்சம் காரணமாக ஒருநாள் விட்டு ஒருநாள் குடிநீர் வழங்கப்படுகிறது. ஆனால், காலை நேரங்களில் குடிநீர் வழங்கப்படுகிறது. மாலை நேரங்களில் குடிநீர் வழங்குவது முற்றிலும் தவிர்க்கப்பட்டுள்ளது.\nஇதனால் காலையில் வேலைக்கு செல்லும் பொதுமக்கள் மிகுந்த சிரமத்திற்கு ஆளாகின்றனர். காலை 07.00 மணி ஷிப்ஃட் பணிக்கு செல்லும் பொதுமக்கள் இதனால் பாதிப்படைகின்றனர். கடந்த ஆண்டு இதே தேதியில் 4,137 மில்லியன் கனஅடி நீர் இருந்துள்ளது. தற்போது சென்னை மாநகரத்திற்கான குடிநீர் இருப்பு 30% மட்டுமே உள்ளது.\nஇந்த தண்ணீர் ஜூன் வரைக்கு வரும் என தமிழ்நாடு அரசு சார்பில் தெரிவிக்கப்பட்டுள்ளது. ஆனால் ஜூன் வரை வருமா? எனபதே சந்தேகம் தான். தற்பொழுது இருக்கும் தண்ணீ"
+  },
+  {
+   "source": "ஒன்இந்தியா தமிழ்",
+   "title": "மார்கழியிலேயே சென்னையில் குடிநீர் பஞ்சம்! கைக் கொடுக்கும் ...",
+   "published": "Tue, 22 Dec 2026 03:21:00 GMT",
+   "snippet": "தமிழகத்தின் தலைநகர், இந்தியாவின் மான்செஸ்டர் என அழைக்கப்படும் சென்னையில் அண்மைக்காலமாக மக்கள் கூட்டம் அதிகரித்து வருகிறது. இதனால் சென்னைக்கான தண்ணீர் தேவையும் கூடுதலாகியுள்ளது. கடந்த இரு ஆண்டுகளாக ...",
+   "url": "https://tamil.oneindia.com/news/chennai/3-tmc-water-to-be-taken-from-mettur-dam-for-chennai-water-crisis-855335.html",
+   "article": "மார்கழியிலேயே சென்னையில் குடிநீர் பஞ்சம்! கைக் கொடுக்கும் மேட்டூர் அணை! அப்போ ஏப்ரலில்?\nசென்னை: சென்னைக்கு குடிநீர் வழங்கும் ஏரிகளின் நீர் இருப்பு குறைந்து கொண்டே வருவதால் குடிநீர் தட்டுப்பாட்டை போக்க மேட்டூர் அணையில் இருந்து 3 டிஎம்சி நீர் கொண்டு வரும் புதிய திட்டத்தை செயல்படுத்த சென்னை குடிநீர் வாரியம் முடிவு செய்துள்ளது.\nதமிழகத்தின் தலைநகர், இந்தியாவின் மான்செஸ்டர் என அழைக்கப்படும் சென்னையில் அண்மைக்காலமாக மக்கள் கூட்டம் அதிகரித்து வருகிறது. இதனால் சென்னைக்கான தண்ணீர் தேவையும் கூடுதலாகியுள்ளது. கடந்த இரு ஆண்டுகளாக தினமும் 120 கோடி லிட்டர் வரை சென்னைக்கு குடிநீர் விநியோகம் செய்யப்பட்டு வந்தது.\nஆனால் காலநிலை மாற்றம், பருவமழை பொய்த்தது, ஏரியில் நீர் மட்டம் குறைவு உள்ளிட்ட காரணங்கள் தண்ணீர் விநியோகத்தை பழைய மாதிரியே செய்வது என்பது இயலாத காரியமாகிவிட்டது. குடிநீர் தட்டுப்பாட்டால் 87 கோடி லிட்டரே விநியோகிக்கப்படும் நிலை உள்ளது.\nஅதாவது தினமும் சென்னைக்கு 120 கோடி லிட்டர் தண்ணீர் விநியோகம் செய்யப்பட்டு வந்த நிலையில் தற்போது 87 கோடி லிட்டரே விநியோகிக்கப்படும் நிலை ஏற்பட்டுள்ளது. இதனால் கடந்த 10ஆம் தேதி முதல் சென்னையில் உள்ள அனைத்து மண்டலங்களிலும் ஒரு நாள் விட்டு ஒரு நாள் இரண்டு முதல் 3 மணி நேரம் வரை குடிநீர் விநியோகம் செய்யப்படுகிறது.\nஇது தவிர தொழில் நிறுவனங்கள் மற்றும் உள்ளாட்சி அமைப்புகளுக்கு 4 கோடி லிட்டர் வரை குடிநீர் வழங்கப்படுகிறது. வடகிழக்கு பருவமழை பொய்த்து போனதால் சென்னைக்கு குடிநீர் வழங்கும் ஏரிகளான பூண்டி, புழல், சோழவரம், வீராணம், கண்ணன்கோட்டை, செம்பரம்பாக்கம் ஆகிய ஏரிகளில் நீர்மட்டம் குறைந்துள்ளது. மழை இல்லாமல் இதே நிலை தொடர்ந்தால் அடுத்த ஆண்டு கோடையில் வாரத்திற்கு இரு "
+  },
+  {
+   "source": "ஒன்இந்தியா தமிழ்",
+   "title": "நெம்மேலி குடிநீர் ஆலையில் உற்பத்தி உயர்வு.. ஜனவரி முதல் 125 MLD: 9 ...",
+   "published": "Tue, 22 Dec 2026 02:07:00 GMT",
+   "snippet": "ஏற்கனவே நெம்மேலி, மீஞ்சூர் பகுதிகளில் இரண்டு கடல்நீர் குடிநீர் ஆலைகள் செயல்பட்டு வருகின்றன. இதுதவிர, நெம்மேலிக்கு அருகிலுள்ள பேரூரில் தினமும் 400 மில்லியன் லிட்டர் குடிநீர் உற்பத்தி செய்யும் திறன் ...",
+   "url": "https://tamil.oneindia.com/news/chennai/nemmeli-desalination-plant-to-increase-output-to-125-mld-from-january-relief-for-9-lakh-chennai-res-855305.html"
+  },
+  {
+   "source": "மாலைமலர்",
+   "title": "தாம்பரம் பகுதிகளில் 3 நாட்களுக்கு ஒருமுறை குடிநீர் விநியோகம்",
+   "published": "Mon, 21 Dec 2026 23:11:00 GMT",
+   "snippet": "கடுமையான தண்ணீர் பற்றாக்குறையைக் கருத்தில் கொண்டு, குழாய் மூலம் குடிநீர் விநியோகத்தைக் குறைப்பதற்கான நடவடிக்கைகளைத் தாம்பரம் மாநகராட்சி மேற்கொண்டுள்ளது.சென்னை ம ...",
+   "url": "https://www.maalaimalar.com/news/tamilnadu/drinking-water-supply-once-every-3-days-in-tambaram-areas"
+  },
+  {
+   "source": "தினத்தந்தி",
+   "title": "தண்ணீரே இல்லாதபோது எப்படி விநியோகிப்பது?: சென்னை ஐகோர்ட்டு கேள்வி",
+   "published": "Mon, 21 Dec 2026 22:47:00 GMT",
+   "snippet": "சென்னை,எங்குமே தண்ணீர் இல்லாதபோது எப்படி சப்ளை செய்வது? என கேள்வி எழுப்பிய சென்னை ஐகோர்ட்டு, சென்னையில் தரமான குடிநீர் வழங்க உத்தரவிடக் கோரிய மனுவுக்கு நான்கு வ ...",
+   "url": "https://www.dailythanthi.com/news/tamilnadu/how-can-water-be-distributed-when-there-is-no-water-at-all-madras-high-court-asks"
+  },
+  {
+   "source": "ABP Nadu",
+   "title": "சென்னையைத் தொடர்ந்து கோவை, மதுரைக்கும் குடிநீர் கட்டுப்பாடா ...",
+   "published": "Mon, 21 Dec 2026 17:30:00 GMT",
+   "snippet": "சென்னை மட்டுமின்றி கோவை, மதுரை, திருச்சி உள்ளிட்ட நகர்ப்புறப் பகுதிகளிலும் குடிநீர் இருப்பு குறைந்து வருவதாகத் தெரிவிக்கப்பட்டுள்ளது. குறிப்பாக, குடிநீர் ஆதாரங்களில் நீர்மட்டம் குறைவதால், அடுத்தடுத்த ...",
+   "url": "https://tamil.abplive.com/news/trichy/tamil-nadu-plans-alternate-day-drinking-water-supply-in-major-cities-tnn-282453"
+  },
+  {
+   "source": "தினமலர்",
+   "title": "குடிநீர் குழாய் உடைப்பு: சாலையில் ஓடிய தண்ணீர்",
+   "published": "Mon, 21 Dec 2026 16:00:00 GMT",
+   "snippet": "கரூர்:கரூர் அருகே, குடிநீர் குழாய் உடைந்து, தண்ணீர் சாலையில் ஓடியது. கரூர் மாவட்டம், நெரூர், வாங்கல், கட்டளை காவிரியாற்று பகுதியில் இருந்து, கரூர் மாநகராட்சி உள்ளிட்ட, உள்ளாட்சியின் பல அமைப்புகளுக்கு ...",
+   "url": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/water-pipeline-breach-water-running-on-the-road/4411168"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Water reserves down to about 30% capacity",
+   "outlets": [
+    "ETV Bharat",
+    "News18 Tamil Nadu"
+   ]
+  },
+  {
+   "fact": "Enough for only two months",
+   "outlets": [
+    "Daily Thanthi",
+    "News18 Tamil Nadu"
+   ]
+  },
+  {
+   "fact": "Mayor Priya announced the shortage",
+   "outlets": [
+    "Daily Thanthi",
+    "ETV Bharat"
+   ]
+  }
+ ],
+ "created": "2026-12-23T08:15:54.526963+05:30"
+}
