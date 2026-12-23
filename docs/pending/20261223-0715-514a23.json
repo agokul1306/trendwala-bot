@@ -1,0 +1,214 @@
+{
+ "id": "20261223-0715-514a23",
+ "title": "NIA raids 13 locations in Tamil Nadu over alleged bid to revive LTTE and TNLA",
+ "category": "Tamil Nadu",
+ "score": 70,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 2.0h old",
+  "Google News tamil_nadu: 1+ outlets, 2.1h old",
+  "Google News tamil_nadu: 1+ outlets, 11.9h old",
+  "Google News tn_hindu: 1+ outlets, 7.0h old"
+ ],
+ "caption": "The National Investigation Agency carried out coordinated searches at 13 sites in Tamil Nadu, alleging a plot to revive the banned LTTE and TNLA.\nThis move underscores heightened security concerns over secessionist activism and online radicalisation in the state.\nWhat impact will this have on Tamil Nadu’s political climate?\nSources: The Hindu, The Observer Post, The Print\n#trendwala #TamilNadu #NIA #LTTE #TNLA #security #politics #IndiaNews #Breaking #Chennai #LawEnforcement",
+ "image": "docs/cards/20261223-0715-514a23.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "22 Dec 2026",
+  "sticker_label": "NIA raids",
+  "sticker_value": "13",
+  "headline": "[NIA] raids 13 sites in Tamil Nadu",
+  "context": "The NIA searched 13 locations across 10 districts, seizing documents and phones over alleged LTTE and TNLA revival plans.",
+  "take": "Security sweep targets secessionist links; authorities say evidence seized.",
+  "sources": "The Hindu, The Observer Post, The Print",
+  "caption": "The National Investigation Agency carried out coordinated searches at 13 sites in Tamil Nadu, alleging a plot to revive the banned LTTE and TNLA.\nThis move underscores heightened security concerns over secessionist activism and online radicalisation in the state.\nWhat impact will this have on Tamil Nadu’s political climate?\nSources: The Hindu, The Observer Post, The Print\n#trendwala #TamilNadu #NIA #LTTE #TNLA #security #politics #IndiaNews #Breaking #Chennai #LawEnforcement",
+  "image_prompt": "A daytime scene of a NIA team in plain clothes with helmets and vests, tape and police vans outside a modest government building in a Tamil Nadu town, distant silhouettes of officers searching rooms, natural light, shallow depth of field, upper‑middle focus on the tape and vans",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai. The National Investigation Agency has raided thirteen locations across ten districts of Tamil Nadu, seizing documents, mobile phones and other digital devices. Officials say the operation targets an alleged plan to revive the banned LTTE and TNLA groups. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "NIA searched 13 locations across 10 districts",
+    "outlets": [
+     "The Hindu",
+     "The Observer Post"
+    ]
+   },
+   {
+    "fact": "Seized documents, mobile phones and digital devices",
+    "outlets": [
+     "The Observer Post",
+     "The Open Press"
+    ]
+   },
+   {
+    "fact": "Accused named Narayanan alias Tamilarasan",
+    "outlets": [
+     "The Observer Post",
+     "The Commune"
+    ]
+   },
+   {
+    "fact": "Searches included three sites in Tiruchirappalli, two in Virudhunagar and one each in Madurai, Thanjavur, Theni, Thoothukudi, Salem, Villupuram, Tiruvannamalai and Cuddalore",
+    "outlets": [
+     "The Observer Post",
+     "The Open Press"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261223-0715-514a23.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "Voiceover specifies 'Chennai', which is not mentioned in the evidence or among the 10 Tamil Nadu districts where searches took place."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "Telegraph India",
+   "title": "NIA raids 13 locations in Tamil Nadu over alleged bid to revive LTTE and TNLA",
+   "published": "Tue, 22 Dec 2026 23:47:04 GMT",
+   "snippet": "NIA raids 13 locations in Tamil Nadu over alleged bid to revive LTTE and TNLA Telegraph India"
+  },
+  {
+   "source": "The Pioneer",
+   "title": "NIA raids 13 Tamil Nadu sites over bid to revive banned TNLA and LTTE",
+   "published": "Tue, 22 Dec 2026 23:42:03 GMT",
+   "snippet": "NIA raids 13 Tamil Nadu sites over bid to revive banned TNLA and LTTE The Pioneer"
+  },
+  {
+   "source": "The Morning",
+   "title": "Alleged LTTE revival bid: Indian agency raids 13 sites in Tamil Nadu",
+   "published": "Tue, 22 Dec 2026 19:39:28 GMT",
+   "snippet": "Alleged LTTE revival bid: Indian agency raids 13 sites in Tamil Nadu The Morning"
+  },
+  {
+   "source": "The News Minute",
+   "title": "NIA searches 13 locations across Tamil Nadu over alleged bid to revive LTTE, TNLA",
+   "published": "Tue, 22 Dec 2026 13:54:14 GMT",
+   "snippet": "NIA searches 13 locations across Tamil Nadu over alleged bid to revive LTTE, TNLA The News Minute"
+  },
+  {
+   "source": "theopenpress.in",
+   "title": "NIA Searches 13 Locations in Tamil Nadu Over Alleged Bid to Revive Banned LTTE and TNLA",
+   "published": "Tue, 22 Dec 2026 13:08:00 GMT",
+   "snippet": "NIA Searches 13 Locations in Tamil Nadu Over Alleged Bid to Revive Banned LTTE and TNLA theopenpress.in"
+  },
+  {
+   "source": "theobserverpost",
+   "title": "NIA Conducts Searches at 13 Locations Across Tamil Nadu in TNLA, LTTE Revival Case",
+   "published": "Tue, 22 Dec 2026 11:44:00 GMT",
+   "snippet": "The National Investigation Agency (NIA) on Tuesday conducted searches at 13 locations across 10 districts of Tamil Nadu as part ... <a title=\"NIA Conducts Searches at 13 Locations Across Tamil Nadu in ...",
+   "url": "https://theobserverpost.com/nia-conducts-searches-at-13-locations-across-tamil-nadu-in-tnla-ltte-revival-case/",
+   "article": "The National Investigation Agency (NIA) on Tuesday conducted searches at 13 locations across 10 districts of Tamil Nadu as part of its investigation into an alleged conspiracy to revive the banned Tamil Nadu Liberation Army (TNLA) and the Liberation Tigers of Tamil Eelam (LTTE).\nThe searches were carried out at three locations in Tiruchirappalli, two in Virudhunagar and one each in Madurai, Thanjavur, Theni, Thoothukudi, Salem, Villupuram, Tiruvannamalai and Cuddalore.\nAccording to an NIA statement, the agency seized documents, mobile phones and other digital devices during the searches.\nThe investigation found that the accused, Narayanan alias Tamilarasan, and his associates allegedly mobilised people to expand their membership, raised funds and held closed-door meetings to revive the proscribed TNLA and glorify its deceased leader, Tamilarasan.\nThe accused also allegedly attempted to establish a new organisation called the Tamil Nadu Liberation Force, modelled on the TNLA and LTTE, the agency said.\nCase Involves Alleged Online Campaign for Separate Tamil Nation\nAccording to officials, the case concerns an alleged conspiracy by certain individuals to circulate online content supporting the LTTE and TNLA and advocating the creation of a separate sovereign Tamil nation comprising Tamil Nadu and northern Sri Lanka, referred to as Eelam.\nThe case originated from a complaint registered at Thiruverumbur police station in Tiruchirappalli district on February 4. Narayanan was arrest"
+  },
+  {
+   "source": "ThePrint",
+   "title": "NIA raids 13 premises linked with Insta posts supporting LTTE, ‘secession of Tamil Nadu’",
+   "published": "Tue, 22 Dec 2026 11:07:14 GMT",
+   "snippet": "NIA raids 13 premises linked with Insta posts supporting LTTE, ‘secession of Tamil Nadu’ ThePrint"
+  },
+  {
+   "source": "The Pioneer",
+   "title": "NIA searches 13 locations in Tamil Nadu over alleged attempts to revive banned TNLA, LTTE",
+   "published": "Tue, 22 Dec 2026 10:52:51 GMT",
+   "snippet": "NIA searches 13 locations in Tamil Nadu over alleged attempts to revive banned TNLA, LTTE The Pioneer"
+  },
+  {
+   "source": "The South First",
+   "title": "NIA searches 13 locations across Tamil Nadu; seizes material related to alleged attempts to revive TNLA, LTTE",
+   "published": "Tue, 22 Dec 2026 09:45:00 GMT",
+   "snippet": "According to the agency, the accused and their associates mobilised manpower to expand their membership to revive the TNLA.",
+   "url": "https://thesouthfirst.com/tamilnadu/nia-searches-13-locations-across-tamil-nadu-seizes-material-related-to-alleged-attempts-to-revive-tnla-ltte/",
+   "article": "Synopsis: The National Investigation Agency (NIA) on Tuesday conducted searches at 13 locations across 10 districts in Tamil Nadu in a probe into alleged attempts to revive the banned Tamil Nadu Liberation Army (TNLA) and the Liberation Tigers of Tamil Eelam (LTTE). The agency seized documents, mobile phones and other digital devices, alleging that the accused and their associates raised funds, mobilised manpower and held closed-door meetings to revive the TNLA and form a new outfit.\nThe National Investigation Agency (NIA) on Tuesday, 22 December conducted searches at 13 locations across 10 districts in Tamil Nadu as part of its investigation into alleged attempts to revive the banned Tamil Nadu Liberation Army (TNLA) and the Liberation Tigers of Tamil Eelam (LTTE).\nAdvertisement\nAdvertisement\nThe agency seized documents, mobile phones and other digital devices during the searches. The materials were allegedly associated with efforts to revive the banned organisations, the NIA said.\nAdvertisement\nAccording to the agency, the accused and their associates mobilised manpower to expand their membership, raised funds and held closed-door meetings to revive the TNLA. They also glorified the organisation’s deceased leader, Tamilarasan.\nThe NIA alleged that the accused attempted to form a new outfit, the Tamil Nadu Liberation Force (TNLF), modelled on the TNLA and LTTE. One of its alleged objectives was to advocate Tamil Nadu’s secession from India, which the agency said threatened t"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "NIA searches 13 locations in Tamil Nadu over alleged bid to revive banned TNLA, LTTE",
+   "published": "Tue, 22 Dec 2026 06:13:05 GMT",
+   "snippet": "NIA searches 13 locations in Tamil Nadu over alleged bid to revive banned TNLA, LTTE The New Indian Express"
+  },
+  {
+   "source": "The Times of India",
+   "title": "NIA conducts searches at 13 locations in 10 Tamil Nadu districts over alleged bid to revive Tamil Nadu Li",
+   "published": "Tue, 22 Dec 2026 05:37:00 GMT",
+   "snippet": "NIA conducts searches at 13 locations in 10 Tamil Nadu districts over alleged bid to revive Tamil Nadu Li The Times of India"
+  },
+  {
+   "source": "The Commune",
+   "title": "Plot To Break Tamil Nadu Away From India? NIA Uncovers Alleged TNLA-LTTE Revival Network In Joseph Vijay’s TVK-Ruled Tamil Nadu",
+   "published": "Tue, 22 Dec 2026 05:16:00 GMT",
+   "snippet": "The National Investigation Agency (NIA) on Tuesday (22 December 2026) conducted searches at 13 locations across 10 districts in Tamil Nadu in connection with ...",
+   "url": "https://thecommunemag.com/plot-to-break-tamil-nadu-away-from-india-nia-uncovers-alleged-tnla-ltte-revival-network/",
+   "article": "The National Investigation Agency (NIA) on Tuesday (22 December 2026) conducted searches at 13 locations across 10 districts in Tamil Nadu in connection with an alleged conspiracy to revive banned organisations, including the Liberation Tigers of Tamil Eelam (LTTE) and the Tamil Nadu Liberation Army (TNLA), as reported in The Hindu.\nDuring the searches, NIA officials seized documents, mobile phones, laptops, pen drives and other digital devices suspected to be linked to the activities of the accused and their associates.\nAccording to the NIA, the searches were launched following specific intelligence inputs that certain individuals were attempting to revive the proscribed organisations by mobilising supporters, raising funds and recruiting new members.\nThe investigation originated from a case registered by the Thiruverumbur police in Tiruchi district following the arrest of S. Narayanan alias Tamilarasan on 4 February 2026, for allegedly supporting the TNLA. The NIA subsequently took over the investigation.\nFurther investigation allegedly revealed that Narayanan and his associates were attempting to expand the organisation’s membership, mobilise manpower and raise financial resources. They were also accused of conducting closed-door meetings to revive the banned TNLA and glorifying its deceased leader Tamilarasan.\nThe agency further alleged that the accused had attempted to establish a new organisation called the Tamil Nadu Liberation Force (TNLF), modelled along the lines of"
+  },
+  {
+   "source": "theopenpress",
+   "title": "NIA Searches 13 Locations in Tamil Nadu Over Alleged Bid to Revive Banned LTTE and TNLA",
+   "published": "Tue, 22 Dec 2026 05:07:00 GMT",
+   "snippet": "Searches at 13 locations across 10 districts of Tamil Nadu were carried out by the National Investigation Agency on Tuesday in connection with an alleged ...",
+   "url": "https://theopenpress.in/article/nia-searches-13-locations-tamil-nadu-ltte-tnla-revival",
+   "article": "Searches at 13 locations across 10 districts of Tamil Nadu were carried out by the National Investigation Agency on Tuesday in connection with an alleged attempt to revive two banned organisations, the Tamil Nadu Liberation Army and the Liberation Tigers of Tamil Eelam. The agency said documents, mobile phones and other digital devices were seized during the coordinated operation, which began early in the morning and covered premises linked to suspects in several parts of the state.\nAccording to officials, the searches were conducted at three locations in Tiruchirappalli, two in Virudhunagar and one each in Madurai, Thanjavur, Theni, Thoothukudi, Salem, Villupuram, Tiruvannamalai and Cuddalore. The material seized is being examined as part of an investigation into allegations that some individuals were mobilising support, raising resources and holding closed-door meetings to revive the proscribed outfits and spread secessionist content online.\nWhat the agency has alleged\nInvestigators have alleged that the accused and his associates tried to widen their membership base, raised funds and glorified the deceased TNLA leader Tamilarasan. They also allegedly attempted to establish a new outfit, the Tamil Nadu Liberation Force, modelled on the TNLA and the LTTE. Officials said the case relates to a conspiracy to disseminate content online in support of the two banned organisations and to work towards a separate sovereign Tamil nation comprising Tamil Nadu and northern Sri Lanka.\nTh"
+  },
+  {
+   "source": "The Hindu",
+   "title": "NIA says attempts made to revive LTTE, other banned outfits in Tamil Nadu; conducts searches at multiple locations",
+   "published": "Tue, 22 Dec 2026 01:45:00 GMT",
+   "snippet": "NIA raids Tamil Nadu sites over alleged LTTE-linked online radicalisation and secessionist influence via social media.",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/nia-searches-multiple-locations-in-tamil-nadu-in-probe-into-alleged-ltte-links/article71844275.ece"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "NIA searches 13 Tamil Nadu sites over alleged online radicalisation tied to LTTE and TNLA",
+   "published": "Tue, 22 Dec 2026 01:36:00 GMT",
+   "snippet": "The NIA is searching 13 sites across Tamil Nadu - from Tiruchirappalli to Cuddalore - over allegations of online secessionist radicalisation via Instagram and Facebook linked to TNLA and LTTE cadres.",
+   "url": "https://english.mathrubhumi.com/news/india/nia-searches-13-tamil-nadu-sites-over-alleged-online-radicalisation-tied-to-ltte-and-tnla-ok9iuhc3"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "NIA searched 13 locations across 10 districts",
+   "outlets": [
+    "The Hindu",
+    "The Observer Post"
+   ]
+  },
+  {
+   "fact": "Seized documents, mobile phones and digital devices",
+   "outlets": [
+    "The Observer Post",
+    "The Open Press"
+   ]
+  },
+  {
+   "fact": "Accused named Narayanan alias Tamilarasan",
+   "outlets": [
+    "The Observer Post",
+    "The Commune"
+   ]
+  },
+  {
+   "fact": "Searches included three sites in Tiruchirappalli, two in Virudhunagar and one each in Madurai, Thanjavur, Theni, Thoothukudi, Salem, Villupuram, Tiruvannamalai and Cuddalore",
+   "outlets": [
+    "The Observer Post",
+    "The Open Press"
+   ]
+  }
+ ],
+ "created": "2026-12-23T07:15:50.127690+05:30"
+}
