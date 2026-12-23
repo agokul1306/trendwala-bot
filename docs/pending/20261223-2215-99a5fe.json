@@ -8,7 +8,7 @@
  "signals": [
   "Google News india_top: 5+ outlets, 0.9h old"
  ],
- "caption": "The US House of Representatives voted overwhelmingly to recognise July as Indian American Heritage Month, passing H.R. 1705 with 274 bipartisan votes.\n\nThe move highlights the growing influence of the Indian diaspora in America and aims to celebrate their contributions across science, business and culture.\n\nWhat do you think about dedicating a month to Indian American achievements?\nSources: Economic Times, Organiser, Indiaweekly\n#trendwala #IndianAmerican #HeritageMonth #USPolitics #Diaspora #July #Bipartisan #IndiaUSA #WorldNews #News #Policy #Community #USA",
+ "caption": "The US House of Representatives voted overwhelmingly to recognise July as Indian American Heritage Month, passing H. Res. 1705 with 274 bipartisan votes.\n\nThe move highlights the growing influence of the Indian diaspora in America and aims to celebrate their contributions across science, business and culture.\n\nWhat do you think about dedicating a month to Indian American achievements?\nSources: Economic Times, Organiser, Indiaweekly\n#trendwala #IndianAmerican #HeritageMonth #USPolitics #Diaspora #July #Bipartisan #IndiaUSA #WorldNews #News #Policy #Community #USA",
  "image": "docs/cards/20261223-2215-99a5fe.png",
  "card": {
   "category": "World",
@@ -17,10 +17,10 @@
   "sticker_label": "Bipartisan votes",
   "sticker_value": "274",
   "headline": "[Indian American] Heritage Month approved by US House",
-  "context": "The US House passed H.R. 1705, designating July as Indian American Heritage Month with 274 bipartisan votes.",
+  "context": "The US House passed H. Res. 1705, designating July as Indian American Heritage Month with 274 bipartisan votes.",
   "take": "A nod to the diaspora, but the move sparked criticism from some right‑wing circles.",
   "sources": "Economic Times, Organiser, Indiaweekly",
-  "caption": "The US House of Representatives voted overwhelmingly to recognise July as Indian American Heritage Month, passing H.R. 1705 with 274 bipartisan votes.\n\nThe move highlights the growing influence of the Indian diaspora in America and aims to celebrate their contributions across science, business and culture.\n\nWhat do you think about dedicating a month to Indian American achievements?\nSources: Economic Times, Organiser, Indiaweekly\n#trendwala #IndianAmerican #HeritageMonth #USPolitics #Diaspora #July #Bipartisan #IndiaUSA #WorldNews #News #Policy #Community #USA",
+  "caption": "The US House of Representatives voted overwhelmingly to recognise July as Indian American Heritage Month, passing H. Res. 1705 with 274 bipartisan votes.\n\nThe move highlights the growing influence of the Indian diaspora in America and aims to celebrate their contributions across science, business and culture.\n\nWhat do you think about dedicating a month to Indian American achievements?\nSources: Economic Times, Organiser, Indiaweekly\n#trendwala #IndianAmerican #HeritageMonth #USPolitics #Diaspora #July #Bipartisan #IndiaUSA #WorldNews #News #Policy #Community #USA",
   "image_prompt": "A news‑photo style shot of the US Capitol dome at dusk, with the American flag flying. In the foreground, distant silhouettes of lawmakers seen from behind, gathered near the steps. The sky is lit with soft natural light, the main focus is the Capitol building centered in the upper‑middle of the frame, no recognizable faces or logos.",
   "focus_y": 0.4,
   "mood": "news",
@@ -34,7 +34,7 @@
   },
   "facts_checked": [
    {
-    "fact": "US House passed resolution H.R. 1705 designating July as Indian American Heritage Month",
+    "fact": "US House passed resolution H. Res. 1705 designating July as Indian American Heritage Month",
     "outlets": [
      "Economic Times",
      "Organiser",
@@ -60,13 +60,11 @@
  "reel": "docs/reels/20261223-2215-99a5fe.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The designation in the context uses 'H.R. 1705' (House Bill), whereas the evidence identifies it as 'H. Res.' / 'House Resolution 1705'."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "The Times of India",
