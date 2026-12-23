@@ -1,0 +1,205 @@
+{
+ "id": "20261223-2345-17026a",
+ "title": "T.N. to challenge HC order on Christian reservation: Minister",
+ "category": "Tamil Nadu",
+ "score": 83,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 0.7h old",
+  "Google News tn_districts: 1+ outlets, 3.7h old"
+ ],
+ "caption": "📢 Madras High Court has nullified ten Christian‑community reservation entries in TN government jobs.\n⚖️ The DMK‑led government says the move ignores data‑backed criteria and will appeal to the Supreme Court.\nWhat do you think – should reservation be tied to verifiable backwardness?\nSources: Deccan Chronicle, NDTV, Scroll.in\n#trendwala #TamilNadu #Reservation #HC #SupremeCourt #Politics #ChristianQuota #DMK #News",
+ "image": "docs/cards/20261223-2345-17026a.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "22 Dec 2026",
+  "sticker_label": "Entries struck",
+  "sticker_value": "10",
+  "headline": "[Christian quota] TN to appeal HC ruling",
+  "context": "Madras HC struck down 10 reservation entries for Christian communities; the state plans to challenge the order in the Supreme Court.",
+  "take": "State says reservation must be backed by data, moves to Supreme Court.",
+  "sources": "Deccan Chronicle, NDTV, Scroll.in",
+  "caption": "📢 Madras High Court has nullified ten Christian‑community reservation entries in TN government jobs.\n⚖️ The DMK‑led government says the move ignores data‑backed criteria and will appeal to the Supreme Court.\nWhat do you think – should reservation be tied to verifiable backwardness?\nSources: Deccan Chronicle, NDTV, Scroll.in\n#trendwala #TamilNadu #Reservation #HC #SupremeCourt #Politics #ChristianQuota #DMK #News",
+  "image_prompt": "A press‑photographer’s view of the Tamil Nadu Legislative Assembly building at dusk, floodlights illuminating the façade, distant silhouettes of officials seen from behind in the foreground, no faces or flags, focus on the grand columns in the upper‑middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – the Madras High Court has struck down ten Christian reservation entries. The Tamil Nadu government says the decision lacks data and will take the case to the Supreme Court. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Tamil Nadu govt",
+   "point": "will appeal the HC ruling that struck down ten Christian reservation entries"
+  },
+  "facts_checked": [
+   {
+    "fact": "Madras High Court struck down ten reservation entries for Christian communities",
+    "outlets": [
+     "Scroll.in",
+     "India Today"
+    ]
+   },
+   {
+    "fact": "Tamil Nadu government will appeal the decision in the Supreme Court",
+    "outlets": [
+     "Deccan Chronicle",
+     "NDTV"
+    ]
+   },
+   {
+    "fact": "Minister Mano Thangaraj criticised the order and said the state will challenge it",
+    "outlets": [
+     "Dynamite News",
+     "NDTV"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261223-2345-17026a.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The 'take' incorrectly attributes the statement 'reservation must be backed by data' to the State; it was the High Court that ruled reservation requires quantifiable data.",
+   "The voiceover incorrectly states that 'The Tamil Nadu government says the decision lacks data'; the High Court struck down the quotas because the government failed to provide quantifiable data on backwardness."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "Catholic Connect",
+   "title": "Former Tamil Nadu Minister Questions High Court Verdict on Christian Reservation",
+   "published": "Wed, 23 Dec 2026 15:49:46 GMT",
+   "snippet": "Former Tamil Nadu Minister Questions High Court Verdict on Christian Reservation Catholic Connect"
+  },
+  {
+   "source": "Catholic Connect",
+   "title": "Stalin Says DMK Will Appeal Madras HC Verdict on Christian Reservation Benefits",
+   "published": "Wed, 23 Dec 2026 15:45:00 GMT",
+   "snippet": "Stalin Says DMK Will Appeal Madras HC Verdict on Christian Reservation Benefits Catholic Connect"
+  },
+  {
+   "source": "Dynamite News",
+   "title": "Christian Reservation Row: Mano Thangaraj Slams Madurai Court Order, Raises Social Justice Concerns",
+   "published": "Wed, 23 Dec 2026 14:36:20 GMT",
+   "snippet": "Christian Reservation Row: Mano Thangaraj Slams Madurai Court Order, Raises Social Justice Concerns Dynamite News"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "DMK to Challenge High Court Ruling on Reservation in Appeal",
+   "published": "Wed, 23 Dec 2026 12:39:42 GMT",
+   "snippet": "DMK to Challenge High Court Ruling on Reservation in Appeal Deccan Chronicle"
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "Madras HC strikes down reservation for certain Christian communities in TN jobs",
+   "published": "Wed, 23 Dec 2026 09:56:42 GMT",
+   "snippet": "The Madras High Court cancels- reservation entries covering specified Christian communities and converts. The ruling demands verified backwardness data, prompting Tamil Nadu to pursue a Supreme Court ...",
+   "url": "https://www.msn.com/en-in/news/other/madras-hc-strikes-down-reservation-for-certain-christian-communities-in-tn-jobs/ar-AA2kdGdp"
+  },
+  {
+   "source": "NDTV",
+   "title": "Vijay Government To Go To Supreme Court Against Scrapping Of Christian Quota",
+   "published": "Wed, 23 Dec 2026 09:03:00 GMT",
+   "snippet": "School Education Minister A Rajmohan said the government was carefully examining the full text of the Madurai Bench's ruling ...",
+   "url": "https://www.ndtv.com/india-news/tamil-nadu-govt-to-move-supreme-court-against-scrapping-of-christian-quota-cm-vijay-12505765"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Madras High Court finds no data, strikes down 10 Christian community quota entries",
+   "published": "Wed, 23 Dec 2026 06:16:15 GMT",
+   "snippet": "Madras High Court finds no data, strikes down 10 Christian community quota entries The Indian Express"
+  },
+  {
+   "source": "Law Trend",
+   "title": "Reservation in Government Jobs Requires Quantifiable Data: Madras High Court Strikes Down BC, MBC Status of Several Christian Communities",
+   "published": "Wed, 23 Dec 2026 05:54:35 GMT",
+   "snippet": "Reservation in Government Jobs Requires Quantifiable Data: Madras High Court Strikes Down BC, MBC Status of Several Christian Communities Law Trend"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "Madras HC Sets Aside BC, MBC Reservation Entries for Christian Converts in Tamil Nadu Govt Jobs",
+   "published": "Wed, 23 Dec 2026 03:57:00 GMT",
+   "snippet": "The petitioner also pointed out that the existing arrangement resulted in an anomalous situation, as people who converted to Christianity continued to enjoy reservation benefits under the state ...",
+   "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/madras-hc-sets-aside-bc-mbc-reservation-entries-for-christian-converts-in-tamil-nadu-govt-jobs-2016657"
+  },
+  {
+   "source": "Scroll.in",
+   "title": "Madras HC strikes down backward class reservations for Christian communities in Tamil Nadu",
+   "published": "Wed, 23 Dec 2026 03:13:00 GMT",
+   "snippet": "The Madras High Court on Tuesday declared as unconstitutional the inclusion of several Christian communities in Tamil Nadu’s Backward Classes and Most Backward Classes lists for reservation in ...",
+   "url": "https://scroll.in/latest/1097947/madras-hc-strikes-down-backward-class-reservation-for-christian-communities-in-tamil-nadu",
+   "article": "Madras HC strikes down backward class reservations for Christian communities in Tamil Nadu\nThe bench clarified that appointments already made under the existing provisions would not be affected.\nThe Madras High Court on Tuesday declared as unconstitutional the inclusion of several Christian communities in Tamil Nadu’s Backward Classes and Most Backward Classes lists for reservations in government employment. It held that the state had extended the benefits without supporting data on their social backwardness.\nA bench of Justices GR Swaminathan and MD Sumathi ruled that the inclusion of the communities in the list of backward classes did not meet the requirements of Article 16(4) of the Constitution.\nThe provision allows the state to provide reservations in public employment for any backward class of citizens that, in its opinion, is inadequately represented in government services.\nThe court directed the Tamil Nadu Public Service Commission to issue a corrigendum removing the challenged entries.\nIt also clarified that appointments already made under the existing provisions would not be affected, although the appointees could no longer claim Backward Class status under the state list.\nThe ruling covers 10 entries related to Christian communities including those who converted to Christianity from the Scheduled Castes, Hindu Backward Classes, Most Backward Classes and Denotified Communities.\nIt also covers Christian Nadars, Shanars and Gramanis, members of the Church of South Ind"
+  },
+  {
+   "source": "Tfipost.com",
+   "title": "Madras High Court Strikes Down Reservation Benefits for 10 Christian Communities in Tamil Nadu, Cites Lack of Empirical Data",
+   "published": "Wed, 23 Dec 2026 01:31:00 GMT",
+   "snippet": "The Madras High Court has declared unconstitutional the inclusion of 10 Christian communities and groups of Christian converts in Tamil Nadu's Backward Classes (BC) and Most Backward Classes (MBC) ...",
+   "url": "https://tfipost.com/2026/12/madras-high-court-strikes-down-reservation-benefits-for-10-christian-communities-in-tamil-nadu-cites-lack-of-empirical-data/",
+   "article": "The Madras High Court has declared unconstitutional the inclusion of 10 Christian communities and groups of Christian converts in Tamil Nadu’s Backward Classes (BC) and Most Backward Classes (MBC) lists for reservation in public employment, holding that the State failed to establish their social backwardness through quantifiable data.\nA Division Bench comprising Justice G.R. Swaminathan and Justice M.D. Sumathi ruled that the inclusion of these communities in Schedule I of the Tamil Nadu Government Servants (Conditions of Service) Act, 2016, was not supported by the necessary empirical evidence. The court held that the State had failed to satisfy the constitutional requirements governing reservation under Article 16(4) of the Constitution.\nIn its judgment, the Bench observed that the inclusion of the communities had taken place over several decades through executive orders and recommendations without adequate assessment of their social backwardness and representation in government services.\n“We, therefore, hold that the impugned entries have been made without any quantifiable data. They fail the twin tests governing the application of Article 16(4) of the Constitution of India. That they have not been challenged so far is no answer. We declare that the inclusion of the impugned entries in the Tamil Nadu Act 14 of 2016 is unconstitutional. They stand quashed,” the court held.\nThe Bench also directed the Tamil Nadu Public Service Commission (TNPSC) to issue a corrigendum in acc"
+  },
+  {
+   "source": "Organiser",
+   "title": "“Nothing can be more arbitrary”: Madras HC strikes down reservation for converted Christian communities in Tamil Nadu",
+   "published": "Wed, 23 Dec 2026 00:30:00 GMT",
+   "snippet": "Madras HC rules that conversion to Christianity does not automatically entitle a person to backward-class status ...",
+   "url": "https://organiser.org/2026/12/23/434211/bharat/tamil-nadu/nothing-can-be-more-arbitrary-madras-hc-strikes-down-reservation-for-converted-christian-communities-in-tamil-nadu/",
+   "article": "CHENNAI: On September 16, 1975, the Tamil Nadu Government issued an order conferring backwards-class status on converts to Christianity from Scheduled Castes, irrespective of the generation of conversion. Half a century later, the Madurai Bench of the Madras High Court brought the constitutional validity of this decision under scrutiny. The Court pointed out that even the descendants of a person who had embraced Christianity in 1826 could continue to enjoy reservation in 2026 by virtue of this Government Order.\n“Nothing can be more arbitrary,” remarked a Division Bench comprising Justices G.R. Swaminathan and M.D. Sumathi, which, on December 22, struck down ten entries, insofar as challenged, pertaining to Christian communities in Schedule I of the Tamil Nadu Government Servants (Conditions of Service) Act, 2016.\nThe judgment was delivered in two writ petitions instituted by G. Kodeeswaran, an aspirant appearing for the TNPSC Group IV examination belonging to the Kallar community, and T. Venmani, a practising advocate. Among the communities covered by the impugned entries were Christian Nadars, Shanars, Gramanis, converts from certain fishing communities, Latin Catholics and members of the Church of South India (CSI) in specified regions.\nSurvey must precede inclusion\nA perusal of the historical records placed before the Court revealed several infirmities in the manner in which successive governments classified Christian communities as backward classes.\nIn 1983, even before t"
+  },
+  {
+   "source": "The South First",
+   "title": "DMK to appeal Madras High Court ruling declaring reservation for several Christian communities unconstitutional",
+   "published": "Tue, 22 Dec 2026 22:23:00 GMT",
+   "snippet": "A division bench of the Madurai Bench, comprising Justices GR Swaminathan and MD Sumathi, delivered the judgment on Tuesday.",
+   "url": "https://thesouthfirst.com/tamilnadu/dmk-to-appeal-madras-high-court-ruling-declaring-reservation-for-several-christian-communities-unconstitutional/",
+   "article": "Synopsis: DMK president MK Stalin has announced that the party will appeal against the Madras High Court’s ruling declaring unconstitutional the inclusion of several Christian communities in Tamil Nadu’s Backward Classes and Most Backward Classes lists. The division bench ordered the deletion of the relevant entries and directed the Tamil Nadu Public Service Commission to issue a revised notification. Stalin accused the Joseph Vijay government of failing to protect the reservation rights of Christian communities.\nDMK president and former Tamil Nadu Chief Minister MK Stalin on Wednesday, 23 December, announced that the party would appeal against the Madras High Court’s ruling declaring unconstitutional the inclusion of several Christian communities in the State’s Backward Classes and Most Backward Classes lists.\nAdvertisement\nAdvertisement\nA division bench of the Madurai Bench, comprising Justices GR Swaminathan and MD Sumathi, delivered the judgment on Tuesday, ordering the deletion of the relevant entries from the State’s reservation lists.\nAdvertisement\nAccusing the C Joseph Vijay-led TVK government of failing to protect the reservation rights of Christian communities, Stalin said the social justice safeguards maintained by Tamil Nadu for six decades were being dismantled within six months of the new government assuming office.\n“Even as the Chief Minister was cutting a Christmas cake, the reservation rights of Christian communities were being struck down,” Stalin said in a "
+  },
+  {
+   "source": "The Commune",
+   "title": "‘Conversion In 1826, Reservation In 2026?’: Madras High Court Strikes Down BC, MBC Reservation For Christian Converts",
+   "published": "Tue, 22 Dec 2026 19:50:00 GMT",
+   "snippet": "The Madras High Court on Tuesday (22 December 2026) struck down the inclusion of several Christian communities in Tamil Nadu’s Backward Classes (BC) and Most ...",
+   "url": "https://thecommunemag.com/conversion-in-1826-reservation-in-2026-madras-high-court-strikes-down-bc-mbc-reservation-for-christian-converts/"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "No BC, MBC quota for Christian converts in TN government jobs: Madras HC",
+   "published": "Tue, 22 Dec 2026 18:21:00 GMT",
+   "snippet": "MADURAI: The Madurai Bench of the Madras High Court has struck down provisions granting Backward Class and Most Backward Class status to certain Christian commu ...",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/23/no-bc-mbc-quota-for-christian-converts-in-tn-government-jobs-madras-hc"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Madras High Court struck down ten reservation entries for Christian communities",
+   "outlets": [
+    "Scroll.in",
+    "India Today"
+   ]
+  },
+  {
+   "fact": "Tamil Nadu government will appeal the decision in the Supreme Court",
+   "outlets": [
+    "Deccan Chronicle",
+    "NDTV"
+   ]
+  },
+  {
+   "fact": "Minister Mano Thangaraj criticised the order and said the state will challenge it",
+   "outlets": [
+    "Dynamite News",
+    "NDTV"
+   ]
+  }
+ ],
+ "created": "2026-12-23T23:45:56.344156+05:30"
+}
