@@ -1,0 +1,144 @@
+{
+ "id": "20261223-2215-99a5fe",
+ "title": "Red, White and Blue – No room for Saffron. MAGA meltdown over Indian-American Heritage Month in July",
+ "category": "World",
+ "score": 80,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.9h old"
+ ],
+ "caption": "The US House of Representatives voted overwhelmingly to recognise July as Indian American Heritage Month, passing H.R. 1705 with 274 bipartisan votes.\n\nThe move highlights the growing influence of the Indian diaspora in America and aims to celebrate their contributions across science, business and culture.\n\nWhat do you think about dedicating a month to Indian American achievements?\nSources: Economic Times, Organiser, Indiaweekly\n#trendwala #IndianAmerican #HeritageMonth #USPolitics #Diaspora #July #Bipartisan #IndiaUSA #WorldNews #News #Policy #Community #USA",
+ "image": "docs/cards/20261223-2215-99a5fe.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "22 Dec 2026",
+  "sticker_label": "Bipartisan votes",
+  "sticker_value": "274",
+  "headline": "[Indian American] Heritage Month approved by US House",
+  "context": "The US House passed H.R. 1705, designating July as Indian American Heritage Month with 274 bipartisan votes.",
+  "take": "A nod to the diaspora, but the move sparked criticism from some right‑wing circles.",
+  "sources": "Economic Times, Organiser, Indiaweekly",
+  "caption": "The US House of Representatives voted overwhelmingly to recognise July as Indian American Heritage Month, passing H.R. 1705 with 274 bipartisan votes.\n\nThe move highlights the growing influence of the Indian diaspora in America and aims to celebrate their contributions across science, business and culture.\n\nWhat do you think about dedicating a month to Indian American achievements?\nSources: Economic Times, Organiser, Indiaweekly\n#trendwala #IndianAmerican #HeritageMonth #USPolitics #Diaspora #July #Bipartisan #IndiaUSA #WorldNews #News #Policy #Community #USA",
+  "image_prompt": "A news‑photo style shot of the US Capitol dome at dusk, with the American flag flying. In the foreground, distant silhouettes of lawmakers seen from behind, gathered near the steps. The sky is lit with soft natural light, the main focus is the Capitol building centered in the upper‑middle of the frame, no recognizable faces or logos.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Washington – the US House just approved a resolution naming July as Indian American Heritage Month. It passed with 274 bipartisan votes, introduced by Raja Krishnamoorthi and backed by Rich McCormick. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "US House of Representatives",
+   "point": "passed resolution designating July as Indian American Heritage Month with bipartisan support"
+  },
+  "facts_checked": [
+   {
+    "fact": "US House passed resolution H.R. 1705 designating July as Indian American Heritage Month",
+    "outlets": [
+     "Economic Times",
+     "Organiser",
+     "Indiaweekly"
+    ]
+   },
+   {
+    "fact": "Resolution passed with 274 bipartisan votes",
+    "outlets": [
+     "Organiser",
+     "Indiaweekly"
+    ]
+   },
+   {
+    "fact": "Bill introduced by Democrat Raja Krishnamoorthi and moved by Republican Rich McCormick",
+    "outlets": [
+     "Organiser",
+     "Indiaweekly"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261223-2215-99a5fe.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The designation in the context uses 'H.R. 1705' (House Bill), whereas the evidence identifies it as 'H. Res.' / 'House Resolution 1705'."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The Times of India",
+   "title": "Angelina Jolie, Tom Hanks & Justin Timberlake Reveal The Real Clint Eastwood",
+   "published": "Wed, 23 Dec 2026 16:15:00 GMT",
+   "snippet": "Angelina Jolie, Tom Hanks & Justin Timberlake Reveal The Real Clint Eastwood The Times of India"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Trump Ditches Netanyahu Over Iran Attack Plan; Exposes Bibi's 'Sabotage' Plot To Burn Israel",
+   "published": "Wed, 23 Dec 2026 16:14:03 GMT",
+   "snippet": "Trump Ditches Netanyahu Over Iran Attack Plan; Exposes Bibi's 'Sabotage' Plot To Burn Israel The Times of India"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Red, White and Blue – No room for Saffron. MAGA meltdown over Indian-American Heritage Month in July",
+   "published": "Wed, 23 Dec 2026 15:50:00 GMT",
+   "snippet": "Red, White and Blue – No room for Saffron. MAGA meltdown over Indian-American Heritage Month in July The Times of India"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "US House passes resolution recognising July as Indian American Heritage Month",
+   "published": "Wed, 23 Dec 2026 03:13:00 GMT",
+   "snippet": "The US House of Representatives has passed a resolution recognising the contributions of Indian Americans and supporting the designation of July as Indian American Heritage Month. The measure, H. Res.",
+   "url": "https://economictimes.indiatimes.com/nri/latest-updates/us-house-passes-resolution-recognising-indian-americans-backs-july-heritage-month/articleshow/136980799.cms",
+   "article": "\"On behalf of all Indians, I thank US lawmakers for recognising July as Indian American Heritage Month,\" Prime Minister Narendra Modi said.\nAccording to estimates published by the United States Census Bureau in 2023, more than 5,200,000 people in the United States identify as Indian American. \"Indian Americans reflect one of the most religiously diverse communities in the United States, representing a wide range of faith traditions that strengthen the Nationâs cultural and spiritual fabric,\" the House said.\nMajority of the Members of the 119th Congress supported the designation of July as 'Indian American Heritage Month'.\nThe measure points to Indian Americansâ contributions across science, medicine, space exploration, artificial intelligence, business, education, journalism, public service, the military, arts and sport. It cites 2023 US Census Bureau estimates that more than 5.2 million people in the country identify as Indian American.\nThe House vote followed an earlier resolution introduced in October by Congressman Raja Krishnamoorthi, with 256 cosponsors, in support of July as Indian American Heritage Month. The measureâs final text calls on government and community leaders to highlight Indian American contributions.\n(Join our ETNRI WhatsApp channel for all the latest updates)"
+  },
+  {
+   "source": "Organiser",
+   "title": "US declares July as Indian-American Heritage Month; Raja Krishnamoorthi hails diaspora role in America’s growth story",
+   "published": "Tue, 22 Dec 2026 06:00:00 GMT",
+   "snippet": "House Resolution 1705, unanimously passed, recognises the contributions of more than 5.2 million Indian-Americans across the United States ...",
+   "url": "https://organiser.org/2026/12/22/434077/world/us-declares-july-as-indian-american-heritage-month-raja-krishnamoorthi-hails-diaspora-role-in-americas-growth-story/",
+   "article": "WASHINGTON DC: In a significant bipartisan recognition of the Indian-American community’s contributions to the United States, the US House of Representatives on December 22, Tuesday passed a resolution honouring generations of Indian-Americans who have shaped the country’s economic, scientific, cultural and political landscape. Introduced by the Democratic Congressman Raja Krishnamoorthi and moved by Republican Congressman Rich McCormick, the resolution received 274 votes supporting the month of July as Indian American Heritage Month.\nThe resolution has urged greater public awareness about the Indian-American community’s achievements and contributions to the US economic and social landscape. House Resolution 1705 recognises the contributions of more than 5.2 million Indian-Americans across the United States, highlighting their growing influence in public service, business, medicine, science, technology, education and the arts.\nIndian-Americans contributions to US growth & prosperity\nSpeaking on the House floor, Krishnamoorthi described Indian-Americans as an integral part of America’s growth and prosperity, highlighting their role in entrepreneurship, employment generation, scientific discoveries and technological advancement. “Indian Americans have helped build a stronger, more prosperous America. From family-owned businesses to some of our nation’s most successful companies, Indian Americans have turned their ideas into enterprises, enterprises into jobs and jobs into oppor"
+  },
+  {
+   "source": "indiaweekly",
+   "title": "US House votes to designate July as Indian American Heritage Month in bipartisan 274-verse victory",
+   "published": "Tue, 22 Dec 2026 03:27:00 GMT",
+   "snippet": "A bipartisan resolution introduced by Democrat Raja Krishnamoorthi and brought forward by Republican Rich McCormick recognizes Indian Americans’ contributions to the United States, linking the month ...",
+   "url": "https://www.indiaweekly.biz/indian-american-heritage-month-us-house/",
+   "article": "The US House of Representatives has passed a bipartisan resolution designating July as Indian American Heritage Month, recognizing the community’s contributions to the country across public service, science, medicine, business, education and the arts.\nThe resolution, introduced by Democratic Congressman Raja Krishnamoorthi and brought to the floor by Republican Congressman Rich McCormick, received the backing of 274 lawmakers on Monday (21).\nMcCormick, who is co-chair of the Congressional Caucus on India and Indian Americans, made a personal appeal while speaking in support of the resolution. He told fellow lawmakers that he was a direct beneficiary of the community’s growing presence in the US, as his daughter-in-law is Indian American and he is expecting a grandchild of Indian heritage.\n“I am actually a direct beneficiary,” McCormick said.\nThe designation follows a bipartisan effort to recognize the contributions and achievements of Indian Americans. July was selected because it marks the anniversary of the Luce-Celler Act, signed into law by President Harry S. Truman on July 2, 1946. The legislation made people of Indian descent eligible to become US citizens through naturalization for the first time.\nRecognizing Indian American contributions\nThe resolution describes Indian Americans as “one of the most religiously diverse communities in the United States,” representing a wide range of faith traditions that contribute to the country's cultural and spiritual life.\nIt also r"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "US House passed resolution H.R. 1705 designating July as Indian American Heritage Month",
+   "outlets": [
+    "Economic Times",
+    "Organiser",
+    "Indiaweekly"
+   ]
+  },
+  {
+   "fact": "Resolution passed with 274 bipartisan votes",
+   "outlets": [
+    "Organiser",
+    "Indiaweekly"
+   ]
+  },
+  {
+   "fact": "Bill introduced by Democrat Raja Krishnamoorthi and moved by Republican Rich McCormick",
+   "outlets": [
+    "Organiser",
+    "Indiaweekly"
+   ]
+  }
+ ],
+ "created": "2026-12-23T22:15:58.389681+05:30"
+}
