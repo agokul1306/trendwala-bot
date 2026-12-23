@@ -11,7 +11,7 @@
   "Google News tamil_nadu: 1+ outlets, 11.9h old",
   "Google News tn_hindu: 1+ outlets, 7.0h old"
  ],
- "caption": "The National Investigation Agency carried out coordinated searches at 13 sites in Tamil Nadu, alleging a plot to revive the banned LTTE and TNLA.\nThis move underscores heightened security concerns over secessionist activism and online radicalisation in the state.\nWhat impact will this have on Tamil Nadu’s political climate?\nSources: The Hindu, The Observer Post, The Print\n#trendwala #TamilNadu #NIA #LTTE #TNLA #security #politics #IndiaNews #Breaking #Chennai #LawEnforcement",
+ "caption": "The National Investigation Agency carried out coordinated searches at 13 sites in Tamil Nadu, alleging a plot to revive the banned LTTE and TNLA.\nThis move underscores heightened security concerns over secessionist activism and online radicalisation in the state.\nWhat impact will this have on Tamil Nadu’s political climate?\nSources: The Hindu, The Observer Post, The Print\n#trendwala #TamilNadu #NIA #LTTE #TNLA #security #politics #IndiaNews #Breaking #LawEnforcement",
  "image": "docs/cards/20261223-0715-514a23.png",
  "card": {
   "category": "Tamil Nadu",
@@ -23,11 +23,11 @@
   "context": "The NIA searched 13 locations across 10 districts, seizing documents and phones over alleged LTTE and TNLA revival plans.",
   "take": "Security sweep targets secessionist links; authorities say evidence seized.",
   "sources": "The Hindu, The Observer Post, The Print",
-  "caption": "The National Investigation Agency carried out coordinated searches at 13 sites in Tamil Nadu, alleging a plot to revive the banned LTTE and TNLA.\nThis move underscores heightened security concerns over secessionist activism and online radicalisation in the state.\nWhat impact will this have on Tamil Nadu’s political climate?\nSources: The Hindu, The Observer Post, The Print\n#trendwala #TamilNadu #NIA #LTTE #TNLA #security #politics #IndiaNews #Breaking #Chennai #LawEnforcement",
+  "caption": "The National Investigation Agency carried out coordinated searches at 13 sites in Tamil Nadu, alleging a plot to revive the banned LTTE and TNLA.\nThis move underscores heightened security concerns over secessionist activism and online radicalisation in the state.\nWhat impact will this have on Tamil Nadu’s political climate?\nSources: The Hindu, The Observer Post, The Print\n#trendwala #TamilNadu #NIA #LTTE #TNLA #security #politics #IndiaNews #Breaking #LawEnforcement",
   "image_prompt": "A daytime scene of a NIA team in plain clothes with helmets and vests, tape and police vans outside a modest government building in a Tamil Nadu town, distant silhouettes of officers searching rooms, natural light, shallow depth of field, upper‑middle focus on the tape and vans",
   "focus_y": 0.45,
   "mood": "news",
-  "voiceover": "Big news from Chennai. The National Investigation Agency has raided thirteen locations across ten districts of Tamil Nadu, seizing documents, mobile phones and other digital devices. Officials say the operation targets an alleged plan to revive the banned LTTE and TNLA groups. Follow Trendwala for more.",
+  "voiceover": "Big news from Tamil Nadu. The National Investigation Agency has raided thirteen locations across ten districts of Tamil Nadu, seizing documents, mobile phones and other digital devices. Officials say the operation targets an alleged plan to revive the banned LTTE and TNLA groups. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
@@ -66,13 +66,11 @@
  "reel": "docs/reels/20261223-0715-514a23.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "Voiceover specifies 'Chennai', which is not mentioned in the evidence or among the 10 Tamil Nadu districts where searches took place."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "Telegraph India",
