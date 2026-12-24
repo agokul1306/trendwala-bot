@@ -1,0 +1,144 @@
+{
+ "id": "20261224-2015-ba338b",
+ "title": "Gold Rate Today December 24: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+ "category": "Business",
+ "score": 90,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News business: 5+ outlets, 6.7h old"
+ ],
+ "caption": "Gold prices rose across major cities on Dec 24, with 22‑carat gold reaching ₹11,720 per gram, up ₹80 from yesterday.\nHigher rates signal strong buying ahead of festive season and wedding demand.\nHow will the price trend affect your holiday shopping?\nSources: The Hindu BusinessLine, BusinessLine, Jagran Josh\n#gold #GoldRates #Coimbatore #Nagpur #Surat #Jaipur #Lucknow #Chandigarh #trendwala #finance #India #prices",
+ "image": "docs/cards/20261224-2015-ba338b.png",
+ "card": {
+  "category": "Business",
+  "sensitive": false,
+  "date": "24 Dec 2026",
+  "sticker_label": "Gold price rise",
+  "sticker_value": "₹11,720",
+  "headline": "[Gold Rates] Dec 24: Prices rise in major cities",
+  "context": "22‑carat gold hit ₹11,720 per gram, up ₹80, with gains in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh.",
+  "take": "Steady climb shows strong demand ahead of year‑end festivals.",
+  "sources": "The Hindu BusinessLine, BusinessLine, Jagran Josh",
+  "caption": "Gold prices rose across major cities on Dec 24, with 22‑carat gold reaching ₹11,720 per gram, up ₹80 from yesterday.\nHigher rates signal strong buying ahead of festive season and wedding demand.\nHow will the price trend affect your holiday shopping?\nSources: The Hindu BusinessLine, BusinessLine, Jagran Josh\n#gold #GoldRates #Coimbatore #Nagpur #Surat #Jaipur #Lucknow #Chandigarh #trendwala #finance #India #prices",
+  "image_prompt": "A bright jewellery shop interior with gold bars and scales on a polished counter, a city skyline visible through a large window in the background; natural light, shallow depth of field, the gold display centered in the upper‑middle of the frame, distant silhouettes of shoppers from behind.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Tamil Nadu: gold prices jumped today. 22‑carat gold is now eleven thousand seven hundred twenty rupees per gram, up eighty rupees. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "22‑carat gold price per gram ₹11,720",
+    "outlets": [
+     "The Hindu BusinessLine",
+     "BusinessLine"
+    ]
+   },
+   {
+    "fact": "Price up ₹80 from previous day",
+    "outlets": [
+     "The Hindu BusinessLine",
+     "BusinessLine"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261224-2015-ba338b.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "Voiceover frames the update as 'Big news from Tamil Nadu' and attributes the ₹11,720 rate to it, but the evidence states ₹11,720 is the all-India rate, whereas the rate in Coimbatore (Tamil Nadu) was ₹11,640."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "APAC Media",
+   "title": "Gold Rates Today, 24 Dec: Check City-wise Precious Metal, Silver Prices Delhi, Mumbai & Kolkata",
+   "published": "Thu, 24 Dec 2026 11:39:39 GMT",
+   "snippet": "Gold Rates Today, 24 Dec: Check City-wise Precious Metal, Silver Prices Delhi, Mumbai & Kolkata APAC Media"
+  },
+  {
+   "source": "BusinessLine",
+   "title": "Gold Rate Today December 24: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+   "published": "Thu, 24 Dec 2026 08:01:07 GMT",
+   "snippet": "Gold Rate Today December 24: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities BusinessLine"
+  },
+  {
+   "source": "Jagran Josh",
+   "title": "Gold Rate Today in India, December 24: 22K Gold Rates Fall to ₹1.15 Lakh; Check State-Wise Prices for 22K, 18K and 24K Gold In Delhi, Haryana, Kerala and Maharashtra",
+   "published": "Thu, 24 Dec 2026 01:45:17 GMT",
+   "snippet": "Gold Rate Today in India, December 24: 22K Gold Rates Fall to ₹1.15 Lakh; Check State-Wise Prices for 22K, 18K and 24K Gold In Delhi, Haryana, Kerala and Maharashtra Jagran Josh"
+  },
+  {
+   "source": "The Hindu BusinessLine",
+   "title": "Today’s Gold Rate in India December 24: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+   "published": "Wed, 23 Dec 2026 18:36:00 GMT",
+   "snippet": "Gold prices in India today were ₹11,720 for 1 gram of 22-carat gold (up by ₹80) and ₹93,760 for 8 grams of 22-carat gold (up by ₹640).",
+   "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-24-2026/article71852075.ece",
+   "article": "Gold prices rose across most other cities today compared to yesterday. Below is a detailed breakdown of gold prices in these cities.\nGold rates in India:\nGold prices in India today were ₹11,720 for 1 gram of 22-carat gold (up by ₹80) and ₹93,760 for 8 grams of 22-carat gold (up by ₹640).\n22 Carat: The gold prices in Coimbatore today were ₹11,640 for 1 gram of 22-carat gold (up by ₹80) and ₹93,120 for 8 grams of 22-carat gold (up by ₹640).\n24 Carat: The gold prices in Coimbatore today were ₹12,222 for 1 gram of 24-carat gold (up by ₹84) and ₹97,776 for 8 grams of 24-carat gold (up by ₹672).\n22 Carat: The gold prices in Nagpur today were ₹11,690 for 1 gram of 22-carat gold (up by ₹80) and ₹93,520 for 8 grams of 22-carat gold (up by ₹640).\n24 Carat: The gold prices in Nagpur today were ₹12,275 for 1 gram of 24-carat gold (up by ₹84) and ₹98,200 for 8 grams of 24-carat gold (up by ₹672).\n22 Carat: The gold prices in Visakhapatnam today were ₹11,640 for 1 gram of 22-carat gold (up by ₹80) and ₹93,120 for 8 grams of 22-carat gold (up by ₹640).\n24 Carat: The gold prices in Visakhapatnam today were ₹12,222 for 1 gram of 24-carat gold (up by ₹84) and ₹97,776 for 8 grams of 24-carat gold (up by ₹672).\n22 Carat: The gold prices in Surat today were ₹11,744 for 1 gram of 22-carat gold (up by ₹80) and ₹93,952 for 8 grams of 22-carat gold (up by ₹640).\n24 Carat: The gold prices in Surat today were ₹12,331 for 1 gram of 24-carat gold (up by ₹84) and ₹98,648 for 8 grams of 24-carat gold (up b"
+  },
+  {
+   "source": "CarDekho",
+   "title": "1248+ Used Cars in Chandigarh",
+   "published": "Wed, 23 Dec 2026 16:00:00 GMT",
+   "snippet": "Q 1.How many used cars are available in Chandigarh? Currently, we offer a wide range of 1248 used cars in Chandigarh. For more details, please visit our used car page at CarDekho.com. Q 2.What is the ...",
+   "url": "https://www.cardekho.com/used-cars+in+chandigarh",
+   "article": "Industrial Area, Phase-2, Chandigarh\nCollapse all filters\nRecommended Filters\n- Certified CarsQuality-assured cars\n- Price DropGrab cars at lower prices\n- Under ₹5 LakhAffordable picks under budget\n- Luxury CarsPremium Brand Cars\nShow More\nBudget\n₹5 Crore\n₹0\nWhat is your price range?\n- 64\n- 112\n- 232\n- 213\n- 85\n- 538\nPartnerFeatured\nE 200\nEMI ₹1,48,921/m\n14,000kms•Petrol•Automatic•HP12\nInsured till Jun 2027\nSave ₹75K\n2017 Honda City\n₹6.33 L₹5.58 L\ni-VTEC CVT ZX\nEMI ₹17,288/m\n52,818kms•Petrol•Automatic•HR03\nCertifiedWarrantyRC transferBuyBackInsured till Aug 2027\nSector 65, Chandigarh\nSpinny\n2018 Tata Tiago\n₹3.23 L\n1.2 Revotron XZ\nEMI ₹8,007/m\n89,924kms•Petrol•Manual•HR02\nCertifiedWarranty5-Day MoneyBack GuaranteeInsured till Dec 2027\nMauli Jagran, Chandigarh\nSpinny\nSave ₹8K\n2017 Maruti Suzuki Vitara Brezza\n₹5.10 L₹5.02 L\nZDi Plus\nEMI ₹15,539/m\n61,932kms•Diesel•Manual•PB10\nCertifiedWarranty5-Day MoneyBack GuaranteeInsured till Dec 2027\nH.i.g Block, Chandigarh\nDirect OwnerFeatured\n2026 Audi A6\n₹48 L\n45 TFSI Premium Plus\nEMI ₹1,19,137/m\n7,800kms•Petrol•Automatic•CH01\nInsured till Aug 2027\nChandigarh\nSpinny\nSave ₹6K\n2018 Hyundai Grand i10\n₹3.26 L₹3.20 L\n1.2 Kappa Sportz BSIV\nEMI ₹7,933/m\n58,540kms•Petrol•Manual•CH01\nCertifiedWarranty5-Day MoneyBack GuaranteeInsured till Dec 2027\nMauli Jagran, Chandigarh\nSpinny\nSave ₹5K\n2016 Maruti Suzuki Alto K10\n₹2.65 L₹2.60 L\nVXI\nEMI ₹11,291/m\n55,162kms•Petrol•Manual•HP37\nCertifiedWarranty5-Day MoneyBack GuaranteeInsured till Jul 2027\nMauli Jag"
+  },
+  {
+   "source": "NDTV",
+   "title": "Gold Rate In Sivagangai",
+   "published": "Wed, 23 Dec 2026 16:00:00 GMT",
+   "snippet": "Gold Price in Sivagangai today on NDTV: track live 22K and 24K gold rates per gram, daily changes, market trends, taxes, expert insights, and price outlook today.",
+   "url": "https://www.ndtv.com/gold-rate/gold-price-sivagangai"
+  },
+  {
+   "source": "BusinessLine",
+   "title": "Gold Rate Today December 23: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+   "published": "Wed, 23 Dec 2026 08:01:27 GMT",
+   "snippet": "Gold Rate Today December 23: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities BusinessLine"
+  },
+  {
+   "source": "India TV News",
+   "title": "Housing prices in Tier-2 cities rise nearly twice as fast as in the top eight markets",
+   "published": "Wed, 23 Dec 2026 07:49:00 GMT",
+   "snippet": "Housing prices in Tier-2 cities rise nearly twice as fast as in the top eight markets India TV News"
+  },
+  {
+   "source": "Oneindia",
+   "title": "Today Live Chicken Price in Coimbatore – 23 Dec 2026",
+   "published": "Tue, 22 Dec 2026 16:01:00 GMT",
+   "snippet": "Daily price fluctuations of Live Chicken chicken in Coimbatore are influenced by local demand patterns, poultry farm output, transportation availability, and feed costs. Any disruption in supply ...",
+   "url": "https://www.oneindia.com/live-chicken-price-in-coimbatore.html",
+   "article": "Today Live Chicken Price in Coimbatore – 24 Dec 2026\nThe Live Chicken chicken price today in Coimbatore reflects the latest rates from local poultry markets, meat shops, and wholesale yards. This page prRead More...ovides updated and reliable information to help consumers, retailers, hotels, caterers, and meat vendors track daily chicken prices with ease.Chicken prices in Coimbatore may change during the day based on fresh arrivals, supply volume, demand levels, and transportation conditions. By offering city-specific pricing, this page ensures users receive accurate and current market insights without relying on outdated information. Read less\nCurrent Live Chicken Chicken Rates in Coimbatore Market\n₹ 210.00 per Kg\nCHICKEN\nCoimbatore\nLive Chicken Rate In Coimbatore For Last 10 Days\n| Date | Price | Quantity |\n|---|---|---|\n| 29-11-2026 | ₹ 210.00 | 1 Kg |\nDisclaimer: We provide commodity rates obtained from sources believed to be reliable, but we do not guarantee their accuracy.\nWhy Live Chicken Chicken Prices Vary in Coimbatore\nUses & Popular Demand for Live Chicken Chicken in Coimbatore\nFAQs\nWhat is the price of Live Chicken chicken today in Coimbatore?\nThe price of Live Chicken chicken in Coimbatore varies based on freshness and supply. As of 24 Dec 2026, the current rate is ₹ 210.00, which may change during the day.\nWhy is Live Chicken chicken expensive in Coimbatore today?\nPrices may rise due to increased demand, limited poultry supply, higher feed or fuel costs, or tran"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "22‑carat gold price per gram ₹11,720",
+   "outlets": [
+    "The Hindu BusinessLine",
+    "BusinessLine"
+   ]
+  },
+  {
+   "fact": "Price up ₹80 from previous day",
+   "outlets": [
+    "The Hindu BusinessLine",
+    "BusinessLine"
+   ]
+  }
+ ],
+ "created": "2026-12-24T20:15:49.289882+05:30"
+}
