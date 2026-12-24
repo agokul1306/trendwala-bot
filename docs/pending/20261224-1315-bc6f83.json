@@ -1,0 +1,87 @@
+{
+ "id": "20261224-1315-bc6f83",
+ "title": "Stalin writes to Centre to revoke wildlife clearance for Mekedatu project",
+ "category": "Tamil Nadu",
+ "score": 93,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 0.6h old",
+  "Google News tn_politics: 1+ outlets, 0.6h old",
+  "Google News tn_politics: 1+ outlets, 0.0h old"
+ ],
+ "caption": "Chief Minister M.K. Stalin has sent a letter to the Centre demanding the revocation of the wildlife clearance granted for Karnataka’s Mekedatu dam project.\nThe move underscores Tamil Nadu’s concerns over potential damage to the Cauvery river ecosystem and its impact on the state’s water security.\nWhat do you think – should the clearance be withdrawn?\nSources: The Hindu, Times of India\n#trendwala #TamilNadu #Mekedatu #Cauvery #Wildlife #WaterSecurity #Politics #IndiaNews #Environment #Breaking",
+ "image": "docs/cards/20261224-1315-bc6f83.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "24 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "[Mekedatu] Tamil Nadu seeks revocation of wildlife clearance",
+  "context": "CM M.K. Stalin wrote to the Union government asking to withdraw the wildlife clearance for the controversial Mekedatu dam project in Karnataka.",
+  "take": "Tamil Nadu pushes back on a project it says threatens local wildlife and river health.",
+  "sources": "The Hindu, Times of India",
+  "caption": "Chief Minister M.K. Stalin has sent a letter to the Centre demanding the revocation of the wildlife clearance granted for Karnataka’s Mekedatu dam project.\nThe move underscores Tamil Nadu’s concerns over potential damage to the Cauvery river ecosystem and its impact on the state’s water security.\nWhat do you think – should the clearance be withdrawn?\nSources: The Hindu, Times of India\n#trendwala #TamilNadu #Mekedatu #Cauvery #Wildlife #WaterSecurity #Politics #IndiaNews #Environment #Breaking",
+  "image_prompt": "A government office in Chennai with a wooden desk, a sealed envelope bearing the letterhead, a map of the Cauvery river on the wall behind, distant silhouette of a person seen from behind, natural daylight streaming through a window, focus on the envelope in the upper middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – CM M K Stalin wrote to the Union asking to pull the wildlife clearance for the Mekedatu dam, saying it threatens the Cauvery ecosystem and Tamil Nadu’s water future. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "M.K. Stalin",
+   "point": "asks Union to revoke wildlife clearance for Mekedatu dam project"
+  },
+  "facts_checked": [
+   {
+    "fact": "Stalin wrote to the Centre to revoke wildlife clearance for Mekedatu project",
+    "outlets": [
+     "The Hindu",
+     "Times of India"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261224-1315-bc6f83.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The voiceover attributes specific statements to CM M.K. Stalin ('saying it threatens the Cauvery ecosystem and Tamil Nadu’s water future') that are not supported by the provided evidence."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "Stalin writes to Centre to revoke wildlife clearance for Mekedatu project",
+   "published": "Thu, 24 Dec 2026 07:07:20 GMT",
+   "snippet": "Stalin writes to Centre to revoke wildlife clearance for Mekedatu project The Hindu"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Kamal Haasan slams Centre over Mekedatu borehole nod, cites Rajya Sabha reply on pending revised DPR",
+   "published": "Wed, 23 Dec 2026 08:13:00 GMT",
+   "snippet": "MNM founder and Rajya Sabha member Kamal Haasan on Wednesday urged the Union govt to withdraw permission granted for borehole drilling inside the Cauvery Wildlife Sanctuary for Karnataka’s proposed ...",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/kamal-haasan-slams-centre-over-mekedatu-borehole-nod-cites-rajya-sabha-reply-on-pending-revised-dpr/articleshow/136990182.cms"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Stalin wrote to the Centre to revoke wildlife clearance for Mekedatu project",
+   "outlets": [
+    "The Hindu",
+    "Times of India"
+   ]
+  }
+ ],
+ "created": "2026-12-24T13:15:55.601660+05:30"
+}
