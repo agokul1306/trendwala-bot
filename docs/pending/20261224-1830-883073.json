@@ -8,7 +8,7 @@
  "signals": [
   "Google News sports: 5+ outlets, 3.5h old"
  ],
- "caption": "Yashasvi Jaiswal smashed 133 not out for Mumbai against Hyderabad, his third straight Vijay Hazare century. Rishabh Pant added a quick 69 off 67 balls in his match.\n\nThe performances put both players back in the conversation for India's upcoming ODI line‑up and the 2027 World Cup.\n\nWhich player do you think will make the final cut for the national side?\nSources: SportsTak, Outlook India, India TV News\n#cricket #VijayHazare #Jaiswal #Pant #Mumbai #Hyderabad #ODI #IndiaCricket #sports #trendwala",
+ "caption": "Yashasvi Jaiswal smashed 133 not out for Mumbai against Hyderabad, his third straight Vijay Hazare century. Rishabh Pant added a quick 69 in his match.\n\nThe performances put both players back in the conversation for India's upcoming ODI line‑up and the 2027 World Cup.\n\nWhich player do you think will make the final cut for the national side?\nSources: SportsTak, Outlook India, India TV News\n#cricket #VijayHazare #Jaiswal #Pant #Mumbai #Hyderabad #ODI #IndiaCricket #sports #trendwala",
  "image": "docs/cards/20261224-1830-883073.png",
  "card": {
   "category": "Sports",
@@ -16,15 +16,15 @@
   "date": "24 Dec 2026",
   "sticker_label": "Century",
   "sticker_value": "133*",
-  "headline": "[Jaiswal] third straight ton, Pant 69 off 67",
-  "context": "Jaiswal notched his third consecutive Vijay Hazare century (133*), while Pant blasted 69 off 67 balls in a separate match, keeping his ODI hopes alive.",
+  "headline": "[Jaiswal] third straight ton, Pant 69",
+  "context": "Jaiswal notched his third consecutive Vijay Hazare century (133*), while Pant blasted 69 in a separate match, keeping his ODI hopes alive.",
   "take": "Jaiswal's hat‑trick fuels ODI dreams; Pant's blitz keeps him in the mix.",
   "sources": "SportsTak, Outlook India, India TV News",
-  "caption": "Yashasvi Jaiswal smashed 133 not out for Mumbai against Hyderabad, his third straight Vijay Hazare century. Rishabh Pant added a quick 69 off 67 balls in his match.\n\nThe performances put both players back in the conversation for India's upcoming ODI line‑up and the 2027 World Cup.\n\nWhich player do you think will make the final cut for the national side?\nSources: SportsTak, Outlook India, India TV News\n#cricket #VijayHazare #Jaiswal #Pant #Mumbai #Hyderabad #ODI #IndiaCricket #sports #trendwala",
+  "caption": "Yashasvi Jaiswal smashed 133 not out for Mumbai against Hyderabad, his third straight Vijay Hazare century. Rishabh Pant added a quick 69 in his match.\n\nThe performances put both players back in the conversation for India's upcoming ODI line‑up and the 2027 World Cup.\n\nWhich player do you think will make the final cut for the national side?\nSources: SportsTak, Outlook India, India TV News\n#cricket #VijayHazare #Jaiswal #Pant #Mumbai #Hyderabad #ODI #IndiaCricket #sports #trendwala",
   "image_prompt": "A floodlit cricket stadium at night, Mumbai's batting lineup at the crease under bright lights, distant silhouettes of players, scoreboard visible, focus on the pitch center.",
   "focus_y": 0.45,
   "mood": "energetic",
-  "voiceover": "Big news from the Vijay Hazare Trophy – Yashasvi Jaiswal just smashed a 133 not out, his third straight century, and Rishabh Pant raced to 69 off 67. Follow Trendwala for more.",
+  "voiceover": "Big news from the Vijay Hazare Trophy – Yashasvi Jaiswal just smashed a 133 not out, his third straight century, and Rishabh Pant raced to 69. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
@@ -45,7 +45,7 @@
     ]
    },
    {
-    "fact": "Rishabh Pant scored 69 off 67 balls in Vijay Hazare Trophy",
+    "fact": "Rishabh Pant scored 69 in Vijay Hazare Trophy",
     "outlets": [
      "India TV News",
      "India Today"
@@ -56,13 +56,11 @@
  "reel": "docs/reels/20261224-1830-883073.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The claim that Rishabh Pant scored 69 off 67 balls is unsupported; the evidence mentions he scored 69, but does not state the number of balls faced."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "SportsTak",
