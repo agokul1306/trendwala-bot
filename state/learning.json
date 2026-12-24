@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-24T23:08:00.610824+05:30",
- "posts_analysed": 55,
+ "updated": "2026-12-25T00:23:50.889276+05:30",
+ "posts_analysed": 56,
  "category_rank": [
   "Cinema (2 posts)",
   "Politics (2 posts)",
   "India (4 posts)",
   "Other (9 posts)",
-  "Sports (3 posts)",
   "Tamil Nadu (20 posts)",
   "World (12 posts)",
+  "Sports (4 posts)",
   "Business (2 posts)",
   "Cricket (1 posts)"
  ],
  "category_weight": {
   "India": 1.3,
-  "Other": 1.05,
-  "Sports": 0.96,
+  "Other": 1.07,
   "Tamil Nadu": 0.91,
-  "World": 0.91
+  "World": 0.91,
+  "Sports": 0.83
  },
  "best_hours_ist": [
   "06-09",
@@ -27,11 +27,11 @@
  "formats": [
   {
    "name": "Reel",
-   "posts": 53,
-   "avg_reach": 67,
+   "posts": 54,
+   "avg_reach": 66,
    "avg_value": 67,
    "shares": 13,
-   "saves": 0
+   "saves": 1
   },
   {
    "name": "Post",
@@ -62,9 +62,17 @@
   {
    "name": "standard",
    "posts": 28,
-   "avg_reach": 61,
-   "avg_value": 61,
+   "avg_reach": 63,
+   "avg_value": 63,
    "shares": 1,
+   "saves": 1
+  },
+  {
+   "name": "score",
+   "posts": 1,
+   "avg_reach": 0,
+   "avg_value": 0,
+   "shares": 0,
    "saves": 0
   }
  ],
@@ -96,17 +104,9 @@
   {
    "name": "Other",
    "posts": 9,
-   "avg_reach": 64,
-   "avg_value": 68,
+   "avg_reach": 65,
+   "avg_value": 69,
    "shares": 12,
-   "saves": 0
-  },
-  {
-   "name": "Sports",
-   "posts": 3,
-   "avg_reach": 62,
-   "avg_value": 62,
-   "shares": 0,
    "saves": 0
   },
   {
@@ -126,10 +126,18 @@
    "saves": 0
   },
   {
+   "name": "Sports",
+   "posts": 4,
+   "avg_reach": 53,
+   "avg_value": 54,
+   "shares": 0,
+   "saves": 1
+  },
+  {
    "name": "Business",
    "posts": 2,
-   "avg_reach": 10,
-   "avg_value": 10,
+   "avg_reach": 16,
+   "avg_value": 16,
    "shares": 0,
    "saves": 0
   },
@@ -154,8 +162,8 @@
   {
    "name": "09-12",
    "posts": 10,
-   "avg_reach": 84,
-   "avg_value": 88,
+   "avg_reach": 85,
+   "avg_value": 89,
    "shares": 13,
    "saves": 0
   },
@@ -177,19 +185,19 @@
   },
   {
    "name": "21-24",
-   "posts": 12,
-   "avg_reach": 42,
-   "avg_value": 42,
+   "posts": 13,
+   "avg_reach": 40,
+   "avg_value": 40,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "18-21",
    "posts": 8,
-   "avg_reach": 35,
-   "avg_value": 35,
+   "avg_reach": 39,
+   "avg_value": 39,
    "shares": 0,
-   "saves": 0
+   "saves": 1
   }
  ],
  "top_headlines": [
@@ -207,21 +215,9 @@
  "notes": [
   "Breaking posts get 1.2x the response of others."
  ],
- "competitor_lessons": [
-  "Post reels during the high‑engagement windows seen in competitors—around 09:00‑12:00 IST and again 12:00‑15:00 IST—to capture peak audience activity.",
-  "Write captions of about 120‑150 characters, mixing a catchy hook, 1‑2 emojis and a brief fact, mirroring the concise yet engaging style of top rivals.",
-  "Add 1‑2 weekly image or carousel posts alongside reels to diversify feed and tap into the higher average engagement those formats enjoy.",
-  "Include 2‑3 relevant emojis and 1‑2 targeted hashtags per post, as competitors do, to boost discoverability and encourage interaction without clutter."
- ],
- "caption_style": "Use bold, punchy headlines with a hook, 1‑2 emojis and a short call‑to‑action, staying under 160 characters.",
- "post_review_changes": [
-  "Post reel at 10:00 IST with a catchy hook, add emojis and hashtags",
-  "Schedule reels for 09:00‑12:00 IST to hit peak audience",
-  "Post between 09:00‑12:00 IST, add emojis & hashtags, craft 120‑150 char hook",
-  "Add a catchy hook and post at 10:30 IST with emojis",
-  "Add a catchy hook and 2 emojis in caption to boost interaction",
-  "Add a catchy hook with emojis and schedule at 09:00‑12:00 IST"
- ],
+ "competitor_lessons": [],
+ "caption_style": "",
+ "post_review_changes": [],
  "next_steps": [
   "Schedule 3 Cinema and Politics Reels between 6 AM and 9 AM tomorrow: these categories and morning hours generate double your average reach.",
   "Focus exclusively on Reels using the poster visual template: standard posts got zero reach while poster templates reached 120 users on average.",
