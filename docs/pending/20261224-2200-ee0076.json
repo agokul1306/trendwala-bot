@@ -1,0 +1,127 @@
+{
+ "id": "20261224-2200-ee0076",
+ "title": "Four Tamil Nadu-based deep tech firms secure Centre’s RDI funding support",
+ "category": "Tamil Nadu",
+ "score": 84,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.7h old",
+  "Google News tn_hindu: 1+ outlets, 0.7h old"
+ ],
+ "caption": "Four Tamil Nadu deep‑tech startups have secured Centre funding under the RDI Scheme.\nThe grants are part of a ₹1,214 cr package for 23 projects, aimed at building AI, robotics and energy‑storage capabilities and reducing import dependence.\nWhat breakthrough do you think these startups will bring to India’s tech landscape?\nSources: The Hindu, NewsBytes, Indian Express\n#trendwala #TamilNadu #TechNews #DeepTech #RDI #Innovation #AI #Robotics #EnergyStorage #Startup #IndiaTech",
+ "image": "docs/cards/20261224-2200-ee0076.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "24 Dec 2026",
+  "sticker_label": "RDI funding",
+  "sticker_value": "4",
+  "headline": "[RDI funding] Four TN deep‑tech firms get Centre support",
+  "context": "The Centre approved funding under the RDI Scheme for four Tamil Nadu deep‑tech startups, part of a ₹1,214 cr allocation to 23 projects nationwide.",
+  "take": "Boost for local tech: Chennai firms join national push for AI, robotics and clean energy.",
+  "sources": "The Hindu, NewsBytes, Indian Express",
+  "caption": "Four Tamil Nadu deep‑tech startups have secured Centre funding under the RDI Scheme.\nThe grants are part of a ₹1,214 cr package for 23 projects, aimed at building AI, robotics and energy‑storage capabilities and reducing import dependence.\nWhat breakthrough do you think these startups will bring to India’s tech landscape?\nSources: The Hindu, NewsBytes, Indian Express\n#trendwala #TamilNadu #TechNews #DeepTech #RDI #Innovation #AI #Robotics #EnergyStorage #Startup #IndiaTech",
+  "image_prompt": "A press‑photographer captures a government funding ceremony in a modern conference hall, with distant silhouettes of officials standing behind a podium, a banner reading “RDI Scheme” blurred in the background. The focus is on a table with documents and a symbolic model of a robot, shot in natural light with shallow depth of field, subject positioned in the upper‑middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – four local deep‑tech startups have just won Centre funding under the RDI Scheme. The grants are part of a 1,214‑crore programme to push AI, robotics and clean energy. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Four Tamil Nadu firms secured RDI funding",
+    "outlets": [
+     "NewsBytes",
+     "The Hindu"
+    ]
+   },
+   {
+    "fact": "RDI Scheme allocated ₹1,214.33 crore to 23 projects",
+    "outlets": [
+     "The Hindu",
+     "Indian Express"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261224-2200-ee0076.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "Voiceover incorrectly states that all four deep-tech startups are from Chennai; evidence states three are from Chennai and one is from another part of Tamil Nadu.",
+   "Voiceover describes the funding as 'grants', whereas evidence states the RDI Fund provides funding support as soft loans."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "NewsBytes",
+   "title": "Four Tamil Nadu firms secure RDI Fund project backing",
+   "published": "Thu, 24 Dec 2026 16:07:08 GMT",
+   "snippet": "Four Tamil Nadu firms secure RDI Fund project backing NewsBytes"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Four Tamil Nadu-based deep tech firms secure Centre’s RDI funding support",
+   "published": "Thu, 24 Dec 2026 15:51:00 GMT",
+   "snippet": "Four Tamil Nadu-based deep tech firms secure Centre’s RDI funding support The Hindu"
+  },
+  {
+   "source": "YourStory",
+   "title": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore",
+   "published": "Thu, 24 Dec 2026 06:55:00 GMT",
+   "snippet": "India’s Rs 1 lakh crore RDI Fund commits Rs 1,214 crore to 23 deep-tech projects. Here’s how fresh funding could boost AI, robotics and indigenous technology.",
+   "url": "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore",
+   "article": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore\nIndia’s Rs 1 lakh crore RDI Fund commits Rs 1,214 crore to 23 deep-tech projects. Here’s how fresh funding could boost AI, robotics and indigenous technology.\nTurning scientific research into a commercially viable product takes more than a breakthrough in the laboratory. It takes years of development, testing and, often, substantial capital.\nIndia's Rs 1 lakh crore Research, Development and Innovation (RDI) Fund is taking another step towards addressing that challenge, with the government announcing Rs 1,214.33 crore in funding support for 23 technology projects under its second cohort.\nAnnounced by the Technology Development Board (TDB) and the Department of Science and Technology (DST) on December 24, 2026, the projects represent a combined investment cost of Rs 5,699.68 crore.\nThe announcement follows an agreement signed on December 18 between TDB and the Anusandhan National Research Foundation (ANRF) for an additional Rs 3,000 crore contribution under the RDI Scheme.\nShivkumar Kalyanaraman, associated with ANRF, had earlier announced the additional allocation in a LinkedIn post, noting that it would help TDB accelerate funding through multiple Second-Level Fund Managers (SLFMs).\n23 projects target AI, robotics and advanced manufacturing\nThe second cohort covers several strategic technology areas, including artificial intelligence, biotechnology, medical devices, energy security, climate action, critica"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Fresh batch of 23 companies selected for funding through RDI Fund",
+   "published": "Thu, 24 Dec 2026 06:44:00 GMT",
+   "snippet": "The Fund, worth Rs 1 lakh crore, offers up to 50 per cent of project costs of selected companies as soft loans.",
+   "url": "https://indianexpress.com/article/india/rdi-fund-23-companies-funding-11020039/"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Centre commits ₹1,214-cr. to 23 R&D projects under second RDI cohort",
+   "published": "Thu, 24 Dec 2026 06:26:00 GMT",
+   "snippet": "Centre approves ₹1,214 crore for 23 RDI projects across AI, robotics, energy storage and more, led by Bengaluru with Chennai, Telangana, Delhi.",
+   "url": "https://www.thehindu.com/business/Industry/centre-commits-1214-cr-to-23-rd-projects-under-second-rdi-cohort/article71853217.ece",
+   "article": "The Centre has committed ₹1,214.33 crore in financial support to 23 projects under the second cohort of its Research, Development and Innovation (RDI) Scheme, with the selected projects involving a combined investment of ₹5,699.68 crore.\nThe projects, announced by the Technology Development Board (TDB) under the Department of Science and Technology (DST) on Thursday, span strategic and emerging technology areas, including artificial intelligence (AI), humanoid and industrial robotics, quantum technologies, space technologies, medical diagnostics, surgical robotics, next-generation batteries, rare-earth-free motors and permanent magnet manufacturing.\nBengaluru accounts for the largest share, with 10 projects, followed by Chennai, Telangana and Delhi with three each, Pune with two, and Mumbai and other parts of Tamil Nadu with one each.\nThe three Chennai-based companies selected are Big Bang Boom Solutions Private Limited, Meine Electric Private Limited and XYMA Analytics Private Limited. Meine Electric is developing iron-air battery technology for long-duration energy storage, while Big Bang Boom Solutions focuses on defence technologies and XYMA Analytics on industrial measurement solutions.\nThe projects are aimed at building indigenous technological capabilities, addressing critical national requirements, reducing import dependence and accelerating the commercialisation of research-led innovations.\nSpeaking at the announcement in New Delhi, Rajesh Kumar Pathak, Secretary of "
+  },
+  {
+   "source": "Moneycontrol",
+   "title": "Sarvam bags Rs 250 crore from RDI fund, energy projects sweep allocation in second cohort",
+   "published": "Thu, 24 Dec 2026 03:51:00 GMT",
+   "snippet": "Axonwise, the parent entity of Sarvam AI, among the first startups selected under the IndiaAI Mission’s foundational AI program, has been approved Rs 250 crore, among the highest allocations.",
+   "url": "https://www.moneycontrol.com/news/business/startup/sarvam-bags-rs-250-crore-from-rdi-fund-energy-projects-sweep-allocation-in-second-cohort-14111001.html"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Four Tamil Nadu firms secured RDI funding",
+   "outlets": [
+    "NewsBytes",
+    "The Hindu"
+   ]
+  },
+  {
+   "fact": "RDI Scheme allocated ₹1,214.33 crore to 23 projects",
+   "outlets": [
+    "The Hindu",
+    "Indian Express"
+   ]
+  }
+ ],
+ "created": "2026-12-24T22:00:46.406048+05:30"
+}
