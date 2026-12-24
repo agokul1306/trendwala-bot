@@ -1,0 +1,170 @@
+{
+ "id": "20261224-1016-038b1e",
+ "title": "Land acquisition delays hold up highway projects in Tamil Nadu; Chennai Port–Maduravoyal corridor pushed to 2029",
+ "category": "Tamil Nadu",
+ "score": 77,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.7h old",
+  "Google News chennai: 1+ outlets, 0.7h old",
+  "Google News chennai_tamil: 1+ outlets, 2.3h old"
+ ],
+ "caption": "The Chennai Port‑Maduravoyal elevated corridor, part of a 21 km stretch, is now slated for completion by 31 March 2029, three years later than planned.\nThe delay, caused by land‑acquisition bottlenecks and statutory clearances, pushes back benefits for port cargo movement and adds pressure on Tamil Nadu’s road network, as 40 national‑highway projects totalling 719 km and ₹35,396 crore are stalled.\nWill the state accelerate land acquisition to get these projects back on track?\nSources: BusinessLine, The Hindu BusinessLine, The Times of India\n#trendwala #tamilnadunews #infrastructure #highways #chennai #port #development #delays #govt #india #news",
+ "image": "docs/cards/20261224-1016-038b1e.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "24 Dec 2026",
+  "sticker_label": "Project Delay",
+  "sticker_value": "2029",
+  "headline": "[Highway Delays] TN projects pushed to 2029",
+  "context": "Land acquisition, clearances and contractor issues have pushed the Chennai Port‑Maduravoyal corridor to March 2029, delaying 40 NH projects covering 719 km.",
+  "take": "Delays stall a key port link, holding back cargo flow and regional growth.",
+  "sources": "BusinessLine, The Hindu BusinessLine, The Times of India",
+  "caption": "The Chennai Port‑Maduravoyal elevated corridor, part of a 21 km stretch, is now slated for completion by 31 March 2029, three years later than planned.\nThe delay, caused by land‑acquisition bottlenecks and statutory clearances, pushes back benefits for port cargo movement and adds pressure on Tamil Nadu’s road network, as 40 national‑highway projects totalling 719 km and ₹35,396 crore are stalled.\nWill the state accelerate land acquisition to get these projects back on track?\nSources: BusinessLine, The Hindu BusinessLine, The Times of India\n#trendwala #tamilnadunews #infrastructure #highways #chennai #port #development #delays #govt #india #news",
+  "image_prompt": "A construction site of the Chennai Port‑Maduravoyal elevated corridor under natural daylight, with half‑built pillars and cranes, empty land awaiting acquisition, distant silhouettes of workers seen from behind, the unfinished elevated deck occupying the upper‑middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – the Chennai Port‑Maduravoyal elevated corridor is now set for March twenty‑twenty‑nine. Land acquisition, clearances and contractor issues delay the project and dozens of other highways in Tamil Nadu. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Chennai Port‑Maduravoyal corridor delayed to March 2029",
+    "outlets": [
+     "BusinessLine",
+     "The Hindu BusinessLine",
+     "Urban Acres"
+    ]
+   },
+   {
+    "fact": "Delays caused by land acquisition, statutory clearances and contractor constraints",
+    "outlets": [
+     "BusinessLine",
+     "The Hindu BusinessLine"
+    ]
+   },
+   {
+    "fact": "Nearly 40 national highway projects in Tamil Nadu delayed, covering 719 km",
+    "outlets": [
+     "BusinessLine",
+     "The Times of India",
+     "The Hindu BusinessLine"
+    ]
+   },
+   {
+    "fact": "Total investment of delayed projects is ₹35,396 crore",
+    "outlets": [
+     "BusinessLine",
+     "The Hindu BusinessLine"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261224-1016-038b1e.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "urbanacres.in",
+   "title": "Chennai Port–Maduravoyal Corridor Delayed to 2029",
+   "published": "Thu, 24 Dec 2026 04:25:51 GMT",
+   "snippet": "Chennai Port–Maduravoyal Corridor Delayed to 2029 urbanacres.in"
+  },
+  {
+   "source": "BusinessLine",
+   "title": "Land acquisition delays hold up highway projects in Tamil Nadu; Chennai Port–Maduravoyal corridor pushed to 2029",
+   "published": "Thu, 24 Dec 2026 04:02:26 GMT",
+   "snippet": "Land acquisition delays hold up highway projects in Tamil Nadu; Chennai Port–Maduravoyal corridor pushed to 2029 BusinessLine"
+  },
+  {
+   "source": "The Times of India",
+   "title": "32 of 40 national highway projects in Tamil Nadu delayed: Gadkari",
+   "published": "Thu, 24 Dec 2026 00:21:00 GMT",
+   "snippet": "32 of 40 national highway projects in Tamil Nadu delayed: Gadkari The Times of India"
+  },
+  {
+   "source": "Urban Acres",
+   "title": "Chennai Port–Maduravoyal Corridor Delayed to 2029",
+   "published": "Wed, 23 Dec 2026 16:00:00 GMT",
+   "snippet": "The Chennai Port–Maduravoyal corridor now targets March 2029 as land acquisition and clearances delay Tamil Nadu highway projects.",
+   "url": "https://urbanacres.in/chennai-port-maduravoyal-cor-uab29a9f45cccf0aa7/",
+   "article": "The Chennai Port–Maduravoyal corridor in Tamil Nadu has been pushed to March 31, 2029, from its original completion date of May 20, 2026, as land acquisition, statutory clearances and contractor-related constraints delay nearly 40 National Highway projects in the State.\nThe revised timeline for the elevated corridor was disclosed by Union Road Transport and Highways Minister Nitin Gadkari in a written reply in the Rajya Sabha. The four packages of the project together cover nearly 21 km and are intended to improve connectivity between Chennai Port and the hinterland.\nThe delay is likely to defer the expected benefits for port-related cargo movement and road connectivity in Chennai, according to the report. The project is one of several major road works in Tamil Nadu to receive revised completion schedules.\nGadkari said nearly 40 National Highway projects under construction in the State had overshot their original schedules. The projects cover a combined 719 km and involve an investment of ₹35,396 crore. Several have been delayed by more than two years, with completion dates being reviewed according to physical progress and the time required to resolve outstanding issues.\nThe Minister attributed the delays mainly to land acquisition, statutory clearances and constraints involving contractors. The issue was raised in Parliament after Railway Minister Ashwini Vaishnaw also said land acquisition was affecting railway projects in Tamil Nadu. Vaishnaw said about 26 per cent of the "
+  },
+  {
+   "source": "The Hindu BusinessLine",
+   "title": "National Highway projects in Tamil Nadu delayed; Chennai Port–Maduravoyal corridor pushed to 2029",
+   "published": "Wed, 23 Dec 2026 11:32:00 GMT",
+   "snippet": "Land acquisition has emerged as a major bottleneck holding up infrastructure projects in Tamil Nadu, with two Union Ministers flagging the issue in Parliament. After Railway Minister Ashwini Vaishnaw ...",
+   "url": "https://www.thehindubusinessline.com/news/national/national-highway-projects-in-tamil-nadu-delayed-chennai-portmaduravoyal-corridor-pushed-to-2029/article71851423.ece",
+   "article": "Land acquisition has emerged as a major bottleneck holding up infrastructure projects in Tamil Nadu, with two Union Ministers flagging the issue in Parliament. After Railway Minister Ashwini Vaishnaw said delays in land acquisition were affecting railway projects in Tamil Nadu, Union Road Transport and Highways Minister Nitin Gadkari too echoed similar concerns over the implementation of National Highway projects in the State.\nVaishnaw said about 26 per cent of the land required for various railway projects in the State had been acquired.\nGadkari attributed the delays mainly to land acquisition issues, statutory clearances and contractor-related constraints. Nearly 40 National Highway projects under construction in Tamil Nadu have overshot their original completion schedules, with several key road infrastructure projects facing delays of more than two years, he said in response to a question raised by Rajya Sabha MP Kamal Haasan on delays and cost escalation in National Highway projects in the State.\nThe 40 projects, covering a combined length of 719 km and involving a total investment of ₹35,396 crore, are at various stages of construction in Tamil Nadu, Gadkari informed the Rajya Sabha in a written reply on Wednesday.\nThe completion schedules of delayed projects are reviewed based on their physical progress and the time required to resolve outstanding issues, the Minister said.\nAmong the major projects facing revised timelines is the Chennai Port–Maduravoyal elevated corrid"
+  },
+  {
+   "source": "The Hindu BusinessLine",
+   "title": "Railway Minister flags land acquisition delays in Tamil Nadu",
+   "published": "Tue, 22 Dec 2026 20:53:00 GMT",
+   "snippet": "The Centre has flagged slow land acquisition as a major constraint to railway infrastructure development in Tamil Nadu, with only about 26 per cent of the land required for various railway projects in ...",
+   "url": "https://www.thehindubusinessline.com/news/railway-minister-flags-land-acquisition-delays-in-tamil-nadu/article71848586.ece"
+  },
+  {
+   "source": "ET Now on MSN",
+   "title": "Year Ender 2026: India's maritime transformation; Rs 2.2 lakh crore fleet acquisition plan, 340% surge in women's participation - 15 key highlights",
+   "published": "Tue, 22 Dec 2026 11:56:00 GMT",
+   "snippet": "India's maritime sector witnessed significant progress in 2026, with port expansion, shipbuilding investments, global ship-recycling leadership and growing women's participation, according to the ...",
+   "url": "https://www.msn.com/en-in/news/other/year-ender-2026-indias-maritime-transformation-rs-22-lakh-crore-fleet-acquisition-plan-340-surge-in-womens-participation-15-key-highlights/ar-AA2k7vQv"
+  },
+  {
+   "source": "DD News",
+   "title": "MoPSW year-end review 2026: Major ports handle record 915.17 MT cargo; inland waterways movement rises to 218 MT",
+   "published": "Tue, 22 Dec 2026 05:04:00 GMT",
+   "snippet": "India’s maritime sector recorded significant progress in 2026, with major ports handling 915.17 million tonnes (MT) of cargo, inland waterways cargo movement reaching 218 MT and the country’s share in ...",
+   "url": "https://ddnews.gov.in/en/mopsw-year-end-review-2026-major-ports-handle-record-915-17-mt-cargo-inland-waterways-movement-rises-to-218-mt/"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Chennai Port‑Maduravoyal corridor delayed to March 2029",
+   "outlets": [
+    "BusinessLine",
+    "The Hindu BusinessLine",
+    "Urban Acres"
+   ]
+  },
+  {
+   "fact": "Delays caused by land acquisition, statutory clearances and contractor constraints",
+   "outlets": [
+    "BusinessLine",
+    "The Hindu BusinessLine"
+   ]
+  },
+  {
+   "fact": "Nearly 40 national highway projects in Tamil Nadu delayed, covering 719 km",
+   "outlets": [
+    "BusinessLine",
+    "The Times of India",
+    "The Hindu BusinessLine"
+   ]
+  },
+  {
+   "fact": "Total investment of delayed projects is ₹35,396 crore",
+   "outlets": [
+    "BusinessLine",
+    "The Hindu BusinessLine"
+   ]
+  }
+ ],
+ "created": "2026-12-24T10:16:03.163977+05:30"
+}
