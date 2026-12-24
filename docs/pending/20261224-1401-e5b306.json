@@ -1,0 +1,123 @@
+{
+ "id": "20261224-1401-e5b306",
+ "title": "Tamil Nadu CM Vijay inaugurates two hostel buildings on Government Dental College premises",
+ "category": "Tamil Nadu",
+ "score": 84,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.8h old",
+  "Google News tn_hindu: 1+ outlets, 0.8h old"
+ ],
+ "caption": "CM Vijay inaugurated two new hostel buildings at the Government Dental College in Chennai, providing accommodation for 990 medical and dental students.\n\nThe facilities address the long‑standing housing shortage for aspiring doctors, helping them focus on studies without commuting hassles.\n\nWhat impact will better student housing have on healthcare education in the state?\nSources: The Hindu, Hindustan Times, LiveChennai\n#trendwala #TamilNadu #Chennai #DentalCollege #StudentHostels #Education #CMVijay #HealthCare #Youth #India",
+ "image": "docs/cards/20261224-1401-e5b306.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "24 Dec 2026",
+  "sticker_label": "New student hostels",
+  "sticker_value": "990",
+  "headline": "[Hostels] CM Vijay opens new student housing",
+  "context": "Two new hostel blocks, housing 990 medical and dental students, were inaugurated at Chennai’s Government Dental College by CM Vijay.",
+  "take": "Boosting student welfare, the CM’s launch eases housing crunch for future doctors.",
+  "sources": "The Hindu, Hindustan Times, LiveChennai",
+  "caption": "CM Vijay inaugurated two new hostel buildings at the Government Dental College in Chennai, providing accommodation for 990 medical and dental students.\n\nThe facilities address the long‑standing housing shortage for aspiring doctors, helping them focus on studies without commuting hassles.\n\nWhat impact will better student housing have on healthcare education in the state?\nSources: The Hindu, Hindustan Times, LiveChennai\n#trendwala #TamilNadu #Chennai #DentalCollege #StudentHostels #Education #CMVijay #HealthCare #Youth #India",
+  "image_prompt": "A press photographer captures the newly built hostel blocks at Government Dental College, Chennai, with the building façade in the upper‑middle of the frame, early morning natural light, distant silhouettes of students walking, the chief minister seen from behind as a small figure, no logos or flags visible.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – the state chief minister has opened two brand‑new hostel blocks at the Government Dental College. The buildings will house nine hundred ninety medical and dental students, easing the housing crunch. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "CM Vijay inaugurated two hostel buildings at Government Dental College",
+    "outlets": [
+     "The Hindu",
+     "Hindustan Times",
+     "LiveChennai"
+    ]
+   },
+   {
+    "fact": "The hostels will accommodate 990 medical and dental students",
+    "outlets": [
+     "The Hindu",
+     "Hindustan Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261224-1401-e5b306.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Hindustan Times",
+   "title": "CM Vijay opens hostel buildings for 990 medical, dental students | Hindustan Times",
+   "published": "Thu, 24 Dec 2026 08:27:11 GMT",
+   "snippet": "CM Vijay opens hostel buildings for 990 medical, dental students | Hindustan Times Hindustan Times"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Tamil Nadu CM Vijay inaugurates two hostel buildings on Government Dental College premises",
+   "published": "Thu, 24 Dec 2026 07:45:27 GMT",
+   "snippet": "Tamil Nadu CM Vijay inaugurates two hostel buildings on Government Dental College premises The Hindu"
+  },
+  {
+   "source": "LiveChennai",
+   "title": "Chennai Government Dental College Gets New Student Hostels; CM Joseph Vijay to Inaugurate Buildings",
+   "published": "Thu, 24 Dec 2026 06:29:49 GMT",
+   "snippet": "Chennai Government Dental College Gets New Student Hostels; CM Joseph Vijay to Inaugurate Buildings LiveChennai"
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "Spider found in dal served at Gujarat's Jamnagar government hostel, kitchen shut",
+   "published": "Wed, 23 Dec 2026 12:58:00 GMT",
+   "snippet": "A government boys' hostel in Jamnagar has been ordered to shut its kitchen after a spider was allegedly found in dal served to students. An inspection revealed spiders, webs, poor hygiene and missing ...",
+   "url": "https://www.msn.com/en-in/news/other/spider-found-in-dal-served-at-gujarats-jamnagar-government-hostel-kitchen-shut/ar-AA2kdBlu"
+  },
+  {
+   "source": "NDTV on MSN",
+   "title": "Gujarat Students Hostel Kitchen Shut After Insects Found In Food",
+   "published": "Wed, 23 Dec 2026 10:26:35 GMT",
+   "snippet": "The incident took place at the Government Adivasi Kumar Chhatralaya in Jamnagar, where serious questions have been raised over food quality ...",
+   "url": "https://www.msn.com/en-in/news/other/gujarat-students-hostel-kitchen-shut-after-insects-found-in-food/ar-AA2kdf0r"
+  },
+  {
+   "source": "Careers360 News",
+   "title": "NEET PG Counselling: Govt medical colleges adding 2,498 MD, MS seats over 4 years",
+   "published": "Wed, 23 Dec 2026 05:09:00 GMT",
+   "snippet": "md ms, pg medicine, medical college, good medical colleges, top medical colleges, neet colleges, neet pg counselling, neet pg, mcc neet pg, neetpg, neet pg counselling schedule, nbems neet pg, mcc ...",
+   "url": "https://news.careers360.com/neet-pg-counselling-2026-govt-medical-colleges-add-2498-md-ms-seats-4-years-nmc-mbbs-mcc-approval-cost-health-ministry-rajya-sabha"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "CM Vijay inaugurated two hostel buildings at Government Dental College",
+   "outlets": [
+    "The Hindu",
+    "Hindustan Times",
+    "LiveChennai"
+   ]
+  },
+  {
+   "fact": "The hostels will accommodate 990 medical and dental students",
+   "outlets": [
+    "The Hindu",
+    "Hindustan Times"
+   ]
+  }
+ ],
+ "created": "2026-12-24T14:01:22.599321+05:30"
+}
