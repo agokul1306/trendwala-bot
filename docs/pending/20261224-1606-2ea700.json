@@ -25,7 +25,7 @@
   "image_prompt": "A dimly lit cinema hall entrance at night, with a marquee showing the film title in Tamil script; silhouettes of a crowd walking past, a vintage film projector visible in the background, natural street lighting, shallow depth of field, main focus on the marquee in the upper middle of the frame.",
   "focus_y": 0.45,
   "mood": "upbeat",
-  "voiceover": "Big news from Chennai’s film scene – Jiiva’s new movie Thagappan opens today, a sentimental family drama about a father’s fight to see his son. Follow Trendwala for more.",
+  "voiceover": "Jiiva’s new movie Thagappan, a sentimental family drama about a father’s fight to see his son. Follow Trendwala for more.",
   "template": "poster",
   "score": {},
   "poster": {
@@ -54,13 +54,11 @@
  "reel": "docs/reels/20261224-1606-2ea700.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The voiceover states that the movie 'opens today' and references 'Chennai's film scene', neither of which is supported by the evidence."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "The Hindu",
