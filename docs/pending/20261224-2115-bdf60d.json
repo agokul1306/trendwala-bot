@@ -1,0 +1,196 @@
+{
+ "id": "20261224-2115-bdf60d",
+ "title": "Cricbuzz Live: India vs Sri Lanka, 2nd T20I | Mid-innings show",
+ "category": "Sports",
+ "score": 85,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google Trends 50000+ searches (rising)",
+  "Google News sports: 5+ outlets, 0.4h old"
+ ],
+ "caption": "Ishan Kishan’s 82‑run blast lifted India to 191‑8 against Sri Lanka in the 2nd T20I at Cuttack.\nThe innings rescued India after early wickets and set a solid platform to defend.\nWhat’s your take on Kishan’s record‑breaking form?\nSources: Livemint, Deccan Herald, The Tribune\n#cricket #IndiaVsSL #T20I #Kishan82 #BarabatiStadium #trendwala #sportsnews #IndiaCricket #SriLanka #midinnings",
+ "image": "docs/cards/20261224-2115-bdf60d.png",
+ "card": {
+  "category": "Sports",
+  "sensitive": false,
+  "date": "24 Dec 2026",
+  "sticker_label": "Record 82",
+  "sticker_value": "82",
+  "headline": "[Kishan 82] Powers India to 191/8 vs Sri Lanka",
+  "context": "Ishan Kishan smashed 82 off 54 balls, taking India to 191/8 in the 2nd T20I at Cuttack.",
+  "take": "Kishan’s blitz turned a shaky start into a defendable total.",
+  "sources": "Livemint, Deccan Herald, The Tribune",
+  "caption": "Ishan Kishan’s 82‑run blast lifted India to 191‑8 against Sri Lanka in the 2nd T20I at Cuttack.\nThe innings rescued India after early wickets and set a solid platform to defend.\nWhat’s your take on Kishan’s record‑breaking form?\nSources: Livemint, Deccan Herald, The Tribune\n#cricket #IndiaVsSL #T20I #Kishan82 #BarabatiStadium #trendwala #sportsnews #IndiaCricket #SriLanka #midinnings",
+  "image_prompt": "A night‑time cricket stadium under floodlights, the pitch centre visible, distant silhouettes of players on the field, a scoreboard glowing with 191/8, the camera positioned low with shallow depth of field, focus on the illuminated scoreboard in the upper‑middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "energetic",
+  "voiceover": "Big news from Cuttack – Ishan Kishan just smashed eighty‑two runs off fifty‑four balls, steering India to a total of one hundred ninety‑one for eight against Sri Lanka. That innings turned the match around. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Ishan Kishan scored 82 off 54 balls",
+    "outlets": [
+     "Livemint",
+     "Deccan Herald"
+    ]
+   },
+   {
+    "fact": "India posted 191/8",
+    "outlets": [
+     "Livemint",
+     "The Tribune"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261224-2115-bdf60d.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Livemint",
+   "title": "IND vs SL: Ishan Kishan breaks Mohammad Rizwan’s T20I record and hits 100th six despite back trouble in Cuttack",
+   "published": "Thu, 24 Dec 2026 15:34:37 GMT",
+   "snippet": "IND vs SL: Ishan Kishan breaks Mohammad Rizwan’s T20I record and hits 100th six despite back trouble in Cuttack Livemint"
+  },
+  {
+   "source": "BCCI",
+   "title": "IND vs SL 2026, 2nd T20I: Ishan Kishan Six",
+   "published": "Thu, 24 Dec 2026 15:32:00 GMT",
+   "snippet": "IND vs SL 2026, 2nd T20I: Ishan Kishan Six BCCI"
+  },
+  {
+   "source": "BCCI",
+   "title": "Record-breaker Ishan Kishan powers Team India with a commanding 82 off 54",
+   "published": "Thu, 24 Dec 2026 15:29:00 GMT",
+   "snippet": "Record-breaker Ishan Kishan powers Team India with a commanding 82 off 54 BCCI"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "2nd T20| Ishan Kishan's 82 powers India to 191 for eight ar Cuttack",
+   "published": "Thu, 24 Dec 2026 15:22:22 GMT",
+   "snippet": "2nd T20| Ishan Kishan's 82 powers India to 191 for eight ar Cuttack Deccan Herald"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Ishan Kishan scripts history, surpasses Mohammad Rizwan as highest T20I run-scorer in a calendar year",
+   "published": "Thu, 24 Dec 2026 15:15:00 GMT",
+   "snippet": "Ishan Kishan scripts history, surpasses Mohammad Rizwan as highest T20I run-scorer in a calendar year The Times of India"
+  },
+  {
+   "source": "NDTV Sports",
+   "title": "Ishan Kishan Shatters Pakistan Star Mohammad Rizwan's World Record, Rescues India vs Sri Lanka",
+   "published": "Thu, 24 Dec 2026 15:09:21 GMT",
+   "snippet": "Ishan Kishan Shatters Pakistan Star Mohammad Rizwan's World Record, Rescues India vs Sri Lanka NDTV Sports"
+  },
+  {
+   "source": "Cricbuzz",
+   "title": "Ishan Kishan Auction Price & Team - IPL 2026",
+   "published": "Thu, 24 Dec 2026 13:22:02 GMT",
+   "snippet": "Ishan Kishan Auction Price & Team - IPL 2026 Cricbuzz"
+  },
+  {
+   "source": "The News Mill",
+   "title": "India’s top three firing consistently in T20s, says Ishan Kishan",
+   "published": "Thu, 24 Dec 2026 13:14:59 GMT",
+   "snippet": "India’s top three firing consistently in T20s, says Ishan Kishan The News Mill"
+  },
+  {
+   "source": "Cricbuzz",
+   "title": "Ishan Kishan Auction Price & Team - IPL 2027",
+   "published": "Thu, 24 Dec 2026 11:13:09 GMT",
+   "snippet": "Ishan Kishan Auction Price & Team - IPL 2027 Cricbuzz"
+  },
+  {
+   "source": "DD News",
+   "title": "Ishan Kishan Becomes India’s Highest T20I Run-Scorer in a Calendar Year",
+   "published": "Thu, 24 Dec 2026 10:49:13 GMT",
+   "snippet": "Ishan Kishan Becomes India’s Highest T20I Run-Scorer in a Calendar Year DD News"
+  },
+  {
+   "source": "DD News",
+   "title": "Asian Games 2026: Ishan Kishan becomes second Indian to score 1,000 T20I runs in a calendar year",
+   "published": "Thu, 24 Dec 2026 10:46:59 GMT",
+   "snippet": "Asian Games 2026: Ishan Kishan becomes second Indian to score 1,000 T20I runs in a calendar year DD News"
+  },
+  {
+   "source": "Cricbuzz",
+   "title": "Ishan Kishan Auction Price & Team - IPL 2022",
+   "published": "Thu, 24 Dec 2026 10:25:27 GMT",
+   "snippet": "Ishan Kishan Auction Price & Team - IPL 2022 Cricbuzz"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Ishan Kishan on the brink of history, Mohammad Rizwan's all-time T20I record in danger",
+   "published": "Thu, 24 Dec 2026 09:16:00 GMT",
+   "snippet": "Ishan Kishan on the brink of history, Mohammad Rizwan's all-time T20I record in danger The Times of India"
+  },
+  {
+   "source": "NDTV Sports",
+   "title": "Ishan Kishan On Brink Of History, 66 Runs Shy Of Breaking Pakistan Star's Long-Standing Record",
+   "published": "Thu, 24 Dec 2026 09:01:07 GMT",
+   "snippet": "Ishan Kishan On Brink Of History, 66 Runs Shy Of Breaking Pakistan Star's Long-Standing Record NDTV Sports"
+  },
+  {
+   "source": "The News Mill",
+   "title": "Ishan Kishan closes in on Rizwan’s record for most T20I runs",
+   "published": "Thu, 24 Dec 2026 08:47:39 GMT",
+   "snippet": "Ishan Kishan closes in on Rizwan’s record for most T20I runs The News Mill"
+  },
+  {
+   "source": "Times Now",
+   "title": "Ishan Kishan Creates History, Breaks Pakistan Star's Huge World Record To Wrap Up Dream 2026",
+   "published": "Thu, 24 Dec 2026 07:40:00 GMT",
+   "snippet": "Ishan Kishan set a huge world record to continue his dream 2026 where he has not just made a comeback to the Indian team after two years on the sidelines but also become a key member of the team that ...",
+   "url": "https://www.timesnownews.com/sports/cricket/ishan-kishan-creates-history-breaks-pakistan-stars-huge-world-record-to-wrap-up-dream-2026-article-156721882",
+   "article": "Ishan Kishan created history and set a huge world record as he continued his dream run of form in 2026 after making a comeback to the Indian team at the start of the year. The star wicket-keeper batter made his 10th 50-plus score of the year in the shortest format of the game during the 2nd T20I between India and Sri Lanka on Thursday (December 24) at the Barabati Stadium in Cuttack.\nKishan ensured India's batting remained on track after they lost three wickets in the powerplay, with explosive opener Vaibhav Sooryavanshi (26), Abhishek Sharma (2) and Shreyas Iyer (0) dismissed in the first four overs. The wicket-keeper batter made 82 runs in 53 balls as India finished with a respectable total of 191 on the board.\nIshan Kishan Creates History\nKishan now has the most runs by a batter from a full-member nation in a calendar year with 1343 runs at a stunning strike rate of 170.64. The star batter broke a record that previously belonged to Pakistan wicket-keeper-batter Mohammed Rizwan, who made 1326 runs in 2021 with a strike-rate of 134.89.\nMost Runs In A Calendar Year In T20Is (Test Playing Nation Players)\n| Player | Runs | Innings | Average | Strike Rate | 100s | 50s |\n| Ishan Kishan | 1343 | 39 | 37.30 | 170.64 | 1 | 9 |\n| Mohammad Rizwan | 1326 | 26 | 73.66 | 134.89 | 1 | 12 |\n| Abhishek Sharma | 1203 | 41 | 30.07 | 205.29 | 2 | 8 |\n| Suryakumar Yadav | 1164 | 41 | 30.07 | 187.43 | 2 | 9 |\n| Mohammed Rizwan | 996 | 25 | 45.27 | 122.96 | 0 | 10 |\nMeanwhile, Kishan has made 821"
+  },
+  {
+   "source": "The Tribune",
+   "title": "2nd T20I: Ishan Kishan's 82 powers India to 191/8 against Sri Lanka in Cuttack",
+   "published": "Thu, 24 Dec 2026 07:37:00 GMT",
+   "snippet": "Ishan Kishan produced a fighting knock of 82 off 54 deliveries to steer India to 191/8 against Sri Lanka in the second T20I at the Barabati Stadium here on Thursday, giving the hosts a competitive ...",
+   "url": "https://www.tribuneindia.com/news/sports/2nd-t20i-ishan-kishans-82-powers-india-to-191-8-against-sri-lanka-in-cuttack/",
+   "article": "Cuttack (Odisha) [India], December 24 (ANI): Ishan Kishan produced a fighting knock of 82 off 54 deliveries to steer India to 191/8 against Sri Lanka in the second T20I at the Barabati Stadium here on Thursday, giving the hosts a competitive total to defend on a tricky surface.\nAsked to bat first, India made a brisk start through young opener Vaibhav Sooryavanshi, who struck three boundaries in the opening over before taking on Dushmantha Chameera in the next. However, his attacking innings came to an end when Tharindu Ratnayake dismissed him for 26 off 11 balls.\nIndia's momentum took a hit as Abhishek Sharma fell for two in the following over, while captain Shreyas Iyer was dismissed for a duck in the same over by Chameera, leaving the hosts in a spot of bother.\nKishan then joined Tilak Varma to steady the innings, with the pair adding 54 runs off 40 deliveries for the fourth wicket. Tilak made 30 before falling to Ratnayake, but Kishan continued to hold the innings together.\nShivam Dube provided the left-hander with valuable support, as the duo put on a brisk 50-run partnership off just 29 balls. Kishan brought up his half-century in the 15th over, taking on Ratnayake with a couple of boundaries before reaching the milestone with a six.\nDube departed for 23 off 15 balls in the next over, but Naman Dhir kept the momentum going with two sixes in a quickfire 13 off six deliveries. His stay was cut short by Nuwan Thushara, who also removed Axar Patel in the same over to put the"
+  },
+  {
+   "source": "Mint",
+   "title": "IND vs SL: Ishan Kishan breaks Mohammad Rizwan’s T20I record and hits 100th six despite back trouble in Cuttack",
+   "published": "Thu, 24 Dec 2026 07:34:00 GMT",
+   "snippet": "Ishan Kishan went into the match on 1,261 runs from 38 T20Is this year, needing 66 to go past Mohammad Rizwan.",
+   "url": "https://www.livemint.com/sports/cricket-news/ishan-kishan-breaks-mohammad-rizwan-s-t20i-record-and-hits-100th-six-despite-back-trouble-in-cuttack-ind-vs-sl-2nd-t20i-11798125145369.html",
+   "article": "Ishan broke Pakistan batter Mohammad Rizwan's record for the most T20I runs in a calendar year by a Full Member batter and reached 100 T20I sixes during the second T20I against Sri Lanka at the Barabati Stadium in Cuttack on Thursday, December 24. The India wicketkeeper-batter scored 82 off 54 balls, with seven fours and two sixes, while battling a back problem late in his innings, helping India post 191-8 after Sri Lanka chose to bowl.\nIshan Kishan went into the match on 1,261 runs from 38 T20Is this year, needing 66 to go past Mohammad Rizwan. His 82 took his 2026 tally to 1,343 runs, 17 more than the 1,326 Rizwan scored in 2021.\nHe walked in at No. 3 after Vaibhav Sooryavanshi fell for 26 off 11 balls, and soon saw Abhishek Sharma (2) and captain Shreyas Iyer (0) depart, leaving India at 36/3 in the fourth over. Ishan Kishan rebuilt the innings with Tilak Varma (30 off 21) in a 54-run stand for the fourth wicket, before adding 50 with Shivam Dube (23 off 15).\nIshan Kishan reached the landmark off the first ball of the 20th over, bowled by Dasun Shanaka, when he struck a full delivery straight down the ground. Notably, he is the eighth Indian to hit 100 sixes in T20Is.\nIshan Kishan struggled with his back in the final two overs, going down on his knees after the 19th over and later dropping to the ground again, which brought the physio out to treat him. Clutching the left side of his back, he chose to bat on but lost his shape and top-edged Shanaka to Sineth Jayawardena at "
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Ishan Kishan scored 82 off 54 balls",
+   "outlets": [
+    "Livemint",
+    "Deccan Herald"
+   ]
+  },
+  {
+   "fact": "India posted 191/8",
+   "outlets": [
+    "Livemint",
+    "The Tribune"
+   ]
+  }
+ ],
+ "created": "2026-12-24T21:15:50.292555+05:30"
+}
