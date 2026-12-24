@@ -9,7 +9,7 @@
   "Google News india_top: 5+ outlets, 0.3h old",
   "Google News world: 5+ outlets, 0.3h old"
  ],
- "caption": "A US‑brokered Christmas ceasefire between Russia and Ukraine started at 11 pm Kyiv time on 24 Dec, after missile and drone attacks killed at least 20 people.\nThe 48‑hour pause aims to give civilians relief and open space for possible prisoner talks, though past holiday truces have been fragile.\nWill both sides honor the truce and extend peace talks?\nSources: Al Jazeera, The Hindu, BBC\n#trendwala #worldnews #Ukraine #Russia #ChristmasCeasefire #Breaking #News #Peace #UkraineWar #Global #2026 #Ceasefire",
+ "caption": "A US‑brokered Christmas ceasefire between Russia and Ukraine started at 11 pm Kyiv time on 23 Dec, after missile and drone attacks killed at least 20 people.\nThe 48‑hour pause aims to give civilians relief and open space for possible prisoner talks, though past holiday truces have been fragile.\nWill both sides honor the truce and extend peace talks?\nSources: Al Jazeera, The Hindu, BBC\n#trendwala #worldnews #Ukraine #Russia #ChristmasCeasefire #Breaking #News #Peace #UkraineWar #Global #2026 #Ceasefire",
  "image": "docs/cards/20261224-1745-62373c.png",
  "card": {
   "category": "World",
@@ -18,21 +18,21 @@
   "sticker_label": "Ceasefire hrs",
   "sticker_value": "48h",
   "headline": "[Christmas Ceasefire] begins after deadly strikes",
-  "context": "The US‑brokered truce runs for 48 hours from 11 pm Kyiv time on Dec 24, after missile and drone attacks killed at least 20 people.",
+  "context": "The US‑brokered truce runs for 48 hours from 11 pm Kyiv time on Dec 23, after missile and drone attacks killed at least 20 people.",
   "take": "A brief pause, but history shows such truces rarely hold.",
   "sources": "Al Jazeera, The Hindu, BBC",
-  "caption": "A US‑brokered Christmas ceasefire between Russia and Ukraine started at 11 pm Kyiv time on 24 Dec, after missile and drone attacks killed at least 20 people.\nThe 48‑hour pause aims to give civilians relief and open space for possible prisoner talks, though past holiday truces have been fragile.\nWill both sides honor the truce and extend peace talks?\nSources: Al Jazeera, The Hindu, BBC\n#trendwala #worldnews #Ukraine #Russia #ChristmasCeasefire #Breaking #News #Peace #UkraineWar #Global #2026 #Ceasefire",
+  "caption": "A US‑brokered Christmas ceasefire between Russia and Ukraine started at 11 pm Kyiv time on 23 Dec, after missile and drone attacks killed at least 20 people.\nThe 48‑hour pause aims to give civilians relief and open space for possible prisoner talks, though past holiday truces have been fragile.\nWill both sides honor the truce and extend peace talks?\nSources: Al Jazeera, The Hindu, BBC\n#trendwala #worldnews #Ukraine #Russia #ChristmasCeasefire #Breaking #News #Peace #UkraineWar #Global #2026 #Ceasefire",
   "image_prompt": "A dimly lit street in Kyiv at night, with distant silhouettes of people standing under a faint glow, a banner in the background reading \"Christmas Truce\" in muted letters, snow lightly falling, the focus on the empty road leading into the city center, shot with a 35mm lens, natural light, shallow depth of field.",
   "focus_y": 0.45,
   "mood": "news",
-  "voiceover": "Big news from the frontlines: a US‑brokered Christmas ceasefire has kicked in between Russia and Ukraine. It starts at eleven pm Kyiv time on December twenty‑four, lasting forty‑eight hours, after deadly missile and drone strikes that left at least twenty people dead. Both sides have pledged to hold fire, but history warns these pauses are fragile. Follow Trendwala for more.",
+  "voiceover": "Big news from the frontlines: a US‑brokered Christmas ceasefire has kicked in between Russia and Ukraine. It starts at eleven pm Kyiv time on December twenty‑three, lasting forty‑eight hours, after deadly missile and drone strikes that left at least twenty people dead. Both sides have pledged to hold fire, but history warns these pauses are fragile. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
   "statement": {},
   "facts_checked": [
    {
-    "fact": "Ceasefire began on 24 Dec 2026 at 11 pm Kyiv time",
+    "fact": "Ceasefire began on 23 Dec 2026 at 11 pm Kyiv time",
     "outlets": [
      "Al Jazeera",
      "The Hindu"
@@ -57,13 +57,11 @@
  "reel": "docs/reels/20261224-1745-62373c.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The ceasefire took effect at 11 pm Kyiv time on December 23 (Wednesday), not December 24."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "Al Jazeera",
