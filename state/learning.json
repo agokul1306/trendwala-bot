@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:23:47.145590+05:30",
+ "updated": "2026-12-24T09:23:54.529042+05:30",
  "posts_analysed": 44,
  "category_rank": [
   "Cinema (2 posts)",
@@ -27,7 +27,7 @@
   {
    "name": "Reel",
    "posts": 42,
-   "avg_reach": 77,
+   "avg_reach": 78,
    "avg_value": 78,
    "shares": 13,
    "saves": 0
@@ -119,8 +119,8 @@
   {
    "name": "World",
    "posts": 12,
-   "avg_reach": 57,
-   "avg_value": 57,
+   "avg_reach": 58,
+   "avg_value": 58,
    "shares": 0,
    "saves": 0
   },
@@ -177,8 +177,8 @@
   {
    "name": "21-24",
    "posts": 9,
-   "avg_reach": 49,
-   "avg_value": 49,
+   "avg_reach": 50,
+   "avg_value": 50,
    "shares": 0,
    "saves": 0
   },
