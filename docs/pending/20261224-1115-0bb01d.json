@@ -1,0 +1,202 @@
+{
+ "id": "20261224-1115-0bb01d",
+ "title": "Oracle weighs cutting over 41,000 jobs to shrink workforce below 100,000 amid $95 billion AI bet: Report",
+ "category": "Tamil Nadu",
+ "score": 77,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google Trends 500+ searches (rising)",
+  "Google News tn_tamil: 1+ outlets, 2.0h old",
+  "Google News tn_tamil: 1+ outlets, 3.9h old",
+  "Google News chennai_tamil: 1+ outlets, 0.7h old"
+ ],
+ "caption": "Oracle may cut more than 41,000 jobs to shrink its global workforce below 100,000 as it pours $95 billion into AI projects.\nThe move shows the tech giant is prioritising AI infrastructure over headcount, aiming to boost margins amid heavy debt.\nHow do you think massive AI spending will reshape the job market?\nSources: India Today, Livemint, Economic Times\n#trendwala #Oracle #AI #TechNews #JobCuts #Business #India #Tech #AIInvestment #FutureOfWork",
+ "image": "docs/cards/20261224-1115-0bb01d.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "23 Dec 2026",
+  "sticker_label": "Job cuts",
+  "sticker_value": "41K",
+  "headline": "[Oracle Job Cuts] 41,000 roles at risk",
+  "context": "Oracle plans to trim its workforce by over 41,000 to bring headcount below 100,000 while earmarking $95 billion for AI investments.",
+  "take": "Big AI spend, but a leaner staff – Oracle bets on automation over manpower.",
+  "sources": "India Today, Livemint, Economic Times",
+  "caption": "Oracle may cut more than 41,000 jobs to shrink its global workforce below 100,000 as it pours $95 billion into AI projects.\nThe move shows the tech giant is prioritising AI infrastructure over headcount, aiming to boost margins amid heavy debt.\nHow do you think massive AI spending will reshape the job market?\nSources: India Today, Livemint, Economic Times\n#trendwala #Oracle #AI #TechNews #JobCuts #Business #India #Tech #AIInvestment #FutureOfWork",
+  "image_prompt": "A modern corporate office corridor with rows of empty desks and computers, distant silhouettes of workers seen from behind, soft natural light filtering through large windows, the focus on the vacant workspace in the upper middle of the frame, no logos or identifiable faces.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the tech world – Oracle is planning to cut over forty‑one thousand jobs to bring its workforce under one hundred thousand while spending ninety‑five billion dollars on AI. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Oracle may cut over 41,000 jobs",
+    "outlets": [
+     "India Today",
+     "Livemint",
+     "Economic Times"
+    ]
+   },
+   {
+    "fact": "Oracle is investing $95 billion in AI",
+    "outlets": [
+     "India Today",
+     "Livemint",
+     "Economic Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261224-1115-0bb01d.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Yahoo Finance",
+   "title": "Oracle (ORCL) Stock Fair Value Moves Lower As Analysts Debate AI Cloud Risks",
+   "published": "Thu, 24 Dec 2026 04:20:00 GMT",
+   "snippet": "Oracle (ORCL) Stock Fair Value Moves Lower As Analysts Debate AI Cloud Risks Yahoo Finance"
+  },
+  {
+   "source": "CNBC TV18",
+   "title": "Analysts recommend Titan, Oracle Financial, Cyient; Tata Power, Mphasis among sell calls",
+   "published": "Thu, 24 Dec 2026 03:47:38 GMT",
+   "snippet": "Analysts recommend Titan, Oracle Financial, Cyient; Tata Power, Mphasis among sell calls CNBC TV18"
+  },
+  {
+   "source": "India Today",
+   "title": "Oracle may cut 41,000 jobs while ramping up 95 billion dollars in AI spending: Report",
+   "published": "Thu, 24 Dec 2026 03:28:58 GMT",
+   "snippet": "Oracle may cut 41,000 jobs while ramping up 95 billion dollars in AI spending: Report India Today"
+  },
+  {
+   "source": "News18",
+   "title": "Oracle Layoffs: Why Is Tech Giant Planning To Sack 41,000 More Employees?",
+   "published": "Thu, 24 Dec 2026 03:24:57 GMT",
+   "snippet": "Oracle Layoffs: Why Is Tech Giant Planning To Sack 41,000 More Employees? News18"
+  },
+  {
+   "source": "Mashable India",
+   "title": "Oracle Could Cut 41,000 More Jobs Amid AI Investments And Employee Workload Concerns",
+   "published": "Thu, 24 Dec 2026 03:23:30 GMT",
+   "snippet": "Oracle Could Cut 41,000 More Jobs Amid AI Investments And Employee Workload Concerns Mashable India"
+  },
+  {
+   "source": "NDTV Profit",
+   "title": "Oracle Layoffs: More Job Cuts On Cards Amid AI Gamble? Here's What We Know So Far",
+   "published": "Thu, 24 Dec 2026 01:38:38 GMT",
+   "snippet": "Oracle Layoffs: More Job Cuts On Cards Amid AI Gamble? Here's What We Know So Far NDTV Profit"
+  },
+  {
+   "source": "Oracle Blogs",
+   "title": "What Every Leader Should Know About Quantum Risk to MySQL Data",
+   "published": "Wed, 23 Dec 2026 21:38:18 GMT",
+   "snippet": "What Every Leader Should Know About Quantum Risk to MySQL Data Oracle Blogs"
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "Oracle may cut 41,000 jobs while ramping up 95 billion dollars in AI spending: Report",
+   "published": "Wed, 23 Dec 2026 19:28:58 GMT",
+   "snippet": "Oracle is reportedly weighing over 41,000 job cuts as it targets a workforce below 1 lakh, even as it ramps up AI infrastructure spending with a massive 95-billion-dollar investment plan.",
+   "url": "https://www.msn.com/en-in/money/economy/oracle-may-cut-41-000-jobs-while-ramping-up-95-billion-dollars-in-ai-spending-report/ar-AA2kf6jI"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Oracle layoffs soon? Larry Ellison's $263 billion AI bet sparks fears of 41,000 more job cuts as employees",
+   "published": "Wed, 23 Dec 2026 18:12:39 GMT",
+   "snippet": "Oracle layoffs soon? Larry Ellison's $263 billion AI bet sparks fears of 41,000 more job cuts as employees The Economic Times"
+  },
+  {
+   "source": "ERP Today",
+   "title": "Oracle Now Expects Restructuring to Cost Up to $2.8 Billion, Cites AI Adoption",
+   "published": "Wed, 23 Dec 2026 18:03:26 GMT",
+   "snippet": "Oracle Now Expects Restructuring to Cost Up to $2.8 Billion, Cites AI Adoption ERP Today"
+  },
+  {
+   "source": "CX Today",
+   "title": "CX Suites Compared: Salesforce, Microsoft, Oracle, SAP and Adobe",
+   "published": "Wed, 23 Dec 2026 17:58:46 GMT",
+   "snippet": "CX Suites Compared: Salesforce, Microsoft, Oracle, SAP and Adobe CX Today"
+  },
+  {
+   "source": "Livemint",
+   "title": "Oracle weighs cutting over 41,000 jobs to shrink workforce below 100,000 amid $95 billion AI bet: Report",
+   "published": "Wed, 23 Dec 2026 13:42:13 GMT",
+   "snippet": "Oracle weighs cutting over 41,000 jobs to shrink workforce below 100,000 amid $95 billion AI bet: Report Livemint"
+  },
+  {
+   "source": "Forbes",
+   "title": "Oracle’s Debt-Fueled AI Bets Have Wiped $86 Billion From Larry Ellison’s Fortune In 2026",
+   "published": "Wed, 23 Dec 2026 11:30:00 GMT",
+   "snippet": "Oracle’s Debt-Fueled AI Bets Have Wiped $86 Billion From Larry Ellison’s Fortune In 2026 Forbes"
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "What Has Oracle Stopped Telling Its Shareholders?",
+   "published": "Wed, 23 Dec 2026 09:21:00 GMT",
+   "snippet": "Oracle stock closed at about $118 on Tuesday. That is about 20 times the company's earnings over the past year, close to the S&P 500's 21 times. In September 2025, management made a point of what ...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stopped-telling-shareholders-172009829.html",
+   "article": "Oracle stock closed at about $118 on Tuesday. That is about 20 times the company's earnings over the past year, close to the S&P 500's 21 times. In September 2025, management made a point of what Oracle does not own. On its December 14 call, it emphasized how Oracle pays for the data centers it is building. So how much is Oracle spending, and where is the money coming from?\nOracle Now Stresses How It Funds Its Data Centers\nOn the call for the quarter ended August 2025, management said that \"we do not own the property. We do not own the buildings.\" Management no longer emphasizes that point. On the December call, it put a size on Oracle's spending and set out how it plans to pay for it.\nManagement expects capital spending, the money Oracle puts into equipment and data centers, of $90 billion to $95 billion in the year ending May 2027. It said prepayments from customers, hardware they supply and financing from suppliers will \"reduce, eliminate or shift approximately half\" of the upfront cost of the capacity it plans to add by May 2028.\nFree cash flow, the cash left after capital spending, came to about minus $43 billion over the past year, against a positive $9.5 billion in the twelve months to November 2024. Oracle's debt stood at $173 billion at the end of November 2026.\nSpending on this scale can make a stock swing hard, and anyone who draws on savings to pay bills may have to sell shares after a fall rather than when they choose. Living on your savings? The Trefis Asset Mix"
+  },
+  {
+   "source": "Mint on MSN",
+   "title": "Oracle weighs cutting over 41,000 jobs to shrink workforce below 100,000 amid $95 billion AI bet: report",
+   "published": "Wed, 23 Dec 2026 05:42:13 GMT",
+   "snippet": "Co-CEO Clay Magouyrk has repeatedly told company leaders he could run Oracle’s cloud business with 500 people or fewer ...",
+   "url": "https://www.msn.com/en-in/money/other/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report/ar-AA2kcGkk"
+  },
+  {
+   "source": "People Matters - HR News",
+   "title": "Oracle may cut global workforce below 100,000, putting 41,000 jobs at risk: Report",
+   "published": "Wed, 23 Dec 2026 03:07:53 GMT",
+   "snippet": "Oracle may cut global workforce below 100,000, putting 41,000 jobs at risk: Report People Matters - HR News"
+  },
+  {
+   "source": "24/7 Wall St.",
+   "title": "Oracle’s Co-CEO Says 500 People Could Run Its Cloud. The Company Had 141,000",
+   "published": "Tue, 22 Dec 2026 11:32:00 GMT",
+   "snippet": "Oracle's revenue is surging while its headcount shrinks, and a $90 billion spending plan leaves little room for error. Is the push toward a leaner, AI-heavy company a margin play, or a sign the ...",
+   "url": "https://247wallst.com/investing/2026/12/22/oracles-co-ceo-says-500-people-could-run-its-cloud-the-company-had-141000/",
+   "article": "Oracle’s Co-CEO Says 500 People Could Run Its Cloud. The Company Had 141,000\nOracle (NYSE:ORCL | ORCL Price Prediction) grew cloud infrastructure revenue 146% to $10.0 billion last quarter. One of its two chief executives reportedly thinks a very small team could run that business.\nBusiness Insider reported on Monday, December 21, 2026, that co-CEO Clay Magouyrk has repeatedly told company leaders he could run Oracle’s cloud business with 500 people or fewer. The report cited two people who heard him say it, and Oracle declined to comment.\nThe 500 applies only to the cloud business. The 141,000 was Oracle’s entire full-time workforce as of May 31, 2026, which means it was counted before the September 2026 layoffs.\nSome executives reportedly want the workforce below 100,000. That would mean more than 41,000 fewer jobs than that count, or about 29%, although no timetable or plan has been announced. For shareholders, one question stands out. Would a smaller, AI-heavy Oracle raise margins enough to offset its debt, or do the cuts show strain from the data-center expansion?\nWhere Oracle’s 141,000 Workers Sat\nAbout 49,000 worked in the U.S. and 92,000 worked abroad. Research and development had 43,000 people, services 34,000, cloud and software 26,000, sales and marketing 25,000, general and administrative 11,000 and hardware 2,000.\nThe cloud and software line also includes software and leaves out R&D, so the closest cloud comparison is only partial. In September 2026, Oracle liste"
+  },
+  {
+   "source": "WSJ",
+   "title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
+   "published": "Tue, 22 Dec 2026 10:30:00 GMT",
+   "snippet": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same. WSJ"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Oracle may cut over 41,000 jobs",
+   "outlets": [
+    "India Today",
+    "Livemint",
+    "Economic Times"
+   ]
+  },
+  {
+   "fact": "Oracle is investing $95 billion in AI",
+   "outlets": [
+    "India Today",
+    "Livemint",
+    "Economic Times"
+   ]
+  }
+ ],
+ "created": "2026-12-24T11:15:48.375472+05:30"
+}
