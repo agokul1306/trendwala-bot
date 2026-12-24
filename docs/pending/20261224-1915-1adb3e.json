@@ -1,0 +1,188 @@
+{
+ "id": "20261224-1915-1adb3e",
+ "title": "SC stays Madras HC order on removal of encroachments in Chennai’s Kolathur",
+ "category": "Tamil Nadu",
+ "score": 86,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News chennai: 1+ outlets, 0.9h old",
+  "Google News chennai: 1+ outlets, 0.3h old",
+  "Google News tn_hindu: 1+ outlets, 1.8h old"
+ ],
+ "caption": "The Supreme Court has put an interim stay on the Madras High Court order to demolish more than 200 homes in Kolathur’s Bharat Rajiv Gandhi Nagar.\nThe eviction, aimed at clearing encroachments on a 6.7‑acre private plot, has been delayed until at least Jan 6, giving resident families temporary relief.\nWhat do you think should happen to the long‑standing land dispute?\nSources: The Hindu, Urban Acres, News Today\n#trendwala #Chennai #Kolathur #TamilNadu #SupremeCourt #LandDispute #Housing #LegalNews #India #Breaking #News #Stay",
+ "image": "docs/cards/20261224-1915-1adb3e.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "24 Dec 2026",
+  "sticker_label": "Families",
+  "sticker_value": "200+",
+  "headline": "[Kolathur Eviction] SC stays demolition order",
+  "context": "The stay halts removal of over 200 homes on a 6.7‑acre plot in Bharat Rajiv Gandhi Nagar, Kolathur, pending a Jan 6 hearing.",
+  "take": "Legal pause gives thousands a breather, but the land dispute remains unresolved.",
+  "sources": "The Hindu, Urban Acres, News Today",
+  "caption": "The Supreme Court has put an interim stay on the Madras High Court order to demolish more than 200 homes in Kolathur’s Bharat Rajiv Gandhi Nagar.\nThe eviction, aimed at clearing encroachments on a 6.7‑acre private plot, has been delayed until at least Jan 6, giving resident families temporary relief.\nWhat do you think should happen to the long‑standing land dispute?\nSources: The Hindu, Urban Acres, News Today\n#trendwala #Chennai #Kolathur #TamilNadu #SupremeCourt #LandDispute #Housing #LegalNews #India #Breaking #News #Stay",
+  "image_prompt": "A quiet Chennai street in Kolathur with rows of modest houses under soft morning light, police vehicles parked nearby, distant silhouettes of residents watching from behind walls, the street centre positioned in the upper‑middle of the frame, no recognizable faces or logos.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – the Supreme Court has halted the demolition of over two hundred homes in Kolathur. The stay keeps the status quo until a hearing on January six. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "SC stayed HC order to demolish encroachments in Kolathur",
+    "outlets": [
+     "The Hindu",
+     "Urban Acres",
+     "News Today"
+    ]
+   },
+   {
+    "fact": "Over 200 homes/families affected",
+    "outlets": [
+     "Urban Acres",
+     "News Today",
+     "The Hindu"
+    ]
+   },
+   {
+    "fact": "Land size is 6.7 acres",
+    "outlets": [
+     "Urban Acres",
+     "News Today"
+    ]
+   },
+   {
+    "fact": "Stay effective until Jan 6 hearing",
+    "outlets": [
+     "Urban Acres",
+     "News Today"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261224-1915-1adb3e.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "urbanacres.in",
+   "title": "Supreme Court stays Chennai Kolathur eviction order",
+   "published": "Thu, 24 Dec 2026 13:25:39 GMT",
+   "snippet": "Supreme Court stays Chennai Kolathur eviction order urbanacres.in"
+  },
+  {
+   "source": "The News Minute",
+   "title": "Supreme Court stays HC order to demolish 245 houses in Chennai’s Kolathur",
+   "published": "Thu, 24 Dec 2026 13:25:36 GMT",
+   "snippet": "Supreme Court stays HC order to demolish 245 houses in Chennai’s Kolathur The News Minute"
+  },
+  {
+   "source": "ThePrint",
+   "title": "SC stays Madras HC order on removal of encroachments in Chennai’s Kolathur",
+   "published": "Thu, 24 Dec 2026 12:50:07 GMT",
+   "snippet": "SC stays Madras HC order on removal of encroachments in Chennai’s Kolathur ThePrint"
+  },
+  {
+   "source": "News Today",
+   "title": "​SC stays demolition of Kolathur houses",
+   "published": "Thu, 24 Dec 2026 09:21:00 GMT",
+   "snippet": "​SC stays demolition of Kolathur houses News Today"
+  },
+  {
+   "source": "The Chenab Times",
+   "title": "Supreme Court Stays Demolition of Encroached Houses in Chennai’s Kolathur",
+   "published": "Thu, 24 Dec 2026 08:44:22 GMT",
+   "snippet": "Supreme Court Stays Demolition of Encroached Houses in Chennai’s Kolathur The Chenab Times"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Demolition of encroachments in Kolathur: Supreme Court stays Madras High Court order",
+   "published": "Thu, 24 Dec 2026 08:09:06 GMT",
+   "snippet": "Demolition of encroachments in Kolathur: Supreme Court stays Madras High Court order The Hindu"
+  },
+  {
+   "source": "Urban Acres",
+   "title": "Supreme Court pauses Kolathur eviction order affecting 200 homes",
+   "published": "Thu, 24 Dec 2026 05:25:00 GMT",
+   "snippet": "The Supreme Court stayed the Kolathur land dispute eviction order affecting more than 200 homes, with the case listed for January 6.",
+   "url": "https://urbanacres.in/supreme-court-pauses-kolathu-ua7dc6cc85caecdf43/",
+   "article": "The Supreme Court on Thursday stayed a Madras High Court order directing more than 200 houses in Chennai’s Kolathur to be vacated by January 4, putting a temporary hold on any coercive action against the petitioners in the long-running Kolathur land dispute.\nA bench of Justices PS Narasimha and N Kotiswar Singh posted the matter for hearing on January 6. The interim order was passed after residents affected by the proposed removal moved the apex court challenging the Madras High Court’s direction.\nThe dispute concerns about 6.7 acres in Bharat Rajiv Gandhi Nagar, where around 248 families have reportedly lived for 40 to 48 years. The land is claimed by Mir Feroze Ali, a Chennai resident from Ayanavaram, who filed a civil suit in 2007. His claim is based on inherited property and a patta issued in 1986, according to the PTI report.\nThe Madras High Court had directed the vacation of the houses while hearing a petition seeking directions to Tamil Nadu’s home secretary and the commissioner of police to create a special task force and provide police protection for executing a civil decree and removing the alleged encroachments.\nThe High Court had also criticised the state government over alleged non-compliance with a 2023 Supreme Court order concerning the clearing of encroachments in Kolathur. It had warned of imposing President’s rule in the state and described the situation as a complete breakdown of law and order, PTI reported.\nThe Supreme Court’s stay means the petitioners ar"
+  },
+  {
+   "source": "News Today",
+   "title": "SC stays demolition of Kolathur houses",
+   "published": "Thu, 24 Dec 2026 01:20:00 GMT",
+   "snippet": "The Supreme Court on Thursday granted an interim stay on the demolition of houses built on encroached private land in Bharat Rajiv Gandhi Nagar in Chennai’s Kolathur, offering temporary relief to ...",
+   "url": "https://newstodaynet.com/2026/12/24/sc-stays-demolition-of-kolathur-houses/",
+   "article": "New Delhi / Chennai, Dec 24:\nThe Supreme Court on Thursday granted an interim stay on the demolition of houses built on encroached private land in Bharat Rajiv Gandhi Nagar in Chennai’s Kolathur, offering temporary relief to residents until January 6.\nMore than 200 families have reportedly been residing for the past 40 years on the 6.7-acre private plot owned by Ayanavaram resident Mir Feroze Ali, who filed a civil suit in 2007 seeking removal of the encroachments.\nA Chennai civil court ordered the eviction in 2023, following which Ali approached the Madras High Court seeking execution of the order and restoration of possession.\nWhile hearing the matter, the High Court had questioned whether President’s Rule under Article 356 of the Constitution should be imposed if the law-and-order situation in Tamil Nadu had deteriorated to the extent that court orders could not be enforced, and directed authorities to clear the encroachments on a daily basis by January 4.\nChallenging the High Court directive, a petitioner identified as Ashok Rajkumar moved the Supreme Court. Hearing the appeal, a special vacation bench headed by Justice P.S. Narasimha ordered that status quo be maintained and barred any demolition activity until the next hearing scheduled for January 6."
+  },
+  {
+   "source": "DT Next",
+   "title": "Supreme Court stays demolition of Kolathur encroachments",
+   "published": "Wed, 23 Dec 2026 23:20:00 GMT",
+   "snippet": "CHENNAI: The Supreme Court has issued an interim stay on the removal of encroachments in Bharat Rajiv Gandhi Nagar, Kolathur, according to a Daily Thanthi repor ...",
+   "url": "https://www.dtnext.in/news/chennai/supreme-court-stays-demolition-of-encroached-houses-in-kolathur",
+   "article": "CHENNAI: The Supreme Court has issued an interim stay on the removal of encroachments in Bharat Rajiv Gandhi Nagar, Kolathur, according to a Daily Thanthi report.\nThe Madras High Court had earlier ordered the removal of the encroachments by January 4.\nBharat Rajiv Gandhi, Kolathur, is where 248 families have been living on a 6.7-acre plot for the past 40 years.\nThe land dispute dates back to 2007, when a case was filed in a Chennai civil court claiming that the land belonged to Mir Feroz Ali of Ayanavaram.\nIn 2023, the court ruled in favour of Feroz Ali and ordered the removal of the encroachments. The Supreme Court had also upheld the order, following which steps were initiated to clear the houses.\nHowever, residents objected to the move. Subsequently, Feroz Ali approached the Madras High Court seeking police protection to remove the encroachments in accordance with the court order and take possession of the land.\nWhen the matter came up before Justice Lakshmi Narayanan, the State government sought time to respond. The judge declined the request and questioned why the police would not cooperate in implementing the court's order, and whether they would provide protection to those violating the law.\nThe High Court then directed that the encroachments be removed by January 4. The Supreme Court has now imposed an interim stay on the demolition.\nGreater Chennai Corporation has arranged alternative accommodation and transit support for families affected by the removal of encroachm"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "SC stays Madras HC order on removal of encroachments in Chennai's Kolathur",
+   "published": "Wed, 23 Dec 2026 20:38:00 GMT",
+   "snippet": "New Delhi, Dec 24 (PTI) The Supreme Court on Thursday imposed an interim stay on an order of the Madras High Court which directed vacation of over 200 houses on a disputed parcel of land in Chennai's ...",
+   "url": "https://www.msn.com/en-in/news/other/sc-stays-madras-hc-order-on-removal-of-encroachments-in-chennais-kolathur/ar-AA2kgFQ3"
+  },
+  {
+   "source": "DT Next",
+   "title": "Eviction-hit Kolathur families offered free stay at Manali or rental aid: GCC",
+   "published": "Wed, 23 Dec 2026 16:12:53 GMT",
+   "snippet": "Eviction-hit Kolathur families offered free stay at Manali or rental aid: GCC DT Next"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "SC stayed HC order to demolish encroachments in Kolathur",
+   "outlets": [
+    "The Hindu",
+    "Urban Acres",
+    "News Today"
+   ]
+  },
+  {
+   "fact": "Over 200 homes/families affected",
+   "outlets": [
+    "Urban Acres",
+    "News Today",
+    "The Hindu"
+   ]
+  },
+  {
+   "fact": "Land size is 6.7 acres",
+   "outlets": [
+    "Urban Acres",
+    "News Today"
+   ]
+  },
+  {
+   "fact": "Stay effective until Jan 6 hearing",
+   "outlets": [
+    "Urban Acres",
+    "News Today"
+   ]
+  }
+ ],
+ "created": "2026-12-24T19:15:45.306917+05:30"
+}
