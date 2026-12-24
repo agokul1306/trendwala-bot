@@ -9,7 +9,7 @@
   "Google News tamil_nadu: 1+ outlets, 0.7h old",
   "Google News tn_hindu: 1+ outlets, 0.7h old"
  ],
- "caption": "Four Tamil Nadu deep‑tech startups have secured Centre funding under the RDI Scheme.\nThe grants are part of a ₹1,214 cr package for 23 projects, aimed at building AI, robotics and energy‑storage capabilities and reducing import dependence.\nWhat breakthrough do you think these startups will bring to India’s tech landscape?\nSources: The Hindu, NewsBytes, Indian Express\n#trendwala #TamilNadu #TechNews #DeepTech #RDI #Innovation #AI #Robotics #EnergyStorage #Startup #IndiaTech",
+ "caption": "Four Tamil Nadu deep‑tech startups have secured Centre funding under the RDI Scheme.\nThe funding support is part of a ₹1,214 cr package for 23 projects, aimed at building AI, robotics and energy‑storage capabilities and reducing import dependence.\nWhat breakthrough do you think these startups will bring to India’s tech landscape?\nSources: The Hindu, NewsBytes, Indian Express\n#trendwala #TamilNadu #TechNews #DeepTech #RDI #Innovation #AI #Robotics #EnergyStorage #Startup #IndiaTech",
  "image": "docs/cards/20261224-2200-ee0076.png",
  "card": {
   "category": "Tamil Nadu",
@@ -21,11 +21,11 @@
   "context": "The Centre approved funding under the RDI Scheme for four Tamil Nadu deep‑tech startups, part of a ₹1,214 cr allocation to 23 projects nationwide.",
   "take": "Boost for local tech: Chennai firms join national push for AI, robotics and clean energy.",
   "sources": "The Hindu, NewsBytes, Indian Express",
-  "caption": "Four Tamil Nadu deep‑tech startups have secured Centre funding under the RDI Scheme.\nThe grants are part of a ₹1,214 cr package for 23 projects, aimed at building AI, robotics and energy‑storage capabilities and reducing import dependence.\nWhat breakthrough do you think these startups will bring to India’s tech landscape?\nSources: The Hindu, NewsBytes, Indian Express\n#trendwala #TamilNadu #TechNews #DeepTech #RDI #Innovation #AI #Robotics #EnergyStorage #Startup #IndiaTech",
+  "caption": "Four Tamil Nadu deep‑tech startups have secured Centre funding under the RDI Scheme.\nThe funding support is part of a ₹1,214 cr package for 23 projects, aimed at building AI, robotics and energy‑storage capabilities and reducing import dependence.\nWhat breakthrough do you think these startups will bring to India’s tech landscape?\nSources: The Hindu, NewsBytes, Indian Express\n#trendwala #TamilNadu #TechNews #DeepTech #RDI #Innovation #AI #Robotics #EnergyStorage #Startup #IndiaTech",
   "image_prompt": "A press‑photographer captures a government funding ceremony in a modern conference hall, with distant silhouettes of officials standing behind a podium, a banner reading “RDI Scheme” blurred in the background. The focus is on a table with documents and a symbolic model of a robot, shot in natural light with shallow depth of field, subject positioned in the upper‑middle of the frame.",
   "focus_y": 0.45,
   "mood": "news",
-  "voiceover": "Big news from Chennai – four local deep‑tech startups have just won Centre funding under the RDI Scheme. The grants are part of a 1,214‑crore programme to push AI, robotics and clean energy. Follow Trendwala for more.",
+  "voiceover": "Big news from Tamil Nadu – three Chennai‑based and one from elsewhere in the state have just won Centre funding under the RDI Scheme. The funding support is part of a ₹1,214‑crore programme to push AI, robotics and clean energy. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
@@ -50,14 +50,11 @@
  "reel": "docs/reels/20261224-2200-ee0076.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "Voiceover incorrectly states that all four deep-tech startups are from Chennai; evidence states three are from Chennai and one is from another part of Tamil Nadu.",
-   "Voiceover describes the funding as 'grants', whereas evidence states the RDI Fund provides funding support as soft loans."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "NewsBytes",
