@@ -24,7 +24,7 @@
   "image_prompt": "A bright jewellery shop interior with gold bars and scales on a polished counter, a city skyline visible through a large window in the background; natural light, shallow depth of field, the gold display centered in the upper‑middle of the frame, distant silhouettes of shoppers from behind.",
   "focus_y": 0.4,
   "mood": "news",
-  "voiceover": "Big news from Tamil Nadu: gold prices jumped today. 22‑carat gold is now eleven thousand seven hundred twenty rupees per gram, up eighty rupees. Follow Trendwala for more.",
+  "voiceover": "Gold prices jumped today. 22‑carat gold is now eleven thousand seven hundred twenty rupees per gram, up eighty rupees. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
@@ -49,13 +49,11 @@
  "reel": "docs/reels/20261224-2015-ba338b.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "Voiceover frames the update as 'Big news from Tamil Nadu' and attributes the ₹11,720 rate to it, but the evidence states ₹11,720 is the all-India rate, whereas the rate in Coimbatore (Tamil Nadu) was ₹11,640."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "APAC Media",
