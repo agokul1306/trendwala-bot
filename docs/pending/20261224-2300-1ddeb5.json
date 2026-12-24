@@ -1,0 +1,160 @@
+{
+ "id": "20261224-2300-1ddeb5",
+ "title": "Madras High Court orders forensic audit of seven T.N. temples",
+ "category": "Tamil Nadu",
+ "score": 74,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 0.2h old"
+ ],
+ "caption": "Madras High Court has ordered a forensic audit of seven prominent Tamil Nadu temples, appointing a retired‑judge‑led supervisory committee.\nThis move seeks greater transparency in the HR&CE Department’s handling of temple funds, a long‑standing public concern.\nWhat do you think about auditing religious institutions?\nSources: BusinessLine, The Hindu BusinessLine, The Times of India\n#trendwala #TamilNadu #MadrasHC #TempleAudit #HRCE #Transparency #TamilNews #IndiaNews #LegalNews #Religion #Governance #Chennai #SouthIndia #NewsUpdate",
+ "image": "docs/cards/20261224-2300-1ddeb5.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "24 Dec 2026",
+  "sticker_label": "Forensic audit",
+  "sticker_value": "7",
+  "headline": "[Temple] audit ordered by Madras HC",
+  "context": "The court set up a three‑member panel headed by retired Justice M Sathyanarayanan to scrutinise accounts of seven major temples.",
+  "take": "Audit aims to bring transparency to temple finances.",
+  "sources": "BusinessLine, The Hindu BusinessLine, The Times of India",
+  "caption": "Madras High Court has ordered a forensic audit of seven prominent Tamil Nadu temples, appointing a retired‑judge‑led supervisory committee.\nThis move seeks greater transparency in the HR&CE Department’s handling of temple funds, a long‑standing public concern.\nWhat do you think about auditing religious institutions?\nSources: BusinessLine, The Hindu BusinessLine, The Times of India\n#trendwala #TamilNadu #MadrasHC #TempleAudit #HRCE #Transparency #TamilNews #IndiaNews #LegalNews #Religion #Governance #Chennai #SouthIndia #NewsUpdate",
+  "image_prompt": "A historic Tamil Nadu temple façade at dusk, illuminated by soft floodlights, with the silhouette of a court building in the background; distant figures of officials seen from behind, no faces visible, natural lighting, shallow depth of field, main temple structure centered in upper‑middle of frame",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – the Madras High Court has ordered a forensic audit of seven major temples. A three‑member panel led by retired Justice M Sathyanarayanan will oversee the review of temple finances. Follow Trendwala for more.",
+  "template": "statement",
+  "statement": {
+   "who": "Madras High Court",
+   "point": "ordered a forensic audit of seven major temples via a retired‑judge‑led supervisory committee"
+  },
+  "score": {},
+  "poster": {},
+  "facts_checked": [
+   {
+    "fact": "Madras High Court ordered forensic audit of seven temples",
+    "outlets": [
+     "BusinessLine",
+     "The Hindu BusinessLine"
+    ]
+   },
+   {
+    "fact": "Panel headed by retired Justice M Sathyanarayanan",
+    "outlets": [
+     "The Hindu BusinessLine",
+     "Live Law"
+    ]
+   },
+   {
+    "fact": "Audit covers seven major temples in Tamil Nadu",
+    "outlets": [
+     "BusinessLine",
+     "ETV Bharat"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261224-2300-1ddeb5.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "BusinessLine",
+   "title": "Madras HC orders forensic audit of seven TN temples",
+   "published": "Thu, 24 Dec 2026 16:20:29 GMT",
+   "snippet": "Madras HC orders forensic audit of seven TN temples BusinessLine"
+  },
+  {
+   "source": "Organiser",
+   "title": "Tamil Nadu: Madras HC orders forensic audit of seven major temples, appoints panel headed by retired judge",
+   "published": "Thu, 24 Dec 2026 15:31:59 GMT",
+   "snippet": "Tamil Nadu: Madras HC orders forensic audit of seven major temples, appoints panel headed by retired judge Organiser"
+  },
+  {
+   "source": "Live Law",
+   "title": "'Probably They Have Much To Hide Under The Carpet': Madras High Court Appoints Retired Judge-Led Panel To ...",
+   "published": "Thu, 24 Dec 2026 04:00:30 GMT",
+   "snippet": "'Probably They Have Much To Hide Under The Carpet': Madras High Court Appoints Retired Judge-Led Panel To ... Live Law"
+  },
+  {
+   "source": "The Hindu BusinessLine",
+   "title": "Madras HC orders forensic audit of seven TN temples",
+   "published": "Thu, 24 Dec 2026 01:51:00 GMT",
+   "snippet": "Madras HC orders forensic audit of seven Tamil Nadu temples with a three-member scrutiny panel and special HR&CE department audit.",
+   "url": "https://www.thehindubusinessline.com/news/madras-hc-orders-forensic-audit-of-seven-tn-temples/article71853616.ece",
+   "article": "The Madras High Court has ordered a forensic audit of the accounts of seven prominent temples in Tamil Nadu and directed a special audit of the funds received from these temples and spent by the State’s Hindu Religious and Charitable Endowments (HR&CE) Department.\nA Division Bench of Justices G Jayachandran and E Manoharan, in an order dated December 22, has constituted a three-member supervisory committee headed by retired High Court judge Justice M Sathyanarayanan to oversee the exercise.\nThe seven temples are located in Tiruvannamalai, Samayapuram, Melmalaiyanur, Tiruttani, Tiruchendur, Thiruverkadu and Rameswaram.\nThe Court noted that upon examining the income and expenditure statements of these temples submitted in a sealed cover, it found that a substantial portion of their income went to the HR&CE Department under various heads, including contribution fees, audit fees and pooled funds.\nThe court has thus directed the Principal Accountant General of Tamil Nadu to undertake a special audit of the receipts and expenditure of the department pertaining to these seven temples.\nEach temple will have a separate three-member scrutiny committee, which includes a retired official and a chartered accountant identified by the HR&CE Department.\nThe Arunachaleswarar Temple in Tiruvannamalai will be audited by CA Dr. Gopala Krishna Raju, Subramaniyasami Temple in Tiruttani by CA.N Srikrishna, and Subramaniaswamy Temple in Tiruchendur by CA K.Jalapathi, among others.\nThe scrutiny commi"
+  },
+  {
+   "source": "LiveLaw",
+   "title": "'Probably They Have Much To Hide Under The Carpet': Madras High Court Appoints Retired Judge-Led Panel To Scrutinise Accounts Of 7 Temples",
+   "published": "Wed, 23 Dec 2026 20:00:00 GMT",
+   "snippet": "The Madras High Court has appointed a Supervisory Committee to scrutinise the forensic audit of 7 temples in Tamil Nadu. The temples which will be audited are Arulmigu Arunachaleswarar Temple ...",
+   "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-supervisory-committee-forensic-audit-7-temples-563881",
+   "article": "'Probably They Have Much To Hide Under The Carpet': Madras High Court Appoints Retired Judge-Led Panel To Scrutinise Accounts Of 7 Temples\nUpasana Sajeev\n24 Dec 2026 9:30 AM IST\nThe Madras High Court has appointed a Supervisory Committee to scrutinise the forensic audit of 7 temples in Tamil Nadu. The temples which will be audited are Arulmigu Arunachaleswarar Temple (Thiruvannamalai), Arulmigu Mariyamman Temple (Thiruchirapalli), Arulmigu Angalamman Temple (Villupuram), Arulmigu Subramaniyasami Temple (Thiruvallur), Arulmigu Subramaniaswamy...\nThis is a premium content\nAvailable exclusively to\nOur subscribers\nSubscribe Premium INR 1099+GST\nYour support helps us to bring you more content at\nan affordable subscription scheme !!!\nAll payment options available\nThe Madras High Court has appointed a Supervisory Committee to scrutinise the forensic audit of 7 temples in Tamil Nadu.\nThe temples which will be audited are Arulmigu Arunachaleswarar Temple (Thiruvannamalai), Arulmigu Mariyamman Temple (Thiruchirapalli), Arulmigu Angalamman Temple (Villupuram), Arulmigu Subramaniyasami Temple (Thiruvallur), Arulmigu Subramaniaswamy Temple Tiruchendur (Thoothukudi), Arulmigu Devikarumariyamman Temple (Thiruverkadu), Arulmigu Ramanadhasamy Temple (Rameswaram).\nThe bench of Justice G Jayachandran and Justice E Manoharan observed that auditing of temples under the control of HR & CE was not being conducted properly and the measures taken by the government for auditing were not satisfactory.\n"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Madras high court appoints panel to supervise audit of seven major Tamil Nadu temples",
+   "published": "Wed, 23 Dec 2026 14:19:00 GMT",
+   "snippet": "Madras high court appoints panel to supervise audit of seven major Tamil Nadu temples The Times of India"
+  },
+  {
+   "source": "ETV Bharat",
+   "title": "Seven Major Temples Must Be Audited By Supervisory Committee, Says Madras High Court",
+   "published": "Wed, 23 Dec 2026 09:08:00 GMT",
+   "snippet": "Chennai: The Madras High Court on Wednesday directed the Comptroller and Auditor General (CAG) of Tamil Nadu to conduct an audit of the receipts and expenditures of seven major temples in the state, ...",
+   "url": "https://www.etvbharat.com/en/state/major-temples-must-be-audited-by-supervisory-committee-says-madras-high-court-enn26122308212",
+   "article": "Seven Major Temples Must Be Audited By Supervisory Committee, Says Madras High Court\nThe petitioner had urged the court for an audit for all temples with an annual income of Rs 5 lakh or more.\nPublished : December 23, 2026 at 10:38 PM IST\nChennai: The Madras High Court on Wednesday directed the Comptroller and Auditor General (CAG) of Tamil Nadu to conduct an audit of the receipts and expenditures of seven major temples in the state, as managed by the Hindu Religious and Charitable Endowments (HR&CE) Department.\nTR Ramesh had filed petitions in the Madras High Court seeking a directive to audit the income and expenditure accounts of all temples in Tamil Nadu and to upload these details onto the HR&CE Department’s website. He specifically requested an audit for all temples with an annual income of Rs. 5 lakh or more.\nThe cases came up for hearing today before a division bench comprising Justices G. Jayachandran and E. Manoharan. During the proceedings, the HR&CE Department informed the court that, in compliance with a previous High Court order, the Commissioner of the HR&CE Department issued an order on December 22, reconstituting the committee responsible for verifying the audit reports of the temples.\nThe department stated that this verification committee would examine the audit reports of seven specific temples: Arulmigu Arunachaleswarar Temple (Thiruvannamalai), Samayapuram Mariamman Temple, Melmalayanur Angalamman Temple, Tiruchendur Subramaniaswamy Temple, Tiruttani Subr"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Madras HC forms panel to conduct forensic audit of accounts of 7 major temples",
+   "published": "Wed, 23 Dec 2026 02:23:49 GMT",
+   "snippet": "Madras HC forms panel to conduct forensic audit of accounts of 7 major temples The New Indian Express"
+  },
+  {
+   "source": "The Commune",
+   "title": "Madras High Court Appoints Retired Judge-Led Panel To Oversee Forensic Audit Of Seven HR&CE-Controlled Temples In TN",
+   "published": "Wed, 23 Dec 2026 00:23:00 GMT",
+   "snippet": "The Madras High Court has constituted a three-member supervisory committee headed by a retired judge to oversee the forensic audit of accounts of seven major ...",
+   "url": "https://thecommunemag.com/madras-high-court-appoints-retired-judge-led-panel-to-oversee-forensic-audit-of-seven-hrce-controlled-temples-in-tn/",
+   "article": "The Madras High Court has constituted a three-member supervisory committee headed by a retired judge to oversee the forensic audit of accounts of seven major temples under the control of the Hindu Religious and Charitable Endowments (HR&CE) Department. The audit has been ordered to ensure transparency in the administration of temple properties and finances and must be completed by 30 January 2027, as reported in The New Indian Express.\nA Division Bench comprising Justices G Jayachandran and E Manoharan passed the orders on Tuesday while hearing petitions filed by temple activist TR Ramesh.\nThe committee will be headed by Justice M Sathyanarayanan, a retired Madras High Court judge. Its other members are C Nedunchezhian, former Principal Accountant General of Tamil Nadu, and S Ramakrishnan, an independent chartered accountant.\nThe seven temples covered by the audit are:\n- Arunachaleswarar Temple, Tiruvannamalai\n- Mariamman Temple, Samayapuram, Tiruchy\n- Angalamman Temple, Melmalayanur, Villupuram\n- Subramaniya Swami Temple, Tiruttani, Tiruvallur\n- Subramaniaswamy Temple, Tiruchendur, Thoothukudi\n- Devikarumariamman Temple, Thiruverkadu, Tiruvallur\n- Ramanadhasamy Temple, Rameshwaram, Ramanathapuram\nThe HR&CE Department has constituted seven special scrutiny committees to examine the accounts of these temples. The High Court has directed the supervisory committee to formulate a Standard Operating Procedure (SOP) by December 30, laying down the process to be followed by the scru"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Madras High Court ordered forensic audit of seven temples",
+   "outlets": [
+    "BusinessLine",
+    "The Hindu BusinessLine"
+   ]
+  },
+  {
+   "fact": "Panel headed by retired Justice M Sathyanarayanan",
+   "outlets": [
+    "The Hindu BusinessLine",
+    "Live Law"
+   ]
+  },
+  {
+   "fact": "Audit covers seven major temples in Tamil Nadu",
+   "outlets": [
+    "BusinessLine",
+    "ETV Bharat"
+   ]
+  }
+ ],
+ "created": "2026-12-24T23:00:59.224250+05:30"
+}
