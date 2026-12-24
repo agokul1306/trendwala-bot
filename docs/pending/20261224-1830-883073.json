@@ -1,0 +1,154 @@
+{
+ "id": "20261224-1830-883073",
+ "title": "Vijay Hazare Trophy 2026-27 LIVE: Yashasvi Jaiswal Slams Half-Century, Rishabh Pant Scores 69 Off 67",
+ "category": "Sports",
+ "score": 90,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News sports: 5+ outlets, 3.5h old"
+ ],
+ "caption": "Yashasvi Jaiswal smashed 133 not out for Mumbai against Hyderabad, his third straight Vijay Hazare century. Rishabh Pant added a quick 69 off 67 balls in his match.\n\nThe performances put both players back in the conversation for India's upcoming ODI line‑up and the 2027 World Cup.\n\nWhich player do you think will make the final cut for the national side?\nSources: SportsTak, Outlook India, India TV News\n#cricket #VijayHazare #Jaiswal #Pant #Mumbai #Hyderabad #ODI #IndiaCricket #sports #trendwala",
+ "image": "docs/cards/20261224-1830-883073.png",
+ "card": {
+  "category": "Sports",
+  "sensitive": false,
+  "date": "24 Dec 2026",
+  "sticker_label": "Century",
+  "sticker_value": "133*",
+  "headline": "[Jaiswal] third straight ton, Pant 69 off 67",
+  "context": "Jaiswal notched his third consecutive Vijay Hazare century (133*), while Pant blasted 69 off 67 balls in a separate match, keeping his ODI hopes alive.",
+  "take": "Jaiswal's hat‑trick fuels ODI dreams; Pant's blitz keeps him in the mix.",
+  "sources": "SportsTak, Outlook India, India TV News",
+  "caption": "Yashasvi Jaiswal smashed 133 not out for Mumbai against Hyderabad, his third straight Vijay Hazare century. Rishabh Pant added a quick 69 off 67 balls in his match.\n\nThe performances put both players back in the conversation for India's upcoming ODI line‑up and the 2027 World Cup.\n\nWhich player do you think will make the final cut for the national side?\nSources: SportsTak, Outlook India, India TV News\n#cricket #VijayHazare #Jaiswal #Pant #Mumbai #Hyderabad #ODI #IndiaCricket #sports #trendwala",
+  "image_prompt": "A floodlit cricket stadium at night, Mumbai's batting lineup at the crease under bright lights, distant silhouettes of players, scoreboard visible, focus on the pitch center.",
+  "focus_y": 0.45,
+  "mood": "energetic",
+  "voiceover": "Big news from the Vijay Hazare Trophy – Yashasvi Jaiswal just smashed a 133 not out, his third straight century, and Rishabh Pant raced to 69 off 67. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Jaiswal scored 133* for Mumbai against Hyderabad",
+    "outlets": [
+     "SportsTak",
+     "Outlook India"
+    ]
+   },
+   {
+    "fact": "Mumbai beat Hyderabad by 7 wickets",
+    "outlets": [
+     "SportsTak",
+     "Outlook India"
+    ]
+   },
+   {
+    "fact": "Rishabh Pant scored 69 off 67 balls in Vijay Hazare Trophy",
+    "outlets": [
+     "India TV News",
+     "India Today"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261224-1830-883073.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The claim that Rishabh Pant scored 69 off 67 balls is unsupported; the evidence mentions he scored 69, but does not state the number of balls faced."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "SportsTak",
+   "title": "Yashasvi Jaiswal completes hat-trick of List A centuries, presents case for ODI World Cup 2027",
+   "published": "Thu, 24 Dec 2026 10:41:22 GMT",
+   "snippet": "Yashasvi Jaiswal completes hat-trick of List A centuries, presents case for ODI World Cup 2027 SportsTak"
+  },
+  {
+   "source": "Times Now on MSN",
+   "title": "Ignored By Selectors, Yashasvi Jaiswal Slams 3rd Consecutive Century In Vijay Hazare Trophy",
+   "published": "Thu, 24 Dec 2026 04:08:00 GMT",
+   "snippet": "Yashasvi Jaiswal slammed the third consecutive century in the Vijay Hazare Trophy to send another reminder to the selectors. Jaiswal isn't part of the white-ball teams now.",
+   "url": "https://www.msn.com/en-in/news/other/ignored-by-selectors-yashasvi-jaiswal-slams-3rd-consecutive-century-in-vijay-hazare-trophy/ar-AA2kgEBT"
+  },
+  {
+   "source": "Sportstar",
+   "title": "Vijay Hazare Trophy highlights: Jaiswal scores hundred as Mumbai defeats Hyderabad; Chhattisgarh chases down 372-run target vs Delhi",
+   "published": "Thu, 24 Dec 2026 03:59:00 GMT",
+   "snippet": "Catch the live score, updates and highlights from the fifth round of the Vijay Hazare Trophy 2026-27 played on December 24.",
+   "url": "https://sportstar.thehindu.com/cricket/domestic/vijay-hazare-trophy-vht-2026-27-round-5-updates-highlights-scorecard-december-24/article71851420.ece",
+   "article": "A brilliant fightback from the lower order helps Chhattisgarh beat Delhi by two wickets. Ajay Mandal top scored with 99 followed by Rahul Pradhan’s 84. At the end, Bharat Gondwani smashed 38 off 15 balls and Dharmendrasinh Jadeja hit 16 off 10 to take Chhattisgarh home.\nKey Updates\n- December 24, 2026 17:20Delhi vs Chhattisgarh\n- December 24, 2026 16:43All results\nHimachal Pradesh beats Rajasthan by 9 wickets\nUttarakhand beats Bihar by 7 wickets\nMumbai beats Hyderabad by 7 wickets\nBengal beats Kerala by 148 runs\nKarnataka beats Pondicherry by 55 runs\nTripura beats Odisha by 25 runs\nUP beats Assam by 52 runs\nServices beats Haryana by 80 runs\nTamil Nadu beats Railways by 21 runs\nPunjab beats Chandigarh by 43 runs\nMP beats Baroda by 38 runs\nSaurashtra beats J&K by 6 wickets\nGoa beats Maharashtra by 4 runs\n- December 24, 2026 16:23Bengal vs Kerala\nThree wickets each for Karan Lal, Sayed Irfan Aftab, and Pradipta Pramanik as Bengal bowls out Kerala for 276 and register a massive 148-run victory.\n- December 24, 2026 15:48Results\nHimachal Pradesh beats Rajasthan by 9 wickets\nUttarakhand beats Bihar by 7 wickets\nMumbai beats Hyderabad by 7 wickets\n- December 24, 2026 15:41Jaiswal scores another ton!\n- December 24, 2026 15:40Results so far\nHimachal Pradesh beats Rajasthan by 9 wickets\nUttarakhand beats Bihar by 7 wickets\n- December 24, 2026 15:10Mumbai vs Hyderabad\nSuryakumar Yadav falls for a golden duck. Ravi Teja gets him out caught.\n- December 24, 2026 14:51Uttarakhand vs Bihar\nUt"
+  },
+  {
+   "source": "thehawk",
+   "title": "Vijay Hazare Trophy: Yashasvi slams third straight century as Mumbai beat Hyderabad",
+   "published": "Thu, 24 Dec 2026 03:26:00 GMT",
+   "snippet": "Yashasvi Jaiswal slams his third straight century in the Vijay Hazare Trophy as Mumbai beat Hyderabad by chasing 231 in 37 overs at Alur.",
+   "url": "https://www.thehawk.in/news/sports/cricket/vijay-hazare-trophy-yashasvi-slams-third-straight-century-as-mumbai-beat-hyderabad"
+  },
+  {
+   "source": "News18 on MSN",
+   "title": "Yashasvi Jaiswal Smashes 3rd Consecutive Century In Vijay Hazare Trophy After ODI Snub",
+   "published": "Thu, 24 Dec 2026 02:28:23 GMT",
+   "snippet": "Yashasvi Jaiswal struck a third consecutive century in the 2026-27 Vijay Hazare Trophy on Thursday, reaching three figures against Hyderabad in the Elite Group B match in Bengaluru. This followed his ...",
+   "url": "https://www.msn.com/en-in/news/other/yashasvi-jaiswal-smashes-3rd-consecutive-century-in-vijay-hazare-trophy-after-odi-snub/ar-AA2kgpde"
+  },
+  {
+   "source": "India TV News",
+   "title": "Rishabh Pant impresses again in Vijay Hazare Trophy, knocks on ODI doors with World Cup in rear-view mirror",
+   "published": "Thu, 24 Dec 2026 00:37:00 GMT",
+   "snippet": "Rishabh Pant continued his strong Vijay Hazare Trophy campaign with a 69 against Chhattisgarh after scoring a century against Rajasthan. With India's ODI middle-order spots still under consideration ...",
+   "url": "https://www.indiatvnews.com/sports/cricket/rishabh-pant-impresses-again-in-vijay-hazare-trophy-knocks-on-odi-doors-with-world-cup-in-rear-view-mirror-2026-12-24-1062730"
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "Rishabh Pant bangs on India's ODI doors with impressive Vijay Hazare Trophy knocks",
+   "published": "Thu, 24 Dec 2026 00:09:47 GMT",
+   "snippet": "Rishabh Pant has strengthened his case for an India ODI comeback with back-to-back fifty-plus scores in the Vijay Hazare Trophy, including a century against Rajasthan and 69 against Chhattisgarh. The ...",
+   "url": "https://www.msn.com/en-us/news/other/rishabh-pant-bangs-on-indias-odi-doors-with-impressive-vijay-hazare-trophy-knocks/ar-AA2kfpm4"
+  },
+  {
+   "source": "Outlook India",
+   "title": "Yashasvi Jaiswal Hits Third Straight Century In Vijay Hazare Trophy, Stakes Claim For 2027 World Cup Spot",
+   "published": "Wed, 23 Dec 2026 19:24:00 GMT",
+   "snippet": "Yashasvi Jaiswal smashed 133* for his third straight unbeaten hundred as Mumbai beat Hyderabad by seven wickets; Suryakumar Yadav fell for a golden duck ...",
+   "url": "https://www.outlookindia.com/sports/cricket/yashasvi-jaiswal-third-straight-unbeaten-hundred-mumbai-beat-hyderabad-vijay-hazare-trophy-vht",
+   "article": "Yashasvi Jaiswal hammered 133 not out off 106 balls (11 fours, 5 sixes) for his third successive unbeaten century\nHe also crossed the 500-run mark this season with 511 runs in five matches at an average of 255.50 (last five scores: 93, 13, 106*, 166*, 133*)\nHyderabad was bundled out for 230 in 48.1, before Mumbai chased down the target in 37 overs\nMumbai beat Hyderabad by seven wickets on Thursday to claim their fourth straight Vijay Hazare Trophy Group B victory, with Yashasvi Jaiswal making his third successive unbeaten century.\nThe left-hander scored 133 not out off 106 balls, hitting 11 fours and five sixes. Mumbai finished on 233/3 in 37 overs after dismissing Hyderabad for 230 in 48.1 overs.\nJaiswal's unbeaten hundred on Thursday made him the fourth batter to go past 500 runs in this season's Vijay Hazare Trophy.\nHe now has 511 runs from five matches, with three centuries and a fifty, at an average of 255.50.\nIn his past five innings, Jaiswal's scores have been 93, 13, 106 not out, 166 not out and 133 not out.\nSuryansh Shedge led Mumbai's attack, finishing with 9.1-1-44-4, while Irfan Umair took 3/35 and Musheer Khan claimed 2/30 from their nine overs each.\nVarun Goud made a fighting 71 off 77 balls with seven fours for Hyderabad, but his effort did little to halt Mumbai's progress. Mumbai now have 16 points and a net run rate of 2.568 in the group stage.\nFormer India T20I captain Suryakumar Yadav made a disappointing comeback after a short injury layoff and fell for a "
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Jaiswal scored 133* for Mumbai against Hyderabad",
+   "outlets": [
+    "SportsTak",
+    "Outlook India"
+   ]
+  },
+  {
+   "fact": "Mumbai beat Hyderabad by 7 wickets",
+   "outlets": [
+    "SportsTak",
+    "Outlook India"
+   ]
+  },
+  {
+   "fact": "Rishabh Pant scored 69 off 67 balls in Vijay Hazare Trophy",
+   "outlets": [
+    "India TV News",
+    "India Today"
+   ]
+  }
+ ],
+ "created": "2026-12-24T18:30:52.212928+05:30"
+}
