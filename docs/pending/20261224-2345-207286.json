@@ -34,7 +34,7 @@
    "score_b": "161/7",
    "result": "India won by 30 runs",
    "stars": [
-    "Kishan 82*",
+    "Kishan 82",
     "Sooryavanshi 26",
     "Arshdeep 2*"
    ]
@@ -68,13 +68,11 @@
  "reel": "docs/reels/20261224-2345-207286.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "Ishan Kishan was out for 82 (c Sineth Jayawardena b Dasun Shanaka), so listing him as 'Kishan 82*' (not out) in the stars score list is incorrect."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "Outlook India",
