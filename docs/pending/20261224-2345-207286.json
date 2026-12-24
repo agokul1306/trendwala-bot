@@ -1,0 +1,206 @@
+{
+ "id": "20261224-2345-207286",
+ "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+ "category": "Sports",
+ "score": 101,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google Trends 500000+ searches",
+  "Google News sports: 1+ outlets, 0.8h old"
+ ],
+ "caption": "India smashed 191/8 to beat Sri Lanka 161/7 at Barabati Stadium, sealing the T20I series 2-0.\nKishan’s 82‑run blast and early wickets gave India a comfortable lead, highlighting their home dominance.\nCan India keep this momentum into the final match?\nSources: The Hindu, Indian Express, Outlook India\n#trendwala #cricket #IndiaVsSriLanka #T20I #Barabati #Kishan #sports #liveScore #India #SriLanka",
+ "image": "docs/cards/20261224-2345-207286.png",
+ "card": {
+  "category": "Sports",
+  "sensitive": false,
+  "date": "24 Dec 2026",
+  "sticker_label": "India Score",
+  "sticker_value": "191/8",
+  "headline": "[India] seal series with 191/8 win",
+  "context": "India posted 191/8, Sri Lanka 161/7 at Barabati Stadium, clinching the series 2-0.",
+  "take": "Kishan’s 82 powered a dominant win, leaving Sri Lanka chasing.",
+  "sources": "The Hindu, Indian Express, Outlook India",
+  "caption": "India smashed 191/8 to beat Sri Lanka 161/7 at Barabati Stadium, sealing the T20I series 2-0.\nKishan’s 82‑run blast and early wickets gave India a comfortable lead, highlighting their home dominance.\nCan India keep this momentum into the final match?\nSources: The Hindu, Indian Express, Outlook India\n#trendwala #cricket #IndiaVsSriLanka #T20I #Barabati #Kishan #sports #liveScore #India #SriLanka",
+  "image_prompt": "A night view of Barabati Stadium under floodlights, the pitch illuminated, distant silhouettes of players in action, the scoreboard glowing with 191/8 for India and 161/7 for Sri Lanka, captured with a shallow depth of field, main focus in the upper‑middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "energetic",
+  "voiceover": "Big news from Cuttack – India posted a solid 191 for eight, while Sri Lanka managed 161 for seven, giving the Men in Blue a 30‑run win and a 2‑0 series lead. Follow Trendwala for more.",
+  "template": "score",
+  "score": {
+   "team_a": "India",
+   "score_a": "191/8",
+   "team_b": "Sri Lanka",
+   "score_b": "161/7",
+   "result": "India won by 30 runs",
+   "stars": [
+    "Kishan 82*",
+    "Sooryavanshi 26",
+    "Arshdeep 2*"
+   ]
+  },
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "India scored 191/8",
+    "outlets": [
+     "The Hindu",
+     "India Today"
+    ]
+   },
+   {
+    "fact": "Sri Lanka scored 161/7",
+    "outlets": [
+     "The Hindu",
+     "India Today"
+    ]
+   },
+   {
+    "fact": "India won by 30 runs",
+    "outlets": [
+     "Outlook India",
+     "Indian Express"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261224-2345-207286.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "Ishan Kishan was out for 82 (c Sineth Jayawardena b Dasun Shanaka), so listing him as 'Kishan 82*' (not out) in the stars score list is incorrect."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "Outlook India",
+   "title": "India Create History With Eighth Consecutive T20I Win Over Sri Lanka, Seal Series 2-0",
+   "published": "Thu, 24 Dec 2026 17:52:27 GMT",
+   "snippet": "India Create History With Eighth Consecutive T20I Win Over Sri Lanka, Seal Series 2-0 Outlook India"
+  },
+  {
+   "source": "Outlook India",
+   "title": "Ishan Kishan, Bowlers Help India Seal Series In Cuttack With Match To Spare",
+   "published": "Thu, 24 Dec 2026 17:43:59 GMT",
+   "snippet": "Ishan Kishan, Bowlers Help India Seal Series In Cuttack With Match To Spare Outlook India"
+  },
+  {
+   "source": "Outlook India",
+   "title": "England Face Fresh Virus Threat Ahead Of South Africa Test, Debutant Asa Tribe Isolated",
+   "published": "Thu, 24 Dec 2026 17:01:43 GMT",
+   "snippet": "England Face Fresh Virus Threat Ahead Of South Africa Test, Debutant Asa Tribe Isolated Outlook India"
+  },
+  {
+   "source": "The Hindu",
+   "title": "India vs. Sri Lanka second T20I: Kishan special sets up another series win for Men in Blue",
+   "published": "Thu, 24 Dec 2026 10:00:00 GMT",
+   "snippet": "Sri Lanka win toss to bowl as India lead 1-0 in 3-match T20I series; team news and fixtures for Cuttack 2nd T20I.",
+   "url": "https://www.thehindu.com/sport/cricket/india-sri-lanka-second-mens-t20i-cuttack-december-24-2026/article71853807.ece",
+   "article": "Before the Christmas bells rang in churches around the Barabati Stadium here, celebrations began in the stands as India rode on Ishan Kishan’s magnificent fifty to post a 30-run victory and take an unassailable 2-0 lead over Sri Lanka in the second T20I on Thursday (December 23, 2026).\nAlso read | India vs. Sri Lanka first T20I: Axar, top-order fire Men in Blue to a 1-0 lead\nInserted amid concerns about dew, India registered a strong 191 for eight and restricted Sri Lanka for 161 for seven to pocket the series.\nThe host’s PowerPlay, producing 55 for three, was eventful. Teenage sensation Vaibhav Sooryavanshi hammered Nuwan Thushara for three fours and Dushmantha Chameera for two sixes before mistiming Tharindu Rathnayake’s off-spinner.\nChameera, mixing his pace and line skilfully, dealt a double blow by extracting extra bounce. Abhishek Sharma edged a widish delivery behind, while captain Shreyas Iyer scooped one to short fine-leg to leave India at 36 for three.\nOn a tricky track, Tilak Varma’s smart shot selection worked. Two pulled sixes off Chameera over fine-leg and another one off off-spinner Vijaykanth Viyaskanth delighted everyone.\nKishan struck a 54-ball 82 (7x4, 2x6). The southpaw’s 15th half-century underscored his utility in testing circumstances. Displaying his ability to adapt and excel, Kishan held one end up and focused on risk-free drives and pulls to the ropes. He rotated the strike with Tilak for a 40-ball 54-run stand. It ended with Tilak playing Tharindu t"
+  },
+  {
+   "source": "India.com on MSN",
+   "title": "Ishan Kishan's El-Clasico knock powers India to series win over Sri Lanka",
+   "published": "Thu, 24 Dec 2026 09:51:59 GMT",
+   "snippet": "India defeated Sri Lanka by 30 runs in the second T20I as Ishan Kishan and Arshdeep Singh starred in Cuttack, extending India's unbeaten home series record.",
+   "url": "https://www.msn.com/en-in/sports/general/ishan-kishan-s-el-clasico-knock-powers-india-to-series-win-over-sri-lanka/ar-AA2khN74"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Ishan Kishan, bowlers star as India defeat Sri Lanka, seal series with one match in hand",
+   "published": "Thu, 24 Dec 2026 09:19:00 GMT",
+   "snippet": "The Indian bowlers starred after Ishan Kishan's 82, defeating Sri Lanka by 30 runs in the 2nd T20I on Thursday, taking an unassailable 2-0 lead and sealing the series with one match to go ...",
+   "url": "https://indianexpress.com/article/sports/cricket/ishan-kishan-bowlers-india-defeat-sri-lanka-seal-series-2nd-t20i-11020113/"
+  },
+  {
+   "source": "Asian News International on MSN",
+   "title": "India vs Sri Lanka 2nd T20: Fan cheers go loud for team India ahead of clash at Barabati Stadium",
+   "published": "Thu, 24 Dec 2026 09:10:21 GMT",
+   "snippet": "Cuttack (Odisha), DEC 24, 2026 (ANI) Cricket fever grips Cuttack as fans cheer loudly for Team India ahead of the second T20 International against Sri Lanka at Barabati Stadium. Excited supporters ...",
+   "url": "https://www.msn.com/en-in/sports/cricket/india-vs-sri-lanka-2nd-t20-fan-cheers-go-loud-for-team-india-ahead-of-clash-at-barabati-stadium/vi-AA2khvNg"
+  },
+  {
+   "source": "India Today",
+   "title": "India vs Sri Lanka Live Score - Live Cricket Scorecard IND vs SL, 2nd T20I, Sri Lanka tour of India, 2026, Barabati Stadium, Cuttack",
+   "published": "Thu, 24 Dec 2026 08:20:00 GMT",
+   "snippet": "The matches keep flowing - India will look to strengthen their position in the three-match T20I series when they take on Sri Lanka in the second encounter at Barabati Stadium in Cuttack. Having ...",
+   "url": "https://www.indiatoday.in/live-score/cricket/ind-sl-live-cricket-scorecard-270285",
+   "article": "India vs Sri Lanka Live Score - Live Cricket Scorecard IND vs SL, 2nd T20I, Sri Lanka tour of India, 2026, Barabati Stadium, Cuttack\n| BATSMAN | R | B | 4s | 6s | SR |\n|---|---|---|---|---|---|\n| Vaibhav Sooryavanshi c Sineth Jayawardena b Tharindu Ratnayake | 26 | 11 | 3 | 2 | 236.36 |\n| Abhishek Sharma c Kusal Mendis b Dushmantha Chameera | 2 | 5 | 0 | 0 | 40.00 |\n| Ishan Kishan (W) c Sineth Jayawardena b Dasun Shanaka | 82 | 54 | 7 | 2 | 151.85 |\n| Shreyas Iyer (C) c Nuwan Thushara b Dushmantha Chameera | 0 | 2 | 0 | 0 | 0.00 |\n| Tilak Varma c sub Chamindu Wickramasinghe b Tharindu Ratnayake | 30 | 21 | 0 | 3 | 142.86 |\n| Shivam Dube c Janith Liyanage b Eshan Malinga | 23 | 15 | 0 | 2 | 153.33 |\n| Naman Dhir c sub Chamindu Wickramasinghe b Nuwan Thushara | 13 | 6 | 0 | 2 | 216.67 |\n| Axar Patel b Nuwan Thushara | 1 | 2 | 0 | 0 | 50.00 |\n| Prince Yadav not out | 4 | 2 | 0 | 0 | 200.00 |\n| Arshdeep Singh not out | 2 | 2 | 0 | 0 | 100.00 |\n| Varun Chakaravarthy | - | - | - | - | - |\n| Extras | 8 (w 6, b 0, lb 2, p 0, nb 0) | ||||\n| Total | Live Score - 191/8 (20.0 Ovs) RR: 9.55 |\nFALL OF WICKETS\n| Vaibhav Sooryavanshi | 30 (2.2 ov) |\n| Abhishek Sharma | 36 (3.2 ov) |\n| Shreyas Iyer | 36 (3.4 ov) |\n| Tilak Varma | 90 (10.2 ov) |\n| Shivam Dube | 140 (15.1 ov) |\n| Naman Dhir | 168 (17.3 ov) |\n| Axar Patel | 170 (18 ov) |\n| Ishan Kishan | 186 (19.3 ov) |\nSL BOWLING\n| BOWLER | O | M | R | W | ECON |\n|---|---|---|---|---|---|\n| Nuwan Thushara | 4 | 0 | 31 | 2 | 7.75 |\n| Dushmantha "
+  },
+  {
+   "source": "NDTV Sports",
+   "title": "India vs Sri Lanka Free Live Telecast, 2nd T20I Live Streaming: When And Where To Watch IND vs SL Live",
+   "published": "Thu, 24 Dec 2026 06:39:00 GMT",
+   "snippet": "The India vs Sri Lanka 2nd T20I match will take place on Thursday, December 24, 2026. The India vs Sri Lanka 2nd T20I match will be held at the Barabati Stadium, Cuttack.",
+   "url": "https://sports.ndtv.com/cricket/india-vs-sri-lanka-free-live-streaming-2nd-t20i-live-telecast-when-and-where-to-watch-ind-vs-sl-live-12509210"
+  },
+  {
+   "source": "jeevanutsahnews.in",
+   "title": "IND vs SL: India's Historic 2000th International Match",
+   "published": "Thu, 24 Dec 2026 05:23:34 GMT",
+   "snippet": "IND vs SL: India's Historic 2000th International Match jeevanutsahnews.in"
+  },
+  {
+   "source": "NewsX",
+   "title": "FREE Live IND vs SL 2nd T20: How To Watch India National Cricket Team vs Sri Lanka National Cricket Team LIVE India, UK, USA And Canada",
+   "published": "Thu, 24 Dec 2026 05:13:00 GMT",
+   "snippet": "India and Sri Lanka are set to face each other in the second match of their three-game T20I series at Barabati Stadium in Cuttack on Thursday, December 24. The match will begin at 7:00 PM IST, with ...",
+   "url": "https://www.newsx.com/sports/free-live-ind-vs-sl-2nd-t20-how-to-watch-india-national-cricket-team-vs-sri-lanka-national-cricket-team-live-india-uk-usa-and-canada-301009/",
+   "article": "India vs Sri Lanka 2nd T20I LIVE: Shreyas Iyer-led India will enter the contest with a 1-0 advantage and will be aiming to continue their dominant run against the island nation. The Indian top order, featuring Abhishek Sharma, Vaibhav Sooryavanshi and Ishan Kishan, delivered an impressive performance in the first T20I and will once again be expected to provide an aggressive start.\nSri Lanka, captained by Kusal Mendis, have plenty to address after their batting unit struggled to maintain momentum in Rajkot. Mendis has admitted that he needs to take greater responsibility, particularly during the Powerplay, while the visitors will also be looking for improved contributions from their middle order.\nThe pitch at Barabati Stadium could make the contest interesting. The surface is expected to offer some assistance to bowlers, with the average first-innings score at the venue around 149. A little dew is also expected during the evening, which could make chasing a preferred option.\nIndia vs Sri Lanka 2nd T20I: Match Details\nTournament: Sri Lanka Tour of India, 2026\nMatch: India vs Sri Lanka, 2nd T20I\nDate: Thursday, December 24, 2026\nTime: 7:00 PM IST | 1:30 PM GMT\nToss: 6:30 PM IST\nVenue: Barabati Stadium, Cuttack, India\nIndia vs Sri Lanka 2nd T20I: What To Expect From Barabati Stadium Pitch?\nThe Barabati Stadium surface is not expected to produce a particularly high-scoring contest. According to the pitch assessment, the black-soil surface has visible grass coverage and cracks, whi"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "India vs Sri Lanka 2nd T20I Playing 11 Today Match: Can IND seal another home series win?",
+   "published": "Thu, 24 Dec 2026 04:48:00 GMT",
+   "snippet": "India will aim to wrap up another convincing home T20I series win when they take on Sri Lanka in the second T20I at the Barabati Stadium in Cuttack today.",
+   "url": "https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-2nd-t20i-playing-11-predicted-cuttack-11019042/"
+  },
+  {
+   "source": "NewsX",
+   "title": "India Set To Script Unprecedented Cricket History Against Sri Lanka As Australia And England Lead Elite Club",
+   "published": "Thu, 24 Dec 2026 04:29:00 GMT",
+   "snippet": "Shreyas Iyer-led Team India are on the verge of creating history as they prepare for their 2,000th international match against Sri Lanka in Cuttack. Only Australia and England have previously reached ...",
+   "url": "https://www.newsx.com/sports/india-set-to-script-unprecedented-cricket-history-against-sri-lanka-as-australia-and-england-lead-elite-club-301001/"
+  },
+  {
+   "source": "Sportskeeda",
+   "title": "India vs Sri Lanka Match Prediction: Who will win the 2nd IND vs SL 2026 T20I match?",
+   "published": "Wed, 23 Dec 2026 19:30:00 GMT",
+   "snippet": "India and Sri Lanka meet in the second match of their three-match T20I series on Thursday, December 24, 2026. The game starts at 7 p.m. IST at the Barabati Stadium in Cuttack.",
+   "url": "https://www.sportskeeda.com/cricket/india-vs-sri-lanka-match-prediction-who-will-win-2nd-ind-vs-sl-2026-t20i-match"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "India scored 191/8",
+   "outlets": [
+    "The Hindu",
+    "India Today"
+   ]
+  },
+  {
+   "fact": "Sri Lanka scored 161/7",
+   "outlets": [
+    "The Hindu",
+    "India Today"
+   ]
+  },
+  {
+   "fact": "India won by 30 runs",
+   "outlets": [
+    "Outlook India",
+    "Indian Express"
+   ]
+  }
+ ],
+ "created": "2026-12-24T23:45:54.393887+05:30"
+}
