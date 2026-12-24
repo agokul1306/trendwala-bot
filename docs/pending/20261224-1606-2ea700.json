@@ -1,0 +1,115 @@
+{
+ "id": "20261224-1606-2ea700",
+ "title": "‘Thagappan’ movie review: Jiiva takes the sentimental route in this old-school family drama",
+ "category": "Tamil Nadu",
+ "score": 80,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 0.3h old",
+  "Google News kollywood: 1+ outlets, 0.3h old"
+ ],
+ "caption": "The new Tamil film Thagappan, starring Jiiva, hits screens with a heartfelt story of a lorry driver fighting to see his son.\nIts old‑school sentiment resonates in today’s experimental cinema landscape, reminding audiences of classic family dramas.\nDid you feel the emotions? Share your thoughts below.\nSources: The Hindu, Movie Crow\n#Thagappan #Jiiva #TamilCinema #Kollywood #FilmReview #FamilyDrama #Trendwala #Cinema #Review #Tamil #Movie #NowPlaying",
+ "image": "docs/cards/20261224-1606-2ea700.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "24 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "[Thagappan] review: Jiiva’s sentimental family drama",
+  "context": "Jiiva plays Mookan, a lorry driver battling the courts to spend time with his son, delivering classic emotional beats.",
+  "take": "A nostalgic tear‑jerker that works because its heart feels genuine.",
+  "sources": "The Hindu, Movie Crow",
+  "caption": "The new Tamil film Thagappan, starring Jiiva, hits screens with a heartfelt story of a lorry driver fighting to see his son.\nIts old‑school sentiment resonates in today’s experimental cinema landscape, reminding audiences of classic family dramas.\nDid you feel the emotions? Share your thoughts below.\nSources: The Hindu, Movie Crow\n#Thagappan #Jiiva #TamilCinema #Kollywood #FilmReview #FamilyDrama #Trendwala #Cinema #Review #Tamil #Movie #NowPlaying",
+  "image_prompt": "A dimly lit cinema hall entrance at night, with a marquee showing the film title in Tamil script; silhouettes of a crowd walking past, a vintage film projector visible in the background, natural street lighting, shallow depth of field, main focus on the marquee in the upper middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "upbeat",
+  "voiceover": "Big news from Chennai’s film scene – Jiiva’s new movie Thagappan opens today, a sentimental family drama about a father’s fight to see his son. Follow Trendwala for more.",
+  "template": "poster",
+  "score": {},
+  "poster": {
+   "title": "Thagappan",
+   "figure": "standard",
+   "label": "release"
+  },
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Film title Thagappan starring Jiiva",
+    "outlets": [
+     "The Hindu",
+     "Movie Crow"
+    ]
+   },
+   {
+    "fact": "Plot centers on father Mookan fighting legal battle to see his son",
+    "outlets": [
+     "The Hindu",
+     "Movie Crow"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261224-1606-2ea700.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The voiceover states that the movie 'opens today' and references 'Chennai's film scene', neither of which is supported by the evidence."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "‘Thagappan’ movie review: Jiiva takes the sentimental route in this old-school family drama",
+   "published": "Thu, 24 Dec 2026 10:11:46 GMT",
+   "snippet": "‘Thagappan’ movie review: Jiiva takes the sentimental route in this old-school family drama The Hindu"
+  },
+  {
+   "source": "Movie Crow",
+   "title": "THAGAPPAN Review - A simple family drama with a good mix of relatable emotions.",
+   "published": "Thu, 24 Dec 2026 08:48:14 GMT",
+   "snippet": "THAGAPPAN Review - A simple family drama with a good mix of relatable emotions. Movie Crow"
+  },
+  {
+   "source": "thehindu",
+   "title": "‘Thagappan’ movie review: Jiiva takes the sentimental route in this old-school family drama",
+   "published": "Thu, 24 Dec 2026 02:11:00 GMT",
+   "snippet": "“Carry me up the steps, no...,” a son pleads with his visibly tired father. They’re both standing in front of a temple when this unfolds. Mookan (Jiiva), standing nearby, immediately offers to help.",
+   "url": "https://www.thehindu.com/entertainment/movies/thagappan-tamil-movie-review-jiiva-jeeva-rajisha-vijayan-ra-venkat-marshall-robinson/article71852220.ece",
+   "article": "“Carry me up the steps, no...,” a son pleads with his visibly tired father.\nThey’re both standing in front of a temple when this unfolds. Mookan (Jiiva), standing nearby, immediately offers to help. “Carrying your son is a gift,” he tells the father, adding, “There are so many people who don’t get that gift.”\nMookan is one of those parents who craves that gift.\nWith that one line of dialogue, delivered early in Thagappan, the film's premise is well established: a father wants to see his son, and he will go to any lengths to see him.\nFighting a legal battle for the right to see his son, Mookan, a lorry driver, spends most of his days outside Madurai’s courts. He has tough times ahead: Kanmani, his wife, is not speaking to him, and her mother cannot stand the sight of him. But all he nurses is a simple desire: to spend some time with his son.\nIt’s a simple sentimental premise that Tamil cinema has milked extensively in the past few decades. It is just surprising that, in 2026 (soon 2027), when filmmakers are increasingly experimenting with different genres and storytelling styles, Jiiva and filmmaker Ra Venkat have come together to make a movie that belongs to the late Nineties or 2000s.\nThagappan is the kind of film in which sentimental dialogues could give TV serials a run for their money. But this is not to say that it doesn’t work: in fact, the emotions in the first half of the film strike a chord.\nWhy is Mookan’s family not in talking terms? What is their story? We learn t"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Jiiva opens up about his late father RB Choudary's last wish for their production house, says he wants to make this sequel",
+   "published": "Wed, 23 Dec 2026 06:42:00 GMT",
+   "snippet": "Actor Jiiva is looking forward to the release of his upcoming film 'Thagappan', which explores the bond between a father and his son. Directed by Ra Venkatt, the film also stars Rajisha Vijayan and is ...",
+   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/jiiva-opens-up-about-his-late-father-rb-choudarys-last-wish-for-their-production-house-says-he-wants-to-make-this-sequel/articleshow/136986987.cms"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Film title Thagappan starring Jiiva",
+   "outlets": [
+    "The Hindu",
+    "Movie Crow"
+   ]
+  },
+  {
+   "fact": "Plot centers on father Mookan fighting legal battle to see his son",
+   "outlets": [
+    "The Hindu",
+    "Movie Crow"
+   ]
+  }
+ ],
+ "created": "2026-12-24T16:06:26.510863+05:30"
+}
