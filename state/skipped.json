@@ -1,10 +1,5 @@
 [
  {
-  "title": "The Madras in Baroda",
-  "query": "madras baroda",
-  "created": "2026-12-23T07:01:24.809036+05:30"
- },
- {
   "title": "Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96",
   "query": "clint eastwood",
   "created": "2026-12-23T08:00:54.864078+05:30"
@@ -58,5 +53,10 @@
   "title": "Shortcut to 1,000? Cristiano Ronaldo jumps to 996 career goals in new count that adds six Portugal youth",
   "query": "ronaldo total goals",
   "created": "2026-12-23T23:31:05.997198+05:30"
+ },
+ {
+  "title": "West Bengal: స్లీపర్ బస్సులో పశువుల దందా.. 33 గేదెలను రక్షించిన పోలీసులు!",
+  "query": "బస్సు",
+  "created": "2026-12-24T07:45:52.163979+05:30"
  }
 ]
