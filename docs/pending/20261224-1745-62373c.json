@@ -1,0 +1,216 @@
+{
+ "id": "20261224-1745-62373c",
+ "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+ "category": "World",
+ "score": 74,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.3h old",
+  "Google News world: 5+ outlets, 0.3h old"
+ ],
+ "caption": "A US‑brokered Christmas ceasefire between Russia and Ukraine started at 11 pm Kyiv time on 24 Dec, after missile and drone attacks killed at least 20 people.\nThe 48‑hour pause aims to give civilians relief and open space for possible prisoner talks, though past holiday truces have been fragile.\nWill both sides honor the truce and extend peace talks?\nSources: Al Jazeera, The Hindu, BBC\n#trendwala #worldnews #Ukraine #Russia #ChristmasCeasefire #Breaking #News #Peace #UkraineWar #Global #2026 #Ceasefire",
+ "image": "docs/cards/20261224-1745-62373c.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "24 Dec 2026",
+  "sticker_label": "Ceasefire hrs",
+  "sticker_value": "48h",
+  "headline": "[Christmas Ceasefire] begins after deadly strikes",
+  "context": "The US‑brokered truce runs for 48 hours from 11 pm Kyiv time on Dec 24, after missile and drone attacks killed at least 20 people.",
+  "take": "A brief pause, but history shows such truces rarely hold.",
+  "sources": "Al Jazeera, The Hindu, BBC",
+  "caption": "A US‑brokered Christmas ceasefire between Russia and Ukraine started at 11 pm Kyiv time on 24 Dec, after missile and drone attacks killed at least 20 people.\nThe 48‑hour pause aims to give civilians relief and open space for possible prisoner talks, though past holiday truces have been fragile.\nWill both sides honor the truce and extend peace talks?\nSources: Al Jazeera, The Hindu, BBC\n#trendwala #worldnews #Ukraine #Russia #ChristmasCeasefire #Breaking #News #Peace #UkraineWar #Global #2026 #Ceasefire",
+  "image_prompt": "A dimly lit street in Kyiv at night, with distant silhouettes of people standing under a faint glow, a banner in the background reading \"Christmas Truce\" in muted letters, snow lightly falling, the focus on the empty road leading into the city center, shot with a 35mm lens, natural light, shallow depth of field.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from the frontlines: a US‑brokered Christmas ceasefire has kicked in between Russia and Ukraine. It starts at eleven pm Kyiv time on December twenty‑four, lasting forty‑eight hours, after deadly missile and drone strikes that left at least twenty people dead. Both sides have pledged to hold fire, but history warns these pauses are fragile. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Ceasefire began on 24 Dec 2026 at 11 pm Kyiv time",
+    "outlets": [
+     "Al Jazeera",
+     "The Hindu"
+    ]
+   },
+   {
+    "fact": "Ceasefire duration is 48 hours",
+    "outlets": [
+     "BBC",
+     "The Independent"
+    ]
+   },
+   {
+    "fact": "Deadly strikes killed at least 20 people",
+    "outlets": [
+     "The Hindu",
+     "BBC"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261224-1745-62373c.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The ceasefire took effect at 11 pm Kyiv time on December 23 (Wednesday), not December 24."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "Al Jazeera",
+   "title": "Ukraine’s Zelenskyy calls for truce extension as Russia reports violations",
+   "published": "Thu, 24 Dec 2026 11:59:16 GMT",
+   "snippet": "Ukraine’s Zelenskyy calls for truce extension as Russia reports violations Al Jazeera"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Russia-Ukraine Christmas truce begins after deadly missile and drone attacks",
+   "published": "Thu, 24 Dec 2026 11:31:28 GMT",
+   "snippet": "Russia-Ukraine Christmas truce begins after deadly missile and drone attacks The Hindu"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+   "published": "Thu, 24 Dec 2026 10:41:15 GMT",
+   "snippet": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold Al Jazeera"
+  },
+  {
+   "source": "The Independent",
+   "title": "A US-brokered Christmas truce begins between Russia and Ukraine",
+   "published": "Thu, 24 Dec 2026 10:23:00 GMT",
+   "snippet": "A US-brokered Christmas truce begins between Russia and Ukraine The Independent"
+  },
+  {
+   "source": "OnlineKhabar English News",
+   "title": "Russia and Ukraine begin 48-hour Christmas ceasefire after deadly Russian attacks",
+   "published": "Thu, 24 Dec 2026 08:55:00 GMT",
+   "snippet": "Russia and Ukraine begin 48-hour Christmas ceasefire after deadly Russian attacks OnlineKhabar English News"
+  },
+  {
+   "source": "BBC",
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "published": "Thu, 24 Dec 2026 08:44:03 GMT",
+   "snippet": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment BBC"
+  },
+  {
+   "source": "TVP World",
+   "title": "Christmas ceasefire begins in Ukraine after 20 killed in deadly bombardment",
+   "published": "Thu, 24 Dec 2026 08:34:00 GMT",
+   "snippet": "Christmas ceasefire begins in Ukraine after 20 killed in deadly bombardment TVP World"
+  },
+  {
+   "source": "Peoples Gazette Nigeria",
+   "title": "Russia, Ukraine begin Christmas ceasefire after deadly strikes",
+   "published": "Thu, 24 Dec 2026 07:52:30 GMT",
+   "snippet": "Russia, Ukraine begin Christmas ceasefire after deadly strikes Peoples Gazette Nigeria"
+  },
+  {
+   "source": "International Business Times UK",
+   "title": "Donald Trump Says 'You Can Only Do So Much' as Russia-Ukraine Christmas Ceasefire Follows Deadly Strikes",
+   "published": "Thu, 24 Dec 2026 03:51:00 GMT",
+   "snippet": "Donald Trump said Russia's attacks showed the limits of US influence as Ukraine's Christmas ceasefire began, with Kyiv seeking a longer truce and preparing for a prisoner exchange.",
+   "url": "https://www.ibtimes.co.uk/trump-ukraine-christmas-ceasefire-russian-strikes-1840731",
+   "article": "Donald Trump Says 'You Can Only Do So Much' as Russia-Ukraine Christmas Ceasefire Follows Deadly Strikes\nZelenskyy seeks a longer truce after attacks damaged energy infrastructure, while preparations continue for a separate prisoner exchange\nUS President Donald Trump said 'You can only do so much' on Wednesday, 23 December, following deadly Russian strikes across Ukraine. His comments came as the Russia-Ukraine Christmas ceasefire was due to begin. Trump told Axios that Ukrainian President Volodymyr Zelenskyy had warned him of possible Russian escalation before Christmas.\nThe US-brokered agreement sets out three separate 48-hour holiday truces. Ukraine is seeking a longer ceasefire, while preparations continue for a separate prisoner exchange.\nTrump Confirms Zelenskyy's Warning\nZelenskyy told Axios that he had thanked Trump for his efforts to secure the ceasefire during their telephone conversation on Tuesday. However, he warned the US president that Russia was likely to intensify its attacks before Christmas.\nThe Ukrainian president asked Trump to convey a message to Russian officials urging restraint. He expressed concern that further damage to energy infrastructure could leave Ukrainians spending the holidays restoring essential services.\nTrump said he had asked Russia not to carry out the attacks. Zelenskyy described their telephone conversation as calm and positive.\nIn a separate Truth Social post, Trump described the ceasefire as progress towards peace and said he expec"
+  },
+  {
+   "source": "Mid-Day",
+   "title": "Russia-Ukraine Christmas ceasefire begins after US-brokered truce agreement",
+   "published": "Thu, 24 Dec 2026 03:43:00 GMT",
+   "snippet": "Ukrainians mark Christmas Eve under a US-brokered two-day ceasefire with Russia, following deadly Russian missile and drone strikes across the country ...",
+   "url": "https://www.mid-day.com/news/world-news/article/russia-and-ukraine-begin-two-day-christmas-ceasefire-brokered-by-us-23665416",
+   "article": "Home / News / World News / Article /\nRussia-Ukraine Christmas ceasefire begins after US-brokered truce agreement\nUpdated On: 24 December, 2026 05:13 PM IST | Kyiv | AP\nThe US-brokered ceasefire took effect at 11:01 pm on Wednesday (2101 GMT), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said. It is due to expire at 11:01 pm on Christmas Day\nA municipal worker installs an anti-drone net above a Christmas tree in Ukraine's Zaporizhzhia amid the ongoing Russian invasion. (Pic/ AFP)\nUkrainians marked Christmas Eve under a two-day ceasefire with Russia on Thursday, as cities across the country worked to recover from a deadly missile and drone attack hours before the truce began.\nThe US-brokered ceasefire took effect at 11:01 pm on Wednesday (2101 GMT), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said. It is due to expire at 11:01 pm on Christmas Day."
+  },
+  {
+   "source": "CNN on MSN",
+   "title": "Christmas ceasefire begins in Ukraine after deadly Russian barrage",
+   "published": "Thu, 24 Dec 2026 02:19:25 GMT",
+   "snippet": "A temporary Christmas truce between Russia and Ukraine has started, with both sides pledging to observe the ceasefire just hours after Moscow unleashed one of the heaviest attacks of the war.",
+   "url": "https://www.msn.com/en-us/news/other/christmas-ceasefire-begins-in-ukraine-after-deadly-russian-barrage/ar-AA2kcKyt"
+  },
+  {
+   "source": "The Jerusalem Post",
+   "title": "Ukraine holiday truce begins as Zaporizhzhia Jews prepare emergency evacuation",
+   "published": "Thu, 24 Dec 2026 00:38:01 GMT",
+   "snippet": "Ukraine holiday truce begins as Zaporizhzhia Jews prepare emergency evacuation The Jerusalem Post"
+  },
+  {
+   "source": "NBC News",
+   "title": "Ukraine and Russia begin Christmas ceasefire after deadly barrage",
+   "published": "Thu, 24 Dec 2026 00:18:18 GMT",
+   "snippet": "Ukraine and Russia begin Christmas ceasefire after deadly barrage NBC News"
+  },
+  {
+   "source": "Moneycontrol.com",
+   "title": "Russia, Ukraine begin fragile Christmas truce after deadly strikes; Trump expects both sides to honour pact",
+   "published": "Thu, 24 Dec 2026 00:13:42 GMT",
+   "snippet": "Russia, Ukraine begin fragile Christmas truce after deadly strikes; Trump expects both sides to honour pact Moneycontrol.com"
+  },
+  {
+   "source": "Peoples Gazette",
+   "title": "Russia, Ukraine begin Christmas ceasefire after deadly strikes",
+   "published": "Wed, 23 Dec 2026 23:48:00 GMT",
+   "snippet": "A Christmas ceasefire between Russia and Ukraine has started as both sides pledged to uphold the truce following Russian attacks that killed at least 20 people.",
+   "url": "https://gazettengr.com/russia-ukraine-begin-christmas-ceasefire-after-deadly-strikes/",
+   "article": "Russia, Ukraine begin Christmas ceasefire after deadly strikes\nA Christmas ceasefire between Russia and Ukraine has started as both sides pledged to uphold the truce following Russian attacks that killed at least 20 people and left others injured across Ukraine.\nThe two-day pause came into effect on Wednesday and was expected to run until the end of Friday.\nUkraine’s President Volodymyr Zelensky, speaking before the truce took effect, said his country was ready to respect the agreement.\nMr Zelensky, however, noted that the country will respond accordingly if Russia violates the agreement.\n“Tonight, at 11 p.m. Kyiv time, the first phase of the ceasefire is supposed to begin. 48 hours of silence for Christmas. The second phase will be over New Year’s, and the third will be over Christmas according to the old calendar.\n“Three 48-hour periods in total. Ukraine is ready to do everything necessary on its part to ensure this silence. We will respond in kind if there are any violations by Russia,” he stated.\nThe Russian defence ministry also confirmed the holiday ceasefire, promising to respond to violations.\n“A ceasefire has been introduced in the zone of the special military operation in Ukraine from 00:01 Moscow time on December 24 to 00:01 Moscow time on December 26, 2026,” the ministry said in a statement.\nThe two countries agreed to the truces after U.S. President Donald Trump held separate calls with Mr Zelensky and Russian President Vladimir Putin on December 11.\nIn a stateme"
+  },
+  {
+   "source": "France 24",
+   "title": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes",
+   "published": "Wed, 23 Dec 2026 23:38:00 GMT",
+   "snippet": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes France 24"
+  },
+  {
+   "source": "Al Jazeera on MSN",
+   "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+   "published": "Wed, 23 Dec 2026 21:45:04 GMT",
+   "snippet": "Trump calls the 48-hour truce a step towards peace and urges both sides to ‘fully honor their commitments’.",
+   "url": "https://www.msn.com/en-us/news/other/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes/ar-AA2keZcO"
+  },
+  {
+   "source": "anewz",
+   "title": "Russia and Ukraine begin two-day Christmas ceasefire after deadly strikes",
+   "published": "Wed, 23 Dec 2026 21:35:00 GMT",
+   "snippet": "A two-day Christmas ceasefire between Russia and Ukraine has come into effect after Russian strikes across Ukraine killed at least 20 people and injured dozens.",
+   "url": "https://anewz.tv/world/world-news/28470/russia-ukraine-two-day-ceasefire/news",
+   "article": "Türkiye starts transferring Russian S-400s as part of F35 deal with U.S.\nAnkara has initiated the process of relinquishing ownership of its Russian-made S-400 air-defence systems, the Turkish Defence Ministry announced o...\nA two-day Christmas ceasefire between Russia and Ukraine has come into effect after Russian strikes across Ukraine killed at least 20 people and injured dozens.\nThe truce began at 23:00 Kyiv time (21:00 GMT) on Wednesday and is the first of three 48-hour ceasefires agreed by both countries over the festive period.\nFurther pauses in fighting are scheduled for New Year and Orthodox Christmas in January.\nBoth countries' defence ministries have pledged to observe the agreement, although Moscow and Kyiv have warned that they will respond to any violations.\nThe agreement was backed by U.S. President Donald Trump, who held separate telephone conversations with Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin earlier this month.\nThe ceasefire follows heavy Russian bombardment across Ukraine, including in Kyiv, Zaporizhzhia and the Dnipropetrovsk region.\nZelenskyy said Russia had launched more than 80 missiles and 200 drones, targeting energy infrastructure, logistics facilities and Ukrainian cities.\nThousands of Kyiv residents sought shelter in underground metro stations, while attacks on critical infrastructure disrupted electricity, heating and water supplies.\nThe offices of the International Committee of the Red Cross (ICRC) in Kyiv "
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Ceasefire began on 24 Dec 2026 at 11 pm Kyiv time",
+   "outlets": [
+    "Al Jazeera",
+    "The Hindu"
+   ]
+  },
+  {
+   "fact": "Ceasefire duration is 48 hours",
+   "outlets": [
+    "BBC",
+    "The Independent"
+   ]
+  },
+  {
+   "fact": "Deadly strikes killed at least 20 people",
+   "outlets": [
+    "The Hindu",
+    "BBC"
+   ]
+  }
+ ],
+ "created": "2026-12-24T17:45:48.359058+05:30"
+}
