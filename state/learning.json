@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:24:42.591944+05:30",
+ "updated": "2026-12-25T23:08:10.050166+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Cinema (1 posts)",
@@ -15,7 +15,7 @@
   "India": 1.3,
   "Sports": 1.3,
   "Other": 0.94,
-  "Tamil Nadu": 0.91,
+  "Tamil Nadu": 0.92,
   "World": 0.8
  },
  "best_hours_ist": [
@@ -35,6 +35,14 @@
  ],
  "templates": [
   {
+   "name": "poster",
+   "posts": 2,
+   "avg_reach": 120,
+   "avg_value": 120,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "name": "score",
    "posts": 1,
    "avg_reach": 116,
@@ -43,17 +51,9 @@
    "saves": 0
   },
   {
-   "name": "poster",
-   "posts": 2,
-   "avg_reach": 112,
-   "avg_value": 112,
-   "shares": 0,
-   "saves": 0
-  },
-  {
    "name": "standard",
    "posts": 26,
-   "avg_reach": 63,
+   "avg_reach": 64,
    "avg_value": 64,
    "shares": 1,
    "saves": 1
@@ -111,16 +111,16 @@
   {
    "name": "Tamil Nadu",
    "posts": 23,
-   "avg_reach": 57,
-   "avg_value": 57,
+   "avg_reach": 58,
+   "avg_value": 58,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "World",
    "posts": 13,
-   "avg_reach": 46,
-   "avg_value": 46,
+   "avg_reach": 47,
+   "avg_value": 47,
    "shares": 0,
    "saves": 0
   },
@@ -161,16 +161,16 @@
   {
    "name": "15-18",
    "posts": 10,
-   "avg_reach": 54,
-   "avg_value": 54,
+   "avg_reach": 55,
+   "avg_value": 55,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "18-21",
    "posts": 9,
-   "avg_reach": 51,
-   "avg_value": 51,
+   "avg_reach": 53,
+   "avg_value": 53,
    "shares": 0,
    "saves": 1
   },
@@ -191,19 +191,31 @@
   "Parliament Disruptions Blamed On Opposition"
  ],
  "weak_headlines": [
-  "Pope calls for AI caution in Christmas wake‑up",
+  "The Tamil Nadu Housing Board says the Chief Minister’s Porur plot does",
   "Pakistani strike 12 civilians killed in Afghanistan",
   "Pak Airstrike 12 killed, 20 injured in Afghanistan"
  ],
  "notes": [
   "Breaking posts get 1.1x the response of others."
  ],
- "competitor_lessons": [],
- "caption_style": "",
- "post_review_changes": [],
+ "competitor_lessons": [
+  "Post reels between 18:00‑22:00 IST, matching the peak engagement windows of top rivals, to capture the evening scroll surge and boost reach.",
+  "Write captions around 250‑300 characters, sprinkle 2‑3 emojis and limit hashtags to 1‑2, mirroring the high‑engagement style of Sarath and Mokka.",
+  "Introduce 1‑2 weekly carousel posts with AI‑generated graphics to complement reels, boosting dwell time and diversifying content like top rivals.",
+  "Prioritize breaking Tamil‑Nadu news with punchy hooks, then add timely sports, cinema and tech reels, mirroring the topic mix that drives competitor virality."
+ ],
+ "caption_style": "Use hook‑first sentences, 2‑3 emojis, 1‑2 hashtags, and end with a clear call‑to‑action.",
+ "post_review_changes": [
+  "Post at 19:00 with punchier hook and 2 emojis in caption",
+  "Add a punchy Tamil hook and 2 emojis in caption to increase engagement.",
+  "Add a punchy hook with 2 emojis and limit hashtags to 1‑2 in caption",
+  "Add a punchy hook and emojis in caption, limit hashtags to 1-2",
+  "Add 2 emojis and 1-2 hashtags in the caption to match competitor style.",
+  "Prioritize Tamil Nadu-first news over global events and post during the 18:00-22:00 IST window."
+ ],
  "next_steps": [
-  "Schedule 3 Cinema and Politics Reels between 6 AM and 9 AM tomorrow: these categories and morning hours generate double your average reach.",
-  "Focus exclusively on Reels using the poster visual template: standard posts got zero reach while poster templates reached 120 users on average.",
-  "Add 2 targeted hashtags and local Tamil Nadu keywords to captions: your 11-follower page needs SEO signals to boost initial algorithm discovery."
+  "Post 3 Cinema and Politics Reels between 06:00 and 09:00 IST tomorrow: those specific topics and morning hours generated your highest average reach.",
+  "Adopt the poster visual format for breaking news Reels: this template achieved 120 reach, nearly double your standard template performance.",
+  "Post 2 evening Reels between 18:00 and 22:00 IST using 2 local hashtags: this evening slot captures peak Tamil scroll traffic to drive new reach."
  ]
 }
