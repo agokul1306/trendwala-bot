@@ -22,10 +22,10 @@
   "take": "A fresh love story that lets its leads do the talking.",
   "sources": "The Hindu, NDTV, Hindustan Times",
   "caption": "Irandu Vaanam opened across Tamil Nadu today, starring Vishnu Vishal and Mamitha Baiju.\nCritics highlight Baiju’s terrific performance and the film’s melodic storytelling, calling it a standout romance of the year.\nDid you enjoy the film? Share your thoughts below!\nSources: The Hindu, NDTV, Hindustan Times\n#trendwala #IranduVaanam #TamilCinema #MamithaBaiju #VishnuVishal #NewRelease #MovieReview #Kollywood #Cinema #TamilFilm #LoveStory #FilmBuzz",
-  "image_prompt": "A night-time film premiere on a red carpet outside a historic Chennai theatre, with spotlights illuminating the entrance, silhouettes of audience members in formal wear, and a vintage film projector visible in the background, shot with shallow depth of field, the marquee lights forming a soft glow.",
+  "image_prompt": "A night-time film premiere on a red carpet outside a historic Tamil Nadu theatre, with spotlights illuminating the entrance, silhouettes of audience members in formal wear, and a vintage film projector visible in the background, shot with shallow depth of field, the marquee lights forming a soft glow.",
   "focus_y": 0.45,
   "mood": "upbeat",
-  "voiceover": "Big news from Chennai: the new Tamil romance Irandu Vaanam hit theatres on Christmas. Critics say Mamitha Baiju steals the show with a terrific performance, and audiences are calling it one of the year’s best. Follow Trendwala for more.",
+  "voiceover": "Big news: the new Tamil romance Irandu Vaanam hit theatres on Christmas. Critics say Mamitha Baiju steals the show with a terrific performance, and audiences are calling it one of the year’s best. Follow Trendwala for more.",
   "template": "poster",
   "score": {},
   "poster": {
@@ -54,8 +54,7 @@
     "fact": "Film received overwhelming love, called one of the year’s best Tamil films",
     "outlets": [
      "Hindustan Times",
-     "Moneycontrol",
-     "Times of India"
+     "Moneycontrol"
     ]
    }
   ]
@@ -63,13 +62,11 @@
  "reel": "docs/reels/20261225-1900-39373b.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The place 'Chennai' mentioned in the voiceover is not supported by the evidence."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "NDTV",
