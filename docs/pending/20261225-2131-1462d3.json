@@ -1,0 +1,126 @@
+{
+ "id": "20261225-2131-1462d3",
+ "title": "दिल्ली-एनसीआर में 28 से 30 दिसंबर तक घने कोहरे का अलर्ट, ठंड और बारिश की भी संभावना",
+ "category": "India",
+ "score": 90,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google Trends 500000+ searches"
+ ],
+ "caption": "A dense fog alert has been issued for Delhi‑NCR from 28 Dec to 30 Dec, with a risk of rain and falling temperatures, says the Indian Meteorological Department.\nPoor visibility can disrupt travel, flights and daily commutes, so plan ahead and stay safe.\nAre you prepared for the foggy weekend?\nSources: NDTV India, MSN\n#trendwala #Delhi #WeatherAlert #Fog #Cold #Rain #TravelTips #India #Breaking #IMD #Winter #Safety #News",
+ "image": "docs/cards/20261225-2131-1462d3.png",
+ "card": {
+  "category": "India",
+  "sensitive": false,
+  "date": "28 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "[Fog Alert] Delhi-NCR sees dense fog, cold & rain",
+  "context": "The IMD has issued a dense fog alert for Delhi‑NCR from 28‑30 Dec, with chances of rain and dropping temperatures.",
+  "take": "Travelers should brace for low visibility and chilly showers.",
+  "sources": "NDTV India, MSN",
+  "caption": "A dense fog alert has been issued for Delhi‑NCR from 28 Dec to 30 Dec, with a risk of rain and falling temperatures, says the Indian Meteorological Department.\nPoor visibility can disrupt travel, flights and daily commutes, so plan ahead and stay safe.\nAre you prepared for the foggy weekend?\nSources: NDTV India, MSN\n#trendwala #Delhi #WeatherAlert #Fog #Cold #Rain #TravelTips #India #Breaking #IMD #Winter #Safety #News",
+  "image_prompt": "A Delhi highway shrouded in thick morning fog, distant silhouettes of cars and buses, streetlights barely visible, natural muted light, shallow depth of field, no recognizable faces or logos, main view centered in upper‑middle of frame",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big weather update from Delhi... A dense fog alert has been issued for the capital region from the twenty‑eighth to the thirtieth of December, with cold temperatures and possible rain. Stay cautious on the roads. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "IMD issued dense fog alert for Delhi‑NCR from 28‑30 Dec",
+    "outlets": [
+     "NDTV India",
+     "MSN"
+    ]
+   },
+   {
+    "fact": "Rain and cold expected during the alert period",
+    "outlets": [
+     "NDTV India",
+     "MSN"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261225-2131-1462d3.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The claim that IMD issued a dense fog alert for Delhi-NCR from December 28-30 is not supported by the evidence."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "NDTV इंडिया",
+   "title": "कल का मौसम 26 दिसंबर: दिल्ली-UP-हरियाणा में कोहरे का अलर्ट, बारिश भी ...",
+   "published": "Fri, 25 Dec 2026 06:43:00 GMT",
+   "snippet": "कल का मौसम, 26 दिसंबर 2026: जम्मू-कश्मीर और हिमाचल प्रदेश में बारिश और बर्फबारी की संभावना है. दिल्ली, यूपी और राजस्थान में कोहरे ने परेशानी बढ़ा दी हैं. आने वाले दिनों में बाारिश के भी आसार हैं.",
+   "url": "https://ndtv.in/india/weather-forecast-kal-ka-mausam-26-december-2026-imd-rain-alert-for-delhi-punjab-haryana-snowfall-in-kashmir-himachal-dense-fog-in-up-bihar-12512787"
+  },
+  {
+   "source": "प्रभात खबर",
+   "title": "UP Kal Ka Mausam: यूपी में कल बदलेगा मौसम, कोहरे के बाद बारिश का अलर्ट, इन जिलों ...",
+   "published": "Thu, 24 Dec 2026 20:30:00 GMT",
+   "snippet": "UP Kal Ka Mausam: दिसंबर के अंत में उत्तर प्रदेश का मौसम बदलेगा. पश्चिमी यूपी में बारिश और पूर्वी यूपी में घना कोहरा छाने की संभावना है. जानें IMD अलर्ट.",
+   "url": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-kal-ka-mausam-december-26-rain-alert-dense-fog-and-cold-weather-update",
+   "article": "UP Kal Ka Mausam: यूपी में कल बदलेगा मौसम, कोहरे के बाद बारिश का अलर्ट, इन जिलों में बढ़ेगी ठंड\nयूपी कल का मौसम (Ai Image)\nUP Kal Ka Mausam: उत्तर प्रदेश में दिसंबर के आखिरी दिनों में मौसम का मिजाज बदलेगा. पश्चिमी यूपी में बारिश तो पूर्वी यूपी में घने कोहरे की चेतावनी है. जानें IMD का अलर्ट.\n- पश्चिमी विक्षोभ के कारण उत्तर प्रदेश में 26 दिसंबर से मौसम बदलने वाला है.\n- 26 दिसंबर को पश्चिमी यूपी के कुछ इलाकों में हल्की बारिश या गरज के साथ बौछारें पड़ सकती हैं.\n- पूर्वी यूपी में 26 दिसंबर को भी घने से बहुत घने कोहरे का असर जारी रहेगा.\n- 27 और 28 दिसंबर को पश्चिमी यूपी में बारिश की गतिविधियां बढ़ सकती हैं, जबकि पूर्वी यूपी में भी बारिश हो सकती है.\n- बारिश और कोहरे से यात्रा करने वालों को सावधानी बरतने की सलाह दी गई है.\nUP Kal Ka Mausam: उत्तर प्रदेश में दिसंबर के आखिरी दिनों में मौसम का मिजाज बदलने वाला है. पश्चिमी विक्षोभ के सक्रिय होने से प्रदेश के कई हिस्सों में बादल छाने और बारिश होने की संभावना है. मौसम विभाग के पूर्वानुमान के मुताबिक, 26 दिसंबर को पश्चिमी यूपी के कुछ इलाकों में हल्की बारिश या गरज-चमक के साथ बौछारें पड़ सकती हैं. वहीं, पूर्वी यूपी में घने से बहुत घने कोहरे का असर जारी रहने की संभावना है. ऐसे में सुबह और रात के समय लोगों को ठंड और कम दृश्यता की परेशानी का सामना करना पड़ सकता है.\nकल 26 दिसंबर को कैसा रहेगा यूपी का मौसम?\nमौसम पूर्वानुमान के अनुसार, शनिवार को उत्तर प्रदेश के मौसम में बदलाव देखने को मिल सकता है. पश्चिमी उत्तर प्रदेश के कुछ स्थानों पर हल्की बारिश या गरज के साथ बौछारें पड़ने की संभावना है. वहीं, पूर्वी उत्तर प्रदेश में मौसम मुख्य रूप से शुष्क रह सक"
+  },
+  {
+   "source": "पत्रिका",
+   "title": "Karauli weather News: सर्द हवाओं से बढ़ी ठिठुरन, आज व कल मावठ के आसार",
+   "published": "Thu, 24 Dec 2026 19:50:00 GMT",
+   "snippet": "मौसम विभाग के अनुसार क्षेत्र में मौसम के इस मिजाज के बीच जहां रबी की फसलों के लिए अनुकूल परिस्थितियां बनी हुई हैं, वहीं आगामी दिनों में पश्चिमी विक्षोभ के सक्रिय होने से मौसम में बदलाव के आसार हैं। ...",
+   "url": "https://www.patrika.com/karauli-news/karauli-cold-winds-increase-chill-rain-forecast-prt-21305261",
+   "article": "कृषि महाविद्यालय के डॉ. एमके नायक के अनुसार सामान्य सर्दी फसलों के लिए लाभकारी है, लेकिन तापमान में अत्यधिक गिरावट और पाले से विशेषकर सरसों के फूलों और फलियों को नुकसान पहुंचने की आशंका रहती है। वहीं, लंबे समय तक घना कोहरा छाए रहने से सरसों में माहू कीट और सफेद रस्ट रोग का खतरा बढ़ सकता है। ऐसे में किसानों को नियमित रूप से खेतों का निरीक्षण करना चाहिए तथा कीट और रोग के लक्षण दिखाई देने पर कृषि विशेषज्ञों से सलाह लेकर आवश्यक उपाय करने चाहिए।"
+  },
+  {
+   "source": "NDTV इंडिया on MSN",
+   "title": "कल का मौसम: दिल्ली, यूपी, बिहार में कोहरे का रेड अलर्ट, राजस्थान ...",
+   "published": "Thu, 24 Dec 2026 04:09:11 GMT",
+   "snippet": "कल का मौसम, 25 दिसंबर 2026: क्रिसमस पर देश के कई राज्यों में मौसम का मिजाज बदलने वाला है. पश्चिमी विक्षोभ के असर से जम्मू-कश्मीर, हिमाचल प्रदेश और उत्तराखंड में बारिश और बर्फबारी की संभावना है. राजस्थ ...",
+   "url": "https://www.msn.com/hi-in/news/other/%E0%A4%95%E0%A4%B2-%E0%A4%95-%E0%A4%AE-%E0%A4%B8%E0%A4%AE-%E0%A4%A6-%E0%A4%B2%E0%A5%8D%E0%A4%B2-%E0%A4%AF%E0%A5%82%E0%A4%AA-%E0%A4%AC-%E0%A4%B9-%E0%A4%B0-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%95-%E0%A4%B9%E0%A4%B0%E0%A5%87-%E0%A4%95-%E0%A4%B0%E0%A5%87%E0%A4%A1-%E0%A4%85%E0%A4%B2%E0%A4%B0%E0%A5%8D%E0%A4%9F-%E0%A4%B0-%E0%A4%9C%E0%A4%B8%E0%A5%8D%E0%A4%A5-%E0%A4%A8-%E0%A4%AA%E0%A4%82%E0%A4%9C-%E0%A4%AC-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%AC-%E0%A4%B0-%E0%A4%B6-%E0%A4%93%E0%A4%B2%E0%A5%87-%E0%A4%AA%E0%A4%B9-%E0%A4%A1%E0%A4%BC-%E0%A4%82-%E0%A4%AA%E0%A4%B0-%E0%A4%AC%E0%A4%B0%E0%A5%8D%E0%A4%AB%E0%A4%AC-%E0%A4%B0/ar-AA2kgxN7"
+  },
+  {
+   "source": "पत्रिका",
+   "title": "Alwar Weather: अलवर में मौसम का बदला मिजाज, घने कोहरे और बारिश का अलर्ट",
+   "published": "Wed, 23 Dec 2026 22:54:00 GMT",
+   "snippet": "अलवर में दिसंबर के अंतिम सप्ताह में मौसम का मिजाज बदल गया है। गुरुवार सुबह शहर से लेकर ग्रामीण इलाकों तक घना कोहरा छाया रहा और आसमान में बादल नजर आए। मौसम विभाग ने आज और कल यानी 25 दिसंबर को बारिश की ...",
+   "url": "https://www.patrika.com/alwar-news/alwar-weather-update-dense-fog-rain-alert-farmers-worried-21294476"
+  },
+  {
+   "source": "Aaj English TV",
+   "title": "Pakistan Weather Update | New Rain and Wind Spell Forecast | PMD Alert |11Pm Headlines 23 DEC 2026",
+   "published": "Wed, 23 Dec 2026 18:32:07 GMT",
+   "snippet": "Pakistan Weather Update | New Rain and Wind Spell Forecast | PMD Alert |11Pm Headlines 23 DEC 2026 Aaj English TV"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "IMD issued dense fog alert for Delhi‑NCR from 28‑30 Dec",
+   "outlets": [
+    "NDTV India",
+    "MSN"
+   ]
+  },
+  {
+   "fact": "Rain and cold expected during the alert period",
+   "outlets": [
+    "NDTV India",
+    "MSN"
+   ]
+  }
+ ],
+ "created": "2026-12-25T21:31:03.910081+05:30"
+}
