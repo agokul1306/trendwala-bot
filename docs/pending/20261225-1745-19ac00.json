@@ -1,0 +1,193 @@
+{
+ "id": "20261225-1745-19ac00",
+ "title": "Woman locked in toilet for 2 years by family in TN; rescued",
+ "category": "Tamil Nadu",
+ "score": 81,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 4+ outlets, 1.8h old"
+ ],
+ "caption": "Police rescued a 51‑year‑old woman from a toilet in Ariyalur after she was allegedly confined for nearly two years.\nThe case highlights severe neglect of mental‑health patients and the need for stronger protective measures.\nWhat steps should communities take to prevent such abuse?\nSources: Hindustan Times, Mathrubhumi, PTI\n#trendwala #TamilNadu #Ariyalur #MentalHealth #PoliceRescue #HumanRights #News #India #Breaking #Awareness",
+ "image": "docs/cards/20261225-1745-19ac00.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "25 Dec 2026",
+  "sticker_label": "Confinement",
+  "sticker_value": "2 yrs",
+  "headline": "[Toilet] Woman rescued after 2 years confinement",
+  "context": "A 51‑year‑old woman with mental health issues was freed by police after being locked in a toilet for almost two years in Ariyalur, Tamil Nadu.",
+  "take": "A grim reminder of hidden abuse; authorities acted swiftly.",
+  "sources": "Hindustan Times, Mathrubhumi, PTI",
+  "caption": "Police rescued a 51‑year‑old woman from a toilet in Ariyalur after she was allegedly confined for nearly two years.\nThe case highlights severe neglect of mental‑health patients and the need for stronger protective measures.\nWhat steps should communities take to prevent such abuse?\nSources: Hindustan Times, Mathrubhumi, PTI\n#trendwala #TamilNadu #Ariyalur #MentalHealth #PoliceRescue #HumanRights #News #India #Breaking #Awareness",
+  "image_prompt": "A modest Tamil Nadu house interior, bathroom door slightly ajar with soft daylight spilling out, a police officer in uniform standing in the doorway, distant silhouettes of officers behind, no faces visible, focus on the open door and the empty toilet space.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Tamil Nadu – police have rescued a 51‑year‑old woman from a toilet in Ariyalur after she was locked inside for almost two years. She will receive mental‑health care. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "51-year-old woman rescued from toilet in Ariyalur",
+    "outlets": [
+     "Hindustan Times",
+     "Mathrubhumi",
+     "PTI"
+    ]
+   },
+   {
+    "fact": "Confinement lasted nearly two years",
+    "outlets": [
+     "Hindustan Times",
+     "Mathrubhumi"
+    ]
+   },
+   {
+    "fact": "Rescued by Singappen Special Force police",
+    "outlets": [
+     "Mathrubhumi",
+     "PTI"
+    ]
+   },
+   {
+    "fact": "Woman suffers mental health issues",
+    "outlets": [
+     "Hindustan Times",
+     "Mathrubhumi"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261225-1745-19ac00.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Hindustan Times",
+   "title": "‘Forced to eat, sleep in toilet’: 51-year-old woman rescued after two years of confinement in Tamil Nadu’s Ariyalur | India News",
+   "published": "Fri, 25 Dec 2026 11:34:08 GMT",
+   "snippet": "‘Forced to eat, sleep in toilet’: 51-year-old woman rescued after two years of confinement in Tamil Nadu’s Ariyalur | India News Hindustan Times"
+  },
+  {
+   "source": "ETV Bharat",
+   "title": "Woman With Mental Health Issues Rescued From Toilet After Being Confined For Months In Ariyalur",
+   "published": "Fri, 25 Dec 2026 11:31:09 GMT",
+   "snippet": "Woman With Mental Health Issues Rescued From Toilet After Being Confined For Months In Ariyalur ETV Bharat"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "Sudarsan Pattnaik sets world record with giant sand Santa Claus",
+   "published": "Fri, 25 Dec 2026 11:30:10 GMT",
+   "snippet": "Sudarsan Pattnaik sets world record with giant sand Santa Claus Rediff.com"
+  },
+  {
+   "source": "NewsBytes",
+   "title": "Tamil Nadu woman rescued after family locked her in toilet",
+   "published": "Fri, 25 Dec 2026 11:13:09 GMT",
+   "snippet": "Tamil Nadu woman rescued after family locked her in toilet NewsBytes"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "Woman locked in toilet for 2 years by family in TN; rescued",
+   "published": "Fri, 25 Dec 2026 10:26:50 GMT",
+   "snippet": "Woman locked in toilet for 2 years by family in TN; rescued Rediff.com"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "‘Forced to eat, sleep in toilet’: 51-year-old woman rescued after two years of confinement in Tamil Nadu’s Ariyalur",
+   "published": "Fri, 25 Dec 2026 03:34:08 GMT",
+   "snippet": "The woman, Anandhi, reportedly developed mental health issues following her father's death a few years ago.",
+   "url": "https://www.msn.com/en-in/news/India/forced-to-eat-sleep-in-toilet-51-year-old-woman-rescued-after-two-years-of-confinement-in-tamil-nadu-s-ariyalur/ar-AA2kklbR"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "Tamil Nadu: 51-year-old woman rescued after allegedly being locked in toilet for nearly two years",
+   "published": "Fri, 25 Dec 2026 02:19:00 GMT",
+   "snippet": "A 51-year-old mentally ill woman who was allegedly confined to a toilet for nearly two years by her family was rescued by police in Tamil Nadu's Ariyalur.",
+   "url": "https://english.mathrubhumi.com/news/crime/woman-rescued-after-being-confined-to-toilet-in-tamil-nadu-ptirpspsikm",
+   "article": "Ariyalur (Tamil Nadu): A 51-year-old woman reportedly suffering from mental illness was allegedly confined to a toilet in her house for nearly two years, and was rescued by the Singappen Special Force here, police said on Friday.\nThe woman, Anandhi, is the elder daughter of Nadesan, a retired government employee from K K Nagar area of Ariyalur district.\nAccording to the police, Nadesan died a few years ago.\nFollowing her father's death, Anandhi reportedly developed mental health issues. Her mother, Thangamani, initially took care of her.\nAs Anandhi's condition worsened, she was allegedly confined to a toilet in the house for nearly two years. Her mother and her sister Pachaiyammal (45), who is married, were said to have kept her locked inside, police said.\nThe toilet was reportedly opened only to provide her with food and water. Anandhi was forced to eat, sleep and attend to her natural needs inside the toilet, they said.\nMeanwhile, a complaint regarding her condition was received by the emergency protection unit of the Ariyalur government medical college hospital through an NGO.\nFollowing this, personnel from the Singappen Special Force police team visited the house to investigate.\nOn reaching the house, they found Anandhi locked inside the toilet and immediately rescued her.\nAnandhi was subsequently admitted to the Ariyalur government medical college hospital and she will undergo mental health treatment for two months before being shifted to a protective care home for conti"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "Gurugram high-rise fire: 4 rings missing from deceased's body, claims family",
+   "published": "Fri, 25 Dec 2026 01:42:00 GMT",
+   "snippet": "The brother of the 42-year-old woman, who died in the ILD Grand residential society fire in Gurugram, alleged on Thursday that four finger rings worn by the deceased are missing, ...",
+   "url": "https://www.rediff.com/news/commentary/2026/dec/25/gurugram-highrise-fire-4-rings-missing-from-deceaseds-body-claims-family/df678413a737f3c8264e4e2d79bed1de",
+   "article": "15:12\nThe brother of the 42-year-old woman, who died in the ILD Grand residential society fire in Gurugram, alleged on Thursday that four finger rings worn by the deceased are missing, with officials yet to respond to queries in this regard.\nThe deceased's brother Saif has filed a complaint alleging that four rings worn by Farhana, who died in the Sector-37 high-rise society fire, went missing from her body.\n\"I arrived from Raipur around 3.30 pm on December 21. I was taken to the hospital, where I saw my sister and identified her. I noticed four rings on her right hand, but on December 22 morning, not a single ring was there. I have filed a police complaint,\" Saif said.\nWhen contacted by PTI, police officials did not comment on the allegations raised by the deceased's brother.\nSaif, however, said police have assured him that they are taking the matter seriously, and will examine the alleged disappearance of the four rings.\nSaif said his brother-in-law, Ahmar, is currently admitted to the ICU at Delhi's Safdarjung Hospital, and was finally able to speak on Wednesday.\nHe said the family members were asleep when the fire broke out in the flat. He does not know what caused the fire, or how it spread so rapidly.\nWhile an investigation is underway and the Haryana chief minister has promised strict action, the family is in dire need of administrative support.\n\"So far, the family has received only assurances. Officials have spoken about getting the flat repaired, but there is nothing"
+  },
+  {
+   "source": "m.rediff.com",
+   "title": "Sudarsan Pattnaik sets world record with giant sand Santa Claus",
+   "published": "Thu, 24 Dec 2026 18:56:00 GMT",
+   "snippet": "Acclaimed sand artist Sudarsan Pattnaik has set a world record by creating the worlds largest flower-and-sand installation of Santa Claus at Niladri Beach in Odishas Puri, ...",
+   "url": "https://m.rediff.com/news/commentary/2026/dec/25/sudarsan-pattnaik-sets-world-record-with-giant-sand-santa-claus/30eaf3f49436f0634940b955efe7a69a",
+   "article": "16:56\nPhotograph: @sudarsansand/X\nAcclaimed sand artist Sudarsan Pattnaik has set a world record by creating the world's \"largest flower-and-sand installation of Santa Claus\" at Niladri Beach in Odisha's Puri, officials said on Friday.\nRepresentatives of the World Records Book of India (WRBI) officially verified the installation and recognised the achievement. Pattnaik was presented with a certificate of recognition.\nThe installation measures 130 feet in length, 45 feet in width and 22 feet in height and is adorned with 13,000 fresh flowers. It was completed in around 12 hours with the support of 25 students from his sand art institute.\nWith this, the total number of Pattnaik's records has increased to 35, including 25 world records and 10 national records recognised by various organisations, including Guinness World Records and the Limca Book of Records.\nPattnaik has created several other record-breaking sculptures, including 500 Santa Claus figures, the world's longest cricket bat, Lord Jagannath sculptures, sand chariots, the tallest Santa Claus and the tallest sandcastle, among other creations.\nExpressing gratitude, Pattnaik said, \"This journey is possible because of the blessings and encouragement of people. I sincerely thank everyone who has continuously supported and encouraged us. I am grateful to all the organisations and record books that have recognised my work and honoured my artistic journey.\"\nSushma Narvekar, founder and chief editor of the World Records Book of"
+  },
+  {
+   "source": "m.rediff.com",
+   "title": "B'desh warns of 'firm hand' as Hasina's return deadline nears",
+   "published": "Thu, 24 Dec 2026 18:47:00 GMT",
+   "snippet": "Ousted forces would be dealt with a firm hand if they attempt to spark further unrest in Bangladesh, the countrys Home Minister Salahuddin Ahmed said on Friday, as deposed prime ...",
+   "url": "https://m.rediff.com/news/commentary/2026/dec/25/bdesh-warns-of-firm-hand-as-hasinas-return-deadline-nears/a90238781393ac3f7fd4ae9e88b751e3"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "Woman rescued after being confined to toilet for two years in TN's Ariyalur district",
+   "published": "Thu, 24 Dec 2026 18:44:00 GMT",
+   "snippet": "Ariyalur (Tamil Nadu), Dec 25 (PTI) A 51-year-old woman reportedly suffering from mental illness was allegedly confined to a toilet in her house for nearly two years, and was rescued by the Singappen ...",
+   "url": "https://www.msn.com/en-in/news/other/woman-rescued-after-being-confined-to-toilet-for-two-years-in-tns-ariyalur-district/ar-AA2kjOeS"
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "Himachal woman keeps specially-abled son chained for 9 years, says he kept escaping",
+   "published": "Wed, 23 Dec 2026 17:36:54 GMT",
+   "snippet": "While Kuldeep, 45, is differently-abled, his younger brother is also paralysed and bedridden, leaving their mother to shoulder the responsibility of looking after both.",
+   "url": "https://www.msn.com/en-in/news/other/himachal-woman-keeps-specially-abled-son-chained-for-9-years-says-he-kept-escaping/ar-AA2kerWq"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "51-year-old woman rescued from toilet in Ariyalur",
+   "outlets": [
+    "Hindustan Times",
+    "Mathrubhumi",
+    "PTI"
+   ]
+  },
+  {
+   "fact": "Confinement lasted nearly two years",
+   "outlets": [
+    "Hindustan Times",
+    "Mathrubhumi"
+   ]
+  },
+  {
+   "fact": "Rescued by Singappen Special Force police",
+   "outlets": [
+    "Mathrubhumi",
+    "PTI"
+   ]
+  },
+  {
+   "fact": "Woman suffers mental health issues",
+   "outlets": [
+    "Hindustan Times",
+    "Mathrubhumi"
+   ]
+  }
+ ],
+ "created": "2026-12-25T17:45:49.441054+05:30"
+}
