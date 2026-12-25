@@ -25,7 +25,7 @@
   "image_prompt": "A government office building in Chennai, early morning light, with a long wooden desk covered in land documents and a sealed envelope. Distant silhouettes of officials stand behind the desk, faces not visible. The focus is on the stack of papers in the upper‑middle of the frame.",
   "focus_y": 0.45,
   "mood": "news",
-  "voiceover": "Big news from Chennai – the Tamil Nadu Housing Board says the Chief Minister’s Porur plot doesn’t need a No‑Objection Certificate. The Madras High Court has already rejected a stay on the board’s remarks. Follow Trendwala for more.",
+  "voiceover": "Big news from Chennai – the Tamil Nadu Housing Board says the Chief Minister’s Porur plot doesn’t need a No‑Objection Certificate. The Madras High Court has already rejected the board’s plea to stay the judge’s remarks. Follow Trendwala for more.",
   "template": "statement",
   "score": {},
   "poster": {},
@@ -53,13 +53,11 @@
  "reel": "docs/reels/20261225-0731-3f79c8.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The voiceover incorrectly states that the Madras High Court rejected a stay on the 'board’s remarks', whereas the evidence states the Tamil Nadu Housing Board's plea was to stay the 'judge's remarks'."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "The Hindu",
