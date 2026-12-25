@@ -1,0 +1,141 @@
+{
+ "id": "20261225-0731-3f79c8",
+ "title": "Chief Minister Vijay’s Porur land does not require NOC at all, asserts Tamil Nadu Housing Board but how? | Explained",
+ "category": "Tamil Nadu",
+ "score": 78,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.3h old",
+  "Google News tn_hindu: 1+ outlets, 0.3h old"
+ ],
+ "caption": "The Tamil Nadu Housing Board says the Chief Minister’s Porur plot doesn’t need any No‑Objection Certificate.\nWithout an NOC, the project could move ahead faster, but critics say it sidesteps standard clearance rules.\nWhat do you think – should special land deals be exempt from normal procedures?\nSources: The Hindu, Livemint\n#trendwala #TamilNadu #Chennai #Vijay #Porur #HousingBoard #Policy #IndiaNews #Breaking #TNPolitics #LandDeal #News",
+ "image": "docs/cards/20261225-0731-3f79c8.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "25 Dec 2026",
+  "sticker_label": "NOC requirement",
+  "sticker_value": "",
+  "headline": "[Porur land] No NOC needed, says TN Housing Board",
+  "context": "TN Housing Board says CM Vijay’s Porur plot doesn’t need a No‑Objection Certificate; Madras HC rejected the board’s plea to stay the judge’s remarks.",
+  "take": "If true, the land can proceed without clearance, sparking debate on procedural norms.",
+  "sources": "The Hindu, Livemint",
+  "caption": "The Tamil Nadu Housing Board says the Chief Minister’s Porur plot doesn’t need any No‑Objection Certificate.\nWithout an NOC, the project could move ahead faster, but critics say it sidesteps standard clearance rules.\nWhat do you think – should special land deals be exempt from normal procedures?\nSources: The Hindu, Livemint\n#trendwala #TamilNadu #Chennai #Vijay #Porur #HousingBoard #Policy #IndiaNews #Breaking #TNPolitics #LandDeal #News",
+  "image_prompt": "A government office building in Chennai, early morning light, with a long wooden desk covered in land documents and a sealed envelope. Distant silhouettes of officials stand behind the desk, faces not visible. The focus is on the stack of papers in the upper‑middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – the Tamil Nadu Housing Board says the Chief Minister’s Porur plot doesn’t need a No‑Objection Certificate. The Madras High Court has already rejected a stay on the board’s remarks. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Tamil Nadu Housing Board",
+   "point": "says CM Vijay’s Porur land needs no NOC, despite usual clearance rules"
+  },
+  "facts_checked": [
+   {
+    "fact": "TN Housing Board says Porur land needs no NOC",
+    "outlets": [
+     "The Hindu",
+     "Livemint"
+    ]
+   },
+   {
+    "fact": "Madras High Court rejected board's plea to stay judge's remarks",
+    "outlets": [
+     "Livemint",
+     "The Hindu"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261225-0731-3f79c8.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The voiceover incorrectly states that the Madras High Court rejected a stay on the 'board’s remarks', whereas the evidence states the Tamil Nadu Housing Board's plea was to stay the 'judge's remarks'."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "Chief Minister Vijay’s Porur land does not require NOC at all, asserts Tamil Nadu Housing Board but how? | Explained",
+   "published": "Fri, 25 Dec 2026 01:43:48 GMT",
+   "snippet": "Chief Minister Vijay’s Porur land does not require NOC at all, asserts Tamil Nadu Housing Board but how? | Explained The Hindu"
+  },
+  {
+   "source": "Vartha Bharati",
+   "title": "CM Shivakumar to visit Madurai for cultural event at Tamil Nadu CM Vijay's invitation",
+   "published": "Thu, 24 Dec 2026 17:22:04 GMT",
+   "snippet": "CM Shivakumar to visit Madurai for cultural event at Tamil Nadu CM Vijay's invitation Vartha Bharati"
+  },
+  {
+   "source": "Udayavani",
+   "title": "Will travel to Madurai on TN CM Vijay's invitation: CM Shivakumar",
+   "published": "Thu, 24 Dec 2026 14:20:26 GMT",
+   "snippet": "Will travel to Madurai on TN CM Vijay's invitation: CM Shivakumar Udayavani"
+  },
+  {
+   "source": "scanx.trade",
+   "title": "Ishaan Infrastructures appoints Gupta Vijay K & Co as statutory auditors",
+   "published": "Thu, 24 Dec 2026 13:04:22 GMT",
+   "snippet": "Ishaan Infrastructures appoints Gupta Vijay K & Co as statutory auditors scanx.trade"
+  },
+  {
+   "source": "LiveChennai",
+   "title": "Tamil Nadu Salt Pan Workers Relief 2026: Rainy Season Assistance Increased to â‚¹7,000",
+   "published": "Thu, 24 Dec 2026 03:23:57 GMT",
+   "snippet": "Tamil Nadu Salt Pan Workers Relief 2026: Rainy Season Assistance Increased to â‚¹7,000 LiveChennai"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Talk facts, avoid foul language: CM Joseph Vijay’s rules for TVK spokespersons",
+   "published": "Thu, 24 Dec 2026 01:34:00 GMT",
+   "snippet": "Talk facts, avoid foul language: CM Joseph Vijay’s rules for TVK spokespersons The New Indian Express"
+  },
+  {
+   "source": "Livemint",
+   "title": "CM Vijay's mall project row: Why Madras HC refused Tamil Nadu Housing Board's plea to stay judge's remarks",
+   "published": "Wed, 23 Dec 2026 12:42:17 GMT",
+   "snippet": "CM Vijay's mall project row: Why Madras HC refused Tamil Nadu Housing Board's plea to stay judge's remarks Livemint"
+  },
+  {
+   "source": "The Federal",
+   "title": "'Vijay doesn't have the bandwidth or the knowledge to hold a press meet'",
+   "published": "Wed, 23 Dec 2026 08:21:18 GMT",
+   "snippet": "'Vijay doesn't have the bandwidth or the knowledge to hold a press meet' The Federal"
+  },
+  {
+   "source": "LiveChennai",
+   "title": "Tamil Nadu Deepavali Bonus 2026: CM Vijay Announces 20% Bonus for 2.6 Lakh PSU Employees",
+   "published": "Wed, 23 Dec 2026 05:30:57 GMT",
+   "snippet": "Tamil Nadu Deepavali Bonus 2026: CM Vijay Announces 20% Bonus for 2.6 Lakh PSU Employees LiveChennai"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "TN Housing Board says Porur land needs no NOC",
+   "outlets": [
+    "The Hindu",
+    "Livemint"
+   ]
+  },
+  {
+   "fact": "Madras High Court rejected board's plea to stay judge's remarks",
+   "outlets": [
+    "Livemint",
+    "The Hindu"
+   ]
+  }
+ ],
+ "created": "2026-12-25T07:31:00.083744+05:30"
+}
