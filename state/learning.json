@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-25T15:24:01.271568+05:30",
+ "updated": "2026-12-25T18:23:58.770964+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Cinema (2 posts)",
   "Politics (2 posts)",
-  "India (4 posts)",
+  "India (3 posts)",
   "Sports (4 posts)",
-  "Other (11 posts)",
-  "World (14 posts)",
-  "Tamil Nadu (21 posts)",
+  "Other (12 posts)",
+  "Tamil Nadu (22 posts)",
+  "World (13 posts)",
   "Business (2 posts)"
  ],
  "category_weight": {
   "India": 1.3,
   "Sports": 1.3,
-  "Other": 0.92,
-  "World": 0.88,
-  "Tamil Nadu": 0.85
+  "Other": 0.91,
+  "Tamil Nadu": 0.86,
+  "World": 0.85
  },
  "best_hours_ist": [
   "06-09",
@@ -27,8 +27,8 @@
   {
    "name": "Reel",
    "posts": 60,
-   "avg_reach": 67,
-   "avg_value": 67,
+   "avg_reach": 63,
+   "avg_value": 64,
    "shares": 13,
    "saves": 1
   }
@@ -52,9 +52,9 @@
   },
   {
    "name": "standard",
-   "posts": 27,
-   "avg_reach": 72,
-   "avg_value": 73,
+   "posts": 26,
+   "avg_reach": 67,
+   "avg_value": 67,
    "shares": 1,
    "saves": 1
   },
@@ -86,8 +86,8 @@
   },
   {
    "name": "India",
-   "posts": 4,
-   "avg_reach": 102,
+   "posts": 3,
+   "avg_reach": 101,
    "avg_value": 102,
    "shares": 1,
    "saves": 0
@@ -102,25 +102,25 @@
   },
   {
    "name": "Other",
-   "posts": 11,
-   "avg_reach": 58,
-   "avg_value": 62,
+   "posts": 12,
+   "avg_reach": 55,
+   "avg_value": 58,
    "shares": 12,
    "saves": 0
   },
   {
-   "name": "World",
-   "posts": 14,
-   "avg_reach": 59,
-   "avg_value": 59,
+   "name": "Tamil Nadu",
+   "posts": 22,
+   "avg_reach": 55,
+   "avg_value": 55,
    "shares": 0,
    "saves": 0
   },
   {
-   "name": "Tamil Nadu",
-   "posts": 21,
-   "avg_reach": 57,
-   "avg_value": 57,
+   "name": "World",
+   "posts": 13,
+   "avg_reach": 54,
+   "avg_value": 54,
    "shares": 0,
    "saves": 0
   },
@@ -144,54 +144,54 @@
   },
   {
    "name": "09-12",
-   "posts": 12,
-   "avg_reach": 76,
-   "avg_value": 79,
+   "posts": 11,
+   "avg_reach": 74,
+   "avg_value": 77,
    "shares": 13,
    "saves": 0
   },
   {
    "name": "12-15",
    "posts": 15,
-   "avg_reach": 63,
-   "avg_value": 63,
-   "shares": 0,
-   "saves": 0
-  },
-  {
-   "name": "15-18",
-   "posts": 8,
-   "avg_reach": 63,
-   "avg_value": 63,
-   "shares": 0,
-   "saves": 0
-  },
-  {
-   "name": "21-24",
-   "posts": 12,
-   "avg_reach": 56,
-   "avg_value": 56,
+   "avg_reach": 64,
+   "avg_value": 64,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "18-21",
    "posts": 7,
-   "avg_reach": 52,
+   "avg_reach": 53,
    "avg_value": 53,
    "shares": 0,
    "saves": 1
+  },
+  {
+   "name": "15-18",
+   "posts": 10,
+   "avg_reach": 52,
+   "avg_value": 52,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "21-24",
+   "posts": 11,
+   "avg_reach": 50,
+   "avg_value": 50,
+   "shares": 0,
+   "saves": 0
   }
  ],
  "top_headlines": [
   "A 4.0‑magnitude earthquake hit Dakshina Kannada, Karnataka early Tuesd",
   "Patriot Iran Guards claim strike on US system",
   "Screen poll picks Lakshmi Priya for BB Tamil win",
-  "France deploys 70,000 police over living cost rallies",
-  "Bangladesh grants army border powers amid Hasina return buzz"
+  "Bangladesh grants army border powers amid Hasina return buzz",
+  "Parliament Disruptions Blamed On Opposition"
  ],
  "weak_headlines": [
-  "Christmas Ban Maldives bans festive celebrations",
+  "Toilet Woman rescued after 2 years confinement",
   "Pakistani strike 12 civilians killed in Afghanistan",
   "Pak Airstrike 12 killed, 20 injured in Afghanistan"
  ],
