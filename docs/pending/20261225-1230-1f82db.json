@@ -1,0 +1,171 @@
+{
+ "id": "20261225-1230-1f82db",
+ "title": "'Contrary to Islamic faith': Maldives bans Christmas celebrations; warns businesses and tourists",
+ "category": "World",
+ "score": 73,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 1.1h old",
+  "Google News world: 5+ outlets, 1.1h old"
+ ],
+ "caption": "The Maldives’ Islamic Ministry has issued a circular banning all public Christmas celebrations, from decorations to Santa costumes, even at tourist resorts.\n\nThe move, justified by the constitution’s protection of Islam and the Religious Unity Act, could affect the island’s holiday tourism and international image.\n\nWhat do you think of a government restricting festive activities for visitors?\nSources: Firstpost, Moneycontrol, WION\n#trendwala #Maldives #ChristmasBan #TravelNews #Religion #Policy #WorldNews #Breaking #Holiday #Tourism #India #News #Update",
+ "image": "docs/cards/20261225-1230-1f82db.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "24 Dec 2026",
+  "sticker_label": "Christmas ban",
+  "sticker_value": "",
+  "headline": "[Christmas Ban] Maldives bans festive celebrations",
+  "context": "The Islamic Ministry ordered a halt to all public Christmas events, including at resorts, citing the constitution and the Religious Unity Act.",
+  "take": "A strict religious rule now curtails holiday tourism in the Maldives.",
+  "sources": "Firstpost, Moneycontrol, WION",
+  "caption": "The Maldives’ Islamic Ministry has issued a circular banning all public Christmas celebrations, from decorations to Santa costumes, even at tourist resorts.\n\nThe move, justified by the constitution’s protection of Islam and the Religious Unity Act, could affect the island’s holiday tourism and international image.\n\nWhat do you think of a government restricting festive activities for visitors?\nSources: Firstpost, Moneycontrol, WION\n#trendwala #Maldives #ChristmasBan #TravelNews #Religion #Policy #WorldNews #Breaking #Holiday #Tourism #India #News #Update",
+  "image_prompt": "A news‑photo style shot of a quiet Maldives resort beach at dusk, a closed sign on a palm‑frond fence, a discarded Christmas tree and Santa hat on the sand, with distant silhouettes of officials in uniform walking away; natural light, shallow depth of field, 35mm look.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the Maldives… The Islamic Ministry has ordered a nationwide ban on public Christmas celebrations, including decorations, Santa costumes and parties, even at tourist resorts, saying it violates the constitution. Follow Trendwala for more.",
+  "template": "statement",
+  "statement": {
+   "who": "Maldives Islamic Ministry",
+   "point": "banned all public Christmas celebrations, including at resorts, citing constitutional protection of Islam"
+  },
+  "score": {},
+  "poster": {},
+  "facts_checked": [
+   {
+    "fact": "Ban on public Christmas celebrations",
+    "outlets": [
+     "Firstpost",
+     "Moneycontrol"
+    ]
+   },
+   {
+    "fact": "Ban extends to tourist resorts",
+    "outlets": [
+     "The Daily Jagran",
+     "WION"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261225-1230-1f82db.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Firstpost",
+   "title": "Maldives bans Christmas in crackdown on non-Islamic festivals",
+   "published": "Fri, 25 Dec 2026 06:34:43 GMT",
+   "snippet": "Maldives bans Christmas in crackdown on non-Islamic festivals Firstpost"
+  },
+  {
+   "source": "Moneycontrol.com",
+   "title": "No Santa, no Christmas trees? Maldives moves to stop public Christmas celebrations, warns of legal action",
+   "published": "Fri, 25 Dec 2026 06:23:35 GMT",
+   "snippet": "No Santa, no Christmas trees? Maldives moves to stop public Christmas celebrations, warns of legal action Moneycontrol.com"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Imran Khan credits Bhumi Pednekar for making him feel safe in comeback film ‘Adhure Hum Adhure Tum’",
+   "published": "Fri, 25 Dec 2026 06:13:00 GMT",
+   "snippet": "Imran Khan credits Bhumi Pednekar for making him feel safe in comeback film ‘Adhure Hum Adhure Tum’ The Times of India"
+  },
+  {
+   "source": "The Times of India",
+   "title": "'Contrary to Islamic faith': Maldives bans Christmas celebrations; warns businesses and tourists",
+   "published": "Fri, 25 Dec 2026 05:55:00 GMT",
+   "snippet": "'Contrary to Islamic faith': Maldives bans Christmas celebrations; warns businesses and tourists The Times of India"
+  },
+  {
+   "source": "News18",
+   "title": "'Contrary To Islamic Faith': Maldives Imposes Nationwide Ban On Christmas Festivities",
+   "published": "Fri, 25 Dec 2026 05:13:28 GMT",
+   "snippet": "'Contrary To Islamic Faith': Maldives Imposes Nationwide Ban On Christmas Festivities News18"
+  },
+  {
+   "source": "thedailyjagran.com",
+   "title": "No Christmas Trees, Santa Costumes And Parties: Maldives Orders Halt To Celebrations, Extends Restrictions To Resorts",
+   "published": "Thu, 24 Dec 2026 22:52:00 GMT",
+   "snippet": "The Maldives has ordered a halt to all Christmas celebrations, including at tourist resorts, citing religious laws and threatening legal action against violators. This directive also addresses tourist ...",
+   "url": "https://www.thedailyjagran.com/world/news/maldives-bans-christmas-celebrations-extends-restrictions-to-resorts-no-trees-santa-costumes-parties-10341258",
+   "article": "- Maldives has banned Christmas celebrations, extending to tourist resorts and guesthouses.\n- Islamic Ministry has called for legal action against those violating the order.\n- Restrictions cite Maldivian Constitution and Protection of Religious Unity Act.\nThe Maldives has ordered authorities to stop Christmas celebrations across the country, including at tourist resorts and guesthouses. The Islamic Ministry has also directed officials to take legal action against those who break the rules. While such restrictions are not new, the latest order has drawn attention for including tourist resorts, which welcome international travellers during the Christmas holiday season.\nRestrictions Under New Circular\nIn a circular issued on December 21, the Islamic Ministry referred to Article 10 of the Maldivian Constitution, which establishes Islam as the state religion. It also cited the Protection of Religious Unity among Maldivian Citizens Act. The ministry noted that publicly displaying symbols of religions other than Islam and organising celebrations linked to other faiths go against the country's religious laws.\nThe circular mentioned Christmas trees, Santa Claus costumes, religious symbols, music shows and parties among the activities that should not be allowed. The ministry highlighted that Christmas-related events have been taking place every December on some inhabited islands, tourist resorts, guesthouses and commercial premises. The circular has now asked people to stop organising "
+  },
+  {
+   "source": "Moneycontrol",
+   "title": "No Santa, no Christmas trees? Maldives moves to stop public Christmas celebrations, warns of legal action",
+   "published": "Thu, 24 Dec 2026 22:23:00 GMT",
+   "snippet": "The Ministry of Islamic Affairs has cited laws prohibiting public displays of non-Islamic religious symbols and celebrations, with the directive also covering tourist resorts, guest houses and ...",
+   "url": "https://www.moneycontrol.com/world/no-santa-no-christmas-trees-maldives-moves-to-stop-public-christmas-celebrations-warns-of-legal-action-article-14111322.html"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "Maldives reiterates ban on non-Islamic religious festivities, including Christmas",
+   "published": "Thu, 24 Dec 2026 21:55:25 GMT",
+   "snippet": "Prohibited activities include Christmas decorations, Santa costumes, religious symbols, music shows, and parties considered contrary to Islamic principles.",
+   "url": "https://www.msn.com/en-in/news/world/maldives-reiterates-ban-on-non-islamic-religious-festivities-including-christmas/ar-AA2kj3hs"
+  },
+  {
+   "source": "Howl.link",
+   "title": "English translation of the government circular banning Christmas festivities in the Maldives",
+   "published": "Thu, 24 Dec 2026 16:53:02 GMT",
+   "snippet": "English translation of the government circular banning Christmas festivities in the Maldives Howl.link"
+  },
+  {
+   "source": "inkl",
+   "title": "Maldives bans Christmas celebrations; warns businesses and tourists",
+   "published": "Thu, 24 Dec 2026 16:00:00 GMT",
+   "snippet": "The Maldives’ Ministry directed councils and authorities to stop Christmas celebrations across islands and resorts. Its circular cited constitutional protections for Islam and banned decorations, ...",
+   "url": "https://www.inkl.com/news/maldives-bans-christmas-celebrations-warns-businesses-and-tourists",
+   "article": "The Maldives has banned Christmas celebrations across the islands, as per a notice given by their Islamic Ministry. It has directed local councils, tourism operators and law enforcement agencies to ensure that no Christmas celebrations are held on inhabited islands, resorts and commercial establishments, citing the country's Islamic identity and laws protecting religious unity. The directive prohibits Christmas decorations, Santa Claus costumes, parties and other festivities associated with the festival.\nGet breaking news anytime, anywhere. Download the TOI app now!"
+  },
+  {
+   "source": "la Repubblica",
+   "title": "Christmas trees, decorations and carols banned in the Maldives, even at resorts. The government’s crackdown: “Contrary to Islamic values”",
+   "published": "Thu, 24 Dec 2026 12:26:36 GMT",
+   "snippet": "Christmas trees, decorations and carols banned in the Maldives, even at resorts. The government’s crackdown: “Contrary to Islamic values” la Repubblica"
+  },
+  {
+   "source": "WION",
+   "title": "Maldives orders action against Christmas celebrations, including at resorts, local media reports",
+   "published": "Thu, 24 Dec 2026 07:51:00 GMT",
+   "snippet": "The Maldives' Islamic Ministry has reportedly directed authorities to take legal action against Christmas celebrations across the country, including at tourist resorts. The circular prohibits public d ...",
+   "url": "https://www.wionews.com/world/maldives-orders-action-against-christmas-celebrations-including-at-resorts-local-media-reports-1798125330286",
+   "article": "The Maldives’ Islamic Ministry has instructed authorities to take legal action against Christmas festivities anywhere in the country, including tourist resorts, according to a circular issued this week. The circular, reported by the Maldivian outlet Adhadhu, says that under the constitution and the Religious Unity Act it is strictly prohibited to publicly display symbols or celebrate festivals of any religion other than Islam.\nIt identifies activities including the display of Christmas trees, the wearing of Santa Claus costumes, the showcasing of non-Islamic religious symbols, and the hosting of certain music shows or parties as contrary to Islamic faith.\n“It has been observed that various activities are being organized in some inhabited islands, resorts, guest houses, and commercial centers to celebrate ‘Christmas’, a non-Muslim religious holiday, during late December each year,” the circular notes.\nLocal councils have been told to ensure no such celebrations take place on inhabited islands and to inform tourism operators that tourists should not wear revealing clothing in those areas. The ministry has directed the police, immigration, customs and other agencies to halt celebrations or activities that encourage them, and to take necessary legal action against those who do not comply.\nMeanwhile, Australian government travel advice has been updated for the country, in the backdrop of the latest development. Smartraveller stated, “It’s illegal to publicly observe any religion o"
+  },
+  {
+   "source": "SSBCrack",
+   "title": "Maldives Bans Christmas Celebrations and Threatens Legal Action Against Violators",
+   "published": "Thu, 24 Dec 2026 01:35:11 GMT",
+   "snippet": "Maldives Bans Christmas Celebrations and Threatens Legal Action Against Violators SSBCrack"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Ban on public Christmas celebrations",
+   "outlets": [
+    "Firstpost",
+    "Moneycontrol"
+   ]
+  },
+  {
+   "fact": "Ban extends to tourist resorts",
+   "outlets": [
+    "The Daily Jagran",
+    "WION"
+   ]
+  }
+ ],
+ "created": "2026-12-25T12:30:49.335105+05:30"
+}
