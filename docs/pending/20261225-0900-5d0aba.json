@@ -1,0 +1,198 @@
+{
+ "id": "20261225-0900-5d0aba",
+ "title": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’ | World News",
+ "category": "World",
+ "score": 73,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 1.9h old"
+ ],
+ "caption": "President Donald Trump used his Christmas address to warn Iran that non‑compliance could see it ‘not be around very long’. \nWhy it matters: The statement ties US strategic assets – oil flow and the Hormuz Strait – to geopolitical pressure, signalling heightened tension. \nWhat do you think – is this a credible deterrent or just political posturing? \nSources: Herald Sun, Moneycontrol, Hindustan Times \n#trendwala #worldnews #Trump #Iran #Christmas #USpolicy #global #politics #news #breaking #update #2026",
+ "image": "docs/cards/20261225-0900-5d0aba.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "24 Dec 2026",
+  "sticker_label": "World alert",
+  "sticker_value": "",
+  "headline": "[Trump warning] Iran faces ‘no longer’ threat on Christmas",
+  "context": "President Donald Trump warned Iran on Christmas that if it doesn’t behave it won’t be around very long, saying the US controls its oil and the Strait of Hormuz.",
+  "take": "A holiday threat that raises more questions than comfort.",
+  "sources": "Herald Sun, Moneycontrol, Hindustan Times",
+  "caption": "President Donald Trump used his Christmas address to warn Iran that non‑compliance could see it ‘not be around very long’. \nWhy it matters: The statement ties US strategic assets – oil flow and the Hormuz Strait – to geopolitical pressure, signalling heightened tension. \nWhat do you think – is this a credible deterrent or just political posturing? \nSources: Herald Sun, Moneycontrol, Hindustan Times \n#trendwala #worldnews #Trump #Iran #Christmas #USpolicy #global #politics #news #breaking #update #2026",
+  "image_prompt": "A press‑conference style scene with a distant silhouette of a male figure behind a podium, subtle Christmas lights in the background, muted crowd of journalists, natural lighting, shallow depth of field, main focus on the podium area, no recognizable faces or logos.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the world stage: on Christmas Eve President Donald Trump warned Iran that if it doesn’t change its behavior it won’t be around very long, saying the US controls its oil and the Strait of Hormuz. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Donald Trump",
+   "point": "warned Iran it could disappear if it doesn’t change its behavior, claiming US control over its oil and the Strait of Hormuz"
+  },
+  "facts_checked": [
+   {
+    "fact": "Trump issued a Christmas warning to Iran",
+    "outlets": [
+     "Herald Sun",
+     "Moneycontrol"
+    ]
+   },
+   {
+    "fact": "Trump claimed US controls Iran's oil and the Strait of Hormuz",
+    "outlets": [
+     "Hindustan Times",
+     "Moneycontrol"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261225-0900-5d0aba.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "Headline incorrectly uses the phrase 'no longer', which is unsupported by the evidence and mischaracterizes Trump's quote ('won't be around very long')."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "Herald Sun",
+   "title": "‘They won’t be around’: Trump’s chilling Xmas warning after awkward Santa call with Melania",
+   "published": "Fri, 25 Dec 2026 03:26:56 GMT",
+   "snippet": "‘They won’t be around’: Trump’s chilling Xmas warning after awkward Santa call with Melania Herald Sun"
+  },
+  {
+   "source": "Moneycontrol.com",
+   "title": "‘Behave or you won’t be around very long’: Trump’s Christmas warning to Iran",
+   "published": "Fri, 25 Dec 2026 03:01:47 GMT",
+   "snippet": "‘Behave or you won’t be around very long’: Trump’s Christmas warning to Iran Moneycontrol.com"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Christmas cheer & global threats: Trump tracks Santa, plugs his watch and warns Iran",
+   "published": "Fri, 25 Dec 2026 02:50:00 GMT",
+   "snippet": "Christmas cheer & global threats: Trump tracks Santa, plugs his watch and warns Iran The Times of India"
+  },
+  {
+   "source": "News18",
+   "title": "‘If They Don't Behave, They Won’t Be Around Very Long’: Trump's Christmas Warning For Iran | World News",
+   "published": "Fri, 25 Dec 2026 02:03:18 GMT",
+   "snippet": "‘If They Don't Behave, They Won’t Be Around Very Long’: Trump's Christmas Warning For Iran | World News News18"
+  },
+  {
+   "source": "Nacionale",
+   "title": "What did Trump say about Iran on Christmas Eve? 'They better behave'",
+   "published": "Fri, 25 Dec 2026 02:02:16 GMT",
+   "snippet": "What did Trump say about Iran on Christmas Eve? 'They better behave' Nacionale"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Macron urges Iran to stop ‘hostile acts’ against France after supermarket cyberattacks | World News",
+   "published": "Fri, 25 Dec 2026 01:40:27 GMT",
+   "snippet": "Macron urges Iran to stop ‘hostile acts’ against France after supermarket cyberattacks | World News Hindustan Times"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’ | World News",
+   "published": "Fri, 25 Dec 2026 01:37:45 GMT",
+   "snippet": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’ | World News Hindustan Times"
+  },
+  {
+   "source": "NDTV",
+   "title": "Video | Trump's Christmas Day Warning To Iran: 'Behave Or You Won't Be Around Very Long'",
+   "published": "Fri, 25 Dec 2026 01:36:26 GMT",
+   "snippet": "Video | Trump's Christmas Day Warning To Iran: 'Behave Or You Won't Be Around Very Long' NDTV"
+  },
+  {
+   "source": "The Mirror",
+   "title": "Donald Trump warns Iran 'won't be around very long' during Christmas event for kids",
+   "published": "Fri, 25 Dec 2026 01:14:00 GMT",
+   "snippet": "Donald Trump warns Iran 'won't be around very long' during Christmas event for kids The Mirror"
+  },
+  {
+   "source": "New York Post",
+   "title": "Trump issues chilling Christmas Eve warning to Iran: ‘They won’t be around very long’",
+   "published": "Fri, 25 Dec 2026 01:00:04 GMT",
+   "snippet": "Trump issues chilling Christmas Eve warning to Iran: ‘They won’t be around very long’ New York Post"
+  },
+  {
+   "source": "Daily Express",
+   "title": "Trump warns Iran 'won't be around very long' in chilling Christmas threat",
+   "published": "Fri, 25 Dec 2026 01:00:00 GMT",
+   "snippet": "Trump warns Iran 'won't be around very long' in chilling Christmas threat Daily Express"
+  },
+  {
+   "source": "NewsBytes",
+   "title": "Trump warns Iran won't last long during Christmas Eve event",
+   "published": "Thu, 24 Dec 2026 23:53:26 GMT",
+   "snippet": "Trump warns Iran won't last long during Christmas Eve event NewsBytes"
+  },
+  {
+   "source": "The Times of Israel",
+   "title": "Liberman: Shin Bet warning of Iranian incitement proves 'Netanyahu and Revolutionary Guards have the same goal'",
+   "published": "Thu, 24 Dec 2026 19:54:56 GMT",
+   "snippet": "Liberman: Shin Bet warning of Iranian incitement proves 'Netanyahu and Revolutionary Guards have the same goal' The Times of Israel"
+  },
+  {
+   "source": "Moneycontrol",
+   "title": "‘Behave or you won’t be around very long’: Trump’s Christmas warning to Iran",
+   "published": "Thu, 24 Dec 2026 19:01:00 GMT",
+   "snippet": "US President Donald Trump issued a fresh warning to Iran on Christmas Eve, saying the country would not be “around very long” if it failed to behave, claiming the US controlled its oil and the Strait ...",
+   "url": "https://www.moneycontrol.com/world/behave-or-you-won-t-be-around-very-long-trump-s-christmas-warning-to-iran-article-14111233.html"
+  },
+  {
+   "source": "ABP - Live on MSN",
+   "title": "'They Won't Be Around Very Long': Trump's Chilling Threat To Iran On Christmas After Meeting Eisenkot",
+   "published": "Thu, 24 Dec 2026 18:52:00 GMT",
+   "snippet": "US President Donald Trump issued a fresh warning to Iran on Christmas Eve, threatening that the Islamic Republic could face annihilation if it does not change its behaviour. He said Iran would \"not be ...",
+   "url": "https://www.msn.com/en-in/news/other/they-won-t-be-around-very-long-trump-s-chilling-threat-to-iran-on-christmas-after-meeting-eisenkot/ar-AA2kiG0b"
+  },
+  {
+   "source": "NDTV",
+   "title": "Trump's Christmas Day Warning To Iran: 'Behave Or You Won't Be Around Very Long'",
+   "published": "Thu, 24 Dec 2026 18:47:00 GMT",
+   "snippet": "US President Donald Trump has issued a fresh warning to Iran on Christmas Day, declaring that Tehran must \"behave\" or risk severe consequences. Trump claimed that Iran's navy and air force have been ...",
+   "url": "https://www.ndtv.com/video/trump-s-christmas-day-warning-to-iran-behave-or-you-won-t-be-around-very-long-1215214"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’",
+   "published": "Thu, 24 Dec 2026 18:30:00 GMT",
+   "snippet": "Speaking during his Christmas address, Trump claimed that the United States had control over Iran’s oil and the strategically important Strait of Hormuz.",
+   "url": "https://www.msn.com/en-in/news/world/trumps-christmas-warning-for-iran-if-they-dont-behave-they-wont-be-around-very-long/ar-AA2kiPCF"
+  },
+  {
+   "source": "China Daily Global Edition",
+   "title": "Trump, Eisenkot rule out fresh Iran strikes",
+   "published": "Thu, 24 Dec 2026 01:25:01 GMT",
+   "snippet": "Trump, Eisenkot rule out fresh Iran strikes China Daily Global Edition"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Trump issued a Christmas warning to Iran",
+   "outlets": [
+    "Herald Sun",
+    "Moneycontrol"
+   ]
+  },
+  {
+   "fact": "Trump claimed US controls Iran's oil and the Strait of Hormuz",
+   "outlets": [
+    "Hindustan Times",
+    "Moneycontrol"
+   ]
+  }
+ ],
+ "created": "2026-12-25T09:00:48.212610+05:30"
+}
