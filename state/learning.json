@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-25T09:23:42.604441+05:30",
- "posts_analysed": 59,
+ "updated": "2026-12-25T12:23:58.398634+05:30",
+ "posts_analysed": 60,
  "category_rank": [
   "Cinema (2 posts)",
   "Politics (2 posts)",
   "India (4 posts)",
   "Sports (4 posts)",
-  "Other (10 posts)",
-  "Tamil Nadu (20 posts)",
+  "Other (11 posts)",
   "World (14 posts)",
+  "Tamil Nadu (20 posts)",
   "Business (2 posts)",
   "Cricket (1 posts)"
  ],
  "category_weight": {
   "India": 1.3,
   "Sports": 1.3,
-  "Other": 0.96,
-  "Tamil Nadu": 0.89,
-  "World": 0.86
+  "Other": 0.91,
+  "World": 0.88,
+  "Tamil Nadu": 0.88
  },
  "best_hours_ist": [
   "06-09",
@@ -27,7 +27,7 @@
  "formats": [
   {
    "name": "Reel",
-   "posts": 57,
+   "posts": 58,
    "avg_reach": 68,
    "avg_value": 69,
    "shares": 13,
@@ -62,16 +62,16 @@
   {
    "name": "standard",
    "posts": 29,
-   "avg_reach": 66,
-   "avg_value": 66,
+   "avg_reach": 67,
+   "avg_value": 67,
    "shares": 1,
    "saves": 1
   },
   {
    "name": "statement",
    "posts": 17,
-   "avg_reach": 59,
-   "avg_value": 59,
+   "avg_reach": 60,
+   "avg_value": 60,
    "shares": 0,
    "saves": 0
   }
@@ -104,17 +104,25 @@
   {
    "name": "Sports",
    "posts": 4,
-   "avg_reach": 93,
-   "avg_value": 94,
+   "avg_reach": 97,
+   "avg_value": 98,
    "shares": 0,
    "saves": 1
   },
   {
    "name": "Other",
-   "posts": 10,
-   "avg_reach": 61,
-   "avg_value": 64,
+   "posts": 11,
+   "avg_reach": 58,
+   "avg_value": 61,
    "shares": 12,
+   "saves": 0
+  },
+  {
+   "name": "World",
+   "posts": 14,
+   "avg_reach": 59,
+   "avg_value": 59,
+   "shares": 0,
    "saves": 0
   },
   {
@@ -126,18 +134,10 @@
    "saves": 0
   },
   {
-   "name": "World",
-   "posts": 14,
-   "avg_reach": 57,
-   "avg_value": 57,
-   "shares": 0,
-   "saves": 0
-  },
-  {
    "name": "Business",
    "posts": 2,
-   "avg_reach": 24,
-   "avg_value": 24,
+   "avg_reach": 26,
+   "avg_value": 26,
    "shares": 0,
    "saves": 0
   },
@@ -154,16 +154,16 @@
   {
    "name": "06-09",
    "posts": 6,
-   "avg_reach": 95,
-   "avg_value": 95,
+   "avg_reach": 98,
+   "avg_value": 98,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "09-12",
-   "posts": 11,
-   "avg_reach": 79,
-   "avg_value": 82,
+   "posts": 12,
+   "avg_reach": 76,
+   "avg_value": 79,
    "shares": 13,
    "saves": 0
   },
@@ -186,16 +186,16 @@
   {
    "name": "21-24",
    "posts": 13,
-   "avg_reach": 51,
-   "avg_value": 51,
+   "avg_reach": 52,
+   "avg_value": 52,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "18-21",
    "posts": 8,
-   "avg_reach": 43,
-   "avg_value": 43,
+   "avg_reach": 46,
+   "avg_value": 46,
    "shares": 0,
    "saves": 1
   }
@@ -213,7 +213,7 @@
   "Trump threatens to pull US troops from South Korea"
  ],
  "notes": [
-  "Breaking posts get 1.3x the response of others."
+  "Breaking posts get 1.4x the response of others."
  ],
  "competitor_lessons": [],
  "caption_style": "",
