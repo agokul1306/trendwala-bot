@@ -1,0 +1,212 @@
+{
+ "id": "20261225-1900-39373b",
+ "title": "‘Irandu Vaanam’ movie review: Mamitha Baiju delivers a terrific performance in Ram Kumar’s melodious love story",
+ "category": "Tamil Nadu",
+ "score": 71,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 1.3h old",
+  "Google News kollywood: 1+ outlets, 4.3h old"
+ ],
+ "caption": "Irandu Vaanam opened across Tamil Nadu today, starring Vishnu Vishal and Mamitha Baiju.\nCritics highlight Baiju’s terrific performance and the film’s melodic storytelling, calling it a standout romance of the year.\nDid you enjoy the film? Share your thoughts below!\nSources: The Hindu, NDTV, Hindustan Times\n#trendwala #IranduVaanam #TamilCinema #MamithaBaiju #VishnuVishal #NewRelease #MovieReview #Kollywood #Cinema #TamilFilm #LoveStory #FilmBuzz",
+ "image": "docs/cards/20261225-1900-39373b.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "25 Dec 2026",
+  "sticker_label": "Positive buzz",
+  "sticker_value": "",
+  "headline": "[Irandu Vaanam] Mamitha Baiju shines in love saga",
+  "context": "The romantic drama hit theatres on Christmas, 25 Dec 2026, and critics praised Mamitha Baiju’s performance.",
+  "take": "A fresh love story that lets its leads do the talking.",
+  "sources": "The Hindu, NDTV, Hindustan Times",
+  "caption": "Irandu Vaanam opened across Tamil Nadu today, starring Vishnu Vishal and Mamitha Baiju.\nCritics highlight Baiju’s terrific performance and the film’s melodic storytelling, calling it a standout romance of the year.\nDid you enjoy the film? Share your thoughts below!\nSources: The Hindu, NDTV, Hindustan Times\n#trendwala #IranduVaanam #TamilCinema #MamithaBaiju #VishnuVishal #NewRelease #MovieReview #Kollywood #Cinema #TamilFilm #LoveStory #FilmBuzz",
+  "image_prompt": "A night-time film premiere on a red carpet outside a historic Chennai theatre, with spotlights illuminating the entrance, silhouettes of audience members in formal wear, and a vintage film projector visible in the background, shot with shallow depth of field, the marquee lights forming a soft glow.",
+  "focus_y": 0.45,
+  "mood": "upbeat",
+  "voiceover": "Big news from Chennai: the new Tamil romance Irandu Vaanam hit theatres on Christmas. Critics say Mamitha Baiju steals the show with a terrific performance, and audiences are calling it one of the year’s best. Follow Trendwala for more.",
+  "template": "poster",
+  "score": {},
+  "poster": {
+   "title": "Irandu Vaanam",
+   "figure": "standard",
+   "label": "Reception"
+  },
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Irandu Vaanam released on 25 Dec 2026",
+    "outlets": [
+     "The Hindu",
+     "NDTV"
+    ]
+   },
+   {
+    "fact": "Mamitha Baiju delivers a terrific performance",
+    "outlets": [
+     "The Hindu",
+     "NDTV",
+     "Flickonclick"
+    ]
+   },
+   {
+    "fact": "Film received overwhelming love, called one of the year’s best Tamil films",
+    "outlets": [
+     "Hindustan Times",
+     "Moneycontrol",
+     "Times of India"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261225-1900-39373b.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The place 'Chennai' mentioned in the voiceover is not supported by the evidence."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "NDTV",
+   "title": "Irandu Vaanam Review: Mamitha Baiju Steals The Show, Vishnu Vishal Is Superb In This Feel-Good Film",
+   "published": "Fri, 25 Dec 2026 13:13:26 GMT",
+   "snippet": "Irandu Vaanam Review: Mamitha Baiju Steals The Show, Vishnu Vishal Is Superb In This Feel-Good Film NDTV"
+  },
+  {
+   "source": "Flickonclick",
+   "title": "Irandu Vaanam Review: Mamitha Baiju Steals Your Heart in Vishnu Vishal’s Time-Bending Love Story",
+   "published": "Fri, 25 Dec 2026 12:54:30 GMT",
+   "snippet": "Irandu Vaanam Review: Mamitha Baiju Steals Your Heart in Vishnu Vishal’s Time-Bending Love Story Flickonclick"
+  },
+  {
+   "source": "The Hindu",
+   "title": "‘Irandu Vaanam’ movie review: Mamitha Baiju delivers a terrific performance in Ram Kumar’s melodious love story",
+   "published": "Fri, 25 Dec 2026 12:09:33 GMT",
+   "snippet": "‘Irandu Vaanam’ movie review: Mamitha Baiju delivers a terrific performance in Ram Kumar’s melodious love story The Hindu"
+  },
+  {
+   "source": "Oneindia",
+   "title": "Irandu Vaanam Movie Review: What's Good, What's Bad In Vishal's Film?",
+   "published": "Fri, 25 Dec 2026 09:29:01 GMT",
+   "snippet": "Irandu Vaanam Movie Review: What's Good, What's Bad In Vishal's Film? Oneindia"
+  },
+  {
+   "source": "Cinema Express",
+   "title": "Irandu Vaanam Movie Review: A gentle tale of defiant love",
+   "published": "Fri, 25 Dec 2026 09:12:20 GMT",
+   "snippet": "Irandu Vaanam Movie Review: A gentle tale of defiant love Cinema Express"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Irandu Vaanam Twitter reviews: Vishnu Vishal and Mamitha Baiju film gets overwhelming love from audience, is called one of the year's best Tamil films | Hindustan Times",
+   "published": "Fri, 25 Dec 2026 08:59:25 GMT",
+   "snippet": "Irandu Vaanam Twitter reviews: Vishnu Vishal and Mamitha Baiju film gets overwhelming love from audience, is called one of the year's best Tamil films | Hindustan Times Hindustan Times"
+  },
+  {
+   "source": "Moneycontrol.com",
+   "title": "Irandu Vaanam Twitter review: Netizens praise Vishnu Vishal and Mamitha Baiju's love story; fans call...",
+   "published": "Fri, 25 Dec 2026 07:20:17 GMT",
+   "snippet": "Irandu Vaanam Twitter review: Netizens praise Vishnu Vishal and Mamitha Baiju's love story; fans call... Moneycontrol.com"
+  },
+  {
+   "source": "India Today",
+   "title": "Irandu Vaanam review: Mamitha Baiju, Vishnu Vishal make magic out of life's pauses",
+   "published": "Fri, 25 Dec 2026 06:57:01 GMT",
+   "snippet": "Irandu Vaanam review: Mamitha Baiju, Vishnu Vishal make magic out of life's pauses India Today"
+  },
+  {
+   "source": "indiaherald.com",
+   "title": "Irandu Vaanam Movie Review - A Heart-Touching Sci-Fi Romance That Takes Tamil Cinema to Another Sky!",
+   "published": "Fri, 25 Dec 2026 06:42:41 GMT",
+   "snippet": "Irandu Vaanam Movie Review - A Heart-Touching Sci-Fi Romance That Takes Tamil Cinema to Another Sky! indiaherald.com"
+  },
+  {
+   "source": "thedailyjagran.com",
+   "title": "Irandu Vaanam Review: Vishnu Vishal, Mamitha Baiju's Tamil Drama Dubbed 'Best Film Of 2026,' Netizens Call It 'Must-Watch'",
+   "published": "Fri, 25 Dec 2026 05:20:00 GMT",
+   "snippet": "Vishnu Vishal and Mamitha Baiju's film Irandu Vaanam released on Christmas, receiving mixed but largely positive reactions from netizens.",
+   "url": "https://www.thedailyjagran.com/entertainment/movie-reviews/irandu-vaanam-review-vishnu-vishal-mamitha-baiju-tamil-drama-dubbed-best-film-of-2026-netizens-call-it-must-watch-10341266",
+   "article": "Vishnu Vishal and Mamitha Baiju's Irandu Vaanam hit theatres on December 25, Christmas. Directed by Ram Kumar, the film reunites him with Vishnu Vishal after Mundasupatti and Ratsasan and marks the lead actors' first collaboration.\nFollowing the first shows, netizens shared mixed reactions on X, with many praising the performances and calling it a good watch.\nIrandu Vaanam X Review\nAn X user wrote, \"A few sequences really touch your heart, especially with the beautiful music and emotional background score. The short flashback just before the interval also adds to the experience.\"\nALO READ: Shah Rukh Khan’s King Songs Ranked: My Ratings From Best To Worst\nAnother one wrote on X, \"Undoubtedly , The Best FILM Of the year 2026.\"\n\"Don’t you dare to miss this film in theatres. Just book your tickets and go. Trust me, you’re in for something beautiful. Tamil cinema is on a generational run,\" wrote one user.\nA user wrote, \"Another blockbuster for Mamitha Baiju.\"\nIrandu Vaanam – First Half Review! ❤️ The film takes its time to introduce the two lead characters, with the title card appearing only after nearly 34 minutes. From there, the love story unfolds with an interesting time-travel element. A few sequences really touch your heart, especially with the beautiful music and emotional background score. The short flashback just before the interval also adds to the experience. Overall, despite a slow pace, the first half works well as a feel-good romantic entertainer. The music and BGM a"
+  },
+  {
+   "source": "FilmiBeat",
+   "title": "Irandu Vaanam X Review: What Audiences Are Saying About Vishnu Vishal And Mamitha Baiju's Film",
+   "published": "Fri, 25 Dec 2026 05:01:00 GMT",
+   "snippet": "Tamil romantic drama Irandu Vaanam, starring Vishnu Vishal and Mamitha Baiju, arrived in theatres on December 25, 2026. The film has been written and directed by Ram Kumar and is produced by Sendhil ...",
+   "url": "https://www.filmibeat.com/tamil/news/2026/irandu-vaanam-x-review-what-audiences-are-saying-about-vishnu-vishal-mamitha-baiju-film-542263.html",
+   "article": "Irandu Vaanam X Review: What Audiences Are Saying About Vishnu Vishal And Mamitha Baiju's Film\nIrandu Vaanam X Review: Tamil romantic drama Irandu Vaanam, starring Vishnu Vishal and Mamitha Baiju, arrived in theatres on December 25, 2026. The film has been written and directed by Ram Kumar and is produced by Sendhil Thyagarajan and Arjun Thyagarajan under the banner of Sathya Jyothi Films. Dhibu Ninan Thomas has composed the music.\nFollowing the film's release, moviegoers who attended the initial screenings have started sharing their first impressions on social media. Several viewers have taken to X (formerly Twitter) to post their responses after watching Irandu Vaanam. These posts offer an early glimpse into the reactions emerging on the film's opening day. Here is a look at some of the responses shared online following its theatrical release.\nThe reactions reflect the personal opinions of moviegoers who attended the initial screenings. They may not represent the response of the wider audience. A more complete picture of the film's reception is likely to emerge as more viewers watch it over the coming days.\nIrandu Vaanam: About The Film\nIrandu Vaanam brings Vishnu Vishal and Mamitha Baiju together for a Tamil romantic drama. Ram Kumar has written and directed the project, marking another collaboration between the filmmaker and the actor.\nThe movie has been produced by Sendhil Thyagarajan and Arjun Thyagarajan under Sathya Jyothi Films. G. Saravanan and Sai Siddharth have se"
+  },
+  {
+   "source": "Times Now",
+   "title": "Irandu Vaanam Movie Review",
+   "published": "Fri, 25 Dec 2026 03:51:00 GMT",
+   "snippet": "Director Ram Kumar returns with Irandu Vaanam, a romantic drama starring Vishnu Vishal and Mamitha Baiju. The film is a mix of humour, romance set which unfolds across different timelines and offers a ...",
+   "url": "https://www.timesnownews.com/entertainment-news/reviews/irandu-vaanam-movie-review-vishnu-vishal-and-mamitha-baiju-romantic-fantasy-film-rating-star-cast-and-verdict-review-156724710",
+   "article": "Director Ram Kumar returns with Irandu Vaanam, a romantic drama starring Vishnu Vishal and Mamitha Baiju. The film is a mix of humour, romance set which unfolds across different timelines and offers a refreshing take on relationships, understanding and the importance of having someone by your side.\nAfter Mundasupatti and Ratsasan, director Ram Kumar reunites with Vishnu Vishal for Irandu Vaanam. Starring Mamitha Baiju as the female lead, the film explores love, companionship and healing through a unique premise. Does this romantic drama live up to expectations?\nKayal (Mamitha Baiju) is a radio jockey who uses her show to speak about social issues. However, her opinions do not go down well with her employers, forcing her to leave the job. After facing rejection from other organisations, she gets an opportunity to work with the Damiant Foundation in Poombarai, Kodaikanal. Her assignment involves encouraging villagers to listen to her radio show.\nJeeva (Vishnu Vishal), meanwhile, arrives in the same village to teach children at a school that has been lying unused. He takes up the assignment hoping to secure a recommendation for an overseas job. As Kayal and Jeeva work towards their respective goals, they gradually develop a connection. Their relationship, however, is not built around the usual romantic lines. The film shows how two people can understand, support and help each other through difficult phases of life.\nThe biggest strength of Irandu Vaanam is Ram Kumar's writing. Th"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "Irandu Vaanam Twitter reviews: Vishnu Vishal and Mamitha Baiju film gets overwhelming love from audience, is called one of the year's best Tamil films",
+   "published": "Fri, 25 Dec 2026 00:59:25 GMT",
+   "snippet": "Ram Kumar’s Vishnu Vishal and Mamitha Baiju-starrer Irandu Vaanam has finally released in theatres after facing several delays.",
+   "url": "https://www.msn.com/en-in/news/other/irandu-vaanam-twitter-reviews-vishnu-vishal-and-mamitha-baiju-film-gets-overwhelming-love-from-audience-is-called-one-of-the-years-best-tamil-films/ar-AA2kj7BF"
+  },
+  {
+   "source": "The Times of India",
+   "title": "'Irandu Vaanam' Twitter review: Fans call Vishnu Vishal and Mamitha Baiju's romantic drama the 'Best film of 2026'",
+   "published": "Thu, 24 Dec 2026 23:35:00 GMT",
+   "snippet": "Vishnu Vishal and Mamitha Baiju's romantic drama is currently creating a stir among film buffs. Entitled 'Irandu Vaanam', the film features the debut screen partnership of the two and is helmed by ...",
+   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-twitter-review-fans-call-vishnu-vishal-and-mamitha-baijus-romantic-drama-the-best-film-of-2026/articleshow/137035088.cms"
+  },
+  {
+   "source": "Moneycontrol",
+   "title": "Irandu Vaanam Twitter review: Netizens praise Vishnu Vishal and Mamitha Baiju's love story; fans call it her career-best performance",
+   "published": "Thu, 24 Dec 2026 23:20:00 GMT",
+   "snippet": "Vishnu Vishal and Mamitha Baiju's Tamil romantic fantasy drama receives positive reactions, with viewers praising its story, performances and music.",
+   "url": "https://www.moneycontrol.com/entertainment/irandu-vaanam-twitter-review-netizens-praise-vishnu-vishal-and-mamitha-baiju-s-love-story-fans-call-it-her-career-best-performance-article-14111330.html"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Irandu Vaanam Movie Review: A cross-timeline romance that's inventive and affecting",
+   "published": "Thu, 24 Dec 2026 14:30:00 GMT",
+   "snippet": "Two people sharing the same space but separated by time. Can they fix each other's lives and also find a way to get-together? Irandu Vaanam Movie Review: Love, many say, is a cosmic connection, and in ...",
+   "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/irandu-vaanam/movie-review/137037425.cms"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Irandu Vaanam released on 25 Dec 2026",
+   "outlets": [
+    "The Hindu",
+    "NDTV"
+   ]
+  },
+  {
+   "fact": "Mamitha Baiju delivers a terrific performance",
+   "outlets": [
+    "The Hindu",
+    "NDTV",
+    "Flickonclick"
+   ]
+  },
+  {
+   "fact": "Film received overwhelming love, called one of the year’s best Tamil films",
+   "outlets": [
+    "Hindustan Times",
+    "Moneycontrol",
+    "Times of India"
+   ]
+  }
+ ],
+ "created": "2026-12-25T19:00:52.257437+05:30"
+}
