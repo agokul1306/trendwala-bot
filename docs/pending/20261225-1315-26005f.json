@@ -1,0 +1,89 @@
+{
+ "id": "20261225-1315-26005f",
+ "title": "Why did a Madras High Court judge warn of President’s rule in Tamil Nadu? | Explained",
+ "category": "Tamil Nadu",
+ "score": 79,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.5h old",
+  "Google News tn_hindu: 1+ outlets, 0.5h old"
+ ],
+ "caption": "A Madras High Court judge has warned that the central government could impose President’s rule in Tamil Nadu if the state fails to maintain law and order.\n\nThe warning comes amid political tension and could force the state government to act quickly to avoid losing its autonomy.\n\nWhat do you think the impact would be if President’s rule is imposed?\nSources: NewsBytes, The Hindu\n#trendwala #TamilNadu #Politics #PresidentRule #MadrasHighCourt #Chennai #IndiaNews #Breaking #Govt #LawAndOrder #TamilPolitics #News #Update",
+ "image": "docs/cards/20261225-1315-26005f.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "25 Dec 2026",
+  "sticker_label": "Pres. rule warning",
+  "sticker_value": "",
+  "headline": "[President's rule] judge warns Tamil Nadu govt",
+  "context": "The Madras High Court judge said the Centre may impose President’s rule under the Constitution if the state cannot maintain law and order.",
+  "take": "A court warning could push the state toward central rule if governance lapses.",
+  "sources": "NewsBytes, The Hindu",
+  "caption": "A Madras High Court judge has warned that the central government could impose President’s rule in Tamil Nadu if the state fails to maintain law and order.\n\nThe warning comes amid political tension and could force the state government to act quickly to avoid losing its autonomy.\n\nWhat do you think the impact would be if President’s rule is imposed?\nSources: NewsBytes, The Hindu\n#trendwala #TamilNadu #Politics #PresidentRule #MadrasHighCourt #Chennai #IndiaNews #Breaking #Govt #LawAndOrder #TamilPolitics #News #Update",
+  "image_prompt": "Exterior of the Madras High Court building at dusk, floodlights illuminating the marble façade, distant silhouettes of people walking, no recognizable faces, the building centered in the upper‑middle of the frame, realistic news‑photo style.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – a Madras High Court judge has warned that if the state government cannot keep law and order, the Centre may step in and impose President’s rule. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Madras High Court judge",
+   "point": "warned President’s rule could be imposed if state fails to maintain law and order"
+  },
+  "facts_checked": [
+   {
+    "fact": "Madras High Court judge warned of President's rule in Tamil Nadu",
+    "outlets": [
+     "NewsBytes",
+     "The Hindu"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261225-1315-26005f.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "NewsBytes",
+   "title": "Madras High Court judge suggests President's rule in Tamil Nadu",
+   "published": "Fri, 25 Dec 2026 07:35:52 GMT",
+   "snippet": "Madras High Court judge suggests President's rule in Tamil Nadu NewsBytes"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Why did a Madras High Court judge warn of President’s rule in Tamil Nadu? | Explained",
+   "published": "Fri, 25 Dec 2026 07:14:46 GMT",
+   "snippet": "Why did a Madras High Court judge warn of President’s rule in Tamil Nadu? | Explained The Hindu"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "DMK To Appeal HC Ruling That Takes Away Reservation of Christian BCs",
+   "published": "Wed, 23 Dec 2026 12:39:42 GMT",
+   "snippet": "DMK To Appeal HC Ruling That Takes Away Reservation of Christian BCs Deccan Chronicle"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Madras High Court judge warned of President's rule in Tamil Nadu",
+   "outlets": [
+    "NewsBytes",
+    "The Hindu"
+   ]
+  }
+ ],
+ "created": "2026-12-25T13:15:50.788313+05:30"
+}
