@@ -1,0 +1,231 @@
+{
+ "id": "20261225-2030-af2320",
+ "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+ "category": "World",
+ "score": 76,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.8h old",
+  "Google News world: 5+ outlets, 0.8h old"
+ ],
+ "caption": "Pope Leo’s Christmas homily warned the world to wake up to the dangers of artificial intelligence and the ongoing wars in Ukraine, Gaza and Sudan.\n\nHe urged leaders and tech developers to put human dignity above profit and power, stressing that technology should serve the common good.\n\nWhat steps can we take to ensure AI respects humanity? Share your thoughts.\nSources: Reuters, The Economic Times, Khaama Press\n#trendwala #PopeLeo #AIethics #globalpeace #ChristmasMessage #WorldNews #TechTalk #HumanDignity #AI #War #Peace",
+ "image": "docs/cards/20261225-2030-af2320.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "25 Dec 2026",
+  "sticker_label": "AI warning",
+  "sticker_value": "",
+  "headline": "[Pope] calls for AI caution in Christmas wake‑up",
+  "context": "Pope Leo used his Christmas Day homily to warn of AI risks and the suffering caused by wars in Ukraine, Gaza and Sudan.",
+  "take": "A timeless message: tech must serve humanity, not the other way round.",
+  "sources": "Reuters, The Economic Times, Khaama Press",
+  "caption": "Pope Leo’s Christmas homily warned the world to wake up to the dangers of artificial intelligence and the ongoing wars in Ukraine, Gaza and Sudan.\n\nHe urged leaders and tech developers to put human dignity above profit and power, stressing that technology should serve the common good.\n\nWhat steps can we take to ensure AI respects humanity? Share your thoughts.\nSources: Reuters, The Economic Times, Khaama Press\n#trendwala #PopeLeo #AIethics #globalpeace #ChristmasMessage #WorldNews #TechTalk #HumanDignity #AI #War #Peace",
+  "image_prompt": "A dimly lit interior of St Peter's Basilica during a Christmas Mass, with the altar illuminated by soft candles. The Pope is seen from behind, his back to the camera, silhouetted against the vaulted ceiling. No faces are visible, no logos, natural light from stained glass windows.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from the Vatican. Pope Leo on Christmas Day warned the world to wake up to AI risks and the suffering in Ukraine, Gaza and Sudan. He called for tech that respects human dignity. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Pope Leo issued a Christmas Day homily on 25 Dec 2026",
+    "outlets": [
+     "Reuters",
+     "The Economic Times",
+     "Khaama Press"
+    ]
+   },
+   {
+    "fact": "He warned about the risks of artificial intelligence",
+    "outlets": [
+     "Reuters",
+     "USA Today",
+     "Arise News"
+    ]
+   },
+   {
+    "fact": "He highlighted wars in Ukraine, Gaza and Sudan",
+    "outlets": [
+     "Khaama Press",
+     "The Korea Times",
+     "RFI"
+    ]
+   },
+   {
+    "fact": "He urged humanity to put dignity above profit and power",
+    "outlets": [
+     "Reuters",
+     "The Economic Times",
+     "Religion News Service"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261225-2030-af2320.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Economic Times",
+   "title": "'Baby Jesus is born in the gloom…': Pope Leo issues Christmas 'wake-up' call over AI, global wars",
+   "published": "Fri, 25 Dec 2026 14:47:00 GMT",
+   "snippet": "'Baby Jesus is born in the gloom…': Pope Leo issues Christmas 'wake-up' call over AI, global wars The Economic Times"
+  },
+  {
+   "source": "Khaama Press",
+   "title": "Pope Highlights AI Risks and Global Wars in Christmas Messages",
+   "published": "Fri, 25 Dec 2026 14:37:33 GMT",
+   "snippet": "Pope Highlights AI Risks and Global Wars in Christmas Messages Khaama Press"
+  },
+  {
+   "source": "The Korea Times",
+   "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "published": "Fri, 25 Dec 2026 14:26:02 GMT",
+   "snippet": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message The Korea Times"
+  },
+  {
+   "source": "Reuters",
+   "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+   "published": "Fri, 25 Dec 2026 14:13:51 GMT",
+   "snippet": "Pope Leo issues Christmas 'wake-up' call over AI and global wars Reuters"
+  },
+  {
+   "source": "TRT World",
+   "title": "Pope Leo XIV condemns wars, injustice in Christmas Mass address",
+   "published": "Fri, 25 Dec 2026 14:00:58 GMT",
+   "snippet": "Pope Leo XIV condemns wars, injustice in Christmas Mass address TRT World"
+  },
+  {
+   "source": "Facebook",
+   "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world\n\nIn his Christmas Eve message, Pope Leo pleads for an end to conflicts in Ukraine, Iran, and Gaza.\n\nFull story: https://www.rappler.com/world/europe/pope-leo-christmas-eve-appeals-unity-complicated-world-2026/",
+   "published": "Fri, 25 Dec 2026 13:53:57 GMT",
+   "snippet": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world In his Christmas Eve message, Pope Leo pleads for an end to conflicts in Ukraine, Iran, and Gaza. Full story: https://www.rappler.com/world/europe/pope-leo-christmas-eve-appeals-unity-complicated-world-2026/ Facebook"
+  },
+  {
+   "source": "USA Today",
+   "title": "Pope Leo calls for global peace, warns of AI in Christmas message",
+   "published": "Fri, 25 Dec 2026 13:32:00 GMT",
+   "snippet": "Pope Leo calls for global peace, warns of AI in Christmas message USA Today"
+  },
+  {
+   "source": "The Siasat Daily",
+   "title": "Pope Leo’s Christmas message highlights suffering in Gaza, Sudan",
+   "published": "Fri, 25 Dec 2026 13:09:00 GMT",
+   "snippet": "Pope Leo’s Christmas message highlights suffering in Gaza, Sudan The Siasat Daily"
+  },
+  {
+   "source": "Religion News Service",
+   "title": "In Christmas message, Pope Leo urges world to 'wake up' to war and injustice",
+   "published": "Fri, 25 Dec 2026 13:04:48 GMT",
+   "snippet": "In Christmas message, Pope Leo urges world to 'wake up' to war and injustice Religion News Service"
+  },
+  {
+   "source": "RFI",
+   "title": "Pope Leo XIV prays for Gaza, Sudan, Ukraine in Christmas blessing",
+   "published": "Fri, 25 Dec 2026 12:39:51 GMT",
+   "snippet": "Pope Leo XIV prays for Gaza, Sudan, Ukraine in Christmas blessing RFI"
+  },
+  {
+   "source": "BBC",
+   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "published": "Fri, 25 Dec 2026 12:09:52 GMT",
+   "snippet": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it BBC"
+  },
+  {
+   "source": "Yahoo News Singapore",
+   "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
+   "published": "Fri, 25 Dec 2026 11:56:37 GMT",
+   "snippet": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI Yahoo News Singapore"
+  },
+  {
+   "source": "Internazionale",
+   "title": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
+   "published": "Fri, 25 Dec 2026 09:53:03 GMT",
+   "snippet": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars Internazionale"
+  },
+  {
+   "source": "TVP World",
+   "title": "Pope Leo invokes Cold War tensions in Christmas appeal for unity",
+   "published": "Fri, 25 Dec 2026 07:31:00 GMT",
+   "snippet": "Pope Leo invokes Cold War tensions in Christmas appeal for unity TVP World"
+  },
+  {
+   "source": "Arise News",
+   "title": "Pope Leo Warns Of Artificial Intelligence Risks In Christmas Sermon",
+   "published": "Fri, 25 Dec 2026 06:45:00 GMT",
+   "snippet": "Pope Leo warns of artificial intelligence risks during his Christmas sermon, calling for technology to respect human dignity and serve humanity.",
+   "url": "https://www.arise.tv/pope-leo-warns-of-artificial-intelligence-risks-in-christmas-sermon/",
+   "article": "Pope Leo XIV has warned about the growing challenges posed by artificial intelligence, saying technological development must place human dignity above economic interests, efficiency and the pursuit of power.\nThe Pope gave the warning during his Christmas Day homily at St Peter’s Basilica in the Vatican, where he reflected on the birth of Jesus and the value of human life.\nDrawing on the image of Jesus being born in a stable, Leo said the Christian message highlights the importance of humanity, compassion and care for others rather than worldly success and material interests.\nHe cautioned against allowing economic interests and the pursuit of power to determine how human life is valued, stressing that technological progress must remain guided by the interests of humanity.\nThe Pope has repeatedly raised concerns about the ethical implications of artificial intelligence, calling for responsible development and stronger safeguards to prevent the technology from undermining human dignity.\nIn his first encyclical, Magnifica Humanitas, released in May, Leo called for stronger regulation and independent oversight of artificial intelligence, urging developers and political leaders to ensure the technology serves the common good.\nHe also warned that the rapid development of AI could concentrate power in the hands of major technology companies and create risks for workers, children and other vulnerable groups.\nThe Pope’s Christmas message reinforces his call for technological advancemen"
+  },
+  {
+   "source": "USA TODAY on MSN",
+   "title": "Pope Leo calls for global peace, warns of AI in Christmas message",
+   "published": "Fri, 25 Dec 2026 05:32:06 GMT",
+   "snippet": "\"Let us wake up, let us rise, and let us recover our awareness of what it means to be human and to act with humanity,\" the spiritual leader said.",
+   "url": "https://www.msn.com/en-us/news/other/pope-leo-calls-for-global-peace-warns-of-ai-in-christmas-message/ar-AA2kktFM"
+  },
+  {
+   "source": "Reuters on MSN",
+   "title": "Pope Leo issues Christmas wake-up call over AI and global wars",
+   "published": "Fri, 25 Dec 2026 05:16:42 GMT",
+   "snippet": "By Joshua McElwee VATICAN CITY, Dec 25 (Reuters) - Pope Leo exhorted the world in a fervent Christmas message on Friday to \"wake up\" to risks from artificial intelligence and to human suffering in ...",
+   "url": "https://www.msn.com/en-ca/news/news/pope-leo-issues-christmas-wake-up-call-over-ai-and-global-wars/ar-AA2kkbWT"
+  },
+  {
+   "source": "The Independent on MSN",
+   "title": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
+   "published": "Fri, 25 Dec 2026 05:09:00 GMT",
+   "snippet": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity - Pope Leo XIV has warned against prioritizing economic interests over human life in a Christmas Day homily ...",
+   "url": "https://www.msn.com/en-gb/news/other/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/ar-AA2kk85r"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Pope Leo issued a Christmas Day homily on 25 Dec 2026",
+   "outlets": [
+    "Reuters",
+    "The Economic Times",
+    "Khaama Press"
+   ]
+  },
+  {
+   "fact": "He warned about the risks of artificial intelligence",
+   "outlets": [
+    "Reuters",
+    "USA Today",
+    "Arise News"
+   ]
+  },
+  {
+   "fact": "He highlighted wars in Ukraine, Gaza and Sudan",
+   "outlets": [
+    "Khaama Press",
+    "The Korea Times",
+    "RFI"
+   ]
+  },
+  {
+   "fact": "He urged humanity to put dignity above profit and power",
+   "outlets": [
+    "Reuters",
+    "The Economic Times",
+    "Religion News Service"
+   ]
+  }
+ ],
+ "created": "2026-12-25T20:30:57.538283+05:30"
+}
