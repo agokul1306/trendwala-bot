@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:23:48.967238+05:30",
+ "updated": "2026-12-25T06:23:51.276903+05:30",
  "posts_analysed": 56,
  "category_rank": [
   "Cinema (2 posts)",
@@ -28,7 +28,7 @@
   {
    "name": "Reel",
    "posts": 54,
-   "avg_reach": 69,
+   "avg_reach": 70,
    "avg_value": 70,
    "shares": 13,
    "saves": 1
@@ -54,8 +54,8 @@
   {
    "name": "score",
    "posts": 1,
-   "avg_reach": 115,
-   "avg_value": 115,
+   "avg_reach": 116,
+   "avg_value": 116,
    "shares": 0,
    "saves": 0
   },
@@ -63,7 +63,7 @@
    "name": "standard",
    "posts": 28,
    "avg_reach": 64,
-   "avg_value": 64,
+   "avg_value": 65,
    "shares": 1,
    "saves": 1
   },
@@ -136,8 +136,8 @@
   {
    "name": "Business",
    "posts": 2,
-   "avg_reach": 21,
-   "avg_value": 21,
+   "avg_reach": 22,
+   "avg_value": 22,
    "shares": 0,
    "saves": 0
   },
@@ -194,7 +194,7 @@
   {
    "name": "18-21",
    "posts": 8,
-   "avg_reach": 41,
+   "avg_reach": 42,
    "avg_value": 42,
    "shares": 0,
    "saves": 1
