@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:23:58.398634+05:30",
+ "updated": "2026-12-25T15:24:01.271568+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Cinema (2 posts)",
@@ -8,16 +8,15 @@
   "Sports (4 posts)",
   "Other (11 posts)",
   "World (14 posts)",
-  "Tamil Nadu (20 posts)",
-  "Business (2 posts)",
-  "Cricket (1 posts)"
+  "Tamil Nadu (21 posts)",
+  "Business (2 posts)"
  ],
  "category_weight": {
   "India": 1.3,
   "Sports": 1.3,
-  "Other": 0.91,
+  "Other": 0.92,
   "World": 0.88,
-  "Tamil Nadu": 0.88
+  "Tamil Nadu": 0.85
  },
  "best_hours_ist": [
   "06-09",
@@ -27,19 +26,11 @@
  "formats": [
   {
    "name": "Reel",
-   "posts": 58,
-   "avg_reach": 68,
-   "avg_value": 69,
+   "posts": 60,
+   "avg_reach": 67,
+   "avg_value": 67,
    "shares": 13,
    "saves": 1
-  },
-  {
-   "name": "Post",
-   "posts": 2,
-   "avg_reach": 0,
-   "avg_value": 0,
-   "shares": 0,
-   "saves": 0
   }
  ],
  "templates": [
@@ -61,17 +52,17 @@
   },
   {
    "name": "standard",
-   "posts": 29,
-   "avg_reach": 67,
-   "avg_value": 67,
+   "posts": 27,
+   "avg_reach": 72,
+   "avg_value": 73,
    "shares": 1,
    "saves": 1
   },
   {
    "name": "statement",
-   "posts": 17,
-   "avg_reach": 60,
-   "avg_value": 60,
+   "posts": 19,
+   "avg_reach": 55,
+   "avg_value": 55,
    "shares": 0,
    "saves": 0
   }
@@ -104,8 +95,8 @@
   {
    "name": "Sports",
    "posts": 4,
-   "avg_reach": 97,
-   "avg_value": 98,
+   "avg_reach": 98,
+   "avg_value": 99,
    "shares": 0,
    "saves": 1
   },
@@ -113,7 +104,7 @@
    "name": "Other",
    "posts": 11,
    "avg_reach": 58,
-   "avg_value": 61,
+   "avg_value": 62,
    "shares": 12,
    "saves": 0
   },
@@ -127,25 +118,17 @@
   },
   {
    "name": "Tamil Nadu",
-   "posts": 20,
-   "avg_reach": 59,
-   "avg_value": 59,
+   "posts": 21,
+   "avg_reach": 57,
+   "avg_value": 57,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Business",
    "posts": 2,
-   "avg_reach": 26,
-   "avg_value": 26,
-   "shares": 0,
-   "saves": 0
-  },
-  {
-   "name": "Cricket",
-   "posts": 1,
-   "avg_reach": 0,
-   "avg_value": 0,
+   "avg_reach": 28,
+   "avg_value": 28,
    "shares": 0,
    "saves": 0
   }
@@ -169,9 +152,9 @@
   },
   {
    "name": "12-15",
-   "posts": 13,
-   "avg_reach": 71,
-   "avg_value": 71,
+   "posts": 15,
+   "avg_reach": 63,
+   "avg_value": 63,
    "shares": 0,
    "saves": 0
   },
@@ -185,17 +168,17 @@
   },
   {
    "name": "21-24",
-   "posts": 13,
-   "avg_reach": 52,
-   "avg_value": 52,
+   "posts": 12,
+   "avg_reach": 56,
+   "avg_value": 56,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "18-21",
-   "posts": 8,
-   "avg_reach": 46,
-   "avg_value": 46,
+   "posts": 7,
+   "avg_reach": 52,
+   "avg_value": 53,
    "shares": 0,
    "saves": 1
   }
@@ -208,12 +191,12 @@
   "Bangladesh grants army border powers amid Hasina return buzz"
  ],
  "weak_headlines": [
-  "Pak Airstrike 12 killed, 20 injured in Afghanistan",
-  "Kohli and Gill hit twin tons as India seal ODI series",
-  "Trump threatens to pull US troops from South Korea"
+  "Christmas Ban Maldives bans festive celebrations",
+  "Pakistani strike 12 civilians killed in Afghanistan",
+  "Pak Airstrike 12 killed, 20 injured in Afghanistan"
  ],
  "notes": [
-  "Breaking posts get 1.4x the response of others."
+  "Breaking posts get 1.1x the response of others."
  ],
  "competitor_lessons": [],
  "caption_style": "",
