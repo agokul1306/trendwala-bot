@@ -1,0 +1,201 @@
+{
+ "id": "20261225-1645-236ff6",
+ "title": "Japan agrees record $10 bln in US troop hosting payment",
+ "category": "World",
+ "score": 73,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 1.2h old",
+  "Google News world: 5+ outlets, 1.2h old"
+ ],
+ "caption": "Japan announced a record‑high contribution of 1.66 trillion yen to host US troops for the 2027‑31 fiscal period.\n\nThe boost, over 50% more than the last cycle, aims to strengthen the US‑Japan security pact as China and North Korea grow more assertive.\n\nWhat do you think about Japan footing a bigger bill for US presence?\nSources: Reuters, Nikkei Asia, The Express Tribune\n#trendwala #Japan #UStroops #defence #Asia #security #worldnews #policy #breaking #news #update",
+ "image": "docs/cards/20261225-1645-236ff6.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "25 Dec 2026",
+  "sticker_label": "US troop payment",
+  "sticker_value": "10 Bn",
+  "headline": "[Japan US] payment hits $10 bn record",
+  "context": "Japan will pay 1.66 trn yen ($10.25 bn) over 2027‑31, a 50% rise from the previous five‑year sum.",
+  "take": "Higher cost to keep US forces anchored amid rising regional tension.",
+  "sources": "Reuters, Nikkei Asia, The Express Tribune",
+  "caption": "Japan announced a record‑high contribution of 1.66 trillion yen to host US troops for the 2027‑31 fiscal period.\n\nThe boost, over 50% more than the last cycle, aims to strengthen the US‑Japan security pact as China and North Korea grow more assertive.\n\nWhat do you think about Japan footing a bigger bill for US presence?\nSources: Reuters, Nikkei Asia, The Express Tribune\n#trendwala #Japan #UStroops #defence #Asia #security #worldnews #policy #breaking #news #update",
+  "image_prompt": "A wide‑angle news‑photo of a modern government building in Tokyo at dusk, floodlights illuminating the façade. In the foreground, a distant silhouette of a US military vehicle is barely visible, with no flags or logos. The sky is overcast, and the main building occupies the upper‑middle of the frame.",
+  "focus_y": 0.42,
+  "mood": "news",
+  "voiceover": "Big news from Tokyo – Japan has agreed to a record ten‑billion‑dollar payment to host US troops, upping its contribution by more than half for 2027 to 2031. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Japanese government",
+   "point": "agreed to increase host nation support to $10 bn over five years"
+  },
+  "facts_checked": [
+   {
+    "fact": "Japan will pay 1.66 trillion yen ($10.25 bn) over five years (2027‑31)",
+    "outlets": [
+     "Reuters",
+     "Nikkei Asia",
+     "The Express Tribune",
+     "Moneycontrol"
+    ]
+   },
+   {
+    "fact": "The payment is about a 50% increase from the previous 1.1 trillion yen sum",
+    "outlets": [
+     "Reuters",
+     "The Express Tribune"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261225-1645-236ff6.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "PrimeXBT",
+   "title": "Japan agrees record $10.25 billion payment to host US troops over five years",
+   "published": "Fri, 25 Dec 2026 11:01:49 GMT",
+   "snippet": "Japan agrees record $10.25 billion payment to host US troops over five years PrimeXBT"
+  },
+  {
+   "source": "Nikkei Asia",
+   "title": "Japan raises U.S. troop support to record $10bn over five years",
+   "published": "Fri, 25 Dec 2026 10:50:00 GMT",
+   "snippet": "Japan raises U.S. troop support to record $10bn over five years Nikkei Asia"
+  },
+  {
+   "source": "Firstpost",
+   "title": "Japan to spend record $10.25 billion to host US troops amid regional tensions",
+   "published": "Fri, 25 Dec 2026 10:39:22 GMT",
+   "snippet": "Japan to spend record $10.25 billion to host US troops amid regional tensions Firstpost"
+  },
+  {
+   "source": "Sada Elbalad English",
+   "title": "Japan Raises US Military Support to Record $10.25 Billion",
+   "published": "Fri, 25 Dec 2026 10:07:32 GMT",
+   "snippet": "Japan Raises US Military Support to Record $10.25 Billion Sada Elbalad English"
+  },
+  {
+   "source": "The New York Times",
+   "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+   "published": "Fri, 25 Dec 2026 06:48:42 GMT",
+   "snippet": "Japan Will Pay 50 Percent More for U.S. Troop Presence The New York Times"
+  },
+  {
+   "source": "Revoi.in",
+   "title": "India condemns attack on Nicaragua-flagged tanker off Oman; 8 Indian sailors rescued, 2 missing",
+   "published": "Fri, 25 Dec 2026 06:34:22 GMT",
+   "snippet": "India condemns attack on Nicaragua-flagged tanker off Oman; 8 Indian sailors rescued, 2 missing Revoi.in"
+  },
+  {
+   "source": "Investing.com",
+   "title": "Japan agrees record $10 billion in US troop hosting payment By Reuters",
+   "published": "Fri, 25 Dec 2026 06:14:05 GMT",
+   "snippet": "Japan agrees record $10 billion in US troop hosting payment By Reuters Investing.com"
+  },
+  {
+   "source": "Reuters",
+   "title": "Thai November exports rise 29.7% on year, highest growth in over 5 years",
+   "published": "Fri, 25 Dec 2026 04:53:47 GMT",
+   "snippet": "Thai November exports rise 29.7% on year, highest growth in over 5 years Reuters"
+  },
+  {
+   "source": "Goa Chronicle",
+   "title": "Japan to pay record 1.66 trillion yen over five years to host US troops, a rise of more than 50%",
+   "published": "Fri, 25 Dec 2026 04:32:37 GMT",
+   "snippet": "Japan to pay record 1.66 trillion yen over five years to host US troops, a rise of more than 50% Goa Chronicle"
+  },
+  {
+   "source": "Anadolu Ajansı",
+   "title": "Japan approves record $936B budget, boosts defense spending by nearly 50%",
+   "published": "Fri, 25 Dec 2026 04:27:47 GMT",
+   "snippet": "Japan approves record $936B budget, boosts defense spending by nearly 50% Anadolu Ajansı"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "Japan agrees record $10 bln in US troop hosting payment",
+   "published": "Fri, 25 Dec 2026 03:30:00 GMT",
+   "snippet": "Japan agrees record $10 bln in US troop hosting payment 朝日新聞"
+  },
+  {
+   "source": "Moneycontrol.com",
+   "title": "Japan to increase US troop hosting payments by 50% to $10 billion",
+   "published": "Fri, 25 Dec 2026 03:15:56 GMT",
+   "snippet": "Japan to increase US troop hosting payments by 50% to $10 billion Moneycontrol.com"
+  },
+  {
+   "source": "The Express Tribune",
+   "title": "Japan agrees record $10b in US troop hosting payment",
+   "published": "Fri, 25 Dec 2026 02:45:00 GMT",
+   "snippet": "Japan's contribution, known as 'host nation support', will ​cover the fiscal years 2027 to 2031, up from 1.1tr yen ...",
+   "url": "https://tribune.com.pk/story/2647387/japan-agrees-record-10b-in-us-troop-hosting-payment",
+   "article": "Japan agrees record $10b in US troop hosting payment\nJapan's contribution, known as 'host nation support', will cover the fiscal years 2027 to 2031, up from 1.1tr yen\nJapan will increase its contribution to the cost of hosting US troops by more than 50% to a record 1.66 trillion yen ($10.25 billion) over five years, the government said on Friday.\nJapan's contribution, known as \"host nation support\", will cover the fiscal years 2027 to 2031, up from around 1.1 trillion yen over the previous five-year period. The new budget also includes funding for a new headquarters building for US Forces Japan.\n\"As the regional security environment becomes increasingly challenging, it is essential to maintain a stable US military presence in Japan and strengthen the deterrence and response capabilities of the Japan-US alliance,\" Japanese Foreign Minister Toshimitsu Motegi told reporters.\nRead: Japan's biggest postwar military buildup reaches factories and homes\nJapan is home to the largest concentration of US troops stationed overseas, helping fund a military presence that deters China and North Korea and anchors American power in Asia.\nThe payments have drawn criticism from opponents of the large US military presence in Japan, which dates back to the country's defeat in World War Two.\nThe announcement followed months of negotiations between Tokyo and Washington, with Japanese news outlets reporting that the Trump administration had initially demanded Japan pay as much as 3 trillion yen.\n($1"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Japan raises US troop hosting contribution by 50% to record $10.25 billion",
+   "published": "Fri, 25 Dec 2026 02:23:00 GMT",
+   "snippet": "Japan raises US troop hosting contribution by 50% to record $10.25 billion The Times of India"
+  },
+  {
+   "source": "Reuters",
+   "title": "Japan agrees record $10 bln in US troop hosting payment",
+   "published": "Fri, 25 Dec 2026 02:12:00 GMT",
+   "snippet": "Japan will increase its contribution to the cost of hosting US ​troops by more than 50% to ‌a record 1.66 trillion yen ($10.25 billion) over five years, the government said on Friday.",
+   "url": "https://www.reuters.com/world/japan-agrees-record-10-bln-us-troop-hosting-payment-2026-12-25/"
+  },
+  {
+   "source": "Internazionale",
+   "title": "Japan agrees record $10 billion in US troop hosting payment",
+   "published": "Fri, 25 Dec 2026 02:03:02 GMT",
+   "snippet": "Japan agrees record $10 billion in US troop hosting payment Internazionale"
+  },
+  {
+   "source": "marketscreener.com",
+   "title": "Japan agrees record $10 bln in US troop hosting payment",
+   "published": "Fri, 25 Dec 2026 01:51:18 GMT",
+   "snippet": "Japan agrees record $10 bln in US troop hosting payment marketscreener.com"
+  },
+  {
+   "source": "Moneycontrol",
+   "title": "Japan to increase US troop hosting payments by 50% to $10 billion",
+   "published": "Thu, 24 Dec 2026 19:15:00 GMT",
+   "snippet": "Japan will increase its contribution towards the cost of hosting US troops by more than 50 per cent to a record 1.66 trillion yen over five years. The revised agreement follows months of negotiations ...",
+   "url": "https://www.moneycontrol.com/world/japan-to-increase-us-troop-hosting-payments-by-50-to-10-billion-article-14111238.html"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.42
+ ],
+ "facts_checked": [
+  {
+   "fact": "Japan will pay 1.66 trillion yen ($10.25 bn) over five years (2027‑31)",
+   "outlets": [
+    "Reuters",
+    "Nikkei Asia",
+    "The Express Tribune",
+    "Moneycontrol"
+   ]
+  },
+  {
+   "fact": "The payment is about a 50% increase from the previous 1.1 trillion yen sum",
+   "outlets": [
+    "Reuters",
+    "The Express Tribune"
+   ]
+  }
+ ],
+ "created": "2026-12-25T16:45:56.614848+05:30"
+}
