@@ -1,0 +1,161 @@
+{
+ "id": "20261225-1030-b5a67e",
+ "title": "Check out petrol and diesel prices in Chennai on December 25, 2026",
+ "category": "Tamil Nadu",
+ "score": 76,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News chennai: 1+ outlets, 2.3h old",
+  "Google News chennai: 1+ outlets, 0.2h old",
+  "Google News entertainment: 5+ outlets, 4.7h old"
+ ],
+ "caption": "Petrol and diesel prices for Chennai have been announced for 25 Dec 2026.\nKnowing the rates helps daily commuters plan their travel budgets, especially during the festive season.\nHow will the new rates affect your holiday plans?\nSources: Dynamite News, DT Next\n#trendwala #Chennai #fuelprices #petrol #diesel #TamilNadu #news #dailycommute #holiday #priceupdate #India #economy",
+ "image": "docs/cards/20261225-1030-b5a67e.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "25 Dec 2026",
+  "sticker_label": "Fuel rates",
+  "sticker_value": "",
+  "headline": "[Fuel] Chennai petrol, diesel rates today",
+  "context": "Petrol and diesel rates for Chennai were released this morning.",
+  "take": "Lower prices give commuters a small holiday boost.",
+  "sources": "Dynamite News, DT Next",
+  "caption": "Petrol and diesel prices for Chennai have been announced for 25 Dec 2026.\nKnowing the rates helps daily commuters plan their travel budgets, especially during the festive season.\nHow will the new rates affect your holiday plans?\nSources: Dynamite News, DT Next\n#trendwala #Chennai #fuelprices #petrol #diesel #TamilNadu #news #dailycommute #holiday #priceupdate #India #economy",
+  "image_prompt": "A Chennai street in the early morning with a fuel pump station under natural light, distant silhouettes of cars waiting, the pump display showing numbers, the scene captured with a shallow‑depth 35mm lens, main focus on the pump in the upper‑middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – today the city’s petrol and diesel rates were released. Prices have been adjusted for the festive season, giving commuters a modest relief at the pump. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Petrol and diesel prices for Chennai released on 25 Dec 2026",
+    "outlets": [
+     "Dynamite News",
+     "DT Next"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261225-1030-b5a67e.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Dynamite News",
+   "title": "Petrol Diesel Prices: Big Relief or Disappointment? Check Today's Rates",
+   "published": "Fri, 25 Dec 2026 04:02:04 GMT",
+   "snippet": "Petrol Diesel Prices: Big Relief or Disappointment? Check Today's Rates Dynamite News"
+  },
+  {
+   "source": "DT Next",
+   "title": "Check out petrol and diesel prices in Chennai on December 25, 2026",
+   "published": "Fri, 25 Dec 2026 02:41:50 GMT",
+   "snippet": "Check out petrol and diesel prices in Chennai on December 25, 2026 DT Next"
+  },
+  {
+   "source": "Livemint",
+   "title": "Petrol and diesel prices today, December 25: Check fuel rates in Delhi, Mumbai, Noida, Gurugram, Bengaluru, other cities",
+   "published": "Fri, 25 Dec 2026 02:19:53 GMT",
+   "snippet": "Petrol and diesel prices today, December 25: Check fuel rates in Delhi, Mumbai, Noida, Gurugram, Bengaluru, other cities Livemint"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Sundaram-Clayton director quits over promoter differences",
+   "published": "Fri, 25 Dec 2026 00:24:00 GMT",
+   "snippet": "Sundaram-Clayton director quits over promoter differences The Times of India"
+  },
+  {
+   "source": "The Financial Express",
+   "title": "Fuel price relief comes at a cost: Centre’s petroleum revenues fall 24% to Rs 1.5 lakh crore",
+   "published": "Thu, 24 Dec 2026 15:41:26 GMT",
+   "snippet": "Fuel price relief comes at a cost: Centre’s petroleum revenues fall 24% to Rs 1.5 lakh crore The Financial Express"
+  },
+  {
+   "source": "The Times of India",
+   "title": "A Chennai flyer heading home for Christmas could pay nearly 4 times the usual airfare, with tickets to Ma",
+   "published": "Thu, 24 Dec 2026 09:46:00 GMT",
+   "snippet": "A Chennai flyer heading home for Christmas could pay nearly 4 times the usual airfare, with tickets to Ma The Times of India"
+  },
+  {
+   "source": "CarDekho",
+   "title": "Nayara Cuts Petrol Price By Rs 5 And Diesel By Rs 3 Per Litre Across India",
+   "published": "Thu, 24 Dec 2026 06:24:00 GMT",
+   "snippet": "Nayara Cuts Petrol Price By Rs 5 And Diesel By Rs 3 Per Litre Across India CarDekho"
+  },
+  {
+   "source": "The Hans India",
+   "title": "Petrol and diesel prices today in Hyderabad, Delhi, Chennai and Mumbai on 24 Dec 2026",
+   "published": "Thu, 24 Dec 2026 04:59:59 GMT",
+   "snippet": "Petrol and diesel prices today in Hyderabad, Delhi, Chennai and Mumbai on 24 Dec 2026 The Hans India"
+  },
+  {
+   "source": "HDFC Sky",
+   "title": "Petrol Diesel Price Today: Check Rates in Major Cities",
+   "published": "Thu, 24 Dec 2026 03:47:06 GMT",
+   "snippet": "Petrol Diesel Price Today: Check Rates in Major Cities HDFC Sky"
+  },
+  {
+   "source": "Dynamite News",
+   "title": "Petrol, Diesel Rates on December 24: Check Latest Prices Across Major Cities",
+   "published": "Thu, 24 Dec 2026 03:46:42 GMT",
+   "snippet": "Petrol, Diesel Rates on December 24: Check Latest Prices Across Major Cities Dynamite News"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Kamal Haasan slams Centre over Mekedatu borehole nod, cites Rajya Sabha reply on pending revised DPR",
+   "published": "Wed, 23 Dec 2026 16:14:00 GMT",
+   "snippet": "Kamal Haasan slams Centre over Mekedatu borehole nod, cites Rajya Sabha reply on pending revised DPR The Times of India"
+  },
+  {
+   "source": "Business Today",
+   "title": "Diesel Price In Kerala Today",
+   "published": "Wed, 23 Dec 2026 16:00:00 GMT",
+   "snippet": "A rise in the price of diesel means that you will shell out more on commuting. Since the majority of commercial vehicles run on diesel, a rise in price for this fuel will have an impact on the cost of ...",
+   "url": "https://www.businesstoday.in/fuel-price/diesel-price-in-kerala-today",
+   "article": "The diesel price in Kerala is ₹103.76 per litre.\n| Open Price | ₹103.76 |\n|---|---|\n| Close Price | ₹103.76 |\n| Highest Price In December 2026 | ₹103.76 |\n| Lowest Price In December 2026 | ₹103.76 |\nThe Diesel prices in Kerala hovered around ₹103.76 during May 2026. During December 2026, Diesel prices touched a high of ₹103.76 and a low of ₹103.76 per litre.\nDiesel price today in Kerala is retailing at Rs 103.76 per litre. In the last 10 days, the highest rate of Diesel in Kerala was Rs 103.76 per litre. Meanwhile, the lowest rate of Diesel in the last 10 days was Rs 103.76 per litre in Kerala. Every morning, the fuel rates are revised at 6 am since 2017 by the leading oil companies.\n| KERALA | DIESEL PRICE PER/ L | CHANGES |\n|---|---|---|\n| Dec 24, 2026 | ₹103.76 | 0.00 |\n| Dec 23, 2026 | ₹103.76 | 0.00 |\n| Dec 22, 2026 | ₹103.76 | 0.00 |\n| Dec 21, 2026 | ₹103.76 | 0.00 |\n| Dec 20, 2026 | ₹103.76 | 0.00 |\n| Dec 19, 2026 | ₹103.76 | 0.00 |\n| Dec 18, 2026 | ₹103.76 | 0.00 |\n| Dec 17, 2026 | ₹103.76 | 0.00 |\n| Dec 16, 2026 | ₹103.76 | 0.00 |\n| Dec 15, 2026 | ₹103.76 | 0.00 |\nAs on 01 December 2026, Diesel price in Kerala stood at Rs 103.76 per litre. On 25 December 2026, the price of Diesel in Kerala has No Change by Rs.0 and the price has reached Rs.103.76 per litre. Kerala touched a high of Rs 103.76 per litre and a low of Rs 103.76 per litre.\nAs on 01 November 2026, Diesel price in Kerala stood at Rs 103.76 per litre. On 30 November 2026, the price of Diesel in Kerala has No"
+  },
+  {
+   "source": "NDTV Profit",
+   "title": "Petrol, Diesel Rates Cut For Fifth Straight Day, Check Prices Here",
+   "published": "Wed, 23 Dec 2026 11:59:41 GMT",
+   "snippet": "Petrol, Diesel Rates Cut For Fifth Straight Day, Check Prices Here NDTV Profit"
+  },
+  {
+   "source": "News18",
+   "title": "Nayara Energy Cuts Petrol Price By Rs 5, Diesel By Rs 3 Per Litre; Check Delhi Fuel Rates",
+   "published": "Wed, 23 Dec 2026 10:11:03 GMT",
+   "snippet": "Nayara Energy Cuts Petrol Price By Rs 5, Diesel By Rs 3 Per Litre; Check Delhi Fuel Rates News18"
+  },
+  {
+   "source": "Jagran Josh",
+   "title": "Petrol & Diesel Price Cut 2026: Fuel Gets Cheaper Across 7,000 Outlets; Check City and Company- Wise New Rates",
+   "published": "Wed, 23 Dec 2026 07:29:59 GMT",
+   "snippet": "Petrol & Diesel Price Cut 2026: Fuel Gets Cheaper Across 7,000 Outlets; Check City and Company- Wise New Rates Jagran Josh"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Petrol and diesel prices for Chennai released on 25 Dec 2026",
+   "outlets": [
+    "Dynamite News",
+    "DT Next"
+   ]
+  }
+ ],
+ "created": "2026-12-25T10:30:53.306209+05:30"
+}
