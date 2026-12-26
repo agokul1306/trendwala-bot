@@ -1,0 +1,152 @@
+{
+ "id": "20261226-0715-ab55aa",
+ "title": "Southern Railway to speed up 74 trains across Tamil Nadu from January 1",
+ "category": "Tamil Nadu",
+ "score": 59,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.8h old"
+ ],
+ "caption": "Southern Railway announced that from 1 January 2027, 77 trains across Tamil Nadu will run on a faster timetable.\nThe upgrade adds 175 new stops and trims travel times, giving commuters shorter journeys and more flexibility.\nHow will the quicker rides change your daily plans?\nSources: The New Indian Express, Times of India, Urban Acres\n#trendwala #TamilNadu #Railways #Travel #Commute #Chennai #TrainTravel #India #Breaking #News #Transport",
+ "image": "docs/cards/20261226-0715-ab55aa.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "1 Jan 2027",
+  "sticker_label": "Speedy Trains",
+  "sticker_value": "77",
+  "headline": "[Southern Railway] speeds up 77 trains from Jan 1",
+  "context": "Passengers will see 77 trains run faster and 175 new stops from Jan 1, 2027, cutting journeys on key routes.",
+  "take": "Faster rides mean more time for work, study or a quick tea break.",
+  "sources": "The New Indian Express, Times of India, Urban Acres",
+  "caption": "Southern Railway announced that from 1 January 2027, 77 trains across Tamil Nadu will run on a faster timetable.\nThe upgrade adds 175 new stops and trims travel times, giving commuters shorter journeys and more flexibility.\nHow will the quicker rides change your daily plans?\nSources: The New Indian Express, Times of India, Urban Acres\n#trendwala #TamilNadu #Railways #Travel #Commute #Chennai #TrainTravel #India #Breaking #News #Transport",
+  "image_prompt": "A busy Chennai Egmore railway platform at dawn, with a modern express train pulled back on the tracks. The scene is lit by natural morning light, shallow depth of field, the train dominates the upper‑middle of the frame, distant silhouettes of passengers waiting, no visible faces or logos.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – Southern Railway is set to speed up 77 trains across Tamil Nadu starting Jan 1, 2027. Passengers will get 175 extra stops and shorter journeys on key routes. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "77 trains will be sped up",
+    "outlets": [
+     "Times of India",
+     "Urban Acres"
+    ]
+   },
+   {
+    "fact": "175 additional stops added",
+    "outlets": [
+     "Times of India",
+     "Urban Acres"
+    ]
+   },
+   {
+    "fact": "Effective from 1 Jan 2027",
+    "outlets": [
+     "The New Indian Express",
+     "Times of India"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261226-0715-ab55aa.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The 77 trains being sped up apply across Southern Railway's entire network, not strictly 'across Tamil Nadu' (for which the evidence cites 74 trains)."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The New Indian Express",
+   "title": "Southern Railway to speed up 74 trains across Tamil Nadu from January 1",
+   "published": "Sat, 26 Dec 2026 00:58:09 GMT",
+   "snippet": "Southern Railway to speed up 74 trains across Tamil Nadu from January 1 The New Indian Express"
+  },
+  {
+   "source": "The New Indian Express on MSN",
+   "title": "Southern Railway to speed up 74 trains across Tamil Nadu from January 1",
+   "published": "Fri, 25 Dec 2026 16:58:09 GMT",
+   "snippet": "CHENNAI: Passengers travelling between Chennai and Rameswaram, as well as those on other routes in Tamil Nadu, can expect shorter journeys from January 1, 2027, when Southern Railway speeds up 65 ...",
+   "url": "https://www.msn.com/en-in/news/other/southern-railway-to-speed-up-74-trains-across-tamil-nadu-from-january-1/ar-AA2kkl0B"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Pune corporators agitate over incomplete DP roads, seek time-bound plans for completion",
+   "published": "Fri, 25 Dec 2026 16:02:00 GMT",
+   "snippet": "Corporators from several areas have demanded that Pune Municipal Corporation (PMC) expedite the completion of the Development Plan (DP) roads and missing links to ease worsening traffic congestion.",
+   "url": "https://timesofindia.indiatimes.com/city/pune/pune-corporators-agitate-over-incomplete-dp-roads-seek-time-bound-plans-for-completion/articleshow/137048565.cms"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Rail users federation urges Southern Railway to recruit candidates from Tamil Nadu and Kerala to ‘overcom",
+   "published": "Fri, 25 Dec 2026 11:29:00 GMT",
+   "snippet": "Rail users federation urges Southern Railway to recruit candidates from Tamil Nadu and Kerala to ‘overcom The Times of India"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Southern Railway to speed up 77 trains including Rameswaram–Chennai Egmore Express, provide 175 additional stoppages",
+   "published": "Fri, 25 Dec 2026 10:54:00 GMT",
+   "snippet": "Passengers travelling in Southern Railway’s network can expect shorter journey times and more station stops from Jan 1, 2027, with the new timetable providing faster operations for 77 trains and 175 ...",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/southern-railway-to-speed-up-77-trains-including-rameswaramchennai-egmore-express-provide-175-additional-stoppages/articleshow/137048443.cms"
+  },
+  {
+   "source": "The Hans India",
+   "title": "181 special train services during Christmas, New Year to Southern Railway destinations",
+   "published": "Thu, 24 Dec 2026 13:40:35 GMT",
+   "snippet": "181 special train services during Christmas, New Year to Southern Railway destinations The Hans India"
+  },
+  {
+   "source": "Urban Acres",
+   "title": "Southern Railway to Speed Up 77 Trains from January 1",
+   "published": "Thu, 24 Dec 2026 09:01:00 GMT",
+   "snippet": "The Southern Railway timetable from January 1 will speed up 77 express trains, cutting journeys by up to 95 minutes on key routes.",
+   "url": "https://urbanacres.in/southern-railway-to-speed-up-uaec7ecca4a887603d/",
+   "article": "The Southern Railway timetable for 2027 will introduce higher speeds for 77 express trains from January 1, reducing journey times by between five and 95 minutes, according to railway officials. The changes include services connected with Chennai Egmore and Tambaram, giving passengers in the Chennai region faster journeys on several long-distance routes.\nThe revised timetable covers routes including Rameswaram–Egmore, Kanniyakumari–Egmore, Kanniyakumari–Howrah, Tambaram–Sengottai, Tambaram–Tiruchirappalli and Mannargudi–Tirupati. Southern Railway officials said the changes followed track improvements on multiple routes and a focus on reducing delays and improving services.\nThe Rameswaram–Tirupati Express and Nagercoil–Mumbai Lokmanya Tilak Express are expected to see journey times fall by 90 minutes. The Velankanni–Ernakulam and Rameswaram–Chennai Express services will each save 75 minutes, according to the report. Several other express trains, including the Mannargudi–Tirupati and Rameswaram–Tambaram services, will record reductions ranging from five to 50 minutes.\nThe 2027 timetable also includes 36 new connecting trains introduced during the year and extensions for four connecting services. In response to passenger requests, 175 additional stops have been provided across various trains.\nSouthern Railway will add 62 coaches to 22 trains to increase seating capacity. It has also replaced older coaches on 41 trains with Linke Hofmann Busch, or LHB, coaches.\nOfficials said the "
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "Christmas, New Year travel rush: Southern Railway announces 181 special train services",
+   "published": "Thu, 24 Dec 2026 06:06:00 GMT",
+   "snippet": "Southern Railway has notified 181 special train services to cater to passenger rush during the Christmas and New Year festive season.",
+   "url": "https://english.mathrubhumi.com/news/india/southern-railway-announces-special-trains-christmas-new-year-ptimtyejo7p",
+   "article": "Thiruvananthapuram: The Southern Railways on Thursday said that 181 special trains services have been notified to serve destinations in the states of Tamil Nadu and Keralam from Telangana, Andhra Pradesh, Karnataka, Maharashtra and Odisha during the Christmas and New Year season.\nThe special trains were notified by Southern and other zonal railways for the period from December 23 to January 4, a Southern Railway release said.\nThe special services include 80 trips announced by Southern Railway and 101 trips by other railways (OR) serving Southern Railway destinations, the release said.\nThe special trains will run on all 13 days of the period, with the most services around Christmas --19 trips on 25 December and 18 trips each on 24, 27 and 28 December, it said.\nAs a result, passengers will get more trains and more choice of dates for both onward and return journeys.\nThe special trains will serve the corridors between Chennai Egmore– Kanniyakumari, Chennai Central– Podanur and Chennai Central / Chennai Egmore– Kollam Junction, Tambaram-Thiruvananthapuram Central , Nagercoil- Bengaluru Cantonment, Ernakulam Junction-Velankanni, Mettupalayam-Tirunelveli, and Thiruvananthapuram North- Santragachi.\nPassengers from Chennai, Tambaram and Chengalpattu will have more options to reach southern Tamil Nadu and Keralam, the release said.\n\"These trains will give passengers from Telangana, Andhra Pradesh, Karnataka, Maharashtra and Odisha direct connectivity to Keralam and Tamil Nadu. Souther"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "77 trains will be sped up",
+   "outlets": [
+    "Times of India",
+    "Urban Acres"
+   ]
+  },
+  {
+   "fact": "175 additional stops added",
+   "outlets": [
+    "Times of India",
+    "Urban Acres"
+   ]
+  },
+  {
+   "fact": "Effective from 1 Jan 2027",
+   "outlets": [
+    "The New Indian Express",
+    "Times of India"
+   ]
+  }
+ ],
+ "created": "2026-12-26T07:15:51.959190+05:30"
+}
