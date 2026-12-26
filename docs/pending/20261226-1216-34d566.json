@@ -1,0 +1,120 @@
+{
+ "id": "20261226-1216-34d566",
+ "title": "U.S. national arrested in fake passport case escapes T.N. police custody, nabbed in Cuddalore district",
+ "category": "Tamil Nadu",
+ "score": 74,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 0.1h old"
+ ],
+ "caption": "A U.S. national arrested on a fake‑passport case escaped police custody near Ulundurpet on Saturday.\nHe was later caught by locals in Cuddalore district, raising concerns over custodial security and handling of foreign detainees.\nWhat steps should authorities take to prevent such escapes?\nSources: The Hindu, The New Indian Express\n#trendwala #TamilNadu #Cuddalore #Ulundurpet #FakePassport #Crime #BreakingNews #India #Police #Security #News #Update",
+ "image": "docs/cards/20261226-1216-34d566.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "26 Dec 2026",
+  "sticker_label": "Fake passport",
+  "sticker_value": "",
+  "headline": "[US national] escapes custody, caught in Cuddalore",
+  "context": "Arrested for a forged passport, he fled police near Ulundurpet and was recaptured by locals in Cuddalore district.",
+  "take": "Escapes highlight gaps in custodial security, even for foreign suspects.",
+  "sources": "The Hindu, The New Indian Express",
+  "caption": "A U.S. national arrested on a fake‑passport case escaped police custody near Ulundurpet on Saturday.\nHe was later caught by locals in Cuddalore district, raising concerns over custodial security and handling of foreign detainees.\nWhat steps should authorities take to prevent such escapes?\nSources: The Hindu, The New Indian Express\n#trendwala #TamilNadu #Cuddalore #Ulundurpet #FakePassport #Crime #BreakingNews #India #Police #Security #News #Update",
+  "image_prompt": "A dusty road in a Tamil Nadu village near Ulundurpet with a police jeep parked to the side, distant silhouettes of officers and local villagers standing behind the vehicle, the scene lit by natural daylight, focus on the road and vehicle in the upper‑middle of the frame, no faces or logos visible",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Tamil Nadu… A U.S. national arrested for a fake passport fled police near Ulundurpet on Saturday. He was later caught by locals in Cuddalore district. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "U.S. national arrested for a fake passport",
+    "outlets": [
+     "The Hindu",
+     "The New Indian Express"
+    ]
+   },
+   {
+    "fact": "Escaped police custody near Ulundurpet",
+    "outlets": [
+     "The Hindu",
+     "The New Indian Express"
+    ]
+   },
+   {
+    "fact": "Recaptured in Cuddalore district with locals' help",
+    "outlets": [
+     "The Hindu",
+     "The New Indian Express"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261226-1216-34d566.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "U.S. national arrested in fake passport case escapes T.N. police custody, nabbed in Cuddalore district",
+   "published": "Sat, 26 Dec 2026 06:35:34 GMT",
+   "snippet": "U.S. national arrested in fake passport case escapes T.N. police custody, nabbed in Cuddalore district The Hindu"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "American national escapes police custody near Ulundurpet, caught later by locals",
+   "published": "Sat, 26 Dec 2026 06:12:12 GMT",
+   "snippet": "American national escapes police custody near Ulundurpet, caught later by locals The New Indian Express"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "American who fled police custody caught near Ulundurpet; alleges torture in prison",
+   "published": "Sat, 26 Dec 2026 06:12:12 GMT",
+   "snippet": "American who fled police custody caught near Ulundurpet; alleges torture in prison The New Indian Express"
+  },
+  {
+   "source": "The New Indian Express on MSN",
+   "title": "American national escapes police custody near Ulundurpet, caught later by locals",
+   "published": "Fri, 25 Dec 2026 22:12:12 GMT",
+   "snippet": "KALLAKURICHI: An American national arrested in a fake passport case escaped from police custody near Ulundurpet in Kallakurichi district on Saturday but was later caught with the help of local ...",
+   "url": "https://www.msn.com/en-in/news/other/american-national-escapes-police-custody-near-ulundurpet-caught-later-by-locals/ar-AA2klXYe"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "U.S. national arrested for a fake passport",
+   "outlets": [
+    "The Hindu",
+    "The New Indian Express"
+   ]
+  },
+  {
+   "fact": "Escaped police custody near Ulundurpet",
+   "outlets": [
+    "The Hindu",
+    "The New Indian Express"
+   ]
+  },
+  {
+   "fact": "Recaptured in Cuddalore district with locals' help",
+   "outlets": [
+    "The Hindu",
+    "The New Indian Express"
+   ]
+  }
+ ],
+ "created": "2026-12-26T12:16:17.863628+05:30"
+}
