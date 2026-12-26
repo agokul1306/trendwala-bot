@@ -1,0 +1,160 @@
+{
+ "id": "20261226-1530-46c05e",
+ "title": "DMK hits back at Rahul Gandhi’s ‘traitor’ remark, says Tamil Nadu knows who betrayed whom",
+ "category": "Tamil Nadu",
+ "score": 81,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 1.1h old",
+  "Google News tn_politics: 1+ outlets, 1.1h old",
+  "Google News tn_politics: 1+ outlets, 0.6h old"
+ ],
+ "caption": "DMK spokesperson T.K.S. Elangovan hit back at Rahul Gandhi following his recent traitor remarks, stating that the people of Tamil Nadu know who betrayed whom.\n\nThe response comes as friction within the alliance grows, with DMK joining other regional partners like Samajwadi Party and AAP in reacting to comments from the Congress leadership.\n\nHow do you see these recent developments impacting alliance dynamics in Tamil Nadu?\n\nSources: Telangana Today, The Hawk\n\n#trendwala #TamilNadu #DMK #Congress #RahulGandhi #TNPolitics #INDIABloc #Chennai",
+ "image": "docs/cards/20261226-1530-46c05e.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "26 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "DMK responds to Rahul Gandhi over [traitor remark]",
+  "context": "DMK spokesperson T.K.S. Elangovan pushed back against Congress leader Rahul Gandhi's recent comments amid growing alliance friction.",
+  "take": "Alliance friction bubbles up as regional partners push back against national party rhetoric.",
+  "sources": "Telangana Today, The Hawk",
+  "caption": "DMK spokesperson T.K.S. Elangovan hit back at Rahul Gandhi following his recent traitor remarks, stating that the people of Tamil Nadu know who betrayed whom.\n\nThe response comes as friction within the alliance grows, with DMK joining other regional partners like Samajwadi Party and AAP in reacting to comments from the Congress leadership.\n\nHow do you see these recent developments impacting alliance dynamics in Tamil Nadu?\n\nSources: Telangana Today, The Hawk\n\n#trendwala #TamilNadu #DMK #Congress #RahulGandhi #TNPolitics #INDIABloc #Chennai",
+  "image_prompt": "A press conference room in Chennai with microphone stands on a wooden podium under soft indoor lighting, background softly blurred, press photography style, shallow depth of field, 35mm lens look, no recognizable faces, no logos, no text, no party flags",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Tensions surface in Tamil Nadu politics as DMK pushed back against Rahul Gandhi's traitor remark, saying the state's people know who betrayed whom. Alliance friction continues to grow. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "DMK",
+   "point": "DMK responded to Rahul Gandhi's traitor remark, stating that voters in Tamil Nadu know who betrayed whom."
+  },
+  "facts_checked": [
+   {
+    "fact": "DMK responded to Rahul Gandhi's traitor remark saying Tamil Nadu knows who betrayed whom",
+    "outlets": [
+     "Telangana Today",
+     "The Hawk",
+     "Lokmat News Hindi"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261226-1530-46c05e.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "groq"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "INDToday",
+   "title": "DMK Hits Back at Rahul Gandhi Over ‘Traitor’ Remark",
+   "published": "Sat, 26 Dec 2026 09:27:11 GMT",
+   "snippet": "DMK Hits Back at Rahul Gandhi Over ‘Traitor’ Remark INDToday"
+  },
+  {
+   "source": "Telangana Today",
+   "title": "DMK hits back at Rahul Gandhi’s ‘traitor’ remark, says Tamil Nadu knows who betrayed whom",
+   "published": "Sat, 26 Dec 2026 08:56:05 GMT",
+   "snippet": "DMK hits back at Rahul Gandhi’s ‘traitor’ remark, says Tamil Nadu knows who betrayed whom Telangana Today"
+  },
+  {
+   "source": "The Hawk",
+   "title": "Newborn found abandoned in Rohini, two apprehended by Delhi police",
+   "published": "Sat, 26 Dec 2026 08:51:28 GMT",
+   "snippet": "Newborn found abandoned in Rohini, two apprehended by Delhi police The Hawk"
+  },
+  {
+   "source": "The Hawk",
+   "title": "DMK hits back at Rahul Gandhi's 'traitor' remark, says Tamil Nadu knows who betrayed whom",
+   "published": "Sat, 26 Dec 2026 08:46:30 GMT",
+   "snippet": "DMK hits back at Rahul Gandhi's 'traitor' remark, says Tamil Nadu knows who betrayed whom The Hawk"
+  },
+  {
+   "source": "www.thehawk.in",
+   "title": "Assam Rifles, DRI bust gold smuggling racket in Assam; five arrested, gold worth Rs 1.77 crore seized",
+   "published": "Sat, 26 Dec 2026 08:46:30 GMT",
+   "snippet": "Assam Rifles, DRI bust gold smuggling racket in Assam; five arrested, gold worth Rs 1.77 crore seized www.thehawk.in"
+  },
+  {
+   "source": "www.thehawk.in",
+   "title": "HM Shah pays tribute to Guru Gobind Singh’s sons, recalls their refusal to convert to Islam",
+   "published": "Sat, 26 Dec 2026 08:46:28 GMT",
+   "snippet": "HM Shah pays tribute to Guru Gobind Singh’s sons, recalls their refusal to convert to Islam www.thehawk.in"
+  },
+  {
+   "source": "The Hawk",
+   "title": "CM Yogi to launch BJP’s ‘Jan Aashirwad Yatra’ in Gorakhpur today",
+   "published": "Sat, 26 Dec 2026 03:01:29 GMT",
+   "snippet": "CM Yogi to launch BJP’s ‘Jan Aashirwad Yatra’ in Gorakhpur today The Hawk"
+  },
+  {
+   "source": "thehawk",
+   "title": "K'taka Congress crisis: High command to decide on leadership, says Dy CM Parameshwara",
+   "published": "Sat, 26 Dec 2026 01:26:00 GMT",
+   "snippet": "Karnataka Deputy CM G. Parameshwara says Congress high command will decide leadership, including CM choice, after K.N. Rajanna's remarks.",
+   "url": "https://www.thehawk.in/news/states-and-uts/karnataka/ktaka-congress-crisis-high-command-to-decide-on-leadership-says-dy-cm-parameshwara"
+  },
+  {
+   "source": "लोकमत न्यूज हिन्दी",
+   "title": "राहुल गांधी के 'गद्दार' वाले बयान पर द्रमुक का पलटवार, कहा- तमिलनाडु ...",
+   "published": "Sat, 26 Dec 2026 00:50:00 GMT",
+   "snippet": "DMK Hits Back at Rahul Gandhi's 'Traitor' Remark, Says Tamil Nadu Knows Who Betrayed Whom: . Get Latest DMK Hits Back at Rahul Gandhi's 'Traitor' Remark, Says Tamil Nadu Knows Who Betrayed Whom News a ...",
+   "url": "https://www.lokmatnews.in/india/dmk-hits-back-at-rahul-gandhis-traitor-remark-says-tamil-nadu-knows-who-betrayed-whom-a001-w02/",
+   "article": "राहुल गांधी के 'गद्दार' वाले बयान पर द्रमुक का पलटवार, कहा- तमिलनाडु की जनता जानती है कौन गद्दार है\nBy IANS | Updated: December 26, 2026 14:20 IST2026-12-26T14:15:55+5:302026-12-26T14:20:49+5:30\nचेन्नई, 26 दिसंबर: लोकसभा में विपक्ष के नेता राहुल गांधी के 'गद्दार' वाले बयान पर प्रतिक्रिया देते हुए द्रमुक प्रवक्ता टी. के. एस. इलांगोवन ने शनिवार को कहा कि तमिलनाडु की जनता जानती है कि असली गद्दार कौन हैं। उन्होंने आरोप लगाया कि तमिलागा वेत्री कड़गम (टीवीके) के राज्य चुनाव जीतने के तुरंत बाद कुछ नेताओं ने अपनी निष्ठा बदल ली।\nआईएएनएस से बात करते हुए इलांगोवन ने कहा, \"गद्दार कौन हैं? तमिलनाडु की जनता जानती है। टीवीके के जीतने के तुरंत बाद इन लोगों ने अपनी निष्ठा बदल ली और खुले तौर पर कहा कि वे आगामी स्थानीय निकाय चुनावों और संसदीय चुनावों में भी टीवीके के साथ जाएंगे। तो फिर गद्दार कौन हैं?\"\nजारी 'गद्दार' विवाद के बीच समाजवादी पार्टी प्रमुख अखिलेश यादव के बयान पर प्रतिक्रिया देते हुए इलांगोवन ने कहा कि कांग्रेस के पास उत्तर प्रदेश में अकेले चुनाव लड़ने के लिए पर्याप्त राजनीतिक ताकत नहीं है।\nउन्होंने कहा, \"उत्तर प्रदेश में कांग्रेस की यही ताकत है। अगर कांग्रेस अकेले चुनाव लड़ती है, तो वह पांच सीटें भी नहीं जीत पाएगी, जैसा कि उसने तमिलनाडु में किया है। इसीलिए उसे अखिलेश यादव के साथ गठबंधन करना पड़ता है।\"\nइस बीच, उत्तर प्रदेश में सीट-बंटवारे को लेकर कांग्रेस के साथ चल रहे तनाव के बीच अखिलेश यादव के \"अहिर (यादव) प्रधानमंत्री\" की मांग ने उनकी खुद की प्रधानमंत्री पद की महत्वाकांक्षाओं को लेकर राजनीतिक अटकलों को हवा दे दी है।\nयादव ने कहा था, \"हर समुदाय के लोग प्रधानमंत्री बने हैं। अहिर रेजी"
+  },
+  {
+   "source": "thehawk",
+   "title": "Chandigarh civic poll results: BJP emerges as largest party, AAP suffers major setback",
+   "published": "Sat, 26 Dec 2026 00:42:00 GMT",
+   "snippet": "BJP emerges as the largest party in Chandigarh Municipal Corporation polls with 14 wards, a major setback for AAP, which wins just one seat. Full results ...",
+   "url": "https://www.thehawk.in/news/states-and-uts/chandigarh/chandigarh-civic-poll-results-bjp-emerges-as-largest-party-aap-suffers-major-setback"
+  },
+  {
+   "source": "Telangana Today",
+   "title": "\"mahua-food-business\"",
+   "published": "Fri, 25 Dec 2026 16:01:00 GMT",
+   "snippet": "Get Mahua food business News on Telangana Today, Mahua food business latest news, Mahua food business news, | Telangana Today ...",
+   "url": "https://telanganatoday.com/tag/mahua-food-business",
+   "article": "Saturday, Dec 26, 2026\nSearch\nHyderabad\nTelangana\nAP News\nIndia\nWorld\nEntertainment\nSport\nScience and Tech\nBusiness\nRewind\n...\nNRI\nView Point\ncartoon\nMy Space\nEducation Today\nReviews\nProperty\nLifestyle\nE-Paper\nNRI\nView Point\ncartoon\nMy Space\nReviews\nEducation Today\nProperty\nLifestyle\n\"mahua-food-business\"\nTribal woman beats cancer, starts Mahua food business and employs 10 women in Telangana\nA Thoti tribal woman from Telangana, who overcame uterine cancer, has turned traditional Mahua recipes into a business venture. Her food production unit provides livelihoods to 10 women, while she plans to expand operations through new outlets\nLatest News\nHow India strengthened its energy security in 2026 amid global supply chain disruptions\n5 minutes ago\nJosh Hazlewood explains cautious approach to recovery ahead of Boxing Day Test\n4 minutes ago\nSensex falls 786 points, Nifty sheds 1.74pc as foreign investors withdraw Rs 13,805 crore\n8 minutes ago\nAdivi Sesh and Emraan Hashmi’s G2 gets March 25, 2027 release date\n18 minutes ago\nDMK hits back at Rahul Gandhi’s ‘traitor’ remark, says Tamil Nadu knows who betrayed whom\n49 minutes ago\nKriti Sanon shares festive family moments from Christmas celebrations\n1 hour ago\nKVB DLite app resumes normal operations after temporary suspension\n1 hour ago\nFirst suspected monkey fever death reported in Karnataka, 26 cases detected in Shivamogga\n2 hours ago"
+  },
+  {
+   "source": "Newsdrum",
+   "title": "After SP and AAP, DMK weighs ‘gaddar’ counterattack on Congress over Rs 300 crore",
+   "published": "Fri, 25 Dec 2026 10:11:00 GMT",
+   "snippet": "After Akhilesh Yadav and AAP’s Sanjay Singh, DMK sources warn the Congress over Rahul Gandhi’s ‘gaddar’ attacks. At the centre is an alleged Rs 300 crore deal.",
+   "url": "https://www.newsdrum.in/analysis/dmk-gaddar-counterattack-rahul-gandhi-congress-rs-300-crore-12948870"
+  },
+  {
+   "source": "The Times of India",
+   "title": "'True friend points out your shortcomings': Akhilesh Yadav's veiled message to Rahul Gandhi amid 'traitor' row",
+   "published": "Thu, 24 Dec 2026 23:40:00 GMT",
+   "snippet": "Samajwadi Party chief Akhilesh Yadav on Friday took a veiled swipe at Rahul Gandhi amid a major row over the Congress leader's repeated use of the term 'traitor' for MPs and INDIA bloc allies who ...",
+   "url": "https://timesofindia.indiatimes.com/india/true-friend-points-out-your-shortcomings-akhilesh-yadavs-veiled-message-to-rahul-gandhi-amid-traitor-row/articleshow/137034915.cms"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "DMK responded to Rahul Gandhi's traitor remark saying Tamil Nadu knows who betrayed whom",
+   "outlets": [
+    "Telangana Today",
+    "The Hawk",
+    "Lokmat News Hindi"
+   ]
+  }
+ ],
+ "created": "2026-12-26T15:30:53.928817+05:30"
+}
