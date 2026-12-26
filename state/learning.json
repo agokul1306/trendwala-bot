@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:23:58.192008+05:30",
+ "updated": "2026-12-26T23:08:16.172435+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Cinema (1 posts)",
@@ -12,8 +12,8 @@
  ],
  "category_weight": {
   "Sports": 1.3,
-  "Other": 1.08,
-  "Tamil Nadu": 1.03,
+  "Other": 1.06,
+  "Tamil Nadu": 1.05,
   "World": 0.8,
   "Business": 0.8
  },
@@ -27,7 +27,7 @@
    "name": "Reel",
    "posts": 60,
    "avg_reach": 61,
-   "avg_value": 61,
+   "avg_value": 62,
    "shares": 13,
    "saves": 1
   }
@@ -53,15 +53,15 @@
    "name": "standard",
    "posts": 27,
    "avg_reach": 67,
-   "avg_value": 67,
+   "avg_value": 68,
    "shares": 1,
    "saves": 1
   },
   {
    "name": "statement",
    "posts": 15,
-   "avg_reach": 36,
-   "avg_value": 36,
+   "avg_reach": 38,
+   "avg_value": 38,
    "shares": 0,
    "saves": 0
   }
@@ -94,7 +94,7 @@
   {
    "name": "Other",
    "posts": 15,
-   "avg_reach": 63,
+   "avg_reach": 64,
    "avg_value": 66,
    "shares": 12,
    "saves": 0
@@ -102,8 +102,8 @@
   {
    "name": "Tamil Nadu",
    "posts": 26,
-   "avg_reach": 63,
-   "avg_value": 63,
+   "avg_reach": 65,
+   "avg_value": 65,
    "shares": 0,
    "saves": 0
   },
@@ -118,8 +118,8 @@
   {
    "name": "Business",
    "posts": 3,
-   "avg_reach": 19,
-   "avg_value": 19,
+   "avg_reach": 22,
+   "avg_value": 22,
    "shares": 0,
    "saves": 0
   }
@@ -144,10 +144,18 @@
   {
    "name": "12-15",
    "posts": 12,
-   "avg_reach": 51,
-   "avg_value": 51,
+   "avg_reach": 52,
+   "avg_value": 52,
    "shares": 0,
    "saves": 0
+  },
+  {
+   "name": "18-21",
+   "posts": 11,
+   "avg_reach": 49,
+   "avg_value": 50,
+   "shares": 0,
+   "saves": 1
   },
   {
    "name": "21-24",
@@ -164,14 +172,6 @@
    "avg_value": 47,
    "shares": 0,
    "saves": 0
-  },
-  {
-   "name": "18-21",
-   "posts": 11,
-   "avg_reach": 45,
-   "avg_value": 46,
-   "shares": 0,
-   "saves": 1
   }
  ],
  "top_headlines": [
@@ -182,19 +182,31 @@
   "Heavy Rain Forecast for TN, Chennai may get showers"
  ],
  "weak_headlines": [
-  "Gold Rates Dec 26: 24K at ₹12,726/g in top cities",
+  "The Tamil Nadu Housing Board says the Chief Minister’s Porur plot does",
   "Pakistani strike 12 civilians killed in Afghanistan",
   "Pak Airstrike 12 killed, 20 injured in Afghanistan"
  ],
  "notes": [
   "Breaking posts get 0.9x the response of others."
  ],
- "competitor_lessons": [],
- "caption_style": "",
- "post_review_changes": [],
+ "competitor_lessons": [
+  "Schedule your reels for the high‑engagement windows 21:00‑24:00 IST, matching the peak activity seen in top competitors to boost reach.",
+  "Expand captions to 200‑300 characters, start with a hook, sprinkle 1‑2 emojis, and keep the tone conversational to mirror the engaging style of rivals.",
+  "Add occasional static images or carousel posts for quick news bites, while keeping reels for deeper stories, to diversify format and attract varied viewers.",
+  "Add 2‑3 targeted hashtags per post, focusing on Tamil news, sports, and tech tags, to improve discoverability without overwhelming the caption."
+ ],
+ "caption_style": "Use a hook line, 1‑2 emojis, a concise 200‑300‑char narrative, and 2‑3 niche hashtags in a friendly Tamil‑English mix.",
+ "post_review_changes": [
+  "Schedule reels for 21:00‑24:00 IST and add 2‑3 hashtags with a hook",
+  "Schedule future reels for 21:00‑24:00 IST to hit peak engagement",
+  "Schedule reels for 21:00‑24:00 IST to capture peak audience",
+  "Schedule reel for 21-24 IST, add hook and 2-3 hashtags",
+  "Use static images for quick fuel updates instead of reels, and post during the 21:00-24:00 IST window.",
+  "Schedule reels between 21:00-24:00 IST and localize world news to better engage Tamil Nadu viewers."
+ ],
  "next_steps": [
-  "Post 3 Cinema and Politics Reels between 06:00 and 09:00 IST tomorrow: those specific topics and morning hours generated your highest average reach.",
-  "Adopt the poster visual format for breaking news Reels: this template achieved 120 reach, nearly double your standard template performance.",
-  "Post 2 evening Reels between 18:00 and 22:00 IST using 2 local hashtags: this evening slot captures peak Tamil scroll traffic to drive new reach."
+  "Post more Tamil Nadu Cinema and Sports Reels using the poster template to boost initial engagement since Cinema got the highest average reach of 125.",
+  "Schedule your top Reels between 06:00-09:00 AM and 21:00-24:00 PM with 3 local Tamil hashtags to maximize early morning and night discovery.",
+  "Add 200-300 character captions starting with strong hooks and local Tamil Nadu news tags to convert views into shares and followers."
  ]
 }
