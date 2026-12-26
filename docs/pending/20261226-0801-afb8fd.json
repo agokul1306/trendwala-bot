@@ -10,7 +10,7 @@
   "Google News tamil_nadu: 1+ outlets, 1.9h old",
   "Google News tn_hindu: 1+ outlets, 7.4h old"
  ],
- "caption": "Tamil Nadu’s homegrown food chain Junior Kuppanna has secured a fresh funding round of fifty crore rupees.\n\nThe capital will help the brand open more outlets and boost its tech, strengthening its foothold in the state’s fast‑food market.\n\nWhat new dishes would you love to see from Junior Kuppanna’s upcoming locations?\nSources: The Hindu, NewsBytes\n#trendwala #TamilNadu #Chennai #FoodChain #Startup #Funding #BusinessNews #Entrepreneur #SouthIndia #Foodie",
+ "caption": "Tamil Nadu’s homegrown food chain Junior Kuppanna has secured a fresh funding round of fifty crore rupees.\n\nThe capital will help the brand open more outlets and boost its tech, strengthening its foothold in the state’s fast‑food market.\n\nWhat new dishes would you love to see from Junior Kuppanna’s upcoming locations?\nSources: The Hindu, NewsBytes\n#trendwala #TamilNadu #FoodChain #Startup #Funding #BusinessNews #Entrepreneur #SouthIndia #Foodie",
  "image": "docs/cards/20261226-0801-afb8fd.png",
  "card": {
   "category": "Tamil Nadu",
@@ -22,11 +22,11 @@
   "context": "The chain secured ₹50 crore to fund its growth and technology upgrades.",
   "take": "Fresh cash will help Junior Kuppanna serve more South Indian cravings across the state.",
   "sources": "The Hindu, NewsBytes, Dealroom",
-  "caption": "Tamil Nadu’s homegrown food chain Junior Kuppanna has secured a fresh funding round of fifty crore rupees.\n\nThe capital will help the brand open more outlets and boost its tech, strengthening its foothold in the state’s fast‑food market.\n\nWhat new dishes would you love to see from Junior Kuppanna’s upcoming locations?\nSources: The Hindu, NewsBytes\n#trendwala #TamilNadu #Chennai #FoodChain #Startup #Funding #BusinessNews #Entrepreneur #SouthIndia #Foodie",
-  "image_prompt": "A busy Chennai street with a Junior Kuppanna outlet in the background, the storefront slightly blurred, a chef seen from behind arranging dishes in an open kitchen, distant silhouettes of customers walking by, natural daylight, shallow depth of field, the scene captured like a press photo.",
+  "caption": "Tamil Nadu’s homegrown food chain Junior Kuppanna has secured a fresh funding round of fifty crore rupees.\n\nThe capital will help the brand open more outlets and boost its tech, strengthening its foothold in the state’s fast‑food market.\n\nWhat new dishes would you love to see from Junior Kuppanna’s upcoming locations?\nSources: The Hindu, NewsBytes\n#trendwala #TamilNadu #FoodChain #Startup #Funding #BusinessNews #Entrepreneur #SouthIndia #Foodie",
+  "image_prompt": "A busy street in Tamil Nadu with a Junior Kuppanna outlet in the background, the storefront slightly blurred, a chef seen from behind arranging dishes in an open kitchen, distant silhouettes of customers walking by, natural daylight, shallow depth of field, the scene captured like a press photo.",
   "focus_y": 0.45,
   "mood": "news",
-  "voiceover": "Big news from Chennai – Junior Kuppanna just secured fifty crore rupees from investors to fuel its expansion and tech upgrades. The funding will help open new outlets across Tamil Nadu. Follow Trendwala for more.",
+  "voiceover": "Big news from Tamil Nadu – Junior Kuppanna just secured fifty crore rupees from investors to fuel its expansion and tech upgrades. The funding will help open new outlets across Tamil Nadu. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
@@ -44,13 +44,11 @@
  "reel": "docs/reels/20261226-0801-afb8fd.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The voiceover mentions 'Big news from Chennai', but the evidence only states that Junior Kuppanna is a Tamil Nadu-based food chain and does not mention Chennai."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "Dealroom",
