@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:24:05.099709+05:30",
+ "updated": "2026-12-26T21:23:58.192008+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Cinema (1 posts)",
@@ -7,14 +7,15 @@
   "Sports (4 posts)",
   "Other (15 posts)",
   "Tamil Nadu (26 posts)",
-  "World (11 posts)",
-  "Business (2 posts)"
+  "World (10 posts)",
+  "Business (3 posts)"
  ],
  "category_weight": {
   "Sports": 1.3,
-  "Other": 1.03,
-  "Tamil Nadu": 1.0,
-  "World": 0.8
+  "Other": 1.08,
+  "Tamil Nadu": 1.03,
+  "World": 0.8,
+  "Business": 0.8
  },
  "best_hours_ist": [
   "06-09",
@@ -25,8 +26,8 @@
   {
    "name": "Reel",
    "posts": 60,
-   "avg_reach": 63,
-   "avg_value": 64,
+   "avg_reach": 61,
+   "avg_value": 61,
    "shares": 13,
    "saves": 1
   }
@@ -50,17 +51,17 @@
   },
   {
    "name": "standard",
-   "posts": 26,
-   "avg_reach": 69,
-   "avg_value": 69,
+   "posts": 27,
+   "avg_reach": 67,
+   "avg_value": 67,
    "shares": 1,
    "saves": 1
   },
   {
    "name": "statement",
-   "posts": 16,
-   "avg_reach": 44,
-   "avg_value": 44,
+   "posts": 15,
+   "avg_reach": 36,
+   "avg_value": 36,
    "shares": 0,
    "saves": 0
   }
@@ -101,24 +102,24 @@
   {
    "name": "Tamil Nadu",
    "posts": 26,
-   "avg_reach": 64,
-   "avg_value": 64,
+   "avg_reach": 63,
+   "avg_value": 63,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "World",
-   "posts": 11,
-   "avg_reach": 44,
-   "avg_value": 44,
+   "posts": 10,
+   "avg_reach": 36,
+   "avg_value": 36,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Business",
-   "posts": 2,
-   "avg_reach": 28,
-   "avg_value": 28,
+   "posts": 3,
+   "avg_reach": 19,
+   "avg_value": 19,
    "shares": 0,
    "saves": 0
   }
@@ -142,19 +143,11 @@
   },
   {
    "name": "12-15",
-   "posts": 13,
-   "avg_reach": 57,
-   "avg_value": 57,
+   "posts": 12,
+   "avg_reach": 51,
+   "avg_value": 51,
    "shares": 0,
    "saves": 0
-  },
-  {
-   "name": "18-21",
-   "posts": 9,
-   "avg_reach": 54,
-   "avg_value": 54,
-   "shares": 0,
-   "saves": 1
   },
   {
    "name": "21-24",
@@ -166,27 +159,35 @@
   },
   {
    "name": "15-18",
-   "posts": 8,
+   "posts": 7,
    "avg_reach": 47,
    "avg_value": 47,
    "shares": 0,
    "saves": 0
+  },
+  {
+   "name": "18-21",
+   "posts": 11,
+   "avg_reach": 45,
+   "avg_value": 46,
+   "shares": 0,
+   "saves": 1
   }
  ],
  "top_headlines": [
   "A 4.0‑magnitude earthquake hit Dakshina Kannada, Karnataka early Tuesd",
   "Patriot Iran Guards claim strike on US system",
-  "Bangladesh grants army border powers amid Hasina return buzz",
   "Irandu Vaanam opens strong on Day 1",
-  "Iran Claim Drone strike hits US base in Kuwait"
+  "Iran Claim Drone strike hits US base in Kuwait",
+  "Heavy Rain Forecast for TN, Chennai may get showers"
  ],
  "weak_headlines": [
-  "Actor‑turned‑politician C Joseph Vijay’s party TVK clinched a historic",
+  "Gold Rates Dec 26: 24K at ₹12,726/g in top cities",
   "Pakistani strike 12 civilians killed in Afghanistan",
   "Pak Airstrike 12 killed, 20 injured in Afghanistan"
  ],
  "notes": [
-  "Breaking posts get 1.0x the response of others."
+  "Breaking posts get 0.9x the response of others."
  ],
  "competitor_lessons": [],
  "caption_style": "",
