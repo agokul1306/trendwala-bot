@@ -1,33 +1,32 @@
 {
- "updated": "2026-12-26T15:24:15.568171+05:30",
+ "updated": "2026-12-26T18:24:05.099709+05:30",
  "posts_analysed": 60,
  "category_rank": [
-  "Politics (1 posts)",
   "Cinema (1 posts)",
   "India (1 posts)",
   "Sports (4 posts)",
   "Other (15 posts)",
-  "Tamil Nadu (25 posts)",
+  "Tamil Nadu (26 posts)",
   "World (11 posts)",
   "Business (2 posts)"
  ],
  "category_weight": {
   "Sports": 1.3,
   "Other": 1.03,
-  "Tamil Nadu": 0.95,
+  "Tamil Nadu": 1.0,
   "World": 0.8
  },
  "best_hours_ist": [
   "06-09",
   "09-12",
-  "18-21"
+  "12-15"
  ],
  "formats": [
   {
    "name": "Reel",
    "posts": 60,
-   "avg_reach": 62,
-   "avg_value": 63,
+   "avg_reach": 63,
+   "avg_value": 64,
    "shares": 13,
    "saves": 1
   }
@@ -52,34 +51,26 @@
   {
    "name": "standard",
    "posts": 26,
-   "avg_reach": 64,
-   "avg_value": 64,
+   "avg_reach": 69,
+   "avg_value": 69,
    "shares": 1,
    "saves": 1
   },
   {
    "name": "statement",
    "posts": 16,
-   "avg_reach": 50,
-   "avg_value": 50,
+   "avg_reach": 44,
+   "avg_value": 44,
    "shares": 0,
    "saves": 0
   }
  ],
  "categories": [
   {
-   "name": "Politics",
+   "name": "Cinema",
    "posts": 1,
    "avg_reach": 125,
    "avg_value": 125,
-   "shares": 0,
-   "saves": 0
-  },
-  {
-   "name": "Cinema",
-   "posts": 1,
-   "avg_reach": 123,
-   "avg_value": 123,
    "shares": 0,
    "saves": 0
   },
@@ -103,15 +94,15 @@
    "name": "Other",
    "posts": 15,
    "avg_reach": 63,
-   "avg_value": 65,
+   "avg_value": 66,
    "shares": 12,
    "saves": 0
   },
   {
    "name": "Tamil Nadu",
-   "posts": 25,
-   "avg_reach": 60,
-   "avg_value": 60,
+   "posts": 26,
+   "avg_reach": 64,
+   "avg_value": 64,
    "shares": 0,
    "saves": 0
   },
@@ -136,8 +127,8 @@
   {
    "name": "06-09",
    "posts": 9,
-   "avg_reach": 97,
-   "avg_value": 97,
+   "avg_reach": 100,
+   "avg_value": 100,
    "shares": 0,
    "saves": 0
   },
@@ -145,8 +136,16 @@
    "name": "09-12",
    "posts": 10,
    "avg_reach": 75,
-   "avg_value": 78,
+   "avg_value": 79,
    "shares": 13,
+   "saves": 0
+  },
+  {
+   "name": "12-15",
+   "posts": 13,
+   "avg_reach": 57,
+   "avg_value": 57,
+   "shares": 0,
    "saves": 0
   },
   {
@@ -158,26 +157,18 @@
    "saves": 1
   },
   {
-   "name": "12-15",
-   "posts": 14,
-   "avg_reach": 53,
-   "avg_value": 53,
+   "name": "21-24",
+   "posts": 11,
+   "avg_reach": 50,
+   "avg_value": 50,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "15-18",
-   "posts": 7,
-   "avg_reach": 50,
-   "avg_value": 50,
-   "shares": 0,
-   "saves": 0
-  },
-  {
-   "name": "21-24",
-   "posts": 11,
-   "avg_reach": 50,
-   "avg_value": 50,
+   "posts": 8,
+   "avg_reach": 47,
+   "avg_value": 47,
    "shares": 0,
    "saves": 0
   }
@@ -186,11 +177,11 @@
   "A 4.0‑magnitude earthquake hit Dakshina Kannada, Karnataka early Tuesd",
   "Patriot Iran Guards claim strike on US system",
   "Bangladesh grants army border powers amid Hasina return buzz",
-  "Parliament Disruptions Blamed On Opposition",
-  "Irandu Vaanam opens strong on Day 1"
+  "Irandu Vaanam opens strong on Day 1",
+  "Iran Claim Drone strike hits US base in Kuwait"
  ],
  "weak_headlines": [
-  "US national recaptured after escape near Ulundurpet",
+  "Actor‑turned‑politician C Joseph Vijay’s party TVK clinched a historic",
   "Pakistani strike 12 civilians killed in Afghanistan",
   "Pak Airstrike 12 killed, 20 injured in Afghanistan"
  ],
