@@ -1,0 +1,196 @@
+{
+ "id": "20261226-1446-3d21e2",
+ "title": "American national recaptured in Tamil Nadu after escaping police custody near Ulundurpet",
+ "category": "Tamil Nadu",
+ "score": 76,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 1.1h old",
+  "Google News india_top: 5+ outlets, 1.8h old"
+ ],
+ "caption": "An American citizen escaped police custody at a petrol bunk near Ulundurpet on Dec 26, 2026, but was caught within hours in Cuddalore after a drone‑assisted hunt.\n\nThe incident highlights the effectiveness of local cooperation and technology in tracking fugitives, and raises questions about security during prisoner transfers.\n\nWhat do you think about using drones in police operations?\nSources: Firstpost, The Hindu, Mathrubhumi English\n#trendwala #TamilNadu #Police #Crime #USnational #Ulundurpet #Cuddalore #DroneSearch #BreakingNews #India",
+ "image": "docs/cards/20261226-1446-3d21e2.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "26 Dec 2026",
+  "sticker_label": "Age",
+  "sticker_value": "40",
+  "headline": "[US national] recaptured after escape near Ulundurpet",
+  "context": "The 40‑year‑old American fled police escort at a petrol station near Ulundurpet, but was nabbed 10 km away in Cuddalore after a drone‑aided search.",
+  "take": "Escapes rarely succeed; locals and tech helped bring him back.",
+  "sources": "Firstpost, The Hindu, Mathrubhumi English",
+  "caption": "An American citizen escaped police custody at a petrol bunk near Ulundurpet on Dec 26, 2026, but was caught within hours in Cuddalore after a drone‑assisted hunt.\n\nThe incident highlights the effectiveness of local cooperation and technology in tracking fugitives, and raises questions about security during prisoner transfers.\n\nWhat do you think about using drones in police operations?\nSources: Firstpost, The Hindu, Mathrubhumi English\n#trendwala #TamilNadu #Police #Crime #USnational #Ulundurpet #Cuddalore #DroneSearch #BreakingNews #India",
+  "image_prompt": "A highway petrol station on the outskirts of Ulundurpet at dusk, police vans and a drone hovering, distant silhouettes of officers and locals, the scene lit by floodlights, focus on the empty police escort vehicle near the station",
+  "focus_y": 0.42,
+  "mood": "news",
+  "voiceover": "Big news from Tamil Nadu – a US national fled police escort at a petrol station near Ulundurpet on Saturday, but drones and locals helped police catch him in Cuddalore within five hours. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "American national escaped police custody near Ulundurpet on 26 Dec 2026",
+    "outlets": [
+     "Firstpost",
+     "The Hindu",
+     "Mathrubhumi English"
+    ]
+   },
+   {
+    "fact": "Recaptured in Cuddalore after drone‑assisted search",
+    "outlets": [
+     "Mathrubhumi English",
+     "India Today",
+     "Press Trust of India"
+    ]
+   },
+   {
+    "fact": "The fugitive is 40 years old",
+    "outlets": [
+     "ETV Bharat",
+     "Lokmat Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261226-1446-3d21e2.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Firstpost",
+   "title": "US national who escaped from Tamil Nadu police custody recaptured after five-hour search operation",
+   "published": "Sat, 26 Dec 2026 08:58:03 GMT",
+   "snippet": "US national who escaped from Tamil Nadu police custody recaptured after five-hour search operation Firstpost"
+  },
+  {
+   "source": "The Pioneer",
+   "title": "Silicon Valley executive pleads guilty to H-1B visa fraud, pandemic loan abuse",
+   "published": "Sat, 26 Dec 2026 08:17:42 GMT",
+   "snippet": "Silicon Valley executive pleads guilty to H-1B visa fraud, pandemic loan abuse The Pioneer"
+  },
+  {
+   "source": "The Pioneer",
+   "title": "American national recaptured in Tamil Nadu after escaping police custody near Ulundurpet",
+   "published": "Sat, 26 Dec 2026 08:08:05 GMT",
+   "snippet": "American national recaptured in Tamil Nadu after escaping police custody near Ulundurpet The Pioneer"
+  },
+  {
+   "source": "Connected to India",
+   "title": "American fugitive recaptured in Tamil Nadu after escaping police escort at petrol station",
+   "published": "Sat, 26 Dec 2026 07:38:14 GMT",
+   "snippet": "American fugitive recaptured in Tamil Nadu after escaping police escort at petrol station Connected to India"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "US national escapes police custody in TN, arrested 10 km away after drone-assisted search | VIDEO",
+   "published": "Sat, 26 Dec 2026 07:25:32 GMT",
+   "snippet": "US national escapes police custody in TN, arrested 10 km away after drone-assisted search | VIDEO Mathrubhumi English"
+  },
+  {
+   "source": "India Today",
+   "title": "US man arrested for visa fraud flees cop van on way to court; caught after drone search",
+   "published": "Sat, 26 Dec 2026 06:51:33 GMT",
+   "snippet": "US man arrested for visa fraud flees cop van on way to court; caught after drone search India Today"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "US man who escaped police custody in Tamil Nadu held again, says he was ‘kidnapped’ during Mahakumbh mela",
+   "published": "Sat, 26 Dec 2026 00:45:21 GMT",
+   "snippet": "Lucifer Avery Lever, a native of Mississippi in the United States, was being taken to a court in Rameswaram for a hearing when he escaped near Ulundurpet.",
+   "url": "https://www.msn.com/en-in/news/India/us-man-who-escaped-police-custody-in-tamil-nadu-held-again-says-he-was-kidnapped-during-mahakumbh-mela/ar-AA2kmRvZ"
+  },
+  {
+   "source": "ETV Bharat",
+   "title": "American Prisoner Escapes From Police Custody Near Ulunderpet in Tamil Nadu; Caught With Villagers Help",
+   "published": "Fri, 25 Dec 2026 23:49:00 GMT",
+   "snippet": "Lucifer was arrested by Coast Guard in March 2025 while attempting to escape to Lanka from Dhanushkodi and was lodged at a jail in Tiruvannamalai.",
+   "url": "https://www.etvbharat.com/en/state/tamil-nadu-american-prisoner-escapes-from-police-custody-near-ulundurpet-caught-with-villagerss-help-enn26122602025",
+   "article": "American Prisoner Escapes From Police Custody Near Ulunderpet in Tamil Nadu; Caught With Villagers Help\nLucifer was arrested by Coast Guard in March 2025 while attempting to escape to Lanka from Dhanushkodi and was lodged at a jail in Tiruvannamalai.\nPublished : December 26, 2026 at 1:19 PM IST\n|Updated : December 26, 2026 at 1:49 PM IST\nKallakurichi: An American national who escaped from police custody near Ulundurpet in Kallakurichi district of Tamil Nadu on Saturday morning was arrested with the help of local residents, police said.\nThe accused, identified as Lucifer Every Lever, 40, is facing charges of illegally entering India through Nepal without valid visa or travel documents.\nAccording to police, Lever was arrested by the Indian Coast Guard (ICG) in March 2025 while attempting to escape to Sri Lanka by sea from Dhanushkodi. He was subsequently handed over to Rameswaram police and lodged at the special camp for foreign prisoners at the Cheyyar sub-jail in Tiruvannamalai district.\nHe was being taken to the Rameswaram court on Saturday (December 26) for a hearing when he escaped at a petrol station along the national highway in the Pali area near Ulundurpet.\nPolice said Lucifer sought permission to use the toilet and then diverted the attention of the personnel escorting him before jumping over a wall behind the petrol station. A complaint regarding his escape was lodged at the Ulundurpet police station.\nFollowing the incident, police launched a search operation in Pali"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "US national who escaped from police custody recaptured in TN's Cuddalore",
+   "published": "Fri, 25 Dec 2026 23:38:00 GMT",
+   "snippet": "Kallakuruchi, Dec 26 (PTI) An American national who escaped from police custody while being escorted to a court in Rameswaram was recaptured in Cuddalore district on Saturday following an extensive ...",
+   "url": "https://www.msn.com/en-in/news/other/us-national-who-escaped-from-police-custody-recaptured-in-tns-cuddalore/ar-AA2kmpbV"
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "US man arrested for visa fraud flees cop van on way to court; caught after drone search",
+   "published": "Fri, 25 Dec 2026 22:51:33 GMT",
+   "snippet": "An American national who escaped police custody while being taken to court in Tamil Nadu was arrested around 10 km from the spot after an extensive search operation involving drones.",
+   "url": "https://www.msn.com/en-in/news/other/us-man-arrested-for-visa-fraud-flees-cop-van-on-way-to-court-caught-after-drone-search/ar-AA2klGhK"
+  },
+  {
+   "source": "The Hindu",
+   "title": "U.S. national arrested in fake passport case escapes T.N. police custody, nabbed in Cuddalore district",
+   "published": "Fri, 25 Dec 2026 22:35:00 GMT",
+   "snippet": "U.S. national Merileve escapes custody in Tamil Nadu, recaptured in Cuddalore after fleeing police near Ulundurpet.",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/us-national-arrested-in-fake-passport-case-escapes-tn-police-custody-nabbed-in-cuddalore-district/article71858450.ece",
+   "article": "Lucith Merileve, 44, a U.S. national arrested in a fake passport case, who escaped from police custody at Ulundurpet near Kallakurichi on Saturday (December 26, 2026), was nabbed by a special team of police at Kattuparur near Cuddalore.\nThe police said Merileve was arrested last month for illegally entering India through Dhanushkodi in Ramanathapuram district using a fake passport. He was lodged at the Cheyyar Foreigner Special Camp.\nHow did he escape?\nOn Saturday morning, a team of police personnel was on its way to produce Merileve before a local court in Ramanathapuram when they reportedly stopped at a petrol bunk in Pali near Ulundurpet for a break. The escort had left the Cheyyar special camp in Tiruvannamalai district at about 12.05 a.m. in a tempo traveller. The team comprised a Special Sub-Inspector and two Armed Reserve constables of Uchipuli police station, Ramanathapuram district.\nWhile at the petrol bunk, Merileve told the police that he wanted to use the restroom. However, he climbed over the compound wall of the facility and fled the scene.\nThe petrol bunk staff informed the escort police, who launched a search in the nearby fields. The Cuddalore district police were alerted, and a police team from Mangalampettai police station, with the help of locals, apprehended him at Kaatuparur in Cuddalore district. He was handed over to the escort police.\nPublished - December 26, 2026 12:05 pm IST"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "American who fled police custody caught near Ulundurpet; alleges torture in prison",
+   "published": "Fri, 25 Dec 2026 22:12:00 GMT",
+   "snippet": "KALLAKURICHI: An American national arrested in a fake passport case escaped from police custody near Ulundurpet in Kallakurichi district on Saturday but was lat ...",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/26/american-who-fled-police-custody-caught-near-ulundurpet-alleges-torture-in-prison",
+   "article": "KALLAKURICHI: An American national arrested in a fake passport case escaped from police custody near Ulundurpet in Kallakurichi district on Saturday but was later caught with the help of local residents and youths.\nThe accused, A Lucifer of the US state of Mississippi, was lodged at the special camp in the Cheyyar sub-jail in Tiruvannamalai district. He was being taken under police escort to appear before the Rameswaram court in connection with the passport case.\nWhen the police vehicle stopped at a petrol bunk near Ulundurpet to allow him to attend to nature's call, Lucifer allegedly climbed over the compound wall at the rear of the premises and fled.\nThe escort personnel alerted the Ulundurpet police, who launched a search operation.\nLater, with the assistance of local residents and youths, the police surrounded and caught him in the railway track area at Kattupparur, under the jurisdiction of Mangalampettai police station near Virudhachalam in Cuddalore district.\nAfter being caught, Lucifer alleged that he had been tortured in prison and detained for two years.\n\"This is what Tamil Nadu does. Tamil Nadu tortures. They break people's arms and legs in prison. They break the arms and legs of people they arrest. Look at my face. Your government kidnapped me when I came here for the Maha Kumbh Mela, and they have held me for two years,\" he said.\nClaiming that he had been granted bail but was not released, he said, \"People stay in prison for years. What do you want me to do? I am"
+  },
+  {
+   "source": "Lokmat Times",
+   "title": "Tamil Nadu: American National Lucifer Avery Lever Escapes Police Custody in Ulundurpet",
+   "published": "Fri, 25 Dec 2026 21:22:00 GMT",
+   "snippet": "American National Lucifer Avery Lever Escapes Police Custody in Ulundurpet - Police have launched a search operation to trace him. Lever was arrested in a fake passport case and was subsequently ...",
+   "url": "https://www.lokmattimes.com/national/tamil-nadu-american-national-lucifer-avery-lever-escapes-police-custody-in-ulundurpet-a517/",
+   "article": "Tamil Nadu: American National Lucifer Avery Lever Escapes Police Custody in Ulundurpet\nBy Lokmat Times Desk | Updated: December 26, 2026 10:52 IST2026-12-26T10:49:46+5:302026-12-26T10:52:15+5:30\nPolice have launched a search operation to trace him. Lever was arrested in a fake passport case and was subsequently detained at the Cheyyar Foreigners' Camp. He was being taken to appear before Rameswaram Court.\nAn American national escaped from police custody near Ulundurpet in Tamil Nadu on Saturday, December 26. According to news agency IANS, the individual, identified as Lucifer Avery Lever (40), escaped while he was being taken to Rameswaram Court for a hearing.\nPolice have launched a search operation to trace him. Lever was arrested in a fake passport case and was subsequently detained at the Cheyyar Foreigners' Camp. He was being taken to appear before Rameswaram Court.\nAlso Read | Mumbai-Pune Expressway Accident: 2 Killed, 10 Injured After Bus, Tempo and Car Collide on Pune-Bound Lane.\nUlundurpet, Tamil Nadu: An American national, Lucifer Avery Lever (40), escaped from police custody near Ulundurpet, Tamil Nadu, while being taken to Rameswaram Court for a hearing. Police have launched a search operation to trace him https://t.co/c5ilUiC3Z2\n— IANS (@ians_india) December 26, 2026\nLever escaped when the police vehicle stopped at a fuel station for refuelling near Ulundurpet. He jumped over a wall and fled. Police have launched a manhunt to capture the American national.\nOpen in"
+  },
+  {
+   "source": "OpIndia",
+   "title": "Tamil Nadu: US national accused in fake passport case escapes police custody before court appearance; cops recapture him",
+   "published": "Fri, 25 Dec 2026 16:34:00 GMT",
+   "snippet": "Tamil Nadu Police recaptured the 40-year-old US national Lucifer Avery Lever after a search lasting several hours.",
+   "url": "https://www.opindia.com/news-updates/tamil-nadu-us-national/"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.42
+ ],
+ "facts_checked": [
+  {
+   "fact": "American national escaped police custody near Ulundurpet on 26 Dec 2026",
+   "outlets": [
+    "Firstpost",
+    "The Hindu",
+    "Mathrubhumi English"
+   ]
+  },
+  {
+   "fact": "Recaptured in Cuddalore after drone‑assisted search",
+   "outlets": [
+    "Mathrubhumi English",
+    "India Today",
+    "Press Trust of India"
+   ]
+  },
+  {
+   "fact": "The fugitive is 40 years old",
+   "outlets": [
+    "ETV Bharat",
+    "Lokmat Times"
+   ]
+  }
+ ],
+ "created": "2026-12-26T14:46:11.391415+05:30"
+}
