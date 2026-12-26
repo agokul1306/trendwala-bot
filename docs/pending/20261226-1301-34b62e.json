@@ -1,0 +1,220 @@
+{
+ "id": "20261226-1301-34b62e",
+ "title": "Four Tamil Nadu youths drown in Bhavani river at Attappadi",
+ "category": "Tamil Nadu",
+ "score": 91,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 1.2h old",
+  "Google News tamil_nadu: 1+ outlets, 0.4h old",
+  "Google News tn_hindu: 1+ outlets, 0.1h old"
+ ],
+ "caption": "Four Tamil Nadu students drowned in the Bhavani River at Attappadi, Kerala on Saturday morning.\nThe group, on a holiday trip from Coimbatore, tried to rescue a friend, highlighting the danger of strong river currents.\nHave you ever faced similar risks while traveling? Share your thoughts.\nSources: The Hindu, The New Indian Express, Mathrubhumi English\n#trendwala #TamilNadu #Kerala #BhavaniRiver #Tragedy #TravelSafety #Coimbatore #StudentLife #News #India #Breaking #StaySafe",
+ "image": "docs/cards/20261226-1301-34b62e.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "26 Dec 2026",
+  "sticker_label": "Deaths",
+  "sticker_value": "4",
+  "headline": "[Bhavani River] Four Tamil Nadu youths drown in Kerala",
+  "context": "Four first‑year engineering students from Coimbatore drowned while trying to rescue a friend in the Bhavani River at Attappadi, Kerala.",
+  "take": "A tragic reminder to respect river currents during holiday trips.",
+  "sources": "The Hindu, The New Indian Express, Mathrubhumi English",
+  "caption": "Four Tamil Nadu students drowned in the Bhavani River at Attappadi, Kerala on Saturday morning.\nThe group, on a holiday trip from Coimbatore, tried to rescue a friend, highlighting the danger of strong river currents.\nHave you ever faced similar risks while traveling? Share your thoughts.\nSources: The Hindu, The New Indian Express, Mathrubhumi English\n#trendwala #TamilNadu #Kerala #BhavaniRiver #Tragedy #TravelSafety #Coimbatore #StudentLife #News #India #Breaking #StaySafe",
+  "image_prompt": "A misty riverbank of the Bhavani River at Attappadi in early morning light, with distant silhouettes of people standing near the water's edge, no faces visible, natural lighting, shallow depth of field, main view centered in upper‑middle.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Kerala: Four young students from Tamil Nadu have drowned in the Bhavani River at Attappadi. They were on a holiday trip and tried to rescue a friend, but the currents swept them away. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Four Tamil Nadu youths drowned in the Bhavani River at Attappadi, Kerala",
+    "outlets": [
+     "The Hindu",
+     "The New Indian Express",
+     "Mathrubhumi English"
+    ]
+   },
+   {
+    "fact": "The victims were first‑year engineering students from Coimbatore",
+    "outlets": [
+     "The Hindu",
+     "Mathrubhumi English"
+    ]
+   },
+   {
+    "fact": "The incident occurred on Saturday morning around 10 am while they tried to rescue a friend",
+    "outlets": [
+     "The Hindu",
+     "Mathrubhumi English"
+    ]
+   },
+   {
+    "fact": "Death toll is four",
+    "outlets": [
+     "The Hindu",
+     "The New Indian Express"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261226-1301-34b62e.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "Four Coimbatore youth drown in Bhavani river near Keralam’s Attappadi",
+   "published": "Sat, 26 Dec 2026 07:23:41 GMT",
+   "snippet": "Four Coimbatore youth drown in Bhavani river near Keralam’s Attappadi The Hindu"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Four Tamil Nadu youths drown in Bhavani River in Attappady",
+   "published": "Sat, 26 Dec 2026 07:06:50 GMT",
+   "snippet": "Four Tamil Nadu youths drown in Bhavani River in Attappady The Hindu"
+  },
+  {
+   "source": "www.thehawk.in",
+   "title": "Four Tamil Nadu students drown in Bhavani river in Kerala’s Attappadi",
+   "published": "Sat, 26 Dec 2026 06:26:31 GMT",
+   "snippet": "Four Tamil Nadu students drown in Bhavani river in Kerala’s Attappadi www.thehawk.in"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Four Tamil Nadu youths drown in Bhavani river at Attappadi",
+   "published": "Sat, 26 Dec 2026 06:18:44 GMT",
+   "snippet": "Four Tamil Nadu youths drown in Bhavani river at Attappadi The New Indian Express"
+  },
+  {
+   "source": "Onmanorama",
+   "title": "Four youths from TN drown in Bhavani River in Palakkad's Attappadi",
+   "published": "Sat, 26 Dec 2026 06:03:58 GMT",
+   "snippet": "Four youths from TN drown in Bhavani River in Palakkad's Attappadi Onmanorama"
+  },
+  {
+   "source": "ThePrint",
+   "title": "Four youths drown in Bhavani river in Keralam’s Palakkad",
+   "published": "Sat, 26 Dec 2026 05:47:07 GMT",
+   "snippet": "Four youths drown in Bhavani river in Keralam’s Palakkad ThePrint"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "Four tourists from Tamil Nadu drown in Keralam’s Bhavani river during holiday trip",
+   "published": "Sat, 26 Dec 2026 05:42:11 GMT",
+   "snippet": "Four tourists from Tamil Nadu drown in Keralam’s Bhavani river during holiday trip Mathrubhumi English"
+  },
+  {
+   "source": "The Hawk",
+   "title": "HM Amit Shah to review preparations for Olympics, CWG in Gujarat today",
+   "published": "Sat, 26 Dec 2026 01:11:27 GMT",
+   "snippet": "HM Amit Shah to review preparations for Olympics, CWG in Gujarat today The Hawk"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "Four youths drown in Bhavani river in Keralam's Palakkad",
+   "published": "Fri, 25 Dec 2026 23:31:00 GMT",
+   "snippet": "Palakkad (Keralam), Dec 26 (PTI) Four youth drowned in Bhavani river at Parappanthara in Attappady here on Saturday, police said ...",
+   "url": "https://www.msn.com/en-in/news/other/four-youths-drown-in-bhavani-river-in-keralams-palakkad/ar-AA2klXRK"
+  },
+  {
+   "source": "Kerala Kaumudi",
+   "title": "Four degree students drown in Bhavani river at Attappadi",
+   "published": "Fri, 25 Dec 2026 23:14:00 GMT",
+   "snippet": "PALAKKAD: Four people drowned at the Bhavanipuzha in Attappadi. The dead were tourists from Tamil Nadu. The accident happened near Mele Parappanthara at Attapadi in Palakkad.",
+   "url": "https://www.keralakaumudi.com/en/kerala/general/four-degree-students-drown-in-bhavani-river-at-attappadi-1841078",
+   "article": "PALAKKAD: Four people drowned at the Bhavanipuzha in Attappadi. The dead were tourists from Tamil Nadu. The accident happened near Mele Parappanthara at Attapadi in Palakkad. All four are undergraduate students from Tamil Nadu. The dead were part of an eight-member group from Coimbatore.\nThe Agali police said the victims have been identified as Mugilan, Sudarshan, Sakthi Sairam and Vinay of Kavundampalayam in Coimbatore.\nThe incident happened Saturday morning around 10 am when one of them entered the river for a bath but got caught in a deep stretch. Seeing him struggling, the three others jumped into the water to save him, only to find themselves trapped in the deep waters as well. The bodies have been shifted to Agali Hospital.\nAll four arrived this morning and went to bathe in the river. Hearing their cries, local residents rushed to the spot and saw them being swept away by the strong currents.\nAlthough rescue efforts were made, none of them could be saved. The bodies were recovered with the help of locals. Police stated that inquest proceedings are presently underway."
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "Four students from Tamil Nadu drown in Keralam’s Bhavani river during holiday trip",
+   "published": "Fri, 25 Dec 2026 22:28:00 GMT",
+   "snippet": "Four tourists from Tamil Nadu drowned in the Bhavani river at Attappadi in Palakkad while on a holiday trip. Police have begun proceedings.",
+   "url": "https://english.mathrubhumi.com/news/kerala/four-tourists-from-tamil-nadu-drown-in-keralams-bhavani-river-during-holiday-trip-s5gj6ysv",
+   "article": "The accident took place at Parappanthara around 10 am. The deceased were reportedly residents of Coimbatore.\nPalakkad, Keralam: Four tourists from Tamil Nadu drowned in the Bhavani River in Attappadi on Saturday while on a holiday trip.\nThe accident took place at Parappanthara around 10 am. The deceased have been identified as Sudharshan (18), Mukilan (18), Shakthisivan (18) and Vinay (18), all first-year engineering students of PSG College of Technology in Coimbatore.\nAn eight-member group arrived in Attappadi on four motorcycles on Saturday morning. One of them reportedly entered the river to bathe but got caught in a deep pool. Seeing him struggle, three others jumped into the river to rescue him, but all four drowned.\nThe spot has witnessed several drowning incidents in the past. Fire and Rescue Services personnel and local residents joined the rescue operation.\nThe four bodies were shifted to a hospital for further procedures. Police said the group members were unfamiliar with the river and its strong currents. Agali police have launched a probe into the incident.\nPublished: 26 Dec 2026, 11:12 am IST\nRelated Topics\nGet Latest Mathrubhumi Updates in English\nDisclaimer: Kindly avoid objectionable, derogatory, unlawful and lewd comments, while responding to reports. Such comments are punishable under cyber laws. Please keep away from personal attacks. The opinions expressed here are the personal opinions of readers and not that of Mathrubhumi."
+  },
+  {
+   "source": "thehawk",
+   "title": "Four Tamil Nadu students drown in Bhavani river in Kerala’s Attappadi",
+   "published": "Fri, 25 Dec 2026 22:26:00 GMT",
+   "snippet": "Four Tamil Nadu students drowned in the Bhavani River at Attappadi, Kerala, while on a holiday trip. Local residents question river safety measures.",
+   "url": "https://www.thehawk.in/news/states-and-uts/kerala/four-tamil-nadu-students-drown-in-bhavani-river-in-keralas-attappadi"
+  },
+  {
+   "source": "The New Indian Express on MSN",
+   "title": "Four Tamil Nadu youths drown in Bhavani river at Attappadi",
+   "published": "Fri, 25 Dec 2026 22:18:44 GMT",
+   "snippet": "PALAKKAD: Four tourists from Tamil Nadu drowned in the Bhavani River near Mele Parappanthara at Attappadi in Palakkad district of Keralam on Saturday morning. The deceased were part of an eight-member ...",
+   "url": "https://www.msn.com/en-in/news/other/four-tamil-nadu-youths-drown-in-bhavani-river-at-attappadi/ar-AA2klS54"
+  },
+  {
+   "source": "ஒன்இந்தியா தமிழ்",
+   "title": "கேரள மாநிலம் அட்டப்பாடி ஆற்றில் மூழ்கி கோவை இளைஞர்கள் 4 பேர் பலி ...",
+   "published": "Fri, 25 Dec 2026 14:50:00 GMT",
+   "snippet": "4 youths from Tamilnadu drown in Keralas Attappady Bhavani river when they took a bath today. Police investigation going on.",
+   "url": "https://tamil.oneindia.com/thiruvananthapuram/4-from-tamilnadu-drown-in-keralas-attappady-bhavani-river-856397.html",
+   "article": "கேரள மாநிலம் அட்டப்பாடி ஆற்றில் மூழ்கி கோவை இளைஞர்கள் 4 பேர் பலி! சுற்றுலா சென்றபோது சோகம்\nதிருவனந்தபுரம்: கேரள மாநிலம் அட்டப்பாடி பவானி ஆற்றிற்கு சுற்றுலா சென்ற தமிழக இளைஞர்கள் 8 பேரில் 4 பேர் நீரில் மூழ்கி பலியான சோக சம்பவம் நடந்துள்ளது. அவர்களது உடல்கள் மீட்கப்பட்டு மருத்துவமனையில் பிரேத பரிசோதனைக்காக வைக்கப்பட்டுள்ளன.\nகோவை மாவட்டம் கவுண்டம்பாளையத்தை சேர்ந்த 8 இளைஞர்கள் இன்று, கேரள மாநிலம், அட்டப்பாடியில் உள்ள பவானி ஆற்றிற்கு சுற்றுலா சென்றனர். அப்போது அவர்கள் அனைவரும் காலை 9 மணிக்கு சென்ற அவர்கள் 9.30 மணிக்கு ஆற்றில் குளிப்பதற்காக இறங்கினர்.\nஅப்போது 8 பேரில் 4 இளைஞர்கள் நீரில் மூழ்கி உயிரிழந்தனர். இதுகுறித்து தகவலறிந்த போலீஸார் அங்கு சென்று விசாரணை நடத்தியதில் இறந்தவர்கள் ஜெய் ஆதர்ஷ், ஆகாஷ், நிதீஷ், சஞ்சய் ஆகியோராவர்.\nஉயிரிழந்தவர்களின் உடல்களை போலீஸார் அங்குள்ள அரசு மருத்துவமனையில் பிரேத பரிசோதனைக்காக வைத்துள்ளனர். இது குறித்து முதற்கட்ட விசாரணையில் 8 இளைஞர்களும் ஆற்றில் இறங்கினர். அப்போது அங்கு ஒரு சுழலில் இளைஞர் அடித்துச் செல்லப்பட்டார். அவரை காப்பாற்ற மேலும் 3 இளைஞர்கள் சென்ற போது அவர்களும் அடித்துச் செல்லப்பட்டனர்.\nஇதையடுத்து மற்ற இளைஞர்கள் கூச்சலிட்டதன் பேரில் அக்கம்பக்கத்தில் இருந்தவர்கள், ஓடி வந்து அந்த இளைஞர்களை உயிருடன் மீட்க முயன்றனர். ஆனால் அவர்கள் சடலமாகவே மீட்கப்பட்டனர். இந்த சம்பவம் குறித்து போலீஸார் விசாரணை நடத்தி வருகிறார்கள்.\nபவானி ஆறு தமிழகத்தின் நீலகிரி மாவட்டத்தில் உள்ள மேற்கு தொடர்ச்சி மலை பகுதியான அப்பர் பவானியில் உற்பத்தியாகிறது. இங்கிருந்து கேரள மாநிலம் பாலக்காடு மாவட்டத்தில் உள்ள அட்டப்பாடி பழங்குடியினர் பள்ளத்தாக்கு வழியாக பாய்கிறது. அட்டப்பாடியி"
+  },
+  {
+   "source": "The Times of India",
+   "title": "3 superbikes seized for stunts on NH",
+   "published": "Fri, 25 Dec 2026 05:58:00 GMT",
+   "snippet": "Three superbikes were seized in Dhanbad on Thursday for speeding and reckless driving on NH near Topchanchi lake. The high-end motorcycles have a combined value of Rs 1 crore; police said on Friday.",
+   "url": "https://timesofindia.indiatimes.com/city/ranchi/3-superbikes-seized-for-stunts-on-nh/articleshow/137042528.cms"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Save Bhavani Association to work with govt on river conservation, dengue prevention",
+   "published": "Fri, 25 Dec 2026 04:35:00 GMT",
+   "snippet": "The Save Bhavani Association has resolved to work with govt departments and local administration to protect the Bhavani river, intensify dengue prevention measures and address drinking water concerns ...",
+   "url": "https://timesofindia.indiatimes.com/city/coimbatore/save-bhavani-association-to-work-with-govt-on-river-conservation-dengue-prevention/articleshow/137041054.cms"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Four Tamil Nadu youths drowned in the Bhavani River at Attappadi, Kerala",
+   "outlets": [
+    "The Hindu",
+    "The New Indian Express",
+    "Mathrubhumi English"
+   ]
+  },
+  {
+   "fact": "The victims were first‑year engineering students from Coimbatore",
+   "outlets": [
+    "The Hindu",
+    "Mathrubhumi English"
+   ]
+  },
+  {
+   "fact": "The incident occurred on Saturday morning around 10 am while they tried to rescue a friend",
+   "outlets": [
+    "The Hindu",
+    "Mathrubhumi English"
+   ]
+  },
+  {
+   "fact": "Death toll is four",
+   "outlets": [
+    "The Hindu",
+    "The New Indian Express"
+   ]
+  }
+ ],
+ "created": "2026-12-26T13:01:21.272462+05:30"
+}
