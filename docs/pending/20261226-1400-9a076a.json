@@ -1,0 +1,163 @@
+{
+ "id": "20261226-1400-9a076a",
+ "title": "In 2026 | Vijay rewrites political script in Tamil Nadu as tiger T37 steals the show",
+ "category": "Tamil Nadu",
+ "score": 77,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.5h old",
+  "Google News tamil_nadu: 1+ outlets, 3.0h old",
+  "Google News tn_tamil: 1+ outlets, 0.6h old"
+ ],
+ "caption": "Actor‑turned‑politician C Joseph Vijay’s party TVK clinched a historic victory, securing 108 seats and ending a six‑decade DMK‑AIADMK duopoly.\nThis shift could reshape Tamil Nadu’s policy landscape and voter expectations.\nWhat do you think the tiger T37’s fame says about today’s political drama?\nSources: CNBCTV18, The Hans India, Oneindia\n#trendwala #TamilNadu #Vijay #TVK #Election2026 #Politics #TigerT37 #Chennai #BreakingNews #India #PoliticalShift #Vote",
+ "image": "docs/cards/20261226-1400-9a076a.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "23 Apr 2026",
+  "sticker_label": "Seats won",
+  "sticker_value": "108",
+  "headline": "[Vijay] rewrites TN politics, tiger T37 steals show",
+  "context": "TVK won 108 of 233 seats with 85.1% turnout, ending 59‑year DMK‑AIADMK rule; tiger T37 became unexpected star.",
+  "take": "A film star turned chief minister, while a tiger stole the headlines.",
+  "sources": "CNBCTV18, The Hans India, Oneindia",
+  "caption": "Actor‑turned‑politician C Joseph Vijay’s party TVK clinched a historic victory, securing 108 seats and ending a six‑decade DMK‑AIADMK duopoly.\nThis shift could reshape Tamil Nadu’s policy landscape and voter expectations.\nWhat do you think the tiger T37’s fame says about today’s political drama?\nSources: CNBCTV18, The Hans India, Oneindia\n#trendwala #TamilNadu #Vijay #TVK #Election2026 #Politics #TigerT37 #Chennai #BreakingNews #India #PoliticalShift #Vote",
+  "image_prompt": "Chennai Legislative Assembly building at dusk, floodlights illuminating the façade, a tiger statue silhouette on the steps, distant crowd silhouettes in the foreground, shot like a press photographer with shallow depth of field, main subject centered upper‑middle.",
+  "focus_y": 0.42,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – actor‑turned‑politician C Joseph Vijay’s TVK just clinched a historic win, taking 108 seats with an 85 point one turnout, ending six decades of DMK‑AIADMK rule, and even a tiger named T37 became the talk of the town. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "C Joseph Vijay, Tamilaga Vetri Kazhagam (TVK)",
+   "point": "won 108 seats in 2026 election, ending 59‑year DMK‑AIADMK dominance"
+  },
+  "facts_checked": [
+   {
+    "fact": "TVK won 108 seats",
+    "outlets": [
+     "CNBCTV18",
+     "The Hans India"
+    ]
+   },
+   {
+    "fact": "Record turnout 85.1%",
+    "outlets": [
+     "CNBCTV18",
+     "The Hans India"
+    ]
+   },
+   {
+    "fact": "Tiger named Kumar aka T37 mentioned as notable",
+    "outlets": [
+     "CNBCTV18",
+     "The Hans India"
+    ]
+   },
+   {
+    "fact": "Election held on 23 April 2026",
+    "outlets": [
+     "CNBCTV18",
+     "Oneindia"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261226-1400-9a076a.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The New Indian Express",
+   "title": "In 2026 | Vijay rewrites political script in Tamil Nadu as tiger T37 steals the show",
+   "published": "Sat, 26 Dec 2026 07:58:10 GMT",
+   "snippet": "In 2026 | Vijay rewrites political script in Tamil Nadu as tiger T37 steals the show The New Indian Express"
+  },
+  {
+   "source": "The New Indian Express on MSN",
+   "title": "In 2026 | Vijay rewrites political script in Tamil Nadu as tiger T37 steals the show",
+   "published": "Fri, 25 Dec 2026 23:58:10 GMT",
+   "snippet": "CHENNAI: If not for the tiger named Kumar aka T37, actor-turned-politician C Joseph Vijay would easily have been the most talked-about figure in Tamil Nadu in 2026. But, as it turned out, between the ...",
+   "url": "https://www.msn.com/en-in/entertainment/general/in-2026-vijay-rewrites-political-script-in-tamil-nadu-as-tiger-t37-steals-the-show/ar-AA2km5G4"
+  },
+  {
+   "source": "Oneindia",
+   "title": "How Vijay Became Thalapathy: The Rise of a New Political Power In Tamil Nadu In 2026",
+   "published": "Fri, 25 Dec 2026 05:56:00 GMT",
+   "snippet": "From a superstar challenging the DMK-AIADMK duopoly to becoming Chief Minister, C Joseph Vijay scripted one of the most remarkable political debuts in Tamil Nadu's history. But after breaking the old ...",
+   "url": "https://www.oneindia.com/chennai/how-vijay-became-thalapathy-the-rise-of-a-new-political-power-in-tamil-nadu-in-2026-8299811.html",
+   "article": "How Vijay Became Thalapathy: The Rise of a New Political Power In Tamil Nadu In 2026\nFrom a superstar challenging the DMK-AIADMK duopoly to becoming Chief Minister, C Joseph Vijay scripted one of the most remarkable political debuts in Tamil Nadu's history. But after breaking the old order, can he deliver the governance that voters expect?\nTamil Nadu politics witnessed a historic turning point in 2026. For nearly five decades, power in the state had revolved around two Dravidian giants - the Dravida Munnetra Kazhagam (DMK) and the All India Anna Dravida Munnetra Kazhagam (AIADMK). Governments changed, alliances shifted and leaders came and went, but the political contest remained largely confined to these two parties.\nThen came C Joseph Vijay.\nThe actor, who commanded an enormous following across Tamil Nadu, decided to transform his popularity into political capital. His party, Tamilaga Vettri Kazhagam (TVK), entered the 2026 Assembly election as a relatively new political force, taking on two established organisations with deep-rooted networks, experienced leaders and decades of electoral experience.\nMany considered it an ambitious gamble. Tamil Nadu had seen film personalities announce political ambitions before, but translating cinematic popularity into electoral success was an entirely different challenge.\nVijay, however, refused to retreat.\nUnlike Rajinikanth, who announced his political entry but eventually stepped away before launching his proposed party, Vijay stayed "
+  },
+  {
+   "source": "Rozana Spokesman",
+   "title": "Vijay, a Tiger and the Year Tamil Nadu Tore Up the Script",
+   "published": "Fri, 25 Dec 2026 04:22:05 GMT",
+   "snippet": "Vijay, a Tiger and the Year Tamil Nadu Tore Up the Script Rozana Spokesman"
+  },
+  {
+   "source": "CNBCTV18",
+   "title": "Vijay ends 59-year Dravidian run, high-profile arrests, tiger chase mark 2026 for Tamil Nadu",
+   "published": "Thu, 24 Dec 2026 19:51:00 GMT",
+   "snippet": "In 2026 Tamil Nadu politics, actor C Joseph Vijay led TVK to a historic election win, ending decades of DMK and AIADMK dominance.",
+   "url": "https://www.cnbctv18.com/india/vijay-ends-59-year-dravidian-run-high-profile-arrests-tiger-chase-mark-2026-for-tamil-nadu-20060638.htm",
+   "article": "Vijay ends 59-year Dravidian run, high-profile arrests, tiger chase mark 2026 for Tamil Nadu\n- Published OnDec 25, 2026 | 09:21 IST\n- Last Updated OnDec 25, 2026 | 09:21 IST\nActor-turned-politician Vijay shattered a nearly six-decade political duopoly by leading his new party to electoral victory, reshaping the state's legislative balance amid high-profile arrests, high-stakes judicial battles over temple rituals, and severe drought conditions. Discover how the rookie administration plans to tackle mounting policy hurdles as veteran lawmakers regroup.\nIf not for the tiger named Kumar aka T37, actor-turned-politician C Joseph Vijay would easily have been the most talked-about figure in Tamil Nadu in 2026. But, as it turned out, between the CM and T37, the jury is still out on who inspired more reels.\nStill, 2026’s real script-flip happened at the ballot box. For 59 years, since 1967, voters rotated power strictly between the DMK and the AIADMK. This April, they tore up that script.\nOn April 23, with a record 85.1% turnout, Vijay's fledgling Tamilaga Vettri Kazhagam (TVK) contested 233 seats alone and emerged as the single largest party with 108 seats.\nPolling over 1.72 crore votes (34.92%), TVK fell 10 short of 118, the first time since 1952 that neither a party nor a pre-poll alliance cleared the mark.\nThe DMK-led alliance slid to 73 seats; the DMK tumbled from 133 to 59. The real shocker was outgoing Chief Minister MK Stalin losing Kolathur to TVK’s V S Babu by 8,795 votes. "
+  },
+  {
+   "source": "The Hans India",
+   "title": "Vijay ends 59-year Dravidian run, high-profile arrests, tiger chase mark 2026",
+   "published": "Thu, 24 Dec 2026 19:40:00 GMT",
+   "snippet": "On April 23, with a record 85.1 per cent turnout, Vijay's fledgling Tamilaga Vettri Kazhagam (TVK) contested 233 seats alone and emerged as the single largest party with 108 seats.",
+   "url": "https://www.thehansindia.com/news/national/vijay-ends-59-year-dravidian-run-high-profile-arrests-tiger-chase-mark-2026-1155657",
+   "article": "- Chhattisgarh: Radio-collared elephant kills girl; forest dept seeks to shift it to rescue centre\n- Keralam Maritime Board opens minor ports to more bunkering operators\n- ‘Jesus Christ showed path of compassion, selflessness’: PM Modi extends Christmas greetings\n- HM Amit Shah to attend SSB Raising Day event in Bhopal, unveil Lachit Borphukan statue in Neemuch today\n- KMC student Sahid Khan shines at CSIR-CCMB research training\n- Sheep theft racket busted in Kurnool; five arrested\n- Bhumana slams govt over Vaikunta Ekadashi arrangements\n- YSRCP using El Niño for political gain: Chejerla\nVijay ends 59-year Dravidian run, high-profile arrests, tiger chase mark 2026\nIn Short\nOn April 23, with a record 85.1 per cent turnout, Vijay's fledgling Tamilaga Vettri Kazhagam (TVK) contested 233 seats alone and emerged as the single largest party with 108 seats.\nChennai: If not for the tiger named Kumar aka T37, actor-turned-politician C Joseph Vijay would easily have been the most talked-about figure in Tamil Nadu in 2026. But, as it turned out, between the CM and T37, the jury is still out on who inspired more reels.\nStill, 2026’s real script-flip happened at the ballot box. For 59 years, since 1967, voters rotated power strictly between the DMK and the AIADMK. This April, they tore up that script.\nOn April 23, with a record 85.1 per cent turnout, Vijay's fledgling Tamilaga Vettri Kazhagam (TVK) contested 233 seats alone and emerged as the single largest party with 108 seats.\nPolling o"
+  },
+  {
+   "source": "TheCommuneMag",
+   "title": "Christian Fundamentalism In Tamil Nadu: The Christutva Politics Of Joseph Vijay’s TVK Government",
+   "published": "Thu, 24 Dec 2026 12:13:09 GMT",
+   "snippet": "Christian Fundamentalism In Tamil Nadu: The Christutva Politics Of Joseph Vijay’s TVK Government TheCommuneMag"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.42
+ ],
+ "facts_checked": [
+  {
+   "fact": "TVK won 108 seats",
+   "outlets": [
+    "CNBCTV18",
+    "The Hans India"
+   ]
+  },
+  {
+   "fact": "Record turnout 85.1%",
+   "outlets": [
+    "CNBCTV18",
+    "The Hans India"
+   ]
+  },
+  {
+   "fact": "Tiger named Kumar aka T37 mentioned as notable",
+   "outlets": [
+    "CNBCTV18",
+    "The Hans India"
+   ]
+  },
+  {
+   "fact": "Election held on 23 April 2026",
+   "outlets": [
+    "CNBCTV18",
+    "Oneindia"
+   ]
+  }
+ ],
+ "created": "2026-12-26T14:00:54.475148+05:30"
+}
