@@ -8,33 +8,33 @@
  "signals": [
   "Google News tamil_nadu: 1+ outlets, 0.8h old"
  ],
- "caption": "Southern Railway announced that from 1 January 2027, 77 trains across Tamil Nadu will run on a faster timetable.\nThe upgrade adds 175 new stops and trims travel times, giving commuters shorter journeys and more flexibility.\nHow will the quicker rides change your daily plans?\nSources: The New Indian Express, Times of India, Urban Acres\n#trendwala #TamilNadu #Railways #Travel #Commute #Chennai #TrainTravel #India #Breaking #News #Transport",
+ "caption": "Southern Railway announced that from 1 January 2027, 74 trains across Tamil Nadu will run on a faster timetable.\nThe upgrade adds 175 new stops and trims travel times, giving commuters shorter journeys and more flexibility.\nHow will the quicker rides change your daily plans?\nSources: The New Indian Express, Times of India, Urban Acres\n#trendwala #TamilNadu #Railways #Travel #Commute #Chennai #TrainTravel #India #Breaking #News #Transport",
  "image": "docs/cards/20261226-0715-ab55aa.png",
  "card": {
   "category": "Tamil Nadu",
   "sensitive": false,
   "date": "1 Jan 2027",
   "sticker_label": "Speedy Trains",
-  "sticker_value": "77",
-  "headline": "[Southern Railway] speeds up 77 trains from Jan 1",
-  "context": "Passengers will see 77 trains run faster and 175 new stops from Jan 1, 2027, cutting journeys on key routes.",
+  "sticker_value": "74",
+  "headline": "[Southern Railway] speeds up 74 trains from Jan 1",
+  "context": "Passengers will see 74 trains run faster and 175 new stops from Jan 1, 2027, cutting journeys on key routes in Tamil Nadu.",
   "take": "Faster rides mean more time for work, study or a quick tea break.",
   "sources": "The New Indian Express, Times of India, Urban Acres",
-  "caption": "Southern Railway announced that from 1 January 2027, 77 trains across Tamil Nadu will run on a faster timetable.\nThe upgrade adds 175 new stops and trims travel times, giving commuters shorter journeys and more flexibility.\nHow will the quicker rides change your daily plans?\nSources: The New Indian Express, Times of India, Urban Acres\n#trendwala #TamilNadu #Railways #Travel #Commute #Chennai #TrainTravel #India #Breaking #News #Transport",
+  "caption": "Southern Railway announced that from 1 January 2027, 74 trains across Tamil Nadu will run on a faster timetable.\nThe upgrade adds 175 new stops and trims travel times, giving commuters shorter journeys and more flexibility.\nHow will the quicker rides change your daily plans?\nSources: The New Indian Express, Times of India, Urban Acres\n#trendwala #TamilNadu #Railways #Travel #Commute #Chennai #TrainTravel #India #Breaking #News #Transport",
   "image_prompt": "A busy Chennai Egmore railway platform at dawn, with a modern express train pulled back on the tracks. The scene is lit by natural morning light, shallow depth of field, the train dominates the upper‑middle of the frame, distant silhouettes of passengers waiting, no visible faces or logos.",
   "focus_y": 0.45,
   "mood": "news",
-  "voiceover": "Big news from Chennai – Southern Railway is set to speed up 77 trains across Tamil Nadu starting Jan 1, 2027. Passengers will get 175 extra stops and shorter journeys on key routes. Follow Trendwala for more.",
+  "voiceover": "Big news from Chennai – Southern Railway is set to speed up 74 trains across Tamil Nadu starting Jan 1, 2027. Passengers will get 175 extra stops and shorter journeys on key routes. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
   "statement": {},
   "facts_checked": [
    {
-    "fact": "77 trains will be sped up",
+    "fact": "74 trains will be sped up",
     "outlets": [
-     "Times of India",
-     "Urban Acres"
+     "The New Indian Express",
+     "Times of India"
     ]
    },
    {
@@ -56,13 +56,11 @@
  "reel": "docs/reels/20261226-0715-ab55aa.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The 77 trains being sped up apply across Southern Railway's entire network, not strictly 'across Tamil Nadu' (for which the evidence cites 74 trains)."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "The New Indian Express",
