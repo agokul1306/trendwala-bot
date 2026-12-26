@@ -1,0 +1,146 @@
+{
+ "id": "20261226-1915-8d38d1",
+ "title": "Anbumani urges government to drop Ennore-Puducherry sea link",
+ "category": "Tamil Nadu",
+ "score": 80,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 0.9h old"
+ ],
+ "caption": "PMK chief Anbumani Ramadoss called on the Tamil Nadu government to abandon the proposed 200‑km Ennore‑Puducherry sea bridge.\nHe warns the multi‑billion project would wreck coastal fisheries and Olive‑Ridley turtle nests, and suggests redirecting funds to long‑pending irrigation schemes.\nDo you think the state should prioritize irrigation over a massive sea link?\nSources: The Hindu, News Today, The Print\n#trendwala #TamilNadu #EnnorePuducherry #seaBridge #environment #irrigation #PMK #Chennai #Puducherry #policy #news",
+ "image": "docs/cards/20261226-1915-8d38d1.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "26 Dec 2026",
+  "sticker_label": "Bridge length",
+  "sticker_value": "200 km",
+  "headline": "[Ennore-Puducherry] sea bridge drop urged",
+  "context": "Anbumani says the 200‑km bridge would devastate fisheries and Olive‑Ridley turtle nesting sites.",
+  "take": "Huge price tag and ecological risk – better fund irrigation.",
+  "sources": "The Hindu, News Today, The Print",
+  "caption": "PMK chief Anbumani Ramadoss called on the Tamil Nadu government to abandon the proposed 200‑km Ennore‑Puducherry sea bridge.\nHe warns the multi‑billion project would wreck coastal fisheries and Olive‑Ridley turtle nests, and suggests redirecting funds to long‑pending irrigation schemes.\nDo you think the state should prioritize irrigation over a massive sea link?\nSources: The Hindu, News Today, The Print\n#trendwala #TamilNadu #EnnorePuducherry #seaBridge #environment #irrigation #PMK #Chennai #Puducherry #policy #news",
+  "image_prompt": "A coastal stretch near Chennai with the horizon showing the sea; distant silhouettes of fishing boats; a construction crane outline faintly visible on the water; early morning light casting soft tones; the focus point is the waterway in the upper‑middle of the frame, no recognizable faces or logos.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai: PMK leader Anbumani Ramadoss has urged the Tamil Nadu government to scrap the 200‑kilometre Ennore‑Puducherry sea bridge, saying it would cost billions, damage fisheries and turtle habitats. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Anbumani Ramadoss, PMK",
+   "point": "urged Tamil Nadu government to scrap the 200‑km Ennore‑Puducherry sea bridge and redirect funds to irrigation"
+  },
+  "facts_checked": [
+   {
+    "fact": "Anbumani urged government to scrap the Ennore‑Puducherry sea bridge",
+    "outlets": [
+     "The Hindu",
+     "News Today",
+     "The Print",
+     "National Herald"
+    ]
+   },
+   {
+    "fact": "Proposed bridge length is about 200 km",
+    "outlets": [
+     "News Today",
+     "National Herald",
+     "The Print"
+    ]
+   },
+   {
+    "fact": "Project would harm fisheries and Olive‑Ridley turtles",
+    "outlets": [
+     "The Print",
+     "National Herald"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261226-1915-8d38d1.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "Anbumani urges government to drop Ennore-Puducherry sea link",
+   "published": "Sat, 26 Dec 2026 12:49:55 GMT",
+   "snippet": "Anbumani urges government to drop Ennore-Puducherry sea link The Hindu"
+  },
+  {
+   "source": "News Today",
+   "title": "​Drop sea bridge for irrigation projects: Anbumani - News Today | First with the news",
+   "published": "Sat, 26 Dec 2026 09:33:54 GMT",
+   "snippet": "​Drop sea bridge for irrigation projects: Anbumani - News Today | First with the news News Today"
+  },
+  {
+   "source": "ET Infra",
+   "title": "Ennore-Puducherry sea bridge will cause ecological disaster: Anbumani",
+   "published": "Sat, 26 Dec 2026 09:27:46 GMT",
+   "snippet": "Ennore-Puducherry sea bridge will cause ecological disaster: Anbumani ET Infra"
+  },
+  {
+   "source": "News Today",
+   "title": "Drop sea bridge for irrigation projects: Anbumani",
+   "published": "Sat, 26 Dec 2026 01:33:00 GMT",
+   "snippet": "PMK president Anbumani Ramadoss on Saturday urged the Tamil Nadu government to scrap the proposed 200-km Ennore–Poonjeri–Puducherry sea bridge at the feasibility stage itself and instead divert ₹1 lak ...",
+   "url": "https://newstodaynet.com/2026/12/26/drop-sea-bridge-for-irrigation-projects-anbumani/",
+   "article": "Chennai, Dec 26:\nPMK president Anbumani Ramadoss on Saturday urged the Tamil Nadu government to scrap the proposed 200-km Ennore–Poonjeri–Puducherry sea bridge at the feasibility stage itself and instead divert ₹1 lakh crore toward long-pending irrigation projects.\nIn a statement reacting to the state’s second-phase allocation of ₹1.91 crore for a feasibility study on the Poonjeri–Puducherry stretch—after IIT Madras began a ₹3.80-crore study for the 92-km Ennore–Poonjeri leg announced in April 2025—Anbumani described the project as financially unviable and environmentally destructive.\nHe pointed out that the proposed 200-km sea bridge would be roughly 12 times longer than Mumbai’s Atal Setu (16.5 km over sea) and four times longer than China’s 55-km Hong Kong–Zhuhai–Macau bridge. At current construction costs, he estimated a six-lane corridor would require at least ₹1.50 lakh crore to ₹2 lakh crore, while an eight-lane link could cost ₹2.40 lakh crore to ₹3.20 lakh crore.\nQuestioning how a state already carrying ₹11 lakh crore in debt and paying about ₹70,000 crore annually in interest could shoulder another massive loan, Anbumani noted that two highways connecting Chennai and Puducherry are already being expanded to six lanes, while the ₹2,670-crore Chennai–Puducherry–Cuddalore railway line remains pending.\nWarning that a 200-km sea bridge would devastate fisheries, livelihoods, and Olive Ridley turtle nesting sites, he urged the government to instead fund schemes such as th"
+  },
+  {
+   "source": "The Print",
+   "title": "Ennore-Puducherry sea bridge will cause ecological disaster, says Anbumani",
+   "published": "Sat, 26 Dec 2026 01:16:00 GMT",
+   "snippet": "Preferred Source Google Discover Chennai, Dec 26 (PTI) PMK president Anbumani Ramadoss on Saturday urged the Tamil Nadu government to abandon the proposed Ennore-Puducherry sea bridge project, ...",
+   "url": "https://theprint.in/india/ennore-puducherry-sea-bridge-will-cause-ecological-disaster-says-anbumani/3136928/",
+   "article": "Chennai, Dec 26 (PTI) PMK president Anbumani Ramadoss on Saturday urged the Tamil Nadu government to abandon the proposed Ennore-Puducherry sea bridge project, alleging that it would cause extensive damage to marine resources, fishermen’s livelihoods and the environment.\nIn a statement, Anbumani said the State government had allocated Rs 1.91 crore in the second phase for preparing a feasibility report for extending the proposed sea bridge from Poonjeri near Mamallapuram to Puducherry.\n“Though the project might appear ambitious, it would cause unimaginable ecological damage”, he said.\nStating that the proposal to construct a 92-km-long sea bridge between Ennore in Chennai and Poonjeri was first announced by the previous DMK government in the Assembly on April 2, 2025, he said subsequently, the TVK government announced an extension of the project from Poonjeri to Puducherry on August 18, 2026.\n“While the IIT Madras is preparing the feasibility and detailed project reports for the Ennore-Poonjeri stretch at a cost of Rs 3.80 crore, the government has now sanctioned Rs 1.91 crore for preparing similar reports for the Poonjeri-Puducherry section”, he said.\nClaiming that the project was neither practical nor necessary, Anbumani said it was being projected as a means of substantially reducing travel time between Chennai, Mamallapuram and Puducherry.\nAccording to preliminary estimates, the entire bridge would stretch about 200 km, comprising 92 km between Ennore and Poonjeri and ano"
+  },
+  {
+   "source": "National Herald",
+   "title": "Tamil Nadu’s proposed 200-km sea bridge faces opposition from PMK",
+   "published": "Fri, 25 Dec 2026 16:48:00 GMT",
+   "snippet": "PMK chief Anbumani Ramadoss flagged ecological risks, threats to fishermen’s livelihoods and financial concerns, urging priority for pending irrigation projects ...",
+   "url": "https://www.nationalheraldindia.com/politics/tamil-nadus-proposed-200-km-sea-bridge-faces-opposition-from-pmk",
+   "article": "Tamil Nadu’s proposed 200-km sea bridge faces opposition from PMK\nPMK chief Anbumani Ramadoss flagged ecological risks, threats to fishermen’s livelihoods and financial concerns, urging priority for pending irrigation projects\nAnbumani Ramadoss demands the scrapping of the proposed 200-km Ennore-Puducherry sea bridge, citing environmental and economic concerns.\nTamil Nadu has sanctioned Rs 1.91 crore for feasibility studies on the Poonjeri-Puducherry extension.\nThe PMK chief questions the government's spending priorities amid several pending irrigation projects estimated to cost Rs 2 lakh crore.\nPattali Makkal Katchi (PMK) president Anbumani Ramadoss on Saturday, 26 December, called on the Tamil Nadu government to abandon its ambitious Ennore-Puducherry sea bridge proposal, warning that the project could have far-reaching consequences for marine ecosystems, coastal communities and public finances.\nHis remarks came after the state government sanctioned Rs 1.91 crore for preparing feasibility and project reports for extending the proposed sea bridge from Poonjeri, near Mamallapuram, to Puducherry.\nIn a statement, Ramadoss questioned both the necessity and practicality of the infrastructure project, arguing that its potential benefits would not justify the environmental and financial costs involved.\nThe proposal to construct a 92-km sea bridge connecting Ennore in Chennai with Poonjeri was originally announced by the previous DMK government in the Assembly on 2 April 2025. The s"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Anbumani urged government to scrap the Ennore‑Puducherry sea bridge",
+   "outlets": [
+    "The Hindu",
+    "News Today",
+    "The Print",
+    "National Herald"
+   ]
+  },
+  {
+   "fact": "Proposed bridge length is about 200 km",
+   "outlets": [
+    "News Today",
+    "National Herald",
+    "The Print"
+   ]
+  },
+  {
+   "fact": "Project would harm fisheries and Olive‑Ridley turtles",
+   "outlets": [
+    "The Print",
+    "National Herald"
+   ]
+  }
+ ],
+ "created": "2026-12-26T19:15:52.857623+05:30"
+}
