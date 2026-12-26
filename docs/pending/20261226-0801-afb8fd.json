@@ -1,0 +1,97 @@
+{
+ "id": "20261226-0801-afb8fd",
+ "title": "Tamil Nadu-based food chain Junior Kuppanna raises ₹50 crore",
+ "category": "Tamil Nadu",
+ "score": 77,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 2.5h old",
+  "Google News tamil_nadu: 1+ outlets, 1.9h old",
+  "Google News tn_hindu: 1+ outlets, 7.4h old"
+ ],
+ "caption": "Tamil Nadu’s homegrown food chain Junior Kuppanna has secured a fresh funding round of fifty crore rupees.\n\nThe capital will help the brand open more outlets and boost its tech, strengthening its foothold in the state’s fast‑food market.\n\nWhat new dishes would you love to see from Junior Kuppanna’s upcoming locations?\nSources: The Hindu, NewsBytes\n#trendwala #TamilNadu #Chennai #FoodChain #Startup #Funding #BusinessNews #Entrepreneur #SouthIndia #Foodie",
+ "image": "docs/cards/20261226-0801-afb8fd.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "26 Dec 2026",
+  "sticker_label": "Funding round",
+  "sticker_value": "₹50 Cr",
+  "headline": "[Junior Kuppanna] raises ₹50 crore for expansion",
+  "context": "The chain secured ₹50 crore to fund its growth and technology upgrades.",
+  "take": "Fresh cash will help Junior Kuppanna serve more South Indian cravings across the state.",
+  "sources": "The Hindu, NewsBytes, Dealroom",
+  "caption": "Tamil Nadu’s homegrown food chain Junior Kuppanna has secured a fresh funding round of fifty crore rupees.\n\nThe capital will help the brand open more outlets and boost its tech, strengthening its foothold in the state’s fast‑food market.\n\nWhat new dishes would you love to see from Junior Kuppanna’s upcoming locations?\nSources: The Hindu, NewsBytes\n#trendwala #TamilNadu #Chennai #FoodChain #Startup #Funding #BusinessNews #Entrepreneur #SouthIndia #Foodie",
+  "image_prompt": "A busy Chennai street with a Junior Kuppanna outlet in the background, the storefront slightly blurred, a chef seen from behind arranging dishes in an open kitchen, distant silhouettes of customers walking by, natural daylight, shallow depth of field, the scene captured like a press photo.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – Junior Kuppanna just secured fifty crore rupees from investors to fuel its expansion and tech upgrades. The funding will help open new outlets across Tamil Nadu. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Junior Kuppanna raised ₹50 crore",
+    "outlets": [
+     "The Hindu",
+     "NewsBytes"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261226-0801-afb8fd.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The voiceover mentions 'Big news from Chennai', but the evidence only states that Junior Kuppanna is a Tamil Nadu-based food chain and does not mention Chennai."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "Dealroom",
+   "title": "Junior Kuppanna raises $5.38M to expand Tamil Nadu food chain",
+   "published": "Sat, 26 Dec 2026 00:35:59 GMT",
+   "snippet": "Junior Kuppanna raises $5.38M to expand Tamil Nadu food chain Dealroom"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Tamil Nadu-based food chain Junior Kuppanna raises ₹50 crore",
+   "published": "Sat, 26 Dec 2026 00:00:00 GMT",
+   "snippet": "Tamil Nadu-based food chain Junior Kuppanna raises ₹50 crore The Hindu"
+  },
+  {
+   "source": "Inquirer on MSN",
+   "title": "Russian missiles target Kyiv after Christmas truce ends",
+   "published": "Fri, 25 Dec 2026 16:01:00 GMT",
+   "snippet": "KYIV — Blasts were heard in Kyiv late Friday into Saturday after an alert over incoming Russian missiles, following the end of a Christmas truce with Moscow, AFP journalists reported. At least two ...",
+   "url": "https://www.msn.com/en-ph/news/other/russian-missiles-target-kyiv-after-christmas-truce-ends/ar-AA2kkZOf"
+  },
+  {
+   "source": "NewsBytes",
+   "title": "Junior Kuppanna raises ₹50cr from Chandramari Group for expansion",
+   "published": "Fri, 25 Dec 2026 07:54:00 GMT",
+   "snippet": "Junior Kuppanna, a Tamil Nadu-based food chain, has raised ₹50 crore from Chandramari Group to support its expansion and strengthen its technology capabilities.",
+   "url": "https://www.newsbytesapp.com/news/business/junior-kuppanna-raises-rs50cr-from-chandramari-group-for-expansion/tldr"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Junior Kuppanna raised ₹50 crore",
+   "outlets": [
+    "The Hindu",
+    "NewsBytes"
+   ]
+  }
+ ],
+ "created": "2026-12-26T08:01:09.522942+05:30"
+}
