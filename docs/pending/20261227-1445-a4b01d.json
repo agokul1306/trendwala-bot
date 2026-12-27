@@ -1,0 +1,177 @@
+{
+ "id": "20261227-1445-a4b01d",
+ "title": "AIADMK general council adopts 19 resolutions targeting CM Vijay's TVK government, reaffirms faith in Palaniswami",
+ "category": "Tamil Nadu",
+ "score": 75,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_politics: 1+ outlets, 0.5h old",
+  "Google News tn_politics: 1+ outlets, 1.1h old"
+ ],
+ "caption": "AIADMK’s general council met in Chennai and adopted 19 resolutions aimed at the Vijay‑led TVK government.\nThe party accused the govt of worsening law‑order, farmer distress and rising prices, while reaffirming confidence in Edappadi K Palaniswami’s leadership.\nWill these moves strengthen AIADMK’s push to return to power?\nSources: Deccan Herald, The Print, New Indian Express\n#trendwala #TamilNadu #AIADMK #Politics #Chennai #TVK #Palaniswami #Election2027 #PartyPolitics #News",
+ "image": "docs/cards/20261227-1445-a4b01d.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "27 Dec 2026",
+  "sticker_label": "19 Resolutions",
+  "sticker_value": "19",
+  "headline": "[AIADMK Council] adopts 19 resolutions targeting TVK govt",
+  "context": "The council, chaired by Edappadi K Palaniswami, criticised the Vijay‑led TVK government on law‑order, agriculture and price hikes.",
+  "take": "Party reasserts Palaniswami’s leadership while sharpening attacks on the state govt.",
+  "sources": "Deccan Herald, The Print, New Indian Express",
+  "caption": "AIADMK’s general council met in Chennai and adopted 19 resolutions aimed at the Vijay‑led TVK government.\nThe party accused the govt of worsening law‑order, farmer distress and rising prices, while reaffirming confidence in Edappadi K Palaniswami’s leadership.\nWill these moves strengthen AIADMK’s push to return to power?\nSources: Deccan Herald, The Print, New Indian Express\n#trendwala #TamilNadu #AIADMK #Politics #Chennai #TVK #Palaniswami #Election2027 #PartyPolitics #News",
+  "image_prompt": "A wide-angle view of the Sri Ramachandra Convention Centre in Thiruvanmiyur, Chennai, with rows of empty chairs under bright ceiling lights, a central podium with microphone, distant silhouettes of party functionaries standing behind the podium, no faces or logos visible, main focus in upper‑middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – the AIADMK council met at the Sri Ramachandra Convention Centre and passed nineteen resolutions targeting the Vijay‑led TVK government on law and order, agriculture and prices, while reaffirming Edappadi Palaniswami’s leadership. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "AIADMK General Council",
+   "point": "adopted 19 resolutions criticizing the TVK government and reaffirmed confidence in Edappadi K Palaniswami"
+  },
+  "facts_checked": [
+   {
+    "fact": "AIADMK general council adopted 19 resolutions",
+    "outlets": [
+     "Deccan Herald",
+     "The Print"
+    ]
+   },
+   {
+    "fact": "Resolutions targeted the TVK government on law‑order, agriculture and price hikes",
+    "outlets": [
+     "The Print",
+     "New Indian Express"
+    ]
+   },
+   {
+    "fact": "Council reaffirmed confidence in Edappadi K Palaniswami",
+    "outlets": [
+     "The Print",
+     "New Indian Express"
+    ]
+   },
+   {
+    "fact": "Meeting held at Sri Ramachandra Convention Centre, Chennai",
+    "outlets": [
+     "The Hans India",
+     "The Print"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261227-1445-a4b01d.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Economic Times",
+   "title": "Shivaji statue replaced with Modi's image at Mumbai school, alleges Shiv Sena (UBT)",
+   "published": "Sun, 27 Dec 2026 09:09:45 GMT",
+   "snippet": "Shivaji statue replaced with Modi's image at Mumbai school, alleges Shiv Sena (UBT) The Economic Times"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Kohli's family faces fan frenzy in Karnataka; CM says prior notice could have helped",
+   "published": "Sun, 27 Dec 2026 08:50:04 GMT",
+   "snippet": "Kohli's family faces fan frenzy in Karnataka; CM says prior notice could have helped The Economic Times"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "AIADMK general council adopts 19 resolutions targeting CM Vijay's TVK government, reaffirms faith in Palaniswami",
+   "published": "Sun, 27 Dec 2026 08:43:04 GMT",
+   "snippet": "AIADMK general council adopts 19 resolutions targeting CM Vijay's TVK government, reaffirms faith in Palaniswami Deccan Herald"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Monster: Salman Khan drops teaser of next movie, reveals release date, co-star",
+   "published": "Sun, 27 Dec 2026 00:53:00 GMT",
+   "snippet": "Read India Business News Live. Latest Business news and updates on Finance, share market, IPO, and economy. Discover Business News Headlines, Top Financial News, and more on The Economic Times.",
+   "url": "https://economictimes.indiatimes.com/"
+  },
+  {
+   "source": "The Hans India",
+   "title": "AIADMK General Council adopts 19 resolutions amid absence of senior leaders",
+   "published": "Sun, 27 Dec 2026 00:07:00 GMT",
+   "snippet": "Palaniswami received a rousing reception from party functionaries and supporters upon his arrival at the venue. Before the commencement of the proceedings, he paid floral tributes to portraits ...",
+   "url": "https://www.thehansindia.com/tamilnadu/aiadmk-general-council-adopts-19-resolutions-amid-absence-of-senior-leaders-1156391",
+   "article": "- Sheikh Hasina to return to Bangladesh via Petrapole-Benapole border on Dec 28\n- UP will reject 'one district, one mafia', choose BJP: Nabin at Jan Ashirwad Yatra\n- Nandamuri Balakrishna’s Dada Inches Closer To 50 Crore Club\n- Here are turning points that reshaped Indian politics in 2026\n- Stronger UAE-India ties opening space for family investments\n- First suspected monkey fever death reported in Karnataka, 26 cases detected in Shivamogga\n- WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes Rs 464 cr rent for 31 months\n- Sridhar Vembu Says AI Makes Solo Coders Faster, But Teams Slower\nAIADMK General Council adopts 19 resolutions amid absence of senior leaders\nIn Short\nPalaniswami received a rousing reception from party functionaries and supporters upon his arrival at the venue. Before the commencement of the proceedings, he paid floral tributes to portraits of former Chief Ministers and party stalwarts M.G. Ramachandran and J. Jayalalithaa.\nChennai: The AIADMK on Sunday adopted 19 resolutions at its executive committee and general council meeting in Chennai, addressing several key political, administrative and agricultural issues, even as the absence of several senior leaders underscored the continuing internal divisions within the party.\nThe meeting, held at the Sri Ramachandra Convention Centre in Thiruvanmiyur, was chaired by AIADMK chairman Tamil Magan Hussain and party general secretary Edappadi K. Palaniswami.\nPalaniswami received a rous"
+  },
+  {
+   "source": "The Print",
+   "title": "AIADMK general council adopts 19 resolutions targeting TVK govt, reaffirms faith in Palaniswami",
+   "published": "Sat, 26 Dec 2026 23:17:00 GMT",
+   "snippet": "Preferred Source Google Discover Chennai, Dec 27 (PTI) The AIADMK General Council on Saturday mounted a scathing attack on the Joseph Vijay-led TVK government over alleged deterioration in law and ...",
+   "url": "https://theprint.in/india/aiadmk-general-council-adopts-19-resolutions-targeting-tvk-govt-reaffirms-faith-in-palaniswami/3137419/",
+   "article": "Chennai, Dec 27 (PTI) The AIADMK General Council on Saturday mounted a scathing attack on the Joseph Vijay-led TVK government over alleged deterioration in law and order, the Mekedatu dam issue, farmers’ distress and rising prices, while adopting 19 resolutions and extending the deadline for its organisational elections until December 31, 2027.\nThe resolutions, adopted at the party’s General Council meeting, also criticised the government over the financial condition of the Tamil Nadu Electricity Board (TNEB), rising prices of essential commodities, and the implementation of welfare schemes.\nThe council unanimously reaffirmed its confidence in AIADMK general secretary Edappadi K Palaniswami and pledged to work towards bringing the party back to power.\nWith a major portion of the resolutions devoted to criticising the TVK government, the council cited custodial deaths, deaths in prisons, the death of 41 people in the Karur incident, sexual assaults and murders of children, and murders of senior citizens for property.\nIt also referred to the killing of informants who provided information to the police about drug-related activities and alleged that even police personnel and senior officials were facing an atmosphere of insecurity.\nThe escape of prisoners from the Theni and Puzhal central prisons was also cited as evidence of the alleged breakdown in the administration of law and order.\nThe Mekedatu dam issue and Tamil Nadu’s share of Cauvery water also figured prominently in the"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "AIADMK general council backs EPS, extends organisational poll deadline to 2027",
+   "published": "Sat, 26 Dec 2026 22:51:00 GMT",
+   "snippet": "CHENNAI: The AIADMK general council on Sunday expressed full support for party general secretary Edappadi K Palaniswami and his decisions, pledging to work unde ...",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/27/aiadmk-general-council-backs-eps-extends-organisational-poll-deadline-to-2027",
+   "article": "CHENNAI: The AIADMK general council on Sunday expressed full support for party general secretary Edappadi K Palaniswami and his decisions, pledging to work under his leadership to restore the rule of late Chief Minister J Jayalalithaa in Tamil Nadu.\nThe meeting, attended by more than 3,000 general council and executive committee members, unanimously adopted 19 resolutions.\nSenior leaders who have been relieved of their party posts, including SP Velumani, C Ve Shanmugam and Natham R Viswanathan, skipped the meeting. Former Ministers P Thangamani and KC Veeramani were also absent.\nOne of the resolutions praised Palaniswami for leading the party and safeguarding it against conspiracies and betrayals. Describing him as the fifth-generation leader of the Dravidian movement and the third-generation leader of the AIADMK, the general council expressed confidence that the party would return to power under his leadership.\nThe meeting extended the deadline for conducting elections to the party's organisational units by one year, until December 31, 2027. The extension was approved under Rule 30(2) of the party constitution to allow time for membership renewal, enrolment of new members and verification.\nAnother resolution called for the selection of 25 young men and women aged between 18 and 27 from each Assembly constituency to strengthen the party's Youth Wing and Young Women's Wing.\nThe general council also approved the recognition of 85 district party units in Tamil Nadu, against the "
+  },
+  {
+   "source": "The Times of India",
+   "title": "AIADMK general council to endorse EPS; Dissidents to stay away",
+   "published": "Sat, 26 Dec 2026 16:19:00 GMT",
+   "snippet": "AIADMK’s general council meeting on Sunday is set to endorse Edappadi K Palaniswami’s leadership, but the decision by prominent dissidents to boycott it points to the widening rift within the party.",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/aiadmk-general-council-to-endorse-eps-dissidents-to-stay-away/articleshow/137069984.cms"
+  },
+  {
+   "source": "The Hindu",
+   "title": "MLAs, MPs, former Ministers, legislators invited for Sunday’s general council meeting of the AIADMK: “Agri” Krishnamurthy",
+   "published": "Sat, 26 Dec 2026 00:08:00 GMT",
+   "snippet": "AIADMK invites 41 MLAs, 4 MPs, former ministers to Sunday general council amid leadership rebellion and district secretary shake-up.",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/mlas-mps-former-ministers-legislators-invited-for-sundays-general-council-meeting-of-the-aiadmk-agri-krishnamurthy/article71858627.ece",
+   "article": "The All India Anna Dravida Munentra Kazhagam (AIADMK)’s 41 Members of Legislative Assembly (MLA), four Members of Parliament (MP), besides former Ministers, MLAs, and MPs are among those who have been invited to take part in the party’s general council meeting to be held in Chennai on Sunday (December 27), according to the Agricultural Wing’s State secretary of the organisation and the whip in the Assembly ‘Agri’ S.S. Krishnamurthy.\nHis observation assumes importance in the wake of the party’s general secretary Edappadi K. Palaniswami’s disciplinary action against a spate of office-bearers. This implies that the invitation has been extended to former Ministers S.P. Velumani, ‘Natham’ R. Viswanathan and C.Ve. Shanmugam, who are known dissidents in the party. They are all sitting legislators too. One of them, about a week ago, acknowledged that he had received the invitation.\nIn the wake of the rebellion against his leadership in mid-May, Mr. Palaniswami removed close to 30 district secretaries from their positions and replaced them with his nominees. As per the AIADMK’s scheme of things, the deposed district secretaries automatically lose their berth in the general council but, as most of them are either MLAs or former Ministers, they have been invited for the general council, if Mr. Krishnamurthy’s statement is any indication.\nPointing out that the general secretary had sent the invitation, by registered post, to all the members of the general council, Mr. Krishnamurthy said "
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "AIADMK general council adopted 19 resolutions",
+   "outlets": [
+    "Deccan Herald",
+    "The Print"
+   ]
+  },
+  {
+   "fact": "Resolutions targeted the TVK government on law‑order, agriculture and price hikes",
+   "outlets": [
+    "The Print",
+    "New Indian Express"
+   ]
+  },
+  {
+   "fact": "Council reaffirmed confidence in Edappadi K Palaniswami",
+   "outlets": [
+    "The Print",
+    "New Indian Express"
+   ]
+  },
+  {
+   "fact": "Meeting held at Sri Ramachandra Convention Centre, Chennai",
+   "outlets": [
+    "The Hans India",
+    "The Print"
+   ]
+  }
+ ],
+ "created": "2026-12-27T14:45:54.123759+05:30"
+}
