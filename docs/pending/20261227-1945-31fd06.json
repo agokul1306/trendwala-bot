@@ -1,0 +1,195 @@
+{
+ "id": "20261227-1945-31fd06",
+ "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+ "category": "World",
+ "score": 72,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 1.0h old",
+  "Google News world: 5+ outlets, 1.0h old"
+ ],
+ "caption": "Israel launched a wave of airstrikes on Lebanon’s eastern Bekaa Valley after killing a senior Hezbollah commander near Beirut.\nThe strikes raise tensions in the already volatile border area and could affect regional stability.\nWhat impact could this escalation have on the broader Middle East?\nSources: Reuters, Al Jazeera, Al Arabiya\n#trendwala #worldnews #Israel #Lebanon #Hezbollah #MiddleEast #conflict #breaking #news #update #politics #regional",
+ "image": "docs/cards/20261227-1945-31fd06.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "27 Dec 2026",
+  "sticker_label": "Conflict",
+  "sticker_value": "",
+  "headline": "[Hezbollah commander] killed, Israel strikes Lebanon",
+  "context": "Israel said it hit Hezbollah targets in Lebanon’s Bekaa Valley after a senior commander was killed near Beirut.",
+  "take": "Escalation could widen the regional conflict.",
+  "sources": "Reuters, Al Jazeera, Al Arabiya",
+  "caption": "Israel launched a wave of airstrikes on Lebanon’s eastern Bekaa Valley after killing a senior Hezbollah commander near Beirut.\nThe strikes raise tensions in the already volatile border area and could affect regional stability.\nWhat impact could this escalation have on the broader Middle East?\nSources: Reuters, Al Jazeera, Al Arabiya\n#trendwala #worldnews #Israel #Lebanon #Hezbollah #MiddleEast #conflict #breaking #news #update #politics #regional",
+  "image_prompt": "A news‑photo style view of the Bekaa Valley hills in eastern Lebanon under a cloudy sky, with plumes of smoke rising from distant strike sites, silhouettes of military vehicles on a road far away, natural light, shallow depth of field, main scene centered in upper‑middle.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the Middle East: Israel has hit Hezbollah sites in Lebanon’s Bekaa Valley after a senior commander was killed near Beirut. The strikes heighten regional tensions. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Israel launched wave of strikes on eastern Lebanon's Bekaa Valley",
+    "outlets": [
+     "Reuters",
+     "Al Jazeera"
+    ]
+   },
+   {
+    "fact": "Strikes followed killing of senior Hezbollah military commander near Beirut",
+    "outlets": [
+     "Reuters",
+     "Al Arabiya"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261227-1945-31fd06.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Reuters",
+   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+   "published": "Sun, 27 Dec 2026 13:17:48 GMT",
+   "snippet": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander Reuters"
+  },
+  {
+   "source": "Al Arabiya English",
+   "title": "Hezbollah says commander’s killing will have ‘dangerous consequences’ for Lebanon, region",
+   "published": "Sun, 27 Dec 2026 13:08:00 GMT",
+   "snippet": "Hezbollah says commander’s killing will have ‘dangerous consequences’ for Lebanon, region Al Arabiya English"
+  },
+  {
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "title": "Lebanon condemns Israel's 'dangerous escalation' of attacks",
+   "published": "Sun, 27 Dec 2026 13:01:09 GMT",
+   "snippet": "Lebanon condemns Israel's 'dangerous escalation' of attacks ABC News & Headlines – Australian Broadcasting Corporation"
+  },
+  {
+   "source": "Helsinki Times",
+   "title": "Israel strikes eastern Lebanon after killing Hezbollah’s military chief near Beirut",
+   "published": "Sun, 27 Dec 2026 12:56:42 GMT",
+   "snippet": "Israel strikes eastern Lebanon after killing Hezbollah’s military chief near Beirut Helsinki Times"
+  },
+  {
+   "source": "https://www.businesstimes-bd.com/",
+   "title": "Israel Launches Airstrikes on Eastern Lebanon After Killing Hezbollah Commander",
+   "published": "Sun, 27 Dec 2026 11:50:40 GMT",
+   "snippet": "Israel Launches Airstrikes on Eastern Lebanon After Killing Hezbollah Commander https://www.businesstimes-bd.com/"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+   "published": "Sun, 27 Dec 2026 11:28:13 GMT",
+   "snippet": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander Al Jazeera"
+  },
+  {
+   "source": "The Japan Times",
+   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+   "published": "Sun, 27 Dec 2026 11:26:00 GMT",
+   "snippet": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander The Japan Times"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+   "published": "Sun, 27 Dec 2026 11:17:09 GMT",
+   "snippet": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley Al Jazeera"
+  },
+  {
+   "source": "Forth.News",
+   "title": "Israel Launches Airstrike Wave in Lebanon, Killing Hezbollah Commander",
+   "published": "Sun, 27 Dec 2026 11:14:04 GMT",
+   "snippet": "Israel Launches Airstrike Wave in Lebanon, Killing Hezbollah Commander Forth.News"
+  },
+  {
+   "source": "ThePrint",
+   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+   "published": "Sun, 27 Dec 2026 11:00:05 GMT",
+   "snippet": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander ThePrint"
+  },
+  {
+   "source": "Diplomacy and Law",
+   "title": "Hezbollah Commander Killed Near Beirut: Was Israel's Strike Legal Under the Ceasefire?",
+   "published": "Sun, 27 Dec 2026 10:41:23 GMT",
+   "snippet": "Hezbollah Commander Killed Near Beirut: Was Israel's Strike Legal Under the Ceasefire? Diplomacy and Law"
+  },
+  {
+   "source": "Around Prague",
+   "title": "Israel Strikes Lebanon’s Bekaa Valley After Killing Hezbollah Commander: What We Know",
+   "published": "Sun, 27 Dec 2026 10:37:46 GMT",
+   "snippet": "Israel Strikes Lebanon’s Bekaa Valley After Killing Hezbollah Commander: What We Know Around Prague"
+  },
+  {
+   "source": "Reuters",
+   "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
+   "published": "Sun, 27 Dec 2026 09:50:46 GMT",
+   "snippet": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander Reuters"
+  },
+  {
+   "source": "Internazionale",
+   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+   "published": "Sun, 27 Dec 2026 09:14:37 GMT",
+   "snippet": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander Internazionale"
+  },
+  {
+   "source": "The Times of Israel",
+   "title": "Eisenkot, Liberman hail killing of Hezbollah military chief after IDF confirms his death",
+   "published": "Sun, 27 Dec 2026 07:25:03 GMT",
+   "snippet": "Eisenkot, Liberman hail killing of Hezbollah military chief after IDF confirms his death The Times of Israel"
+  },
+  {
+   "source": "Yahoo",
+   "title": "WAVY Weather Morning Update | Dec. 27, 2026",
+   "published": "Sun, 27 Dec 2026 05:18:00 GMT",
+   "snippet": "Super Doppler 10 Meteorologist Kristy Steward has the latest weather forecast for the Hampton Roads viewing area. More weather: ...",
+   "url": "https://www.yahoo.com/news/videos/wavy-weather-morning-dec-27-131857715.html",
+   "article": "WAVY Weather Morning Update | Dec. 27, 2026\nSuper Doppler 10 Meteorologist Kristy Steward has the latest weather forecast for the Hampton Roads viewing area. More weather: https://www.wavy.com/weather/\nSuper Doppler 10 Meteorologist Kristy Steward has the latest weather forecast for the Hampton Roads viewing area. More weather: https://www.wavy.com/weather/"
+  },
+  {
+   "source": "Free Malaysia Today on MSN",
+   "title": "Iran prioritises military spending as war squeezes finances",
+   "published": "Sun, 27 Dec 2026 05:17:44 GMT",
+   "snippet": "President Masoud Pezeshkian says allocations for strengthening the defence structure have increased to 12.9% of the public budget, or nearly 13%.",
+   "url": "https://www.msn.com/en-my/news/other/iran-prioritises-military-spending-as-war-squeezes-finances/ar-AA2kqlar"
+  },
+  {
+   "source": "Yahoo News Singapore",
+   "title": "Premier League: Joao Pedro starts as Chelsea visit Coventry in first of three games",
+   "published": "Sun, 27 Dec 2026 05:14:00 GMT",
+   "snippet": "Follow live text commentary and listen on 5 Live as Coventry host Chelsea in the first of three Premier League games on Sunday.",
+   "url": "https://sg.news.yahoo.com/premier-league-estevao-bench-chelsea-120306896.html",
+   "article": "Premier League: Pedro scores on first start since October as Chelsea lead Coventry\nJoao Pedro scores in first start since October as Chelsea lead Coventry\nBottom side Man Utd host Nottingham Forest at 16:30 GMT\nPochettino's side will climb out of bottom three with victory\nLeaders Arsenal visit Crystal Palace at 19:00 - Gunners look to restore six-point gap\nPremier League: Pedro scores on first start since October as Chelsea lead Coventry"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Israel launched wave of strikes on eastern Lebanon's Bekaa Valley",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "fact": "Strikes followed killing of senior Hezbollah military commander near Beirut",
+   "outlets": [
+    "Reuters",
+    "Al Arabiya"
+   ]
+  }
+ ],
+ "created": "2026-12-27T19:45:57.047802+05:30"
+}
