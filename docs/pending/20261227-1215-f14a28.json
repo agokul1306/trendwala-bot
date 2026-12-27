@@ -1,0 +1,192 @@
+{
+ "id": "20261227-1215-f14a28",
+ "title": "AIADMK general council meets in Chennai today amid internal rift, tight security",
+ "category": "Tamil Nadu",
+ "score": 87,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News chennai: 1+ outlets, 3.1h old",
+  "Google News tn_politics: 1+ outlets, 3.1h old",
+  "Google News tn_politics: 1+ outlets, 0.3h old"
+ ],
+ "caption": "AIADMK’s general council gathered today in Chennai amid a growing internal rift and heightened security.\nThe meeting, held at the Sri Ramachandra Convention Centre, signals a critical moment for the party’s future strategy.\nWhat do you think this could mean for Tamil Nadu politics?\nSources: The Hans India, Lokmat Times\n#trendwala #AIADMK #TamilNadu #Chennai #Politics #PartyRift #Election2027 #News",
+ "image": "docs/cards/20261227-1215-f14a28.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "27 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "[AIADMK Council] meets amid rift, tight security",
+  "context": "The AIADMK general council convened at Sri Ramachandra Convention Centre in Thiruvanmiyur, Chennai, with police and private guards as internal dissent looms.",
+  "take": "Party braces for a showdown as security tightens.",
+  "sources": "The Hans India, Lokmat Times",
+  "caption": "AIADMK’s general council gathered today in Chennai amid a growing internal rift and heightened security.\nThe meeting, held at the Sri Ramachandra Convention Centre, signals a critical moment for the party’s future strategy.\nWhat do you think this could mean for Tamil Nadu politics?\nSources: The Hans India, Lokmat Times\n#trendwala #AIADMK #TamilNadu #Chennai #Politics #PartyRift #Election2027 #News",
+  "image_prompt": "A press‑photo style shot of the Sri Ramachandra Convention Centre entrance in Chennai at dusk, floodlights illuminating the façade. Police barricades and uniformed officers line the entrance, with distant silhouettes of attendees entering through a controlled gate. No faces are visible, no flags or logos, focus on the venue and security setup.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai: the AIADMK general council gathered today at the Sri Ramachandra Convention Centre under tight security. Leaders discussed the growing internal rift and future strategy. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "AIADMK general council",
+   "point": "met to discuss internal rift and future strategy under heightened security"
+  },
+  "facts_checked": [
+   {
+    "fact": "AIADMK general council met in Chennai on 27 Dec 2026",
+    "outlets": [
+     "Telangana Today",
+     "The Hans India"
+    ]
+   },
+   {
+    "fact": "Meeting held at Sri Ramachandra Convention Centre, Thiruvanmiyur",
+    "outlets": [
+     "The Hans India",
+     "Lokmat Times"
+    ]
+   },
+   {
+    "fact": "Tight security with police and private guards deployed",
+    "outlets": [
+     "The Hans India",
+     "Lokmat Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261227-1215-f14a28.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Telangana Today",
+   "title": "AIADMK general council meets in Chennai today amid internal rift, tight security",
+   "published": "Sun, 27 Dec 2026 03:37:25 GMT",
+   "snippet": "AIADMK general council meets in Chennai today amid internal rift, tight security Telangana Today"
+  },
+  {
+   "source": "The Hawk",
+   "title": "123 injured as anti-govt protest turns violent in Israel",
+   "published": "Sun, 27 Dec 2026 03:36:30 GMT",
+   "snippet": "123 injured as anti-govt protest turns violent in Israel The Hawk"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "Sheikh Hasina to arrive in Kolkata on Sunday, security tightened along India-Bangladesh border",
+   "published": "Sat, 26 Dec 2026 22:15:00 GMT",
+   "snippet": "Kolkata, Dec 27 (PTI) Former Bangladesh prime minister Sheikh Hasina will arrive in Kolkata on Sunday, but the timing of her arrival has been kept secret due to security considerations, Awami League l ...",
+   "url": "https://www.msn.com/en-in/news/other/sheikh-hasina-to-arrive-in-kolkata-on-sunday-security-tightened-along-india-bangladesh-border/ar-AA2koNZm"
+  },
+  {
+   "source": "thehawk",
+   "title": "Sanjay Nishad meets Bhupender Yadav, discusses reservation issue",
+   "published": "Sat, 26 Dec 2026 20:33:00 GMT",
+   "snippet": "Sanjay Nishad meets Bhupender Yadav in Lucknow over reservation for Majhwar and Turaiha communities ahead of the 2027 UP elections.",
+   "url": "https://www.thehawk.in/news/india/sanjay-nishad-meets-union-minister-bhupender-yadav-discusses-reservation-issue"
+  },
+  {
+   "source": "दैनिक भास्कर हिंदी",
+   "title": "आंतरिक कलह और कड़ी सुरक्षा के बीच आज चेन्नई में एआईएडीएमके की अहम ...",
+   "published": "Sat, 26 Dec 2026 20:33:00 GMT",
+   "snippet": "तमिलनाडु की विपक्षी पार्टी अखिल भारतीय अन्ना द्रविड़ मुनेत्र कड़गम (एआईएडीएमके) ने संगठन में बढ़ते असंतोष के बीच रविवार को कार्यकारी समिति और जनरल काउंसिल की अहम बैठक बुलाई है। इसमें ...",
+   "url": "https://www.bhaskarhindi.com/other/hindi-aiadmk-general-council-meets-in-chennai-today-amid-internal-rift-tight-security-20261227083118-1412931",
+   "article": "आंतरिक कलह और कड़ी सुरक्षा के बीच आज चेन्नई में एआईएडीएमके की अहम बैठक\nचेन्नई, 27 दिसंबर (आईएएनएस)। तमिलनाडु की विपक्षी पार्टी अखिल भारतीय अन्ना द्रविड़ मुनेत्र कड़गम (एआईएडीएमके) ने संगठन में बढ़ते असंतोष के बीच रविवार को कार्यकारी समिति और जनरल काउंसिल की अहम बैठक बुलाई है। इसमें संगठनात्मक मुद्दों, चुनावी हार और भविष्य की राजनीतिक रणनीतियों पर चर्चा की जाएगी।\nएआईएडीएमके के प्रेसीडियम अध्यक्ष तमिल मगन हुसैन की अध्यक्षता में रविवार को यह अहम बैठक तिरुवनमियूर के श्री रामचंद्र कन्वेंशन सेंटर में होगी। एआईएडीएमके नेतृत्व ने स्पष्ट किया है कि बैठक में सिर्फ उन्हीं कार्यकारी समिति और जनरल काउंसिल के सदस्यों को शामिल होने की अनुमति होगी, जिनके पास अधिकृत पहचान पत्र और औपचारिक निमंत्रण पत्र होंगे।\nबैठक स्थल पर सुरक्षा के कड़े इंतजाम किए गए हैं। प्रवेश को नियंत्रित करने और किसी भी अप्रिय घटना को रोकने के लिए पुलिसकर्मियों और निजी सुरक्षा गार्डों को तैनात किया गया है। पार्टी के भीतर बढ़ते मतभेदों को देखते हुए पलानीस्वामी ने चेन्नई पुलिस कमिश्नर को पत्र लिखकर बैठक के लिए सुरक्षा व्यवस्था बढ़ाने की मांग की थी।\nयह बैठक राजनीतिक रूप से काफी महत्वपूर्ण मानी जा रही है, क्योंकि नथम आर. विश्वनाथन, सीवी शनमुगम और एसपी वेलुमणि जैसे वरिष्ठ नेताओं और पूर्व मंत्रियों ने कथित तौर पर पलानीस्वामी के नेतृत्व पर असंतोष जताया है। इससे पार्टी के भीतर मतभेद काफी गहरे हो चुके हैं। ऐसे में बैठक के दौरान चुनावी प्रदर्शन, नेतृत्व के फैसलों और संगठनात्मक जिम्मेदारियों के बंटवारे को लेकर चर्चा हो सकती है।\nपार्टी पदाधिकारियों को उम्मीद है कि पलानीस्वामी संगठन को फिर से खड़ा करने और तमिलनाडु में पार्टी की राजनीत"
+  },
+  {
+   "source": "The Hans India",
+   "title": "AIADMK general council meets in Chennai today amid internal rift, tight security",
+   "published": "Sat, 26 Dec 2026 20:10:00 GMT",
+   "snippet": "The crucial meeting, chaired by AIADMK praesidium chairman Tamil Magan Hussain, will commence at the Sri Ramachandra Convention Centre in Thiruvanmiyur. Palaniswami had earlier submitted a petition ...",
+   "url": "https://www.thehansindia.com/tamilnadu/aiadmk-general-council-meets-in-chennai-today-amid-internal-rift-tight-security-1156342",
+   "article": "- Sheikh Hasina to return to Bangladesh via Petrapole-Benapole border on Dec 28\n- UP will reject 'one district, one mafia', choose BJP: Nabin at Jan Ashirwad Yatra\n- Nandamuri Balakrishna’s Dada Inches Closer To 50 Crore Club\n- Here are turning points that reshaped Indian politics in 2026\n- Stronger UAE-India ties opening space for family investments\n- First suspected monkey fever death reported in Karnataka, 26 cases detected in Shivamogga\n- WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes Rs 464 cr rent for 31 months\n- Sridhar Vembu Says AI Makes Solo Coders Faster, But Teams Slower\nAIADMK general council meets in Chennai today amid internal rift, tight security\nIn Short\nThe crucial meeting, chaired by AIADMK praesidium chairman Tamil Magan Hussain, will commence at the Sri Ramachandra Convention Centre in Thiruvanmiyur. Palaniswami had earlier submitted a petition to the Chennai Police Commissioner seeking enhanced security arrangements for the meeting, which comes against the backdrop of widening differences within the party.\nChennai: Amid growing internal dissent and mounting challenges to AIADMK general secretary Edappadi K. Palaniswami's leadership, the party’s executive committee and general council will meet in Chennai on Sunday to deliberate on organisational issues, electoral setbacks, and future political strategies.\nThe crucial meeting, chaired by AIADMK praesidium chairman Tamil Magan Hussain, will commence at the Sri Ramachandra"
+  },
+  {
+   "source": "OrissaPOST",
+   "title": "MBS bus claims woman’s life",
+   "published": "Sat, 26 Dec 2026 19:55:00 GMT",
+   "snippet": "Sonpur: A 61-year-old woman was killed after being hit by a Mukhyamantri Bus Seva (MBS) bus at Baghapali Chhak on the Baidyanath-Kharjura road in Subarnapur district Saturday. The deceased was ...",
+   "url": "https://www.orissapost.com/mbs-bus-claims-womans-life/",
+   "article": "Sonpur: A 61-year-old woman was killed after being hit by a Mukhyamantri Bus Seva (MBS) bus at Baghapali Chhak on the Baidyanath-Kharjura road in Subarnapur district Saturday. The deceased was identified as Bhumi Bagarti, a resident of Baghapali village under Kharjura gram panchayat.\nThe bus (OD-31-L-9988), which was travelling from Sonpur to Narayanpur, hit the woman at Baghapali Chhak. She was thrown onto the road and sustained critical injuries. Local residents rushed her to the Subarnapur District Headquarters Hospital (DHH), where doctors declared her dead. The accident triggered tension in the area.\nSonpur police registered a case and seized the bus. The body was handed over to the family after post-mortem examination. Chief Minister Mohan Charan Majhi expressed deep grief over her death and conveyed his condolences to the bereaved family.\nHe also announced an ex gratia of Rs 4 lakh from the Chief Minister’s Relief Fund for the next of kin of the deceased. Earlier, District Collector Debasis Singh had contacted the Chief Minister’s Office to seek financial assistance for the bereaved family."
+  },
+  {
+   "source": "Lokmat Times",
+   "title": "AIADMK General Council Meets in Chennai Amid Internal Rift and Tight Security",
+   "published": "Sat, 26 Dec 2026 19:30:00 GMT",
+   "snippet": "AIADMK General Council Meets in Chennai Amid Internal Rift and Tight Security - Chennai, Dec 27: Amid growing internal dissent and mounting challenges to AIADMK general secretary Edappadi K.",
+   "url": "https://www.lokmattimes.com/national/aiadmk-general-council-meets-in-chennai-amid-internal-rift-and-tight-security-a001-w02/",
+   "article": "AIADMK General Council Meets in Chennai Amid Internal Rift and Tight Security\nBy IANS | Updated: December 27, 2026 09:00 IST2026-12-27T08:53:03+5:302026-12-27T09:00:28+5:30\nChennai, Dec 27: Amid growing internal dissent and mounting challenges to AIADMK general secretary Edappadi K. Palaniswami's leadership, the ...\nChennai, Dec 27: Amid growing internal dissent and mounting challenges to AIADMK general secretary Edappadi K. Palaniswami's leadership, the party’s executive committee and general council will meet in Chennai on Sunday to deliberate on organisational issues, electoral setbacks, and future political strategies.\nThe crucial meeting, chaired by AIADMK praesidium chairman Tamil Magan Hussain, will commence at the Sri Ramachandra Convention Centre in Thiruvanmiyur. Palaniswami had earlier submitted a petition to the Chennai Police Commissioner seeking enhanced security arrangements for the meeting, which comes against the backdrop of widening differences within the party.\nElaborate security arrangements have been made at the venue, with police personnel and private security guards deployed to regulate entry and prevent any untoward incidents.\nThe AIADMK leadership has announced that only executive committee and general council members possessing authorised identity cards and formal invitation letters will be permitted to attend the proceedings.\nThe meeting assumes considerable political significance as senior leaders and former ministers, including Natham R. Viswanath"
+  },
+  {
+   "source": "लोकमत न्यूज हिन्दी",
+   "title": "आंतरिक कलह और कड़ी सुरक्षा के बीच चेन्नई में आज होगी अन्नाद्रमुक ...",
+   "published": "Sat, 26 Dec 2026 19:30:00 GMT",
+   "snippet": "AIADMK General Council Meets in Chennai Amid Internal Rift and Tight Security: . Get Latest AIADMK General Council Meets in Chennai Amid Internal Rift and Tight Security News at Lokmat News Hindi ...",
+   "url": "https://www.lokmatnews.in/india/aiadmk-general-council-meets-in-chennai-amid-internal-rift-and-tight-security-a001-w02/"
+  },
+  {
+   "source": "Telangana Today",
+   "title": "\"adithya-menon\"",
+   "published": "Sat, 26 Dec 2026 16:00:00 GMT",
+   "snippet": "Get Adithya Menon News on Telangana Today, Adithya Menon latest news, Adithya Menon news, | Telangana Today ...",
+   "url": "https://telanganatoday.com/tag/adithya-menon"
+  },
+  {
+   "source": "Telangana Today",
+   "title": "\"zainab-ravdjee\"",
+   "published": "Sat, 26 Dec 2026 16:00:00 GMT",
+   "snippet": "Get Zainab Ravdjee News on Telangana Today, Zainab Ravdjee latest news, Zainab Ravdjee news, | Telangana Today ...",
+   "url": "https://telanganatoday.com/tag/zainab-ravdjee"
+  },
+  {
+   "source": "The Hawk",
+   "title": "Veer Bal Diwas Observed by Assam BJP, Pays Tribute to Sacrifice of Two Sahibzadas",
+   "published": "Sat, 26 Dec 2026 15:41:38 GMT",
+   "snippet": "Veer Bal Diwas Observed by Assam BJP, Pays Tribute to Sacrifice of Two Sahibzadas The Hawk"
+  },
+  {
+   "source": "thehawk",
+   "title": "Chandigarh: BJP-SAD alliance puts spotlight on 2027 Punjab polls",
+   "published": "Sat, 26 Dec 2026 06:00:00 GMT",
+   "snippet": "BJP-SAD alliance wins Chandigarh Municipal Corporation majority after six years, raising questions about a possible tie-up for the 2027 Punjab Assembly polls.",
+   "url": "https://www.thehawk.in/news/states-and-uts/chandigarh/chandigarh-bjp-sad-alliance-puts-spotlight-on-2027-punjab-polls"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "AIADMK general council met in Chennai on 27 Dec 2026",
+   "outlets": [
+    "Telangana Today",
+    "The Hans India"
+   ]
+  },
+  {
+   "fact": "Meeting held at Sri Ramachandra Convention Centre, Thiruvanmiyur",
+   "outlets": [
+    "The Hans India",
+    "Lokmat Times"
+   ]
+  },
+  {
+   "fact": "Tight security with police and private guards deployed",
+   "outlets": [
+    "The Hans India",
+    "Lokmat Times"
+   ]
+  }
+ ],
+ "created": "2026-12-27T12:15:53.304654+05:30"
+}
