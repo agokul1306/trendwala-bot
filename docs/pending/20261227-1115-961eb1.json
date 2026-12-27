@@ -19,7 +19,7 @@
   "sticker_value": "1",
   "headline": "[Hezbollah chief] killed in Israeli strike near Beirut",
   "context": "Israel said it hit Hezbollah chief of staff Bilal Abu Issa south of Beirut; Hezbollah confirmed his death.",
-  "take": "The strike is the deepest Israeli incursion into Lebanon since the June ceasefire.",
+  "take": "The strike was an airstrike and the closest to Beirut since the June ceasefire.",
   "sources": "CBS News, Sky News, Business Standard",
   "caption": "Hezbollah’s chief of staff Bilal Abu Issa was killed in an Israeli airstrike south of Beirut, officials said.\nThe hit escalates tensions and marks the closest Israeli strike to Lebanon’s capital since the June ceasefire.\nWhat could this mean for the fragile peace in the region?\nSources: CBS News, Sky News, Business Standard\n#trendwala #Hezbollah #Israel #Lebanon #MiddleEast #BreakingNews #WorldNews #Geopolitics #NewsUpdate #Asia #Conflict",
   "image_prompt": "A dusk scene of a low‑rise apartment block in the Dohet al Hoss area south of Beirut, smoke rising from a recent strike, distant silhouettes of rescue workers, natural light, shallow depth of field, the building centered in the upper‑middle of the frame.",
@@ -50,13 +50,11 @@
  "reel": "docs/reels/20261227-1115-961eb1.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The take claims the strike was an 'incursion' into Lebanon, which is unsupported; evidence describes it as an airstrike and the closest strike to the capital since the June ceasefire."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "CBS News",
