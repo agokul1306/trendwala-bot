@@ -1,0 +1,112 @@
+{
+ "id": "20261227-1745-78d767",
+ "title": "Governor launches four diabetes drugs, nationwide screening drive",
+ "category": "Tamil Nadu",
+ "score": 75,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 1.0h old"
+ ],
+ "caption": "Tamil Nadu’s Governor today unveiled four new diabetes medicines and announced a statewide free screening drive.\nWith diabetes affecting millions, early detection and affordable treatment could curb the health burden.\nWhat do you think will be the impact on patients in rural areas?\nSources: The Hindu, The Chenab Times\n#trendwala #TamilNadu #Health #Diabetes #GovtInitiative #Screening #NewDrugs #PublicHealth #TNNews #IndiaHealth",
+ "image": "docs/cards/20261227-1745-78d767.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "27 Dec 2026",
+  "sticker_label": "New diabetes meds",
+  "sticker_value": "4",
+  "headline": "[Diabetes Drugs] Governor launches four meds, screening",
+  "context": "The launch includes four GLP‑1 based drugs and a free screening program across all districts of Tamil Nadu.",
+  "take": "A boost for Tamil Nadu’s fight against diabetes, but rollout will test health infrastructure.",
+  "sources": "The Hindu, The Chenab Times",
+  "caption": "Tamil Nadu’s Governor today unveiled four new diabetes medicines and announced a statewide free screening drive.\nWith diabetes affecting millions, early detection and affordable treatment could curb the health burden.\nWhat do you think will be the impact on patients in rural areas?\nSources: The Hindu, The Chenab Times\n#trendwala #TamilNadu #Health #Diabetes #GovtInitiative #Screening #NewDrugs #PublicHealth #TNNews #IndiaHealth",
+  "image_prompt": "A press‑photographer style shot of the Tamil Nadu Governor standing behind a podium in a government hall, a subtle banner with a pill silhouette behind, distant silhouettes of officials seated, natural daylight streaming through high windows, the governor’s back turned to camera, focus on the podium and banner",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – the Tamil Nadu Governor has launched four new diabetes medicines and a free screening drive across the state. This aims to reach millions at risk. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Governor launched four diabetes drugs",
+    "outlets": [
+     "The Hindu",
+     "The Chenab Times"
+    ]
+   },
+   {
+    "fact": "Governor announced nationwide screening drive",
+    "outlets": [
+     "The Hindu",
+     "The Chenab Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261227-1745-78d767.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "Context unsupported claim: The evidence does not state that the four launched drugs are GLP-1 based.",
+   "Context and voiceover incorrect claim: The evidence specifies a 'nationwide screening drive', not a drive restricted to 'across all districts of Tamil Nadu' or 'across the state'."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The Chenab Times",
+   "title": "Tamil Nadu Governor Launches New Diabetes Drugs and Nationwide Screening Drive",
+   "published": "Sun, 27 Dec 2026 11:44:17 GMT",
+   "snippet": "Tamil Nadu Governor Launches New Diabetes Drugs and Nationwide Screening Drive The Chenab Times"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Governor launches four diabetes drugs, nationwide screening drive",
+   "published": "Sun, 27 Dec 2026 11:18:01 GMT",
+   "snippet": "Governor launches four diabetes drugs, nationwide screening drive The Hindu"
+  },
+  {
+   "source": "Fortune India",
+   "title": "Year-ender 2026: A watershed year for GLP-1 diabetes and obesity drugs market in India",
+   "published": "Sat, 26 Dec 2026 22:30:00 GMT",
+   "snippet": "The year saw the Indian subsidiaries of two leading global innovators in the GLP-1 segment– Denmark’s Novo Nordisk and US based Eli Lilly – navigate this fast-evolving market space in the country.",
+   "url": "https://www.fortuneindia.com/business-news/year-ender-2026-a-watershed-year-for-glp-1-diabetes-and-obesity-drugs-market-in-india/177568",
+   "article": "Year-ender 2026: A watershed year for GLP-1 diabetes and obesity drugs market in India\nADVERTISEMENT\nYear 2026 has been a watershed year for the GLP-1 (glucagon-like peptide-1) drug market in India, marked by disruption, strategic realignment and emerging opportunities for this class of diabetes and obesity medicines. The year saw the Indian subsidiaries of two leading global innovators in the GLP-1 segment– Denmark’s Novo Nordisk and US based Eli Lilly – navigate this fast-evolving market space in the country.\nFor Novo Nordisk, the year saw the expiry of the patent on its GLP-1 molecule semaglutide , opening up the market to generic competition and ending the market exclusivity enjoyed by its brands Ozempic, Wegovy, and Rybelsus in India. For Eli Lilly, it was a year of remarkable commercial momentum, as Mounjaro, the brand powered by its patented protected GLP-1 molecule tirzepatide, continued its relentless sales run making it’s the top pharmaceutical brand by sales in the domestic market during the year.\nDr. Karishma Atul Shah and Dr. Hari Natarajan, co-founders of Mumbai based Pronto Consult that specializes in pharmaceutical market research consider 2026 as a transformative year for India's GLP-1 market with the expiry of semaglutide's patent in India on March 20, 2026, fundamentally altering the competitive landscape.\n“What was largely an innovator led and market quickly opened up to domestic pharmaceutical manufacturers, triggering an unprecedented wave of generic lau"
+  },
+  {
+   "source": "Witfire",
+   "title": "Lunbotinib: China Clears RET Lung Drug With 81.3% Response",
+   "published": "Fri, 25 Dec 2026 22:42:00 GMT",
+   "snippet": "Biotech's RET inhibitor, won China approval for RET fusion-positive lung cancer. Phase II response rates were 81.3% and 87.1%; no price yet.",
+   "url": "https://thewitfire.in/lunbotinib-nmpa-approval-kelun-biotech-ningtailai-a400-ep0031-ret-fusion-positive-nsclc-81-3-percent-orr-87-1-percent-pretreated-ellipses-pharma/",
+   "article": "See more Witfire Elite stories in Google Top Stories.\nAdd to favorites on GoogleLunbotinib has been approved in China for a rare, gene-defined form of lung cancer. Kelun-Biotech reports response rates above 80% in a Phase II study, and has not yet said what the drug will cost.\nLunbotinib is a pill-type cancer drug from Kelun-Biotech, a company listed in Hong Kong. This is news, not medical advice.\nThe company said on 24 December 2026 that China’s National Medical Products Administration, the NMPA, had approved it. A trade report followed on 25 December.\nAs of 26 December, the date of this brief, the announcement is 2 days old.\nThe approval covers adults with locally advanced or metastatic non-small cell lung cancer that is RET fusion-positive.\nThe brand name is Ningtailai. Earlier papers call the drug A400 or EP0031.\nThis brief sets out the trial figures, works out what they imply and lists what the report leaves open.\n01What has China approved lunbotinib for?\nAdults with advanced lung cancer that carries a RET gene fusion.\nThe approval is for adults whose non-small cell lung cancer, or NSCLC, is locally advanced or has spread, and whose tumour tests positive for a RET fusion.\nWhat is a RET fusion? RET is a gene that tells cells when to grow. In a small share of lung cancers it joins another gene by mistake and stays switched on.\nSuch fusions are found in about 1% to 2% of NSCLC cases, which is general background.\nThe drug is a RET inhibitor. It is a small molecule, taken by "
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Governor launched four diabetes drugs",
+   "outlets": [
+    "The Hindu",
+    "The Chenab Times"
+   ]
+  },
+  {
+   "fact": "Governor announced nationwide screening drive",
+   "outlets": [
+    "The Hindu",
+    "The Chenab Times"
+   ]
+  }
+ ],
+ "created": "2026-12-27T17:45:57.146936+05:30"
+}
