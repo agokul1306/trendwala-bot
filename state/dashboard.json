@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-27T21:23:22.167470+05:30",
+ "updated": "2026-12-27T23:07:43.075505+05:30",
  "account": {
   "followers": 11,
-  "media_count": 90,
-  "reach": 726,
-  "views": 884,
+  "media_count": 91,
+  "reach": 804,
+  "views": 962,
   "profile_views": 0,
-  "accounts_engaged": 3,
-  "total_interactions": 3
+  "accounts_engaged": 4,
+  "total_interactions": 4
  },
  "summary": {
   "followers": 11,
   "followers_change_7d": 0,
-  "posts_24h": 10,
+  "posts_24h": 11,
   "posts_7d": 60,
-  "avg_reach_7d": 55,
+  "avg_reach_7d": 56,
   "best_category": "Cinema",
   "best_hours": "06-09",
   "formats": [
    {
     "name": "Reel",
     "posts": 60,
-    "avg_reach": 55,
-    "avg_value": 55,
+    "avg_reach": 56,
+    "avg_value": 56,
     "shares": 1,
     "saves": 1
    }
@@ -46,17 +46,17 @@
    },
    {
     "name": "Sports",
-    "posts": 5,
-    "avg_reach": 88,
-    "avg_value": 88,
+    "posts": 6,
+    "avg_reach": 77,
+    "avg_value": 77,
     "shares": 0,
     "saves": 1
    },
    {
     "name": "Tamil Nadu",
-    "posts": 29,
-    "avg_reach": 56,
-    "avg_value": 56,
+    "posts": 28,
+    "avg_reach": 58,
+    "avg_value": 58,
     "shares": 0,
     "saves": 0
    },
@@ -87,20 +87,20 @@
     "saves": 0
    },
    {
+    "name": "score",
+    "posts": 2,
+    "avg_reach": 72,
+    "avg_value": 72,
+    "shares": 0,
+    "saves": 0
+   },
+   {
     "name": "standard",
     "posts": 28,
     "avg_reach": 63,
     "avg_value": 63,
     "shares": 1,
     "saves": 1
-   },
-   {
-    "name": "score",
-    "posts": 2,
-    "avg_reach": 58,
-    "avg_value": 58,
-    "shares": 0,
-    "saves": 0
    },
    {
     "name": "statement",
@@ -121,7 +121,12 @@
   "notes": [
    "Breaking posts get 1.0x the response of others."
   ],
-  "competitor_lessons": []
+  "competitor_lessons": [
+   "Post reels during the 18‑21 IST window (peak for both rivals) and add a secondary slot at 12‑15 IST, limiting to 2‑3 high‑impact posts daily to boost reach.",
+   "Keep captions around 120‑150 characters, sprinkle 1‑2 emojis, and add a single, niche hashtag to maintain readability while still driving discoverability.",
+   "Introduce a weekly carousel summarizing 3‑4 top stories; carousels on your page have shown 2‑3× higher average likes than single reels.",
+   "Capitalize on breaking Tamil‑Nadu news by publishing a reel within 30 minutes, using a punchy headline and a 5‑second voice‑over to outrun competitors."
+  ]
  },
  "days": [
   {
@@ -202,29 +207,50 @@
   {
    "date": "2026-12-27",
    "followers": 11,
-   "media_count": 90,
-   "reach": 726,
-   "views": 884,
+   "media_count": 91,
+   "reach": 804,
+   "views": 962,
    "profile_views": 0,
-   "accounts_engaged": 3,
-   "total_interactions": 3
+   "accounts_engaged": 4,
+   "total_interactions": 4
   }
  ],
  "posts": [
+  {
+   "media_id": "18107244449647814",
+   "permalink": "https://www.instagram.com/reel/DhdZKVLN-zp/",
+   "posted": "2026-12-27T22:18:57+05:30",
+   "hour": 22,
+   "age_h": 0.8,
+   "format": "Reel",
+   "card_id": "20261227-2216-b78904",
+   "category": "Sports",
+   "breaking": true,
+   "template": "standard",
+   "headline": "Siraj back in India XI for T20I vs Sri Lanka",
+   "reach": 4,
+   "views": 13,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "review": null
+  },
   {
    "media_id": "18135034547483711",
    "permalink": "https://www.instagram.com/reel/DhdSaBChPrl/",
    "posted": "2026-12-27T21:20:14+05:30",
    "hour": 21,
-   "age_h": 0.1,
+   "age_h": 1.8,
    "format": "Reel",
    "card_id": "20261227-2116-591dce",
    "category": "Tamil Nadu",
    "breaking": true,
    "template": "score",
    "headline": "Tamil Nadu double delight in national basketball",
-   "reach": 0,
-   "views": 0,
+   "reach": 28,
+   "views": 36,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -237,15 +263,15 @@
    "permalink": "https://www.instagram.com/reel/DhdICYMSM3K/",
    "posted": "2026-12-27T19:49:22+05:30",
    "hour": 19,
-   "age_h": 1.6,
+   "age_h": 3.3,
    "format": "Reel",
    "card_id": "20261227-1945-31fd06",
    "category": "World",
    "breaking": true,
    "template": "standard",
    "headline": "Hezbollah commander killed, Israel strikes Lebanon",
-   "reach": 3,
-   "views": 5,
+   "reach": 6,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -258,15 +284,15 @@
    "permalink": "https://www.instagram.com/reel/DhdC5MUorRL/",
    "posted": "2026-12-27T19:04:47+05:30",
    "hour": 19,
-   "age_h": 2.3,
+   "age_h": 4.0,
    "format": "Reel",
    "card_id": "20261227-1900-323ead",
    "category": "Sports",
    "breaking": true,
    "template": "standard",
    "headline": "Sixes record Uday Saharan blasts 196 with 18 sixes",
-   "reach": 41,
-   "views": 62,
+   "reach": 59,
+   "views": 79,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -279,15 +305,15 @@
    "permalink": "https://www.instagram.com/reel/Dhcq6dRhya1/",
    "posted": "2026-12-27T15:35:11+05:30",
    "hour": 15,
-   "age_h": 5.8,
+   "age_h": 7.5,
    "format": "Reel",
    "card_id": "20261227-1530-cb4fde",
    "category": "Tamil Nadu",
    "breaking": true,
    "template": "statement",
    "headline": "Shami joins RLD ahead of 2027 UP polls",
-   "reach": 26,
-   "views": 30,
+   "reach": 33,
+   "views": 38,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -300,15 +326,15 @@
    "permalink": "https://www.instagram.com/reel/DhclqAwBmdH/",
    "posted": "2026-12-27T14:49:43+05:30",
    "hour": 14,
-   "age_h": 6.6,
+   "age_h": 8.3,
    "format": "Reel",
    "card_id": "20261227-1445-a4b01d",
    "category": "Tamil Nadu",
    "breaking": true,
    "template": "statement",
    "headline": "AIADMK Council adopts 19 resolutions targeting TVK govt",
-   "reach": 12,
-   "views": 13,
+   "reach": 13,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -321,15 +347,15 @@
    "permalink": "https://www.instagram.com/reel/DhccOirh8oH/",
    "posted": "2026-12-27T13:26:26+05:30",
    "hour": 13,
-   "age_h": 7.9,
+   "age_h": 9.7,
    "format": "Reel",
    "card_id": "20261227-1315-78e649",
    "category": "World",
    "breaking": true,
    "template": "standard",
    "headline": "Helicopter Crash in Nepal kills 4",
-   "reach": 33,
-   "views": 34,
+   "reach": 37,
+   "views": 39,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -342,7 +368,7 @@
    "permalink": "https://www.instagram.com/reel/DhcUj5bwnie/",
    "posted": "2026-12-27T12:19:50+05:30",
    "hour": 12,
-   "age_h": 9.1,
+   "age_h": 10.8,
    "format": "Reel",
    "card_id": "20261227-1215-f14a28",
    "category": "Tamil Nadu",
@@ -363,7 +389,7 @@
    "permalink": "https://www.instagram.com/reel/DhcOWs0NOR4/",
    "posted": "2026-12-27T11:25:41+05:30",
    "hour": 11,
-   "age_h": 10.0,
+   "age_h": 11.7,
    "format": "Reel",
    "card_id": "20261227-1115-961eb1",
    "category": "World",
@@ -384,7 +410,7 @@
    "permalink": "https://www.instagram.com/reel/Dhb-Nkex3Cj/",
    "posted": "2026-12-27T09:04:09+05:30",
    "hour": 9,
-   "age_h": 12.3,
+   "age_h": 14.1,
    "format": "Reel",
    "card_id": "20261227-0900-c78576",
    "category": "Tamil Nadu",
@@ -405,7 +431,7 @@
    "permalink": "https://www.instagram.com/reel/DhbyLYrP1F4/",
    "posted": "2026-12-27T07:19:05+05:30",
    "hour": 7,
-   "age_h": 14.1,
+   "age_h": 15.8,
    "format": "Reel",
    "headline": "A massive anti‑government rally in Tel Aviv turned violent on 27 Dec, ",
    "reach": 101,
@@ -422,7 +448,7 @@
    "permalink": "https://www.instagram.com/reel/DhaqQfIyynL/",
    "posted": "2026-12-26T20:50:51+05:30",
    "hour": 20,
-   "age_h": 24.5,
+   "age_h": 26.3,
    "format": "Reel",
    "card_id": "20261226-2046-9bd355",
    "category": "Business",
@@ -436,14 +462,21 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "weak",
+    "worked": "Breaking news angle was timely",
+    "change": "Post the reel at 19:00 IST with a punchy 5‑sec hook and add a niche hashtag",
+    "reach": 22,
+    "headline": "Gold Rates Dec 26: 24K at ₹12,726/g in top cities",
+    "reviewed": "2026-12-27T23:08:29.412503+05:30"
+   }
   },
   {
    "media_id": "17970485817239381",
    "permalink": "https://www.instagram.com/reel/DhafxQZvVL6/",
    "posted": "2026-12-26T19:18:53+05:30",
    "hour": 19,
-   "age_h": 26.1,
+   "age_h": 27.8,
    "format": "Reel",
    "card_id": "20261226-1915-8d38d1",
    "category": "Tamil Nadu",
@@ -457,14 +490,21 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "ok",
+    "worked": "Posting at 19 hit peak window",
+    "change": "Add a 5‑sec voice‑over hook in first 3 sec to boost engagement",
+    "reach": 54,
+    "headline": "Ennore-Puducherry sea bridge drop urged",
+    "reviewed": "2026-12-27T23:08:30.017338+05:30"
+   }
   },
   {
    "media_id": "17996653358859508",
    "permalink": "https://www.instagram.com/reel/DhaGFLvpvh1/",
    "posted": "2026-12-26T15:34:55+05:30",
    "hour": 15,
-   "age_h": 29.8,
+   "age_h": 31.5,
    "format": "Reel",
    "card_id": "20261226-1530-46c05e",
    "category": "Tamil Nadu",
@@ -478,14 +518,21 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "weak",
+    "worked": "Quick breaking reel hit the news angle but lacked hook and optimal timing",
+    "change": "Post similar reels at 18‑21 IST with a punchy 5‑sec hook and 120‑150 char caption",
+    "reach": 25,
+    "headline": "DMK responds to Rahul Gandhi over traitor remark",
+    "reviewed": "2026-12-27T23:08:31.059407+05:30"
+   }
   },
   {
    "media_id": "18667186657020413",
    "permalink": "https://www.instagram.com/reel/DhaA6C3RXoO/",
    "posted": "2026-12-26T14:49:31+05:30",
    "hour": 14,
-   "age_h": 30.6,
+   "age_h": 32.3,
    "format": "Reel",
    "card_id": "20261226-1446-3d21e2",
    "category": "Tamil Nadu",
@@ -499,14 +546,21 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "strong",
+    "worked": "Posting at 14:00 (secondary slot) lifted reach to 117, >2× average.",
+    "change": "Add a 5‑sec voice‑over hook and a niche hashtag in caption to drive likes and shares.",
+    "reach": 117,
+    "headline": "US national recaptured after escape near Ulundurpet",
+    "reviewed": "2026-12-27T23:08:31.786733+05:30"
+   }
   },
   {
    "media_id": "18514822927102545",
    "permalink": "https://www.instagram.com/reel/DhZ7rPJRBaA/",
    "posted": "2026-12-26T14:03:33+05:30",
    "hour": 14,
-   "age_h": 31.3,
+   "age_h": 33.1,
    "format": "Reel",
    "headline": "Actor‑turned‑politician C Joseph Vijay’s party TVK clinched a historic",
    "reach": 4,
@@ -516,35 +570,49 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "weak",
+    "worked": "Minimal impact; short reel lacked hook and optimal timing.",
+    "change": "Post reels at 18-21 IST with a punchy 5‑sec hook and 120‑150 char caption with emojis.",
+    "reach": 4,
+    "headline": "Actor‑turned‑politician C Joseph Vijay’s party TVK clinched a historic",
+    "reviewed": "2026-12-27T23:08:32.440366+05:30"
+   }
   },
   {
    "media_id": "17963034288277471",
    "permalink": "https://www.instagram.com/reel/DhZ06_2hUC6/",
    "posted": "2026-12-26T13:04:52+05:30",
    "hour": 13,
-   "age_h": 32.3,
+   "age_h": 34.0,
    "format": "Reel",
    "card_id": "20261226-1301-34b62e",
    "category": "Tamil Nadu",
    "breaking": true,
    "template": "standard",
    "headline": "Bhavani River Four Tamil Nadu youths drown in Kerala",
-   "reach": 140,
-   "views": 161,
+   "reach": 143,
+   "views": 164,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "strong",
+    "worked": "High reach from timely breaking news posted in the 12‑15 IST peak window",
+    "change": "Post reels within 30 min of breaking news with a punchy 3‑second hook",
+    "reach": 143,
+    "headline": "Bhavani River Four Tamil Nadu youths drown in Kerala",
+    "reviewed": "2026-12-27T23:08:33.502826+05:30"
+   }
   },
   {
    "media_id": "18660903979046687",
    "permalink": "https://www.instagram.com/reel/DhZvvdaRX8F/",
    "posted": "2026-12-26T12:19:55+05:30",
    "hour": 12,
-   "age_h": 33.1,
+   "age_h": 34.8,
    "format": "Reel",
    "card_id": "20261226-1216-34d566",
    "category": "Tamil Nadu",
@@ -558,14 +626,21 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "weak",
+    "worked": "Breaking news angle was timely",
+    "change": "Post reels at 18‑21 IST with a punchy hook",
+    "reach": 46,
+    "headline": "US national escapes custody, caught in Cuddalore",
+    "reviewed": "2026-12-27T23:08:33.897479+05:30"
+   }
   },
   {
    "media_id": "18110079719010734",
    "permalink": "https://www.instagram.com/reel/DhZgHUpNHF8/",
    "posted": "2026-12-26T10:03:33+05:30",
    "hour": 10,
-   "age_h": 35.3,
+   "age_h": 37.1,
    "format": "Reel",
    "card_id": "20261226-1000-fc5ad9",
    "category": "Cinema",
@@ -579,14 +654,21 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "ok",
+    "worked": "Covered breaking cinema news quickly and achieved above-average reach.",
+    "change": "Shift posting time to the 12-15 or 18-21 IST window to improve engagement.",
+    "reach": 125,
+    "headline": "Irandu Vaanam opens strong on Day 1",
+    "reviewed": "2026-12-27T23:10:11.331792+05:30"
+   }
   },
   {
    "media_id": "18091584980715927",
    "permalink": "https://www.instagram.com/reel/DhZXsL4Qxnq/",
    "posted": "2026-12-26T08:49:26+05:30",
    "hour": 8,
-   "age_h": 36.6,
+   "age_h": 38.3,
    "format": "Reel",
    "headline": "DMK chief M K Stalin on Friday challenged CM C Joseph Vijay, saying th",
    "reach": 97,
@@ -603,7 +685,7 @@
    "permalink": "https://www.instagram.com/reel/DhZTXKovjAZ/",
    "posted": "2026-12-26T08:11:12+05:30",
    "hour": 8,
-   "age_h": 37.2,
+   "age_h": 38.9,
    "format": "Reel",
    "card_id": "20261226-0801-afb8fd",
    "category": "Tamil Nadu",
@@ -624,7 +706,7 @@
    "permalink": "https://www.instagram.com/reel/DhZOAOpMDte/",
    "posted": "2026-12-26T07:24:48+05:30",
    "hour": 7,
-   "age_h": 38.0,
+   "age_h": 39.7,
    "format": "Reel",
    "headline": "Southern Railway announced that from 1 January 2027, 74 trains across ",
    "reach": 118,
@@ -641,7 +723,7 @@
    "permalink": "https://www.instagram.com/reel/DhYDh7YBzfR/",
    "posted": "2026-12-25T20:33:58+05:30",
    "hour": 20,
-   "age_h": 48.8,
+   "age_h": 50.6,
    "format": "Reel",
    "card_id": "20261225-2030-af2320",
    "category": "World",
@@ -662,7 +744,7 @@
    "permalink": "https://www.instagram.com/reel/DhX5_2UqoAA/",
    "posted": "2026-12-25T19:10:24+05:30",
    "hour": 19,
-   "age_h": 50.2,
+   "age_h": 52.0,
    "format": "Reel",
    "card_id": "20261225-1900-39373b",
    "category": "Tamil Nadu",
@@ -683,7 +765,7 @@
    "permalink": "https://www.instagram.com/reel/DhXwb3EIIcU/",
    "posted": "2026-12-25T17:47:05+05:30",
    "hour": 17,
-   "age_h": 51.6,
+   "age_h": 53.3,
    "format": "Reel",
    "card_id": "20261225-1745-19ac00",
    "category": "Tamil Nadu",
@@ -704,7 +786,7 @@
    "permalink": "https://www.instagram.com/reel/DhXp7G_h6K1/",
    "posted": "2026-12-25T16:50:17+05:30",
    "hour": 16,
-   "age_h": 52.6,
+   "age_h": 54.3,
    "format": "Reel",
    "headline": "Japan announced a record‑high contribution of 1.66 trillion yen to hos",
    "reach": 98,
@@ -721,7 +803,7 @@
    "permalink": "https://www.instagram.com/reel/DhXRnmoBLXy/",
    "posted": "2026-12-25T13:17:44+05:30",
    "hour": 13,
-   "age_h": 56.1,
+   "age_h": 57.8,
    "format": "Reel",
    "card_id": "20261225-1315-26005f",
    "category": "Tamil Nadu",
@@ -742,7 +824,7 @@
    "permalink": "https://www.instagram.com/reel/DhXMh5RziY6/",
    "posted": "2026-12-25T12:34:07+05:30",
    "hour": 12,
-   "age_h": 56.8,
+   "age_h": 58.6,
    "format": "Reel",
    "card_id": "20261225-1230-1f82db",
    "category": "World",
@@ -763,7 +845,7 @@
    "permalink": "https://www.instagram.com/reel/DhW-0fzzZBf/",
    "posted": "2026-12-25T10:33:31+05:30",
    "hour": 10,
-   "age_h": 58.8,
+   "age_h": 60.6,
    "format": "Reel",
    "headline": "Petrol and diesel prices for Chennai have been announced for 25 Dec 20",
    "reach": 36,
@@ -780,7 +862,7 @@
    "permalink": "https://www.instagram.com/reel/DhW1QD_Fovv/",
    "posted": "2026-12-25T09:09:59+05:30",
    "hour": 9,
-   "age_h": 60.2,
+   "age_h": 62.0,
    "format": "Reel",
    "card_id": "20261225-0900-5d0aba",
    "category": "World",
@@ -801,7 +883,7 @@
    "permalink": "https://www.instagram.com/reel/DhWveUHB4-h/",
    "posted": "2026-12-25T08:19:12+05:30",
    "hour": 8,
-   "age_h": 61.1,
+   "age_h": 62.8,
    "format": "Reel",
    "card_id": "20261225-0816-2aad55",
    "category": "World",
@@ -822,7 +904,7 @@
    "permalink": "https://www.instagram.com/reel/DhWrJSHhgI2/",
    "posted": "2026-12-25T07:41:25+05:30",
    "hour": 7,
-   "age_h": 61.7,
+   "age_h": 63.4,
    "format": "Reel",
    "headline": "The Tamil Nadu Housing Board says the Chief Minister’s Porur plot does",
    "reach": 3,
@@ -839,7 +921,7 @@
    "permalink": "https://www.instagram.com/reel/DhV1qrziHYq/",
    "posted": "2026-12-24T23:54:35+05:30",
    "hour": 23,
-   "age_h": 69.5,
+   "age_h": 71.2,
    "format": "Reel",
    "card_id": "20261224-2345-207286",
    "category": "Sports",
@@ -860,7 +942,7 @@
    "permalink": "https://www.instagram.com/reel/DhVwEaYt3SD/",
    "posted": "2026-12-24T23:05:13+05:30",
    "hour": 23,
-   "age_h": 70.3,
+   "age_h": 72.0,
    "format": "Reel",
    "card_id": "20261224-2300-1ddeb5",
    "category": "Tamil Nadu",
@@ -881,7 +963,7 @@
    "permalink": "https://www.instagram.com/reel/DhVpmC9gs57/",
    "posted": "2026-12-24T22:08:49+05:30",
    "hour": 22,
-   "age_h": 71.2,
+   "age_h": 73.0,
    "format": "Reel",
    "headline": "Four Tamil Nadu deep‑tech startups have secured Centre funding under t",
    "reach": 8,
@@ -898,7 +980,7 @@
    "permalink": "https://www.instagram.com/reel/DhVj5qYof-K/",
    "posted": "2026-12-24T21:19:04+05:30",
    "hour": 21,
-   "age_h": 72.1,
+   "age_h": 73.8,
    "format": "Reel",
    "card_id": "20261224-2115-bdf60d",
    "category": "Sports",
@@ -919,7 +1001,7 @@
    "permalink": "https://www.instagram.com/reel/DhVdt7czF4j/",
    "posted": "2026-12-24T20:25:14+05:30",
    "hour": 20,
-   "age_h": 73.0,
+   "age_h": 74.7,
    "format": "Reel",
    "card_id": "20261224-2015-ba338b",
    "category": "Business",
@@ -940,7 +1022,7 @@
    "permalink": "https://www.instagram.com/reel/DhVWK_1N8rX/",
    "posted": "2026-12-24T19:20:04+05:30",
    "hour": 19,
-   "age_h": 74.1,
+   "age_h": 75.8,
    "format": "Reel",
    "card_id": "20261224-1915-1adb3e",
    "category": "Tamil Nadu",
@@ -961,7 +1043,7 @@
    "permalink": "https://www.instagram.com/reel/DhVRfktI6O-/",
    "posted": "2026-12-24T18:38:01+05:30",
    "hour": 18,
-   "age_h": 74.8,
+   "age_h": 76.5,
    "format": "Reel",
    "card_id": "20261224-1830-883073",
    "category": "Sports",
@@ -982,7 +1064,7 @@
    "permalink": "https://www.instagram.com/reel/DhVMy54BcsR/",
    "posted": "2026-12-24T17:56:55+05:30",
    "hour": 17,
-   "age_h": 75.4,
+   "age_h": 77.2,
    "format": "Reel",
    "headline": "A US‑brokered Christmas ceasefire between Russia and Ukraine started a",
    "reach": 7,
@@ -993,49 +1075,146 @@
    "saved": 0,
    "total_interactions": 0,
    "review": null
-  },
-  {
-   "media_id": "18062361074573194",
-   "permalink": "https://www.instagram.com/reel/DhUyAgmxiKr/",
-   "posted": "2026-12-24T14:02:59+05:30",
-   "hour": 14,
-   "age_h": 79.3,
-   "format": "Reel",
-   "card_id": "20261224-1401-e5b306",
-   "category": "Tamil Nadu",
-   "breaking": true,
-   "template": "standard",
-   "headline": "Hostels CM Vijay opens new student housing",
-   "reach": 7,
-   "views": 7,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "saved": 0,
-   "total_interactions": 0,
-   "review": null
   }
  ],
  "competition": {
-  "updated": null,
-  "lessons": null,
-  "caption_style": null,
-  "profiles": []
+  "updated": "2026-12-27T23:08:26.653743+05:30",
+  "lessons": [
+   "Post reels during the 18‑21 IST window (peak for both rivals) and add a secondary slot at 12‑15 IST, limiting to 2‑3 high‑impact posts daily to boost reach.",
+   "Keep captions around 120‑150 characters, sprinkle 1‑2 emojis, and add a single, niche hashtag to maintain readability while still driving discoverability.",
+   "Introduce a weekly carousel summarizing 3‑4 top stories; carousels on your page have shown 2‑3× higher average likes than single reels.",
+   "Capitalize on breaking Tamil‑Nadu news by publishing a reel within 30 minutes, using a punchy headline and a 5‑second voice‑over to outrun competitors."
+  ],
+  "caption_style": "Brief, emotive lines with 1‑2 emojis, a single focused hashtag, and a clear call‑to‑action like ‘Swipe up for more’.",
+  "profiles": [
+   {
+    "username": "mokkaengineer_",
+    "name": "Mokka Engineer",
+    "followers": 497452,
+    "posts_per_day": 13.7,
+    "avg_engagement": 1726,
+    "eng_rate_pct": 0.35,
+    "formats": {
+     "Image": {
+      "posts": 17,
+      "avg": 1906
+     },
+     "Reel": {
+      "posts": 12,
+      "avg": 1344
+     },
+     "Carousel": {
+      "posts": 1,
+      "avg": 3251
+     }
+    },
+    "best_hours_ist": [
+     "18-21",
+     "15-18"
+    ],
+    "avg_caption_len": 412,
+    "emoji_per_post": 1.3,
+    "hashtags_per_post": 2.5,
+    "tamil_share_pct": 0,
+    "top_posts": [
+     {
+      "caption": "Director Ramkumar has revealed that he believes his best film is yet to be made. Despite earning appreciation for his work in Tamil cinema, the filmmaker remains focused on delivering something even better.",
+      "likes": 9924,
+      "comments": 13,
+      "format": "Image",
+      "permalink": "https://www.instagram.com/p/Dhc6rNjhCm5/",
+      "when": "27 Dec 17:52"
+     },
+     {
+      "caption": "🫡🫡🫡",
+      "likes": 6515,
+      "comments": 35,
+      "format": "Image",
+      "permalink": "https://www.instagram.com/p/DhZ2ZAIhTg8/",
+      "when": "26 Dec 13:17"
+     },
+     {
+      "caption": "Vaibhav Sooryavanshi produced a sensational batting display in Pune, reaching his half-century in just 17 balls against Srilanka. The young batter’s explosive innings has left cricket fans amazed.",
+      "likes": 5706,
+      "comments": 7,
+      "format": "Image",
+      "permalink": "https://www.instagram.com/p/DhdGJuTBRyR/",
+      "when": "27 Dec 19:32"
+     }
+    ]
+   },
+   {
+    "username": "itssarathhere",
+    "name": "Sarath Kumar Baskaran",
+    "followers": 1146386,
+    "posts_per_day": 3.8,
+    "avg_engagement": 30749,
+    "eng_rate_pct": 2.68,
+    "formats": {
+     "Reel": {
+      "posts": 9,
+      "avg": 28966
+     },
+     "Image": {
+      "posts": 15,
+      "avg": 38184
+     },
+     "Carousel": {
+      "posts": 6,
+      "avg": 14836
+     }
+    },
+    "best_hours_ist": [
+     "12-15",
+     "18-21"
+    ],
+    "avg_caption_len": 270,
+    "emoji_per_post": 1.8,
+    "hashtags_per_post": 0.8,
+    "tamil_share_pct": 0,
+    "top_posts": [
+     {
+      "caption": "Dear thevishnuvishal , you were always on our list. ❤️ From Vennila Kabadi Kuzhu to Ratsasan, you’ve given us so many unforgettable memories. It honestly hurts to see you wondering where you belong after everything you’v",
+      "likes": 81829,
+      "comments": 50,
+      "format": "Reel",
+      "permalink": "https://www.instagram.com/reel/Dhc_w43y4YQ/",
+      "when": "27 Dec 18:37"
+     },
+     {
+      "caption": "Super moon❤️",
+      "likes": 59588,
+      "comments": 9,
+      "format": "Image",
+      "permalink": "https://www.instagram.com/p/DhVVgRYSsan/",
+      "when": "24 Dec 19:12"
+     },
+     {
+      "caption": "Goodnight ❤️🫂",
+      "likes": 56609,
+      "comments": 70,
+      "format": "Image",
+      "permalink": "https://www.instagram.com/p/DhTN5UUpOow/",
+      "when": "23 Dec 23:27"
+     }
+    ]
+   }
+  ]
  },
  "best_post": {
   "media_id": "17963034288277471",
   "permalink": "https://www.instagram.com/reel/DhZ06_2hUC6/",
   "posted": "2026-12-26T13:04:52+05:30",
   "hour": 13,
-  "age_h": 32.3,
+  "age_h": 34.0,
   "format": "Reel",
   "card_id": "20261226-1301-34b62e",
   "category": "Tamil Nadu",
   "breaking": true,
   "template": "standard",
   "headline": "Bhavani River Four Tamil Nadu youths drown in Kerala",
-  "reach": 140,
-  "views": 161,
+  "reach": 143,
+  "views": 164,
   "likes": 0,
   "comments": 0,
   "shares": 0,
@@ -1043,21 +1222,21 @@
   "total_interactions": 0
  },
  "learning": {
-  "updated": "2026-12-27T21:24:14.620720+05:30",
+  "updated": "2026-12-27T23:08:25.263667+05:30",
   "posts_analysed": 60,
   "category_rank": [
    "Cinema (1 posts)",
    "India (1 posts)",
-   "Sports (5 posts)",
-   "Tamil Nadu (29 posts)",
+   "Sports (6 posts)",
+   "Tamil Nadu (28 posts)",
    "Other (12 posts)",
    "Business (2 posts)",
    "World (10 posts)"
   ],
   "category_weight": {
    "Sports": 1.3,
-   "Tamil Nadu": 1.01,
-   "Other": 0.99,
+   "Tamil Nadu": 1.03,
+   "Other": 0.98,
    "World": 0.8
   },
   "best_hours_ist": [
@@ -1069,8 +1248,8 @@
    {
     "name": "Reel",
     "posts": 60,
-    "avg_reach": 55,
-    "avg_value": 55,
+    "avg_reach": 56,
+    "avg_value": 56,
     "shares": 1,
     "saves": 1
    }
@@ -1085,20 +1264,20 @@
     "saves": 0
    },
    {
+    "name": "score",
+    "posts": 2,
+    "avg_reach": 72,
+    "avg_value": 72,
+    "shares": 0,
+    "saves": 0
+   },
+   {
     "name": "standard",
     "posts": 28,
     "avg_reach": 63,
     "avg_value": 63,
     "shares": 1,
     "saves": 1
-   },
-   {
-    "name": "score",
-    "posts": 2,
-    "avg_reach": 58,
-    "avg_value": 58,
-    "shares": 0,
-    "saves": 0
    },
    {
     "name": "statement",
@@ -1128,17 +1307,17 @@
    },
    {
     "name": "Sports",
-    "posts": 5,
-    "avg_reach": 88,
-    "avg_value": 88,
+    "posts": 6,
+    "avg_reach": 77,
+    "avg_value": 77,
     "shares": 0,
     "saves": 1
    },
    {
     "name": "Tamil Nadu",
-    "posts": 29,
-    "avg_reach": 56,
-    "avg_value": 56,
+    "posts": 28,
+    "avg_reach": 58,
+    "avg_value": 58,
     "shares": 0,
     "saves": 0
    },
@@ -1161,8 +1340,8 @@
    {
     "name": "World",
     "posts": 10,
-    "avg_reach": 32,
-    "avg_value": 32,
+    "avg_reach": 33,
+    "avg_value": 33,
     "shares": 0,
     "saves": 0
    }
@@ -1187,32 +1366,32 @@
    {
     "name": "18-21",
     "posts": 11,
-    "avg_reach": 52,
-    "avg_value": 52,
+    "avg_reach": 53,
+    "avg_value": 54,
     "shares": 0,
     "saves": 1
    },
    {
     "name": "12-15",
-    "posts": 14,
-    "avg_reach": 50,
-    "avg_value": 50,
+    "posts": 13,
+    "avg_reach": 52,
+    "avg_value": 52,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "21-24",
-    "posts": 10,
-    "avg_reach": 48,
-    "avg_value": 48,
+    "posts": 11,
+    "avg_reach": 46,
+    "avg_value": 46,
     "shares": 0,
     "saves": 0
    },
    {
     "name": "15-18",
     "posts": 7,
-    "avg_reach": 37,
-    "avg_value": 37,
+    "avg_reach": 38,
+    "avg_value": 38,
     "shares": 0,
     "saves": 0
    }
@@ -1225,21 +1404,33 @@
    "US national recaptured after escape near Ulundurpet"
   ],
   "weak_headlines": [
-   "Tamil Nadu double delight in national basketball",
+   "The Tamil Nadu Housing Board says the Chief Minister’s Porur plot does",
    "Pakistani strike 12 civilians killed in Afghanistan",
    "Pak Airstrike 12 killed, 20 injured in Afghanistan"
   ],
   "notes": [
    "Breaking posts get 1.0x the response of others."
   ],
-  "competitor_lessons": [],
-  "caption_style": "",
-  "post_review_changes": [],
+  "competitor_lessons": [
+   "Post reels during the 18‑21 IST window (peak for both rivals) and add a secondary slot at 12‑15 IST, limiting to 2‑3 high‑impact posts daily to boost reach.",
+   "Keep captions around 120‑150 characters, sprinkle 1‑2 emojis, and add a single, niche hashtag to maintain readability while still driving discoverability.",
+   "Introduce a weekly carousel summarizing 3‑4 top stories; carousels on your page have shown 2‑3× higher average likes than single reels.",
+   "Capitalize on breaking Tamil‑Nadu news by publishing a reel within 30 minutes, using a punchy headline and a 5‑second voice‑over to outrun competitors."
+  ],
+  "caption_style": "Brief, emotive lines with 1‑2 emojis, a single focused hashtag, and a clear call‑to‑action like ‘Swipe up for more’.",
+  "post_review_changes": [
+   "Post similar reels at 18‑21 IST with a punchy 5‑sec hook and 120‑150 char caption",
+   "Add a 5‑sec voice‑over hook and a niche hashtag in caption to drive likes and shares.",
+   "Post reels at 18-21 IST with a punchy 5‑sec hook and 120‑150 char caption with emojis.",
+   "Post reels within 30 min of breaking news with a punchy 3‑second hook",
+   "Post reels at 18‑21 IST with a punchy hook",
+   "Shift posting time to the 12-15 or 18-21 IST window to improve engagement."
+  ],
   "next_steps": [
-   "Post more Tamil Nadu Cinema and Sports Reels using the poster template to boost initial engagement since Cinema got the highest average reach of 125.",
-   "Schedule your top Reels between 06:00-09:00 AM and 21:00-24:00 PM with 3 local Tamil hashtags to maximize early morning and night discovery.",
-   "Add 200-300 character captions starting with strong hooks and local Tamil Nadu news tags to convert views into shares and followers."
+   "Reduce daily volume to 3 high-quality Cinema and Tamil Nadu Reels posted between 6-9 AM and 6-9 PM to prevent spamming and improve algorithm reach.",
+   "Switch to the poster template for breaking news updates because it yielded your highest average reach of 114 compared to other visual formats.",
+   "Add 3 hyper-local Tamil Nadu hashtags and an engaging question to every caption to boost discovery and encourage shares on low-reach posts."
   ]
  },
- "cards_made_today": 12
+ "cards_made_today": 13
 }

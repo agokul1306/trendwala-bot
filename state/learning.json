@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-27T21:24:14.620720+05:30",
+ "updated": "2026-12-27T23:08:25.263667+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Cinema (1 posts)",
   "India (1 posts)",
-  "Sports (5 posts)",
-  "Tamil Nadu (29 posts)",
+  "Sports (6 posts)",
+  "Tamil Nadu (28 posts)",
   "Other (12 posts)",
   "Business (2 posts)",
   "World (10 posts)"
  ],
  "category_weight": {
   "Sports": 1.3,
-  "Tamil Nadu": 1.01,
-  "Other": 0.99,
+  "Tamil Nadu": 1.03,
+  "Other": 0.98,
   "World": 0.8
  },
  "best_hours_ist": [
@@ -25,8 +25,8 @@
   {
    "name": "Reel",
    "posts": 60,
-   "avg_reach": 55,
-   "avg_value": 55,
+   "avg_reach": 56,
+   "avg_value": 56,
    "shares": 1,
    "saves": 1
   }
@@ -41,20 +41,20 @@
    "saves": 0
   },
   {
+   "name": "score",
+   "posts": 2,
+   "avg_reach": 72,
+   "avg_value": 72,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "name": "standard",
    "posts": 28,
    "avg_reach": 63,
    "avg_value": 63,
    "shares": 1,
    "saves": 1
-  },
-  {
-   "name": "score",
-   "posts": 2,
-   "avg_reach": 58,
-   "avg_value": 58,
-   "shares": 0,
-   "saves": 0
   },
   {
    "name": "statement",
@@ -84,17 +84,17 @@
   },
   {
    "name": "Sports",
-   "posts": 5,
-   "avg_reach": 88,
-   "avg_value": 88,
+   "posts": 6,
+   "avg_reach": 77,
+   "avg_value": 77,
    "shares": 0,
    "saves": 1
   },
   {
    "name": "Tamil Nadu",
-   "posts": 29,
-   "avg_reach": 56,
-   "avg_value": 56,
+   "posts": 28,
+   "avg_reach": 58,
+   "avg_value": 58,
    "shares": 0,
    "saves": 0
   },
@@ -117,8 +117,8 @@
   {
    "name": "World",
    "posts": 10,
-   "avg_reach": 32,
-   "avg_value": 32,
+   "avg_reach": 33,
+   "avg_value": 33,
    "shares": 0,
    "saves": 0
   }
@@ -143,32 +143,32 @@
   {
    "name": "18-21",
    "posts": 11,
-   "avg_reach": 52,
-   "avg_value": 52,
+   "avg_reach": 53,
+   "avg_value": 54,
    "shares": 0,
    "saves": 1
   },
   {
    "name": "12-15",
-   "posts": 14,
-   "avg_reach": 50,
-   "avg_value": 50,
+   "posts": 13,
+   "avg_reach": 52,
+   "avg_value": 52,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "21-24",
-   "posts": 10,
-   "avg_reach": 48,
-   "avg_value": 48,
+   "posts": 11,
+   "avg_reach": 46,
+   "avg_value": 46,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "15-18",
    "posts": 7,
-   "avg_reach": 37,
-   "avg_value": 37,
+   "avg_reach": 38,
+   "avg_value": 38,
    "shares": 0,
    "saves": 0
   }
@@ -181,19 +181,31 @@
   "US national recaptured after escape near Ulundurpet"
  ],
  "weak_headlines": [
-  "Tamil Nadu double delight in national basketball",
+  "The Tamil Nadu Housing Board says the Chief Minister’s Porur plot does",
   "Pakistani strike 12 civilians killed in Afghanistan",
   "Pak Airstrike 12 killed, 20 injured in Afghanistan"
  ],
  "notes": [
   "Breaking posts get 1.0x the response of others."
  ],
- "competitor_lessons": [],
- "caption_style": "",
- "post_review_changes": [],
+ "competitor_lessons": [
+  "Post reels during the 18‑21 IST window (peak for both rivals) and add a secondary slot at 12‑15 IST, limiting to 2‑3 high‑impact posts daily to boost reach.",
+  "Keep captions around 120‑150 characters, sprinkle 1‑2 emojis, and add a single, niche hashtag to maintain readability while still driving discoverability.",
+  "Introduce a weekly carousel summarizing 3‑4 top stories; carousels on your page have shown 2‑3× higher average likes than single reels.",
+  "Capitalize on breaking Tamil‑Nadu news by publishing a reel within 30 minutes, using a punchy headline and a 5‑second voice‑over to outrun competitors."
+ ],
+ "caption_style": "Brief, emotive lines with 1‑2 emojis, a single focused hashtag, and a clear call‑to‑action like ‘Swipe up for more’.",
+ "post_review_changes": [
+  "Post similar reels at 18‑21 IST with a punchy 5‑sec hook and 120‑150 char caption",
+  "Add a 5‑sec voice‑over hook and a niche hashtag in caption to drive likes and shares.",
+  "Post reels at 18-21 IST with a punchy 5‑sec hook and 120‑150 char caption with emojis.",
+  "Post reels within 30 min of breaking news with a punchy 3‑second hook",
+  "Post reels at 18‑21 IST with a punchy hook",
+  "Shift posting time to the 12-15 or 18-21 IST window to improve engagement."
+ ],
  "next_steps": [
-  "Post more Tamil Nadu Cinema and Sports Reels using the poster template to boost initial engagement since Cinema got the highest average reach of 125.",
-  "Schedule your top Reels between 06:00-09:00 AM and 21:00-24:00 PM with 3 local Tamil hashtags to maximize early morning and night discovery.",
-  "Add 200-300 character captions starting with strong hooks and local Tamil Nadu news tags to convert views into shares and followers."
+  "Reduce daily volume to 3 high-quality Cinema and Tamil Nadu Reels posted between 6-9 AM and 6-9 PM to prevent spamming and improve algorithm reach.",
+  "Switch to the poster template for breaking news updates because it yielded your highest average reach of 114 compared to other visual formats.",
+  "Add 3 hyper-local Tamil Nadu hashtags and an engaging question to every caption to boost discovery and encourage shares on low-reach posts."
  ]
 }
