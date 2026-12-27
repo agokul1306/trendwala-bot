@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-27T15:24:05.942258+05:30",
+ "updated": "2026-12-27T18:24:07.216427+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Cinema (1 posts)",
   "India (1 posts)",
   "Sports (4 posts)",
   "Other (14 posts)",
-  "Tamil Nadu (27 posts)",
-  "World (11 posts)",
+  "Tamil Nadu (28 posts)",
+  "World (10 posts)",
   "Business (2 posts)"
  ],
  "category_weight": {
   "Sports": 1.3,
-  "Other": 1.12,
-  "Tamil Nadu": 0.94,
+  "Other": 1.15,
+  "Tamil Nadu": 0.95,
   "World": 0.8
  },
  "best_hours_ist": [
@@ -25,8 +25,8 @@
   {
    "name": "Reel",
    "posts": 60,
-   "avg_reach": 61,
-   "avg_value": 62,
+   "avg_reach": 59,
+   "avg_value": 60,
    "shares": 13,
    "saves": 1
   }
@@ -50,15 +50,15 @@
   },
   {
    "name": "standard",
-   "posts": 27,
-   "avg_reach": 68,
-   "avg_value": 69,
+   "posts": 26,
+   "avg_reach": 66,
+   "avg_value": 66,
    "shares": 1,
    "saves": 1
   },
   {
    "name": "statement",
-   "posts": 16,
+   "posts": 17,
    "avg_reach": 33,
    "avg_value": 33,
    "shares": 0,
@@ -100,25 +100,25 @@
   },
   {
    "name": "Tamil Nadu",
-   "posts": 27,
-   "avg_reach": 58,
-   "avg_value": 58,
+   "posts": 28,
+   "avg_reach": 57,
+   "avg_value": 57,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "World",
-   "posts": 11,
-   "avg_reach": 43,
-   "avg_value": 43,
+   "posts": 10,
+   "avg_reach": 33,
+   "avg_value": 33,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Business",
    "posts": 2,
-   "avg_reach": 32,
-   "avg_value": 32,
+   "avg_reach": 33,
+   "avg_value": 33,
    "shares": 0,
    "saves": 0
   }
@@ -126,9 +126,9 @@
  "hours": [
   {
    "name": "06-09",
-   "posts": 9,
-   "avg_reach": 99,
-   "avg_value": 99,
+   "posts": 8,
+   "avg_reach": 92,
+   "avg_value": 92,
    "shares": 0,
    "saves": 0
   },
@@ -136,7 +136,7 @@
    "name": "09-12",
    "posts": 12,
    "avg_reach": 71,
-   "avg_value": 74,
+   "avg_value": 75,
    "shares": 13,
    "saves": 0
   },
@@ -159,34 +159,34 @@
   {
    "name": "12-15",
    "posts": 15,
-   "avg_reach": 45,
-   "avg_value": 45,
+   "avg_reach": 47,
+   "avg_value": 47,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "15-18",
-   "posts": 6,
-   "avg_reach": 39,
-   "avg_value": 39,
+   "posts": 7,
+   "avg_reach": 36,
+   "avg_value": 36,
    "shares": 0,
    "saves": 0
   }
  ],
  "top_headlines": [
   "A 4.0‑magnitude earthquake hit Dakshina Kannada, Karnataka early Tuesd",
-  "Patriot Iran Guards claim strike on US system",
   "Bhavani River Four Tamil Nadu youths drown in Kerala",
   "Irandu Vaanam opens strong on Day 1",
-  "Heavy Rain Forecast for TN, Chennai may get showers"
+  "Heavy Rain Forecast for TN, Chennai may get showers",
+  "Southern Railway announced that from 1 January 2027, 74 trains across "
  ],
  "weak_headlines": [
-  "AIADMK Council adopts 19 resolutions targeting TVK govt",
+  "The Tamil Nadu Housing Board says the Chief Minister’s Porur plot does",
   "Pakistani strike 12 civilians killed in Afghanistan",
   "Pak Airstrike 12 killed, 20 injured in Afghanistan"
  ],
  "notes": [
-  "Breaking posts get 0.9x the response of others."
+  "Breaking posts get 0.8x the response of others."
  ],
  "competitor_lessons": [],
  "caption_style": "",
