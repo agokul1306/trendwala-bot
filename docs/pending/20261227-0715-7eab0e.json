@@ -1,0 +1,196 @@
+{
+ "id": "20261227-0715-7eab0e",
+ "title": "US-Iran War Live Updates: srael’s latest anti-government protest turns violent as new leader warns against incitement",
+ "category": "World",
+ "score": 72,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.6h old",
+  "Google News world: 5+ outlets, 0.1h old"
+ ],
+ "caption": "A massive anti‑government rally in Tel Aviv turned violent on 27 Dec, with police deploying 2,000 officers.\nThe clashes underscore growing tensions after Gadi Eisenkot became prime minister, raising concerns about stability.\nWhat impact could this unrest have on Israel’s domestic and foreign policies?\nSources: CTV News, Press Association, Killeen Daily Herald\n#Israel #Protest #Politics #WorldNews #Trendwala #TelAviv #Breaking #News",
+ "image": "docs/cards/20261227-0715-7eab0e.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "27 Dec 2026",
+  "sticker_label": "Police deployed",
+  "sticker_value": "2,000",
+  "headline": "[Israel protest] Turns violent as new PM warns incitement",
+  "context": "Thousands gathered in Tel Aviv; police deployed 2,000 officers as clashes erupted and arrests followed.",
+  "take": "Violent protests highlight Israel’s volatile political climate.",
+  "sources": "CTV News, Press Association, Killeen Daily Herald",
+  "caption": "A massive anti‑government rally in Tel Aviv turned violent on 27 Dec, with police deploying 2,000 officers.\nThe clashes underscore growing tensions after Gadi Eisenkot became prime minister, raising concerns about stability.\nWhat impact could this unrest have on Israel’s domestic and foreign policies?\nSources: CTV News, Press Association, Killeen Daily Herald\n#Israel #Protest #Politics #WorldNews #Trendwala #TelAviv #Breaking #News",
+  "image_prompt": "A night‑time street in Tel Aviv with floodlights illuminating a crowded road; distant silhouettes of police officers in riot gear line the sides, while a sea of protesters blur in the background, no faces visible, shot from a low angle with shallow depth of field, main focus on the road in the upper‑middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Tel Aviv – thousands rallied against the new government and clashes erupted. Police sent in two thousand officers, dozens were arrested and officers injured. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Prime Minister Gadi Eisenkot",
+   "point": "warned against dangerous incitement as anti‑government protests turned violent"
+  },
+  "facts_checked": [
+   {
+    "fact": "Protest turned violent in Tel Aviv",
+    "outlets": [
+     "CTV News",
+     "The Age",
+     "SMH.com.au"
+    ]
+   },
+   {
+    "fact": "Police deployed 2,000 officers",
+    "outlets": [
+     "Press Association",
+     "Killeen Daily Herald"
+    ]
+   },
+   {
+    "fact": "Prime Minister Gadi Eisenkot warned against incitement",
+    "outlets": [
+     "CTV News",
+     "Associated Press"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261227-0715-7eab0e.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "CTV News",
+   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "published": "Sun, 27 Dec 2026 00:24:00 GMT",
+   "snippet": "Israeli protest against new government turns violent as Eisenkot warns against incitement CTV News"
+  },
+  {
+   "source": "The Age",
+   "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+   "published": "Sat, 26 Dec 2026 23:03:56 GMT",
+   "snippet": "Israel’s latest anti-government protest turns violent as new leader warns against incitement The Age"
+  },
+  {
+   "source": "SMH.com.au",
+   "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+   "published": "Sat, 26 Dec 2026 22:48:45 GMT",
+   "snippet": "Israel’s latest anti-government protest turns violent as new leader warns against incitement SMH.com.au"
+  },
+  {
+   "source": "The Tribune-Democrat",
+   "title": "Israel's latest anti-government protest turns violent as new leader warns against incitement",
+   "published": "Sat, 26 Dec 2026 22:25:00 GMT",
+   "snippet": "Israel's latest anti-government protest turns violent as new leader warns against incitement The Tribune-Democrat"
+  },
+  {
+   "source": "South China Morning Post",
+   "title": "Israel’s new PM warns against incitement as anti-government rally turns violent",
+   "published": "Sat, 26 Dec 2026 21:43:38 GMT",
+   "snippet": "Israel’s new PM warns against incitement as anti-government rally turns violent South China Morning Post"
+  },
+  {
+   "source": "PBS",
+   "title": "Israel's latest anti-government protest turns violent as new leader warns against incitement",
+   "published": "Sat, 26 Dec 2026 20:01:29 GMT",
+   "snippet": "Israel's latest anti-government protest turns violent as new leader warns against incitement PBS"
+  },
+  {
+   "source": "Press Association on MSN",
+   "title": "Israel’s latest anti-government protest turns violent",
+   "published": "Sat, 26 Dec 2026 14:49:35 GMT",
+   "snippet": "A sea of shouting protesters spilled on to Tel Aviv’s main road after police, who deployed 2,000 officers, had closed it.",
+   "url": "https://www.msn.com/en-gb/news/other/israel-s-latest-anti-government-protest-turns-violent/ar-AA2knMch"
+  },
+  {
+   "source": "Killeen Daily Herald",
+   "title": "Israel's latest anti-government protest turns violent as new leader warns against incitement",
+   "published": "Sat, 26 Dec 2026 14:25:00 GMT",
+   "snippet": "Thousands of Israelis have gathered for the latest anti-government protests, with some clashing with police and blocking Tel Aviv's main highway. The new prime minister warns against “dangerous incite ...",
+   "url": "https://kdhnews.com/news/world/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article_8fd6c239-c2a0-522d-a217-fe5ce0a4eb7b.html",
+   "article": "TEL AVIV, Israel (AP) — Israeli police reported “severe violence” as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former Prime Minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.\nThe demonstrations against Prime Minister Gadi Eisenkot’s government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel’s Palestinian citizens as a threat. Just before the protest began Saturday night, Eisenkot warned against “dangerous incitement” and said several people had been arrested for threatening elected officials and “plotting murder.”\nA sea of shouting protesters spilled onto the Tel Aviv highway after police, who deployed 2,000 officers, had closed it. Police said 31 officers were hurt, and Associated Press journalists saw several taken away on stretchers.\nFireworks kept exploding, sometimes at people’s feet, as midnight passed. Some demonstrators darted around police lines and danced on the littered highway before dodging blasts from a water cannon. Police said 29 were arrested.\nShortly before the protest, police said they had arrested at least two people suspected of making threats against unspecified elected officials, including a member of parliament, the Knesset.\nEisenkot called the developments a “direct and immediate threat to the stability of our society” and said the incitement was based on lies. On Sunday,"
+  },
+  {
+   "source": "Killeen Daily Herald",
+   "title": "Israel's new leader warns against incitement as latest anti-government protest turns violent",
+   "published": "Sat, 26 Dec 2026 12:58:00 GMT",
+   "snippet": "Thousands of Israelis have gathered for anti-government protests, with some lighting fires and throwing bottles. The new prime minister warns against “dangerous incitement” and says several people wer ...",
+   "url": "https://kdhnews.com/news/world/israels-new-leader-warns-against-incitement-as-latest-anti-government-protest-turns-violent/article_8fd6c239-c2a0-522d-a217-fe5ce0a4eb7b.html"
+  },
+  {
+   "source": "Associated Press News",
+   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "published": "Sat, 26 Dec 2026 11:36:00 GMT",
+   "snippet": "Israel’s new prime minister is warning against an “immediate threat” and “dangerous incitement” as several people are arrested for threatening officials.",
+   "url": "https://apnews.com/article/israel-protest-eisenkot-netanyahu-arabs-800ad886efb36794abfc27de93e7c364"
+  },
+  {
+   "source": "The Economic Times on MSN",
+   "title": "Netanyahu calls fresh anti-govt protest one week after violent clashes",
+   "published": "Sat, 26 Dec 2026 10:33:11 GMT",
+   "snippet": "Former Israeli Prime Minister Benjamin Netanyahu has called for another protest against Prime Minister Gadi Eisenkot in Tel Aviv, a week after demonstrations turned violent, leaving 43 people injured ...",
+   "url": "https://www.msn.com/en-in/news/other/netanyahu-calls-fresh-anti-govt-protest-one-week-after-violent-clashes/ar-AA2ko2Mp"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "Canada warns citizens, OCI cardholders against joining anti-govt protests In India",
+   "published": "Fri, 25 Dec 2026 18:10:10 GMT",
+   "snippet": "In the fresh update on Thursday, the Canadian government said demonstrations, mass gatherings, general strikes, locally known as ‘bandh’ or ‘hartal’, take place frequently in India and even peaceful p ...",
+   "url": "https://www.msn.com/en-in/news/other/canada-warns-citizens-oci-cardholders-against-joining-anti-govt-protests-in-india/ar-AA2klOZ2"
+  },
+  {
+   "source": "Outlook India",
+   "title": "Israel Protests: 190 Arrested As Anti-Eisenkot Demonstrations Turn Violent, Journalists Attacked",
+   "published": "Fri, 25 Dec 2026 07:21:00 GMT",
+   "snippet": "At least 190 people, including 99 minors, have reportedly been arrested during anti-government protests across Israel, where demonstrators clashed with police and attacked journalists and Arab citizen ...",
+   "url": "https://www.outlookindia.com/international/israel-protests-190-arrested-journalists-police-attacked-prime-minister-gadi-eisenkot",
+   "article": "At least 190 people, including 99 minors, have reportedly been arrested during anti-Eisenkot protests across Israel.\nDemonstrators have clashed with police, attacked journalists and targeted Arab citizens amid protests over the government's reliance on Arab-led parties.\nReporters Without Borders says at least eight journalists were threatened or assaulted during a one-week period in December.\nWhat began as a wave of protests against Israel’s new government has increasingly spilled into confrontations on the streets, with journalists, police officers and Arab citizens caught in the violence. At least 190 people, including 99 minors, have been arrested during demonstrations against Prime Minister Gadi Eisenkot’s government, according to Israeli media reports cited by Anadolu Agency. The protests spread across dozens of locations on Thursday, December 24, with demonstrators blocking roads, setting fires and clashing with police.\nThe unrest has also raised concerns about the safety of media professionals covering the demonstrations. In Jerusalem, protesters surrounded a vehicle carrying a crew from Israel’s public broadcaster, Kan, and attempted to assault its members, forcing them to suspend their coverage until police escorted them to safety.\nIn another incident in Or Akiva, demonstrators surrounded a bus driven by an Arab citizen, threw objects at the vehicle and called the driver a “terrorist”, according to Israeli media reports.\nWhy Are Israelis Protesting Against Gadi Eisen"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India",
+   "published": "Fri, 25 Dec 2026 03:20:00 GMT",
+   "snippet": "Canada has warned its citizens and OCI cardholders that participating in anti-government demonstrations in India could lead to deportation.",
+   "url": "https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece",
+   "article": "Canada has updated its travel advisory for India, warning its citizens and Overseas Citizen of India (OCI) cardholders that participating in anti-government demonstrations could be treated as a visa or immigration violation and lead to deportation.\nIn the fresh update issued on Thursday (December 24, 2026), the Canadian government said demonstrations, mass gatherings and general strikes, locally known as ‘bandh’ or ‘hartal’, take place frequently in India. It cautioned that even peaceful protests could turn violent at any time.\n“It is illegal for foreigners, including Overseas Citizen of India (OCI) cardholders, to participate in demonstrations against the Government of India or its projects. This will be considered a visa or immigration violation and could result in your deportation,” it said.\nThe advisory also flagged the risk of stampedes at religious and political gatherings, noting that such incidents posed a serious threat and could lead to loss of life.\nIt said local authorities might impose curfews and other restrictions at short notice. Suspension of internet services during curfews was a common response to violent unrest, communal tensions and large-scale protests, it added.\nThe Canadian government advised its nationals to avoid areas witnessing demonstrations and large gatherings, follow instructions issued by local authorities, including curfew orders, and monitor local media for updates.\nThe advisory came days after India’s Ministry of Home Affairs notified sweep"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Protest turned violent in Tel Aviv",
+   "outlets": [
+    "CTV News",
+    "The Age",
+    "SMH.com.au"
+   ]
+  },
+  {
+   "fact": "Police deployed 2,000 officers",
+   "outlets": [
+    "Press Association",
+    "Killeen Daily Herald"
+   ]
+  },
+  {
+   "fact": "Prime Minister Gadi Eisenkot warned against incitement",
+   "outlets": [
+    "CTV News",
+    "Associated Press"
+   ]
+  }
+ ],
+ "created": "2026-12-27T07:15:52.904003+05:30"
+}
