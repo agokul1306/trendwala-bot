@@ -1,0 +1,142 @@
+{
+ "id": "20261227-2116-591dce",
+ "title": "National basketball: Double delight for Tamil Nadu hoopsters",
+ "category": "Tamil Nadu",
+ "score": 81,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.3h old",
+  "Google News tamil_nadu: 1+ outlets, 0.6h old",
+  "Google News tamil_nadu: 1+ outlets, 3.3h old"
+ ],
+ "caption": "Tamil Nadu clinched both the men’s and women’s titles at the 76th Senior National Basketball Championship in Indore on 27 December.\nThe men’s win marks the state’s 13th national crown, while the women’s side captured their first ever title, highlighting the rise of basketball in the state.\nWhat do you think this double triumph means for the future of Tamil Nadu basketball?\nSources: The Hindu, Sportstar\n#trendwala #TamilNadu #Basketball #SportsNews #NationalChampionship #DoubleWin #MenAndWomen #Indore #Hoopsters #IndiaSports",
+ "image": "docs/cards/20261227-2116-591dce.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "27 Dec 2026",
+  "sticker_label": "Titles won",
+  "sticker_value": "2",
+  "headline": "[Tamil Nadu] double delight in national basketball",
+  "context": "Tamil Nadu clinched the men’s 13th national title and the women’s first ever at the 76th Senior National Basketball Championship in Indore.",
+  "take": "Tamil Nadu dominates the court, securing a historic double crown.",
+  "sources": "The Hindu, Sportstar",
+  "caption": "Tamil Nadu clinched both the men’s and women’s titles at the 76th Senior National Basketball Championship in Indore on 27 December.\nThe men’s win marks the state’s 13th national crown, while the women’s side captured their first ever title, highlighting the rise of basketball in the state.\nWhat do you think this double triumph means for the future of Tamil Nadu basketball?\nSources: The Hindu, Sportstar\n#trendwala #TamilNadu #Basketball #SportsNews #NationalChampionship #DoubleWin #MenAndWomen #Indore #Hoopsters #IndiaSports",
+  "image_prompt": "An indoor basketball arena in Indore at night, floodlights illuminating the polished court. The scoreboard in the background shows 63‑58. In the foreground, distant silhouettes of players from Tamil Nadu stand on the upper‑middle of the frame, backs to the camera, with the hoop and empty stands behind them. No faces or logos are visible.",
+  "focus_y": 0.4,
+  "mood": "energetic",
+  "voiceover": "Big news from Indore… Tamil Nadu’s men beat Indian Railways sixty‑three to fifty‑eight and the women edged Kerala seventy‑one to sixty‑one to claim both national titles. A historic double for the state’s basketball. Follow Trendwala for more.",
+  "template": "score",
+  "score": {
+   "team_a": "Tamil Nadu Men",
+   "score_a": 63,
+   "team_b": "Indian Railways",
+   "score_b": 58,
+   "result": "Men's title",
+   "stars": [
+    "Arvind 18*"
+   ]
+  },
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Tamil Nadu men won 63-58 over Indian Railways",
+    "outlets": [
+     "The Hindu",
+     "Sportstar"
+    ]
+   },
+   {
+    "fact": "Tamil Nadu women won 71-61 over Kerala",
+    "outlets": [
+     "The Hindu",
+     "Sportstar"
+    ]
+   },
+   {
+    "fact": "Men's 13th national title for Tamil Nadu",
+    "outlets": [
+     "The Hindu",
+     "Sportstar"
+    ]
+   },
+   {
+    "fact": "Women's maiden national title for Tamil Nadu",
+    "outlets": [
+     "The Hindu",
+     "Sportstar"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261227-2116-591dce.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "National basketball: Double delight for Tamil Nadu hoopsters",
+   "published": "Sun, 27 Dec 2026 15:26:58 GMT",
+   "snippet": "National basketball: Double delight for Tamil Nadu hoopsters The Hindu"
+  },
+  {
+   "source": "Sportstar",
+   "title": "Senior National Basketball Championship: Tamil Nadu clinches men’s and women’s titles",
+   "published": "Sun, 27 Dec 2026 06:26:00 GMT",
+   "snippet": "Tamil Nadu triumphs in both men’s and women’s finals, securing 13th men’s title and maiden women’s crown at the Senior National Championship.",
+   "url": "https://sportstar.thehindu.com/basketball/tamil-nadu-basketball-men-women-win-senior-national-basketball-championship-history-record/article71861855.ece",
+   "article": "It was double delight for Tamil Nadu at the 76th Senior National Basketball Championship as the State clinched both the men’s and women’s titles in Indore on Sunday.\nTamil Nadu beat Indian Railways 63-58 in the men’s final to secure its 13th national title.\nHaving led 23-18 at the end of the opening quarter, Tamil Nadu held a slender three-point advantage at halftime. Railways edged ahead 45-43 at the end of the third quarter, but Tamil Nadu outscored its opponent 20-13 in the final period to clinch the title.\nEarlier, Tamil Nadu clinched its maiden women’s title, defeating Kerala 71-61 in the final.\nIndia international Pushpa Senthilkumar led from the front with 29 points as the side avenged its 63-92 defeat to Kerala in the league stage.\nTamil Nadu had beaten Madhya Pradesh 97-67 in the quarterfinal before overcoming Indian Railways 64-57 in the semifinals, ending the latter’s run of eight successive titles.\nTamil Nadu had finished third in the women’s section at the previous edition of the championship, held in Chennai in January, while Kerala finished runner-up.\nTamil Nadu’s Arvind Kumar Muthukrishnan (men) and Sruthy R. (women) were adjudged the Most Valuable Players.\nTHE RESULTS\nMen's Gold medal match: Tamil Nadu 63 (Arvind Kumar Muthukrishnan 18, Aravind Annadurai 14) bt Indian Railways 58 (Sahaij Pratap Singh Sekhon 12, Kanwar Gurbaz Singh Sandhu 10, Palpreet Singh 10).\nBronze: Karnataka 83 (Pratyanshu Tomar 30, Dheeraj Reddy Y.A. 26, Manoj BM 14) bt Services 66 (Ajay"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "Senior National Basketball Championship | Tamil Nadu hold off Karnataka’s final surge",
+   "published": "Sat, 26 Dec 2026 12:04:00 GMT",
+   "snippet": "Tamil Nadu held off a fierce final-quarter surge from Karnataka to secure a nervy 86-82 victory and reach the final in Indore.",
+   "url": "https://www.deccanherald.com/sports/other-sports/senior-national-basketball-championship-tamil-nadu-hold-off-karnatakas-final-surge-4268707",
+   "article": "A slice of action from the semifinal between Karnataka and Tamil Nadu at the 76th Senior National Basketball Championship in Indore on Saturday.\nCredit: DH Photo\nMukund Dhus, Indore: Last years runner-up Tamail Nadu staved off last-quarter fightback from Karnataka to eke out a nervy 86-82 win to move into the final of the 76th Senior National Basketball Championship here on Saturday.\nTamil Nadu will play the final against defending champions Railways, who defeated Services 86-77.\nIn the first semifinal, Tamil Nadu cagers lined up themselves for a fine double after their women, too, made it to summit clash where they will take on Keralam, a 110-62 winners over Maharashtra. TN, women, meanwhile, prevailed over Railways 64-57.\nTN men started with a bang against Karnataka in the first semis. They scored 15 points in a row in the first five minutes and didn’t allow Karnataka to open their account. Karnataka’s attack slowly gathered momentum as they closed the first quarter 11 points behind the winners 14-25.\nMidway through the third quarter the winners were sitting preety at 54-32, but untiring Suganthan, Abhishek Gowada and Dheeraj Reddy combined well to reduce the margin 46-56. Pratyanshu and A Arvind kept the tall opponents in check during this period. But the winners bounced back to close the third quarter at 67-51.\nAbhishek’s two three pointers, two free throws and a drive-in brought to the score to 68-76 just four and half minutes before the final whistle. Immediately after,"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Tamil Nadu men won 63-58 over Indian Railways",
+   "outlets": [
+    "The Hindu",
+    "Sportstar"
+   ]
+  },
+  {
+   "fact": "Tamil Nadu women won 71-61 over Kerala",
+   "outlets": [
+    "The Hindu",
+    "Sportstar"
+   ]
+  },
+  {
+   "fact": "Men's 13th national title for Tamil Nadu",
+   "outlets": [
+    "The Hindu",
+    "Sportstar"
+   ]
+  },
+  {
+   "fact": "Women's maiden national title for Tamil Nadu",
+   "outlets": [
+    "The Hindu",
+    "Sportstar"
+   ]
+  }
+ ],
+ "created": "2026-12-27T21:16:27.337650+05:30"
+}
