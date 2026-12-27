@@ -1,0 +1,191 @@
+{
+ "id": "20261227-2316-89c0ac",
+ "title": "CPI(M) urges Tamil Nadu govt to cancel Rs 38-cr Madurai festival amid drought",
+ "category": "Tamil Nadu",
+ "score": 93,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 5.0h old",
+  "Google News tn_hindu: 1+ outlets, 0.2h old"
+ ],
+ "caption": "CPI(M) has called on the Tamil Nadu government to scrap the upcoming Vetri Tamil Nadu festival in Madurai.\nWith the state battling a severe drought across 24 districts, the three‑day cultural event – budgeted at about thirty‑eight crore rupees – is seen as misplaced spending.\nDo you think the funds should be redirected to drought relief?\nSources: The Hindu, Deccan Herald, PTI\n#trendwala #TamilNadu #Madurai #VetriFestival #Drought #CPIM #Policy #IndiaNews",
+ "image": "docs/cards/20261227-2316-89c0ac.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "27 Dec 2026",
+  "sticker_label": "Festival cost",
+  "sticker_value": "₹38Cr",
+  "headline": "[Madurai Festival] CPI(M) asks govt to cancel amid drought",
+  "context": "The three‑day Vetri Tamil Nadu Thiruvizha, slated for Jan 12‑14 2027 in Madurai at an estimated cost of ₹38 crore, faces CPI(M) opposition as drought hits 24 districts.",
+  "take": "Opposition says funds should go to drought relief, not a costly celebration.",
+  "sources": "The Hindu,Deccan Herald,PTI",
+  "caption": "CPI(M) has called on the Tamil Nadu government to scrap the upcoming Vetri Tamil Nadu festival in Madurai.\nWith the state battling a severe drought across 24 districts, the three‑day cultural event – budgeted at about thirty‑eight crore rupees – is seen as misplaced spending.\nDo you think the funds should be redirected to drought relief?\nSources: The Hindu, Deccan Herald, PTI\n#trendwala #TamilNadu #Madurai #VetriFestival #Drought #CPIM #Policy #IndiaNews",
+  "image_prompt": "A dimly lit Madurai venue prepared for the Vetri Tamil Nadu Thiruvizha, stage lights casting glow on empty seats, distant silhouettes of workers setting up equipment, no recognizable faces or logos, shot with shallow depth of field, main view centered in upper‑middle of frame",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai: The CPI(M) has urged the Tamil Nadu government to scrap the upcoming Vetri Tamil Nadu festival in Madurai. The three‑day event, costing about thirty‑eight crore rupees, is scheduled for early January while the state battles a severe drought. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "CPI(M) State secretary P. Shanmugam",
+   "point": "urged Tamil Nadu govt to cancel the ₹38 crore Vetri Tamil Nadu festival amid drought"
+  },
+  "facts_checked": [
+   {
+    "fact": "CPI(M) urged Tamil Nadu government to cancel the Vetri Tamil Nadu festival",
+    "outlets": [
+     "The Hindu",
+     "Deccan Herald",
+     "PTI"
+    ]
+   },
+   {
+    "fact": "Festival cost estimated at ₹38 crore",
+    "outlets": [
+     "The Hindu",
+     "Deccan Herald",
+     "PTI"
+    ]
+   },
+   {
+    "fact": "Festival scheduled for Jan 12‑14 2027 in Madurai",
+    "outlets": [
+     "The Hindu",
+     "PTI"
+    ]
+   },
+   {
+    "fact": "Tamil Nadu declared drought in 24 districts",
+    "outlets": [
+     "The Hindu",
+     "PTI"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261227-2316-89c0ac.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "CPI(M) wants T.N. govt. to cancel Vettri Thiruvizha, says holding festival amid drought is inappropriate",
+   "published": "Sun, 27 Dec 2026 17:33:31 GMT",
+   "snippet": "CPI(M) wants T.N. govt. to cancel Vettri Thiruvizha, says holding festival amid drought is inappropriate The Hindu"
+  },
+  {
+   "source": "DT Next",
+   "title": "DT Next News Recap: What are the top headlines of today, December 27, 2026?",
+   "published": "Sun, 27 Dec 2026 14:00:58 GMT",
+   "snippet": "DT Next News Recap: What are the top headlines of today, December 27, 2026? DT Next"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "CPI(M) urges Tamil Nadu govt to cancel Rs 38-cr Madurai festival amid drought",
+   "published": "Sun, 27 Dec 2026 12:46:27 GMT",
+   "snippet": "CPI(M) urges Tamil Nadu govt to cancel Rs 38-cr Madurai festival amid drought Deccan Herald"
+  },
+  {
+   "source": "The Avenue Mail",
+   "title": "CPI(M) Questions Rs 38 Crore Festival As Farmers Suffer",
+   "published": "Sun, 27 Dec 2026 10:41:05 GMT",
+   "snippet": "CPI(M) Questions Rs 38 Crore Festival As Farmers Suffer The Avenue Mail"
+  },
+  {
+   "source": "The Hawk",
+   "title": "CPI(M) demands cancellation of Vetri Tamil Nadu festival amid drought crisis",
+   "published": "Sun, 27 Dec 2026 10:16:04 GMT",
+   "snippet": "CPI(M) demands cancellation of Vetri Tamil Nadu festival amid drought crisis The Hawk"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "CPI(M) urges TN govt to cancel Rs 38-cr Madurai festival amid drought",
+   "published": "Sun, 27 Dec 2026 09:45:13 GMT",
+   "snippet": "Chennai, Dec 27 (PTI) The CPI(M) on Sunday urged the Tamil Nadu government to cancel the three-day 'Vetri Tamil Nadu Thiruvizha' scheduled to be held in Madurai next month, questioning the reported Rs ...",
+   "url": "https://www.msn.com/en-in/news/other/cpim-urges-tn-govt-to-cancel-rs-38-cr-madurai-festival-amid-drought/ar-AA2kpn4X"
+  },
+  {
+   "source": "thehindu",
+   "title": "CPI(M) wants T.N. govt. to cancel Vettri Thiruvizha, says holding festival amid drought is inappropriate",
+   "published": "Sun, 27 Dec 2026 09:33:00 GMT",
+   "snippet": "Citing the severe drought conditions in the State, CPI(M) State secretary P. Shanmugam on Sunday urged the Tamil Nadu government led by Chief Minister C. Joseph Vijay to cancel the Vettri Tamil Nadu ...",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/cpim-wants-tn-govt-to-cancel-vettri-thiruvizha-says-holding-festival-amid-drought-is-inappropriate/article71861889.ece",
+   "article": "Citing the severe drought conditions in the State, CPI(M) State secretary P. Shanmugam on Sunday urged the Tamil Nadu government led by Chief Minister C. Joseph Vijay to cancel the Vettri Tamil Nadu Thiruvizha, a three-day art and cultural festival scheduled to be held in Madurai from January 12 to 14, 2027, coinciding with Pongal celebrations.\nMr. Vijay had invited the Chief Ministers of Karnataka, Andhra Pradesh, Telangana, Keralam, and Puducherry to participate in the inaugural ceremony of the festival on January 12.\nAddressing journalists in Vellore, Mr. Shanmugam said that at a time when Tamil Nadu was facing a severe drought, the proposed festival, to be organised by the state government at a cost of around ₹38 crore, would not bring joy to the general public.\n“It is inappropriate to hold such a festival at a time when Tamil Nadu is facing severe drought. The announcement of the festival has shocked the public rather than made them happy. We demand that the festival be cancelled immediately,” he said.\nHe said that instead of organising the festival that would incur huge costs to the State exchequer, the government should focus on drought management. In fact, farmers are waiting to receive the drought relief announced by the State government, he said.\nMr. Shanmugam added that distressed farmers should refrain from taking the extreme step due to crop failure. “Farmers in Tamil Nadu have overcome such natural disasters over the years. They have seen many such natural calam"
+  },
+  {
+   "source": "DT Next",
+   "title": "CPM urges TN govt to cancel Madurai pongal festival amid drought concerns",
+   "published": "Sun, 27 Dec 2026 07:29:54 GMT",
+   "snippet": "CPM urges TN govt to cancel Madurai pongal festival amid drought concerns DT Next"
+  },
+  {
+   "source": "thehawk",
+   "title": "CPI(M) demands cancellation of Vetri Tamil Nadu festival amid drought crisis",
+   "published": "Sun, 27 Dec 2026 02:16:00 GMT",
+   "snippet": "CPI(M) urges Tamil Nadu govt to cancel Vetri Tamil Nadu festival in Madurai amid drought crisis, citing farmer distress and crop losses.",
+   "url": "https://www.thehawk.in/news/states-and-uts/tamil-nadu/cpim-demands-cancellation-of-vetri-tamil-nadu-festival-amid-drought-crisis"
+  },
+  {
+   "source": "The Hindu",
+   "title": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
+   "published": "Sun, 27 Dec 2026 01:53:00 GMT",
+   "snippet": "Tamil Nadu declares drought in 24 districts; explains impact on farmers, relief measures, and political reactions.",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece",
+   "article": "The story so far: On December 22, the Tamil Nadu government declared 24 districts out of 38 districts “drought-hit.” This follows that the State suffered a huge deficit in the rainfall during the Northeast monsoon, which ordinarily yields about 50% of the State’s annual rainfall of 93 cm. As on December 26, the State recorded 31 cm of rainfall against the anticipated 44 cm, a deviation of minus 29%. Chief Minister C. Joseph Vijay ordered the allocation of ₹1,000 crore in the first phase as relief to farmers affected in these districts.\nCuddalore, Kallakurichi, Villupuram, Chengalpattu, Kancheepuram, Tiruvallur, Tiruvannamalai and Ranipet districts in the northern region of the State; Krishnagiri, Dharmapuri, Erode, Namakkal, Salem and Tiruppur in the western zone; Ariyalur, Karur, Mayiladuthurai, Nagapattinam, Perambalur, Pudukkottai, Thanjavur and Tiruvarur in the central (Cauvery delta) belt and Kanniyakumari and Madurai in the south have been covered. A government order issued by the Revenue and Disaster Management (R&DM) department states that this has been done in the initial phase. The assessment of the remaining districts will continue, taking into account the rainfall received during the remainder of the Northeast monsoon (October-December).\nPublished - December 27, 2026 03:23 pm IST"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "Duraimurugan Slams TVK Govt Over Madurai Festival Amid Severe Drought",
+   "published": "Fri, 25 Dec 2026 18:55:00 GMT",
+   "snippet": "Duraimurugan also accused the administration for collapse in law and order, citing rising violent crimes, sexual assaults, robberies, prison escapes, and a spreading drug menace that have ...",
+   "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/duraimurugan-slams-tvk-govt-over-madurai-festival-amid-severe-drought-2017510",
+   "article": "Duraimurugan Slams TVK Govt Over Madurai Festival Amid Severe Drought\nDuraimurugan also accused the administration for collapse in law and order, citing rising violent crimes, sexual assaults, robberies, prison escapes, and a spreading drug menace that have deterred international investors.\nChennai: DMK general secretary Duraimurugan has sharply criticized the ruling TVK government for organizing the grand 'Vetri Tamil Nadu Thiruvizha' in Madurai while the state reels under severe drought and agrarian distress. In a statement issued on Friday, he alleged that El Niño-induced monsoon failure and poor dam management have left Samba crops withering in the Delta districts, triggered drinking water shortages in Chennai during Margazhi, and jeopardized farmers dependent on the Thamirabarani river.\nDuraimurugan also accused the administration for collapse in law and order, citing rising violent crimes, sexual assaults, robberies, prison escapes, and a spreading drug menace that have deterred international investors.\nHe condemned the cancellation of the Parandur airport project, declining GST collections compared to other southern states, erosion of state and social justice rights, and mounting corruption allegations against ministers during the government's first six months.\nQuestioning the purpose of inviting southern Chief Ministers to the Madurai festival, Duraimurugan contrasted it with the previous DMK regime, which invited leaders like Arvind Kejriwal and the Punjab Chief Mini"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "CPI(M) urged Tamil Nadu government to cancel the Vetri Tamil Nadu festival",
+   "outlets": [
+    "The Hindu",
+    "Deccan Herald",
+    "PTI"
+   ]
+  },
+  {
+   "fact": "Festival cost estimated at ₹38 crore",
+   "outlets": [
+    "The Hindu",
+    "Deccan Herald",
+    "PTI"
+   ]
+  },
+  {
+   "fact": "Festival scheduled for Jan 12‑14 2027 in Madurai",
+   "outlets": [
+    "The Hindu",
+    "PTI"
+   ]
+  },
+  {
+   "fact": "Tamil Nadu declared drought in 24 districts",
+   "outlets": [
+    "The Hindu",
+    "PTI"
+   ]
+  }
+ ],
+ "created": "2026-12-27T23:16:01.929672+05:30"
+}
