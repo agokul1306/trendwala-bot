@@ -1,0 +1,123 @@
+{
+ "id": "20261227-1315-78e649",
+ "title": "All 4 On Board Killed After Nepal Chopper Carrying Heavy Equipment Crashes",
+ "category": "World",
+ "score": 72,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.7h old",
+  "Google News world: 5+ outlets, 0.7h old"
+ ],
+ "caption": "A helicopter carrying heavy equipment for a hydro project crashed in Nepal's Dolakha district, killing all four on board.\n\nThe accident highlights the risks of aerial transport in mountainous regions, especially for infrastructure projects.\n\nDid you know how often such incidents occur in the Himalayas?\nSources: NDTV, Samakalika Malayalam\n#trendwala #nepal #helicopter #crash #disaster #news #world #hydroproject #safety #mountains #breaking",
+ "image": "docs/cards/20261227-1315-78e649.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "26 Dec 2026",
+  "sticker_label": "Helicopter crash",
+  "sticker_value": "4 dead",
+  "headline": "[Helicopter] Crash in Nepal kills 4",
+  "context": "A helicopter carrying heavy equipment for a hydro‑project crashed in Dolakha district, Nepal, killing all four on board.",
+  "take": "Helicopter accidents remain a grim reminder of rugged terrain challenges.",
+  "sources": "NDTV, Samakalika Malayalam",
+  "caption": "A helicopter carrying heavy equipment for a hydro project crashed in Nepal's Dolakha district, killing all four on board.\n\nThe accident highlights the risks of aerial transport in mountainous regions, especially for infrastructure projects.\n\nDid you know how often such incidents occur in the Himalayas?\nSources: NDTV, Samakalika Malayalam\n#trendwala #nepal #helicopter #crash #disaster #news #world #hydroproject #safety #mountains #breaking",
+  "image_prompt": "A mountainous crash site in Nepal with twisted helicopter wreckage on a snow‑dusted slope, distant rescue workers in bright jackets as silhouettes, early morning light, natural lighting, shallow depth of field, no recognizable faces or logos, main wreckage centered in upper‑middle of frame",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the Himalayas – a helicopter on a hydro‑project run crashed in Nepal’s Dolakha district, killing four crew members. The wreckage was found scattered on the slopes. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Four people killed in the crash",
+    "outlets": [
+     "NDTV",
+     "Samakalika Malayalam"
+    ]
+   },
+   {
+    "fact": "Helicopter was carrying heavy equipment for a hydro project",
+    "outlets": [
+     "NDTV",
+     "Samakalika Malayalam"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261227-1315-78e649.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The voiceover claims the wreckage was found scattered on the slopes, but the evidence only mentions it was found in a fully burnt condition, with no mention of the location of the wreckage.",
+   "The voiceover refers to the victims as 'crew members', but the evidence only mentions there were four people on board, without specifying their roles.",
+   "The post does not mention the cause of the crash, which according to the evidence, was due to the helicopter hitting a rope way cable and losing control.",
+   "The 'take' is an opinion and does not state a false fact, but the evidence does provide some context about the frequency of aviation accidents in Nepal, which could be added for more insight."
+  ],
+  "by": "cloudflare"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "NDTV",
+   "title": "All 4 On Board Killed After Nepal Chopper Carrying Heavy Equipment Crashes",
+   "published": "Sun, 27 Dec 2026 07:02:20 GMT",
+   "snippet": "All 4 On Board Killed After Nepal Chopper Carrying Heavy Equipment Crashes NDTV"
+  },
+  {
+   "source": "സമകാലിക മലയാളം",
+   "title": "നേപ്പാളില്‍ ഹെലികോപ്റ്റര്‍ തകര്‍ന്ന് നാലുമരണം",
+   "published": "Sat, 26 Dec 2026 23:36:00 GMT",
+   "snippet": "കാഠ്മണ്ഡു: നേപ്പാളില്‍ ഹെലികോപ്റ്റര്‍ തകര്‍ന്ന് നാല് മരണം. ദോലഖ ജില്ലയില്‍ ഇന്ന് രാവിലെ 10.15 ഓടെയാണ് അപകടം ഉണ്ടായത്. സിപ്രിങ് ജലവൈദ്യുത പദ്ധതിക്കായി ഉപകരണങ്ങള് ...",
+   "url": "https://www.samakalikamalayalam.com/news/kerala/all-4-on-board-killed-after-nepal-chopper-carrying-heavy-equipment-crashes",
+   "article": "കാഠ്മണ്ഡു: നേപ്പാളില് ഹെലികോപ്റ്റര് തകര്ന്ന് നാല് മരണം. ദോലഖ ജില്ലയില് ഇന്ന് രാവിലെ 10.15 ഓടെയാണ് അപകടം ഉണ്ടായത്. സിപ്രിങ് ജലവൈദ്യുത പദ്ധതിക്കായി ഉപകരണങ്ങള് കൊണ്ടുപോകുന്നതിനിടെയാണ് ഹെലികോപ്റ്റര് തകര്ന്നത്.\nഹെലികോപ്റ്ററില് നാല് പേരായിരുന്നു ഉണ്ടായിരുന്നതെന്നാണ് പ്രാഥമിക വിവരം. പൂര്ണ്ണമായും കത്തിനശിച്ച നിലയില് കണ്ടെത്തിയ ഹെലികോപ്റ്ററിന്റെ അവശിഷ്ടങ്ങള്ക്കിടയില് നിന്ന് നാല് പേരുടെയും മൃതദേഹങ്ങള് കണ്ടെടുത്തതായി പൊലീസ് അറിയിച്ചു.\nറോപ് വേയിലെ കേബിളില് തട്ടി നിയന്ത്രണം നഷ്ടമായതാണ് അപകടത്തിന് കാരണമായതെന്നാണ് റിപ്പോര്ട്ടുകള്. സമീപ വര്ഷങ്ങളായി നേപ്പാള് വിമാന അപകടങ്ങള് പതിവാണ്. 2025ലെ വ്യോമയാന സുരക്ഷാ റിപ്പോര്ട്ട് പ്രകാരം, 2015-നും 2024-നും ഇടയില് ആകെ 25 വ്യോമാപകടങ്ങളാണ് ഉണ്ടായത്. ഇതില് 14 എണ്ണവും ഹെലികോപ്റ്റര് അപകടങ്ങളായിരുന്നു.\nSubscribe to our Newsletter to stay connected with the world around you\nFollow Samakalika Malayalam channel on WhatsApp\nDownload the Samakalika Malayalam App to follow the latest news updates"
+  },
+  {
+   "source": "India TV News",
+   "title": "Jaipur: Four killed after roadways bus crashes into car, triggers fire near transformer",
+   "published": "Fri, 25 Dec 2026 18:10:00 GMT",
+   "snippet": "Four people, including a woman and a child, were killed after a roadways bus collided with a car and an electricity transformer in Chomu, Jaipur. The collision triggered a massive fire, while several ...",
+   "url": "https://www.indiatvnews.com/rajasthan/jaipur-four-killed-after-roadways-bus-crashes-into-car-triggers-fire-near-transformer-2026-12-26-1062890"
+  },
+  {
+   "source": "Moneycontrol",
+   "title": "Jaipur: 4 killed as speeding Roadways bus collides with car, hits electricity pole",
+   "published": "Fri, 25 Dec 2026 17:30:00 GMT",
+   "snippet": "Four people were killed and several others injured after a speeding Rajasthan Roadways contract bus crashed into multiple vehicles and an electricity pole on National Highway-52 near the Morija ...",
+   "url": "https://www.moneycontrol.com/city/jaipur-4-killed-as-speeding-roadways-bus-collides-with-car-hits-electricity-pole-article-14111495.html"
+  },
+  {
+   "source": "Republic World",
+   "title": "Jaipur Fatal Crash: 4 Dead After Roadways Bus Rams Into Pole On NH-52, Bursts Into Flames",
+   "published": "Fri, 25 Dec 2026 17:26:00 GMT",
+   "snippet": "At least 4 people died after a speeding contractual Roadways bus from Churu to Jaipur hit vehicles and rammed into an electricity pole near Morija culvert on NH-52 in Chomu, triggering a fire, the ...",
+   "url": "https://www.republicworld.com/india/jaipur-fatal-crash-4-dead-after-roadways-bus-rams-into-pole-on-nh-52-bursts-into-flames-2026-12-26-144105",
+   "article": "Jaipur Fatal Crash: 4 Dead After Roadways Bus Rams Into Pole On NH-52, Bursts Into Flames\nAt least 4 people died after a speeding contractual Roadways bus from Churu to Jaipur hit vehicles and rammed into an electricity pole near Morija culvert on NH-52 in Chomu, triggering a fire, the officials said.\n- India News\n- 3 min read\nJaipur: At least 4 people lost their lives after a speeding roadway bus was involved in a series of collisions and caught fire near Morija culvert on National Highway-52 in Jaipur's Chomu. The officials stated that the bus, which was operating on a contractual basis, was travelling from Churu to Jaipur with around 45 passengers on board when the accident took place.\nAccording to officials, the vehicle first struck another vehicle, then hit a parked car and an electricity pole, following which a fire broke out.\nJaipur Rural Superintendent of Police (SP) Hanuman Prasad Meena provided details of how the accident occurred. He stated that the first collision occurred around 200 metres before Morija culvert, when the bus hit a vehicle and injured the 3 occupants.\nThe bus then moved ahead and rammed into a parked car near a hotel. At least 3 pilgrims were inside the car at the time. After hitting the car, the bus also struck an electricity pole.\nAdvertisement\nA fire was triggered following the collisions and all three people travelling in the parked car allegedly died due to the fire.\nSP Meena stated, “A contractual Roadways bus coming from Churu to Jaipur wit"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Four people killed in the crash",
+   "outlets": [
+    "NDTV",
+    "Samakalika Malayalam"
+   ]
+  },
+  {
+   "fact": "Helicopter was carrying heavy equipment for a hydro project",
+   "outlets": [
+    "NDTV",
+    "Samakalika Malayalam"
+   ]
+  }
+ ],
+ "created": "2026-12-27T13:15:56.982511+05:30"
+}
