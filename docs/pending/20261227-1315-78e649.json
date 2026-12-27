@@ -19,13 +19,13 @@
   "sticker_value": "4 dead",
   "headline": "[Helicopter] Crash in Nepal kills 4",
   "context": "A helicopter carrying heavy equipment for a hydro‑project crashed in Dolakha district, Nepal, killing all four on board.",
-  "take": "Helicopter accidents remain a grim reminder of rugged terrain challenges.",
+  "take": "Helicopter accidents are common in Nepal; 14 of 25 recent aviation incidents involved them.",
   "sources": "NDTV, Samakalika Malayalam",
   "caption": "A helicopter carrying heavy equipment for a hydro project crashed in Nepal's Dolakha district, killing all four on board.\n\nThe accident highlights the risks of aerial transport in mountainous regions, especially for infrastructure projects.\n\nDid you know how often such incidents occur in the Himalayas?\nSources: NDTV, Samakalika Malayalam\n#trendwala #nepal #helicopter #crash #disaster #news #world #hydroproject #safety #mountains #breaking",
   "image_prompt": "A mountainous crash site in Nepal with twisted helicopter wreckage on a snow‑dusted slope, distant rescue workers in bright jackets as silhouettes, early morning light, natural lighting, shallow depth of field, no recognizable faces or logos, main wreckage centered in upper‑middle of frame",
   "focus_y": 0.4,
   "mood": "news",
-  "voiceover": "Big news from the Himalayas – a helicopter on a hydro‑project run crashed in Nepal’s Dolakha district, killing four crew members. The wreckage was found scattered on the slopes. Follow Trendwala for more.",
+  "voiceover": "Big news from the Himalayas – a helicopter on a hydro‑project run crashed in Nepal’s Dolakha district, killing four people. The wreckage was found in a fully burnt condition after the aircraft hit a rope‑way cable and lost control. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
@@ -50,16 +50,11 @@
  "reel": "docs/reels/20261227-1315-78e649.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The voiceover claims the wreckage was found scattered on the slopes, but the evidence only mentions it was found in a fully burnt condition, with no mention of the location of the wreckage.",
-   "The voiceover refers to the victims as 'crew members', but the evidence only mentions there were four people on board, without specifying their roles.",
-   "The post does not mention the cause of the crash, which according to the evidence, was due to the helicopter hitting a rope way cable and losing control.",
-   "The 'take' is an opinion and does not state a false fact, but the evidence does provide some context about the frequency of aviation accidents in Nepal, which could be added for more insight."
-  ],
-  "by": "cloudflare"
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "NDTV",
