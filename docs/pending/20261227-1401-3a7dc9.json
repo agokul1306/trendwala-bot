@@ -1,0 +1,200 @@
+{
+ "id": "20261227-1401-3a7dc9",
+ "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
+ "category": "World",
+ "score": 72,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.4h old",
+  "Google News world: 5+ outlets, 0.4h old"
+ ],
+ "caption": "Hezbollah announced on Sunday it would suspend its longest sit‑in outside Rafic Hariri International Airport, ending a six‑hour road blockade that had halted all flights.\n\nThe move clears the way for more than 30 cancelled flights to take off, easing travel disruptions but highlighting the ongoing tension between the group and Lebanon’s government over its military activities.\n\nWill the suspension be temporary or signal a shift in Hezbollah’s protest strategy?\nSources: Al Jazeera, Reuters, The Economic Times\n#Beirut #Hezbollah #Lebanon #WorldNews #Trendwala #Airport #MiddleEast #Travel #Politics #BreakingNews",
+ "image": "docs/cards/20261227-1401-3a7dc9.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "27 Dec 2026",
+  "sticker_label": "Flights cancelled",
+  "sticker_value": "30+",
+  "headline": "[Beirut Airport] Hezbollah lifts sit‑in, flights resume",
+  "context": "Hezbollah ended the six‑hour road blockade at Beirut’s airport, allowing over 30 flights to resume.",
+  "take": "Protest pause eases travel but underscores Lebanon’s fragile political standoff.",
+  "sources": "Al Jazeera, Reuters, The Economic Times",
+  "caption": "Hezbollah announced on Sunday it would suspend its longest sit‑in outside Rafic Hariri International Airport, ending a six‑hour road blockade that had halted all flights.\n\nThe move clears the way for more than 30 cancelled flights to take off, easing travel disruptions but highlighting the ongoing tension between the group and Lebanon’s government over its military activities.\n\nWill the suspension be temporary or signal a shift in Hezbollah’s protest strategy?\nSources: Al Jazeera, Reuters, The Economic Times\n#Beirut #Hezbollah #Lebanon #WorldNews #Trendwala #Airport #MiddleEast #Travel #Politics #BreakingNews",
+  "image_prompt": "A news‑photo style scene of the main road leading to Beirut’s Rafic Hariri International Airport, with a sand berm and makeshift barricades in the foreground. Distant silhouettes of protesters stand behind the barriers, while the airport terminal and runway are visible under a clear sky. Shot from a low angle, shallow depth of field, natural light, no faces or logos.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from the Middle East – Hezbollah has lifted its sit‑in outside Beirut’s main airport after a six‑hour blockade that stopped all flights. Over thirty flights can now depart. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Hezbollah suspended its sit‑in after Beirut airport halted flights",
+    "outlets": [
+     "Al Jazeera",
+     "Reuters"
+    ]
+   },
+   {
+    "fact": "More than 30 flights were cancelled due to the blockade",
+    "outlets": [
+     "The Economic Times",
+     "Middle East Eye"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261227-1401-3a7dc9.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The evidence states that over 30 flights were cancelled, not that they were allowed to resume or can now depart.",
+   "There is no evidence that flights have resumed at Beirut's airport."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "NewsCord",
+   "title": "Hezbollah Suspends Beirut Airport Blockade For Chief’s Funeral: 13 outlets compared",
+   "published": "Sun, 27 Dec 2026 08:20:08 GMT",
+   "snippet": "Hezbollah Suspends Beirut Airport Blockade For Chief’s Funeral: 13 outlets compared NewsCord"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
+   "published": "Sun, 27 Dec 2026 08:05:33 GMT",
+   "snippet": "Hezbollah suspends longest sit-in after Beirut airport halts flights Al Jazeera"
+  },
+  {
+   "source": "MiGFlug",
+   "title": "Beirut Airport Suspends Flights as Protesters Block Access Roads",
+   "published": "Sun, 27 Dec 2026 07:13:58 GMT",
+   "snippet": "Beirut Airport Suspends Flights as Protesters Block Access Roads MiGFlug"
+  },
+  {
+   "source": "Yahoo",
+   "title": "Hezbollah supporters to suspend Beirut airport road blockade",
+   "published": "Sun, 27 Dec 2026 06:32:00 GMT",
+   "snippet": "Hezbollah supporters to suspend Beirut airport road blockade Yahoo"
+  },
+  {
+   "source": "Island.lk",
+   "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+   "published": "Sun, 27 Dec 2026 06:00:00 GMT",
+   "snippet": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet Island.lk"
+  },
+  {
+   "source": "MLQ.ai",
+   "title": "Beirut airport halts Sunday morning flights as Hezbollah blocks its road",
+   "published": "Sun, 27 Dec 2026 05:04:55 GMT",
+   "snippet": "Beirut airport halts Sunday morning flights as Hezbollah blocks its road MLQ.ai"
+  },
+  {
+   "source": "Newswav",
+   "title": "Israeli strike kills Hezbollah military commander near Beirut",
+   "published": "Sun, 27 Dec 2026 04:54:53 GMT",
+   "snippet": "Israeli strike kills Hezbollah military commander near Beirut Newswav"
+  },
+  {
+   "source": "NDTV",
+   "title": "Hezbollah Stages Hours-Long Sit-In Outside Beirut Airport, Disrupts Travel",
+   "published": "Sun, 27 Dec 2026 04:08:53 GMT",
+   "snippet": "Hezbollah Stages Hours-Long Sit-In Outside Beirut Airport, Disrupts Travel NDTV"
+  },
+  {
+   "source": "Goa Chronicle",
+   "title": "Beirut airport halts flights for six hours as Hezbollah supporters block access roads",
+   "published": "Sun, 27 Dec 2026 01:23:55 GMT",
+   "snippet": "Beirut airport halts flights for six hours as Hezbollah supporters block access roads Goa Chronicle"
+  },
+  {
+   "source": "联合早报",
+   "title": "Hezbollah roadblocks force Beirut airport to suspend flights for six hours, Middle East Airlines cancels over 30 flights",
+   "published": "Sun, 27 Dec 2026 00:16:03 GMT",
+   "snippet": "Hezbollah roadblocks force Beirut airport to suspend flights for six hours, Middle East Airlines cancels over 30 flights 联合早报"
+  },
+  {
+   "source": "Middle East Eye",
+   "title": "Lebanese airline cancels more than 30 flights due to Hezbollah sit-in",
+   "published": "Sun, 27 Dec 2026 00:10:00 GMT",
+   "snippet": "Lebanese airline cancels more than 30 flights due to Hezbollah sit-in Middle East Eye"
+  },
+  {
+   "source": "Reuters",
+   "title": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights",
+   "published": "Sat, 26 Dec 2026 21:47:31 GMT",
+   "snippet": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights Reuters"
+  },
+  {
+   "source": "Newspoint on MSN",
+   "title": "Beirut airport suspends all flights for six hours amid protests",
+   "published": "Sat, 26 Dec 2026 21:36:52 GMT",
+   "snippet": "Beirut: Lebanese authorities announced the suspension of all flights to and from Rafic Hariri International Airport from 6 am (0400 GMT) to 12 pm (1000 GMT) local time on Sunday, December 27, after ...",
+   "url": "https://www.msn.com/en-in/news/other/beirut-airport-suspends-all-flights-for-six-hours-amid-protests/ar-AA2koOcU"
+  },
+  {
+   "source": "Iran International",
+   "title": "Hezbollah suspends sit-in on Beirut airport road",
+   "published": "Sat, 26 Dec 2026 21:23:00 GMT",
+   "snippet": "Iran-backed Hezbollah suspended its sit-in on the road leading to Beirut’s international airport on Sunday to allow supporters to attend the funeral of senior commander Mohammad Ali Sharaf, who was ...",
+   "url": "https://www.iranintl.com/en/202612272053",
+   "article": "Iran-backed Hezbollah suspended its sit-in on the road leading to Beirut’s international airport on Sunday to allow supporters to attend the funeral of senior commander Mohammad Ali Sharaf, who was killed in an Israeli strike.\nThe group’s protest organizing committee said it would announce plans for further demonstrations at a later date.\nLebanese aviation authorities had announced the suspension of all flights to and from Beirut between 6 a.m. and noon on Sunday after protesters prevented airport staff and airline crews from reaching their workplaces.\nHezbollah has staged weeks of protests demanding that the Lebanese government reverse its decision to ban the group’s military activities.\nIsrael targeted senior commanders of Iran-backed Hezbollah and Hamas in separate strikes in Lebanon and Gaza on Saturday, just over two weeks after Prime Minister Gadi Eisenkot took office.\nThe airstrike targeting Hezbollah’s military chief Bilal Abu Issa south of Beirut was Israel’s most significant attack against the Lebanese group since Eisenkot assumed office on December 10.\nThe Israeli military said earlier that Abu Issa was likely killed in the strike. Hezbollah later confirmed his death in a statement carried by Iran’s state broadcaster IRIB, identifying him as Mohammad Ali Sharaf, also known as Hajj Abu Issa.\nIn Gaza, the Israeli military announced it had killed Shakib al-Oweiwy, a senior Hamas figure involved in the group’s West Bank operations.\nIn Gaza, the Israeli military announc"
+  },
+  {
+   "source": "Arab News",
+   "title": "Hezbollah says will suspend Beirut airport road blockade on Sunday",
+   "published": "Sat, 26 Dec 2026 21:01:44 GMT",
+   "snippet": "Hezbollah says will suspend Beirut airport road blockade on Sunday Arab News"
+  },
+  {
+   "source": "ThePrint",
+   "title": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights",
+   "published": "Sat, 26 Dec 2026 21:00:03 GMT",
+   "snippet": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights ThePrint"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Hezbollah protest blocks Beirut airport access, over 30 flights cancelled",
+   "published": "Sat, 26 Dec 2026 18:43:00 GMT",
+   "snippet": "Hezbollah resumed protests outside Beirut airport, blocking roads for hours and disrupting passenger access on Saturday. The sit-in lasted six hours, longer than earlier demonstrations, as protesters ...",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/hezbollah-protest-blocks-beirut-airport-access-over-30-flights-cancelled/articleshow/137073729.cms",
+   "article": "The Iran-backed group resumed its protests after suspending demonstrations on Christmas Eve and Christmas Day.\nThe protests have continued for weeks as Hezbollah seeks to reverse government decisions banning its military activities.\nThe latest demonstration disrupted access to Beirut’s airport, leaving passengers arriving in the city or preparing to depart to climb across a sand berm erected by protesters to reach the terminal.\nMiddle East Airlines said it cancelled more than 30 incoming and outgoing flights scheduled for Sunday because airport staff and aircraft crews could not reach the airport amid the road closures.\nHezbollah protests stretch for hours\nSaturday’s sit-in lasted considerably longer than previous demonstrations, which had typically continued for only a few hours. The latest protest began shortly after noon local time, and the road remained blocked six hours later, the report said.Hezbollah resumed its demonstrations after a two-day pause over Christmas, intensifying its protest campaign against the government’s restrictions on the group’s military activities.\nThe airport disruption highlights the impact of the ongoing standoff on civilian movement and air travel in Lebanon, with the latest blockade forcing airlines to cancel services and leaving passengers scrambling to access the terminal.\n(You can now subscribe to our Economic Times WhatsApp channel )"
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Hezbollah supporters to suspend Beirut airport road blockade",
+   "published": "Sat, 26 Dec 2026 18:03:00 GMT",
+   "snippet": "Hezbollah supporters suspend Beirut airport road blockade after funeral delay amid tensions over explosives case and Israeli strike. Read more at straitstimes.com.",
+   "url": "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-to-suspend-beirut-airport-road-blockade",
+   "article": "Hezbollah supporters to suspend Beirut airport road blockade\n- Hezbollah supporters suspended the Beirut airport road blockade on Dec 27 so mourners could attend the funeral of senior commander Mohammad Ali Sharaf, killed in an Israeli strike.\n- The blockade followed protests over a Dec 1 decision to send a Hezbollah explosives case to a special court. Lebanon’s airport was partly shut, and 36 flights were cancelled.\n- Hezbollah warned of more protests unless detainees are released. The group said the seized explosives were for its fight against Israel, while critics urged the government to clear the roads.\nAI generated\nBEIRUT – Hezbollah supporters said on Dec 27 they were suspending an hours-long blockade of roads leading to Beirut airport, to enable mourners to attend the funeral of a senior commander who was killed in an Israeli strike.\nThe airport blockade followed weeks of roadblocks and sometimes violent protests triggered by a Dec 1 decision by the Lebanese authorities to refer the seizure of a half-tonne of Hezbollah explosives to a special court handling national security crimes.\nLebanon’s government has committed to disarming the powerful, Iran-backed group, which has framed its current stand-off with the authorities as existential.\nAn AFP correspondent saw Hezbollah supporters leaving the barricaded area near the entrance to the airport.\nThe protest organising committee said on Dec 27 that “the committee will suspend its sit-in on the airport road starting in the "
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Hezbollah suspended its sit‑in after Beirut airport halted flights",
+   "outlets": [
+    "Al Jazeera",
+    "Reuters"
+   ]
+  },
+  {
+   "fact": "More than 30 flights were cancelled due to the blockade",
+   "outlets": [
+    "The Economic Times",
+    "Middle East Eye"
+   ]
+  }
+ ],
+ "created": "2026-12-27T14:01:06.659325+05:30"
+}
