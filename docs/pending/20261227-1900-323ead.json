@@ -1,0 +1,192 @@
+{
+ "id": "20261227-1900-323ead",
+ "title": "Vijay Hazare Trophy: Uday Saharan slams 18 sixes in 107-ball 196",
+ "category": "Sports",
+ "score": 136,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News sports: 5+ outlets, 0.7h old"
+ ],
+ "caption": "Uday Saharan, Punjab’s captain, blasted 196 runs off 107 balls, smashing a record 18 sixes in the Vijay Hazare Trophy match against Goa.\nThe innings set a new benchmark for power hitting in Indian domestic cricket, showing why his ₹6.4 crore IPL deal is justified.\nCould this be the start of more six‑festivals in List A cricket?\nSources: WION, Cricbuzz, NDTV Sports\n#trendwala #cricket #vijayhazaretrophy #UdaySaharan #record #sixes #sports #india #LSG #Punjab",
+ "image": "docs/cards/20261227-1900-323ead.png",
+ "card": {
+  "category": "Sports",
+  "sensitive": false,
+  "date": "27 Dec 2026",
+  "sticker_label": "Sixes record",
+  "sticker_value": "18",
+  "headline": "[Sixes record] Uday Saharan blasts 196 with 18 sixes",
+  "context": "Punjab captain Uday Saharan smashed 196 runs off 107 balls, hitting 18 sixes – a Vijay Hazare Trophy record.",
+  "take": "A six a minute – the new benchmark for List A power hitting.",
+  "sources": "WION, Cricbuzz, NDTV Sports",
+  "caption": "Uday Saharan, Punjab’s captain, blasted 196 runs off 107 balls, smashing a record 18 sixes in the Vijay Hazare Trophy match against Goa.\nThe innings set a new benchmark for power hitting in Indian domestic cricket, showing why his ₹6.4 crore IPL deal is justified.\nCould this be the start of more six‑festivals in List A cricket?\nSources: WION, Cricbuzz, NDTV Sports\n#trendwala #cricket #vijayhazaretrophy #UdaySaharan #record #sixes #sports #india #LSG #Punjab",
+  "image_prompt": "A night-time cricket stadium under floodlights, the pitch in the upper‑middle of the frame, distant silhouettes of players on the field, no faces visible, shallow depth of field, 35mm look.",
+  "focus_y": 0.4,
+  "mood": "energetic",
+  "voiceover": "Big news from the cricket field – Punjab captain Uday Saharan just smashed 196 runs off just 107 balls, hitting an unprecedented eighteen sixes in the Vijay Hazare Trophy. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Uday Saharan scored 196 runs off 107 balls",
+    "outlets": [
+     "WION",
+     "Cricbuzz"
+    ]
+   },
+   {
+    "fact": "He hit 18 sixes, a Vijay Hazare Trophy record",
+    "outlets": [
+     "WION",
+     "NDTV Sports"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261227-1900-323ead.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "WION",
+   "title": "Uday Saharan sets Vijay Hazare Trophy record for most sixes in an innings",
+   "published": "Sun, 27 Dec 2026 12:52:00 GMT",
+   "snippet": "Uday Saharan sets Vijay Hazare Trophy record for most sixes in an innings WION"
+  },
+  {
+   "source": "Cricbuzz",
+   "title": "Vijay Hazare Trophy: Uday Saharan slams 18 sixes in 107-ball 196",
+   "published": "Sun, 27 Dec 2026 12:49:16 GMT",
+   "snippet": "Vijay Hazare Trophy: Uday Saharan slams 18 sixes in 107-ball 196 Cricbuzz"
+  },
+  {
+   "source": "Gujarat Samachar",
+   "title": "18 Sixes, 7 Fours, 196 Runs: How LSG’s ₹6.40 Crore Recruit…",
+   "published": "Sun, 27 Dec 2026 12:36:36 GMT",
+   "snippet": "18 Sixes, 7 Fours, 196 Runs: How LSG’s ₹6.40 Crore Recruit… Gujarat Samachar"
+  },
+  {
+   "source": "NDTV Sports",
+   "title": "Lucknow Super Giants' Rs 6.40 Crore Star Scores 196 In Vijay Hazare Trophy, Breaks Most Sixes' Record",
+   "published": "Sun, 27 Dec 2026 12:20:44 GMT",
+   "snippet": "Lucknow Super Giants' Rs 6.40 Crore Star Scores 196 In Vijay Hazare Trophy, Breaks Most Sixes' Record NDTV Sports"
+  },
+  {
+   "source": "News9live",
+   "title": "LSG’s new IPL recruit Uday Saharan creates history in Vijay Hazare Trophy with fiery 196-run knock",
+   "published": "Sun, 27 Dec 2026 12:02:30 GMT",
+   "snippet": "LSG’s new IPL recruit Uday Saharan creates history in Vijay Hazare Trophy with fiery 196-run knock News9live"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Uday Saharan smashes most sixes in a Vijay Hazare Trophy innings; Karnataka's Nikin Jose slams five tons in six matches | Cricket",
+   "published": "Sun, 27 Dec 2026 11:43:00 GMT",
+   "snippet": "Uday Saharan smashes most sixes in a Vijay Hazare Trophy innings; Karnataka's Nikin Jose slams five tons in six matches | Cricket Hindustan Times"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "Uday Saharan Smashes 196, Sets New Sixes Record In Vijay Hazare Trophy",
+   "published": "Sun, 27 Dec 2026 11:38:46 GMT",
+   "snippet": "Uday Saharan Smashes 196, Sets New Sixes Record In Vijay Hazare Trophy Rediff.com"
+  },
+  {
+   "source": "Telangana Today",
+   "title": "Uday Saharan hits record 18 sixes in 196-run Vijay Hazare Trophy knock",
+   "published": "Sun, 27 Dec 2026 10:47:14 GMT",
+   "snippet": "Uday Saharan hits record 18 sixes in 196-run Vijay Hazare Trophy knock Telangana Today"
+  },
+  {
+   "source": "The Times of India",
+   "title": "18 sixes, 196 runs! LSG's new IPL recruit Uday Saharan creates Vijay Hazare Trophy history",
+   "published": "Sun, 27 Dec 2026 10:28:00 GMT",
+   "snippet": "18 sixes, 196 runs! LSG's new IPL recruit Uday Saharan creates Vijay Hazare Trophy history The Times of India"
+  },
+  {
+   "source": "Livemint",
+   "title": "18 sixes in 107-ball 196! LSG's ₹6.4 cr buy Uday Saharan enters VHT record books despite missing on double hundred",
+   "published": "Sun, 27 Dec 2026 10:23:11 GMT",
+   "snippet": "18 sixes in 107-ball 196! LSG's ₹6.4 cr buy Uday Saharan enters VHT record books despite missing on double hundred Livemint"
+  },
+  {
+   "source": "Goa Chronicle",
+   "title": "Punjab captain Uday Saharan hits record 18 sixes in 196 against Goa in Vijay Hazare Trophy",
+   "published": "Sun, 27 Dec 2026 10:21:01 GMT",
+   "snippet": "Punjab captain Uday Saharan hits record 18 sixes in 196 against Goa in Vijay Hazare Trophy Goa Chronicle"
+  },
+  {
+   "source": "NewsBytes",
+   "title": "Uday Saharan sets VHT records with 18 sixes versus Goa",
+   "published": "Sun, 27 Dec 2026 09:43:33 GMT",
+   "snippet": "Uday Saharan sets VHT records with 18 sixes versus Goa NewsBytes"
+  },
+  {
+   "source": "Times Now",
+   "title": "Uday Saharan Goes On A Six-Hitting Rampage, Creates Vijay Hazare Trophy History",
+   "published": "Sun, 27 Dec 2026 09:33:02 GMT",
+   "snippet": "Uday Saharan Goes On A Six-Hitting Rampage, Creates Vijay Hazare Trophy History Times Now"
+  },
+  {
+   "source": "News18",
+   "title": "Uday Saharan Breaks Record For Most Sixes In A Vijay Hazare Trophy Match, Scores 196 From 107 Balls",
+   "published": "Sun, 27 Dec 2026 08:11:57 GMT",
+   "snippet": "Uday Saharan Breaks Record For Most Sixes In A Vijay Hazare Trophy Match, Scores 196 From 107 Balls News18"
+  },
+  {
+   "source": "Sportstar",
+   "title": "Punjab captain Uday Saharan hits record-breaking 18 sixes in a Vijay Hazare Trophy match",
+   "published": "Sun, 27 Dec 2026 07:22:07 GMT",
+   "snippet": "Punjab captain Uday Saharan hits record-breaking 18 sixes in a Vijay Hazare Trophy match Sportstar"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "Uday Saharan smashes most sixes in a Vijay Hazare Trophy innings; Karnataka's Nikin Jose slams five tons in six matches",
+   "published": "Sun, 27 Dec 2026 03:43:00 GMT",
+   "snippet": "Uday Saharan hammered 196 off 107 balls against Goa. Here's all you need to know.",
+   "url": "https://www.msn.com/en-us/news/other/uday-saharan-smashes-most-sixes-in-a-vijay-hazare-trophy-innings-karnatakas-nikin-jose-slams-five-tons-in-six-matches/ar-AA2kpkcP"
+  },
+  {
+   "source": "Mint on MSN",
+   "title": "18 sixes in 107-ball 196! LSG's ₹6.4 cr buy Uday Saharan enters VHT record books despite missing on double hundred",
+   "published": "Sun, 27 Dec 2026 02:23:11 GMT",
+   "snippet": "Uday Saharan attracted significant attention at the IPL 2027, securing a major deal worth ₹6.4 crore with Lucknow Super Giants. The Punjab captain is currently the top scorer in the Vijay Hazare ...",
+   "url": "https://www.msn.com/en-in/sports/cricket/18-sixes-in-107-ball-196-lsg-s-6-4-cr-buy-uday-saharan-enters-vht-record-books-despite-missing-on-double-hundred/ar-AA2kp4O2"
+  },
+  {
+   "source": "Times Now on MSN",
+   "title": "Uday Saharan goes on a six-hitting rampage, creates Vijay Hazare Trophy history",
+   "published": "Sun, 27 Dec 2026 01:33:02 GMT",
+   "snippet": "Punjab's captain Uday Saharan made headlines by scoring an impressive 196 runs off 107 balls against Goa in the Vijay Hazare Trophy, leading his team to a total of 410/6. His innings included a record ...",
+   "url": "https://www.msn.com/en-in/sports/general/uday-saharan-goes-on-a-six-hitting-rampage-creates-vijay-hazare-trophy-history/ar-AA2kpjoj"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Uday Saharan scored 196 runs off 107 balls",
+   "outlets": [
+    "WION",
+    "Cricbuzz"
+   ]
+  },
+  {
+   "fact": "He hit 18 sixes, a Vijay Hazare Trophy record",
+   "outlets": [
+    "WION",
+    "NDTV Sports"
+   ]
+  }
+ ],
+ "created": "2026-12-27T19:00:52.624365+05:30"
+}
