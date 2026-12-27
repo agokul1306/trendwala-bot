@@ -1,12 +1,5 @@
 [
  {
-  "id": "20261220-1115-d76f83",
-  "title": "US Blames Russian Spy Agency For Serbia Factory Blast That Killed 16: Report",
-  "query": "report blast killed blames factory agency",
-  "created": "2026-12-20T11:15:44.706040+05:30",
-  "category": "World"
- },
- {
   "id": "20261220-1200-2eb68a",
   "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
   "query": "protest prime israel minister eisenkot office",
@@ -593,5 +586,12 @@
   "query": "general elect eps council secretary aiadmk",
   "category": "Tamil Nadu",
   "created": "2026-12-27T09:00:55.386537+05:30"
+ },
+ {
+  "id": "20261227-1115-961eb1",
+  "title": "Hezbollah chief killed after Israeli strike near Beirut in Lebanon, militant group says",
+  "query": "chief militant hezbollah lebanon strike near",
+  "category": "World",
+  "created": "2026-12-27T11:15:50.241089+05:30"
  }
 ]

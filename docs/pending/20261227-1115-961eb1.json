@@ -1,0 +1,197 @@
+{
+ "id": "20261227-1115-961eb1",
+ "title": "Hezbollah chief killed after Israeli strike near Beirut in Lebanon, militant group says",
+ "category": "World",
+ "score": 72,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.9h old",
+  "Google News world: 5+ outlets, 0.9h old"
+ ],
+ "caption": "Hezbollah’s chief of staff Bilal Abu Issa was killed in an Israeli airstrike south of Beirut, officials said.\nThe hit escalates tensions and marks the closest Israeli strike to Lebanon’s capital since the June ceasefire.\nWhat could this mean for the fragile peace in the region?\nSources: CBS News, Sky News, Business Standard\n#trendwala #Hezbollah #Israel #Lebanon #MiddleEast #BreakingNews #WorldNews #Geopolitics #NewsUpdate #Asia #Conflict",
+ "image": "docs/cards/20261227-1115-961eb1.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "27 Dec 2026",
+  "sticker_label": "Hezbollah loss",
+  "sticker_value": "1",
+  "headline": "[Hezbollah chief] killed in Israeli strike near Beirut",
+  "context": "Israel said it hit Hezbollah chief of staff Bilal Abu Issa south of Beirut; Hezbollah confirmed his death.",
+  "take": "The strike is the deepest Israeli incursion into Lebanon since the June ceasefire.",
+  "sources": "CBS News, Sky News, Business Standard",
+  "caption": "Hezbollah’s chief of staff Bilal Abu Issa was killed in an Israeli airstrike south of Beirut, officials said.\nThe hit escalates tensions and marks the closest Israeli strike to Lebanon’s capital since the June ceasefire.\nWhat could this mean for the fragile peace in the region?\nSources: CBS News, Sky News, Business Standard\n#trendwala #Hezbollah #Israel #Lebanon #MiddleEast #BreakingNews #WorldNews #Geopolitics #NewsUpdate #Asia #Conflict",
+  "image_prompt": "A dusk scene of a low‑rise apartment block in the Dohet al Hoss area south of Beirut, smoke rising from a recent strike, distant silhouettes of rescue workers, natural light, shallow depth of field, the building centered in the upper‑middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from the Middle East. Israel says it struck Hezbollah chief of staff Bilal Abu Issa south of Beirut early today. Hezbollah confirms he’s dead. This is the closest strike to the capital since the June ceasefire. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Hezbollah chief of staff Bilal Abu Issa killed",
+    "outlets": [
+     "CBS News",
+     "Sky News"
+    ]
+   },
+   {
+    "fact": "Strike occurred south of Beirut",
+    "outlets": [
+     "NewsCord",
+     "The Independent"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261227-1115-961eb1.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The take claims the strike was an 'incursion' into Lebanon, which is unsupported; evidence describes it as an airstrike and the closest strike to the capital since the June ceasefire."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "CBS News",
+   "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
+   "published": "Sun, 27 Dec 2026 04:50:12 GMT",
+   "snippet": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut CBS News"
+  },
+  {
+   "source": "Sky News",
+   "title": "Hezbollah chief killed after Israeli strike near Beirut in Lebanon, militant group says",
+   "published": "Sun, 27 Dec 2026 04:49:58 GMT",
+   "snippet": "Hezbollah chief killed after Israeli strike near Beirut in Lebanon, militant group says Sky News"
+  },
+  {
+   "source": "Radio Royal",
+   "title": "Israeli PM warns against 'dangerous incitement' as at least 74 injured in protests",
+   "published": "Sun, 27 Dec 2026 04:28:52 GMT",
+   "snippet": "Israeli PM warns against 'dangerous incitement' as at least 74 injured in protests Radio Royal"
+  },
+  {
+   "source": "NewsCord",
+   "title": "IDF targets Hezbollah military chief in major strike near Beirut",
+   "published": "Sun, 27 Dec 2026 04:27:36 GMT",
+   "snippet": "IDF targets Hezbollah military chief in major strike near Beirut NewsCord"
+  },
+  {
+   "source": "The Independent",
+   "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
+   "published": "Sun, 27 Dec 2026 04:14:00 GMT",
+   "snippet": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon The Independent"
+  },
+  {
+   "source": "Business Standard",
+   "title": "Israel strikes Hezbollah leader near Beirut amid rising tensions in Lebanon",
+   "published": "Sun, 27 Dec 2026 03:01:11 GMT",
+   "snippet": "Israel strikes Hezbollah leader near Beirut amid rising tensions in Lebanon Business Standard"
+  },
+  {
+   "source": "Gulf News",
+   "title": "Israel strikes Hezbollah chief of staff near Beirut in latest attack",
+   "published": "Sun, 27 Dec 2026 02:53:29 GMT",
+   "snippet": "Israel strikes Hezbollah chief of staff near Beirut in latest attack Gulf News"
+  },
+  {
+   "source": "Fox News",
+   "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+   "published": "Sun, 27 Dec 2026 02:42:33 GMT",
+   "snippet": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut Fox News"
+  },
+  {
+   "source": "Facebook",
+   "title": "DW News. . Despite an ongoing ceasefire, Israel has launched its closest strike to Lebanon’s capital in months. The Israeli military says it targeted Hezbollah chief of staff Bilal Abu Issa. The attack comes amid growing unrest in Lebanon as tensions between Hezbollah and the government escalate. #dwnews",
+   "published": "Sun, 27 Dec 2026 01:06:56 GMT",
+   "snippet": "DW News. . Despite an ongoing ceasefire, Israel has launched its closest strike to Lebanon’s capital in months. The Israeli military says it targeted Hezbollah chief of staff Bilal Abu Issa. The attack comes amid growing unrest in Lebanon as tensions between Hezbollah and the government escalate. #dwnews Facebook"
+  },
+  {
+   "source": "WCIV",
+   "title": "Israel strikes Hezbollah commander near Beirut in closest attack since June ceasefire",
+   "published": "Sun, 27 Dec 2026 00:17:59 GMT",
+   "snippet": "Israel strikes Hezbollah commander near Beirut in closest attack since June ceasefire WCIV"
+  },
+  {
+   "source": "The New York Times",
+   "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+   "published": "Sat, 26 Dec 2026 22:26:50 GMT",
+   "snippet": "Israel Targets Senior Hezbollah Leader in Lebanon The New York Times"
+  },
+  {
+   "source": "CNN",
+   "title": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
+   "published": "Sat, 26 Dec 2026 21:38:24 GMT",
+   "snippet": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June CNN"
+  },
+  {
+   "source": "KOAM News Now",
+   "title": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
+   "published": "Sat, 26 Dec 2026 21:38:24 GMT",
+   "snippet": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June KOAM News Now"
+  },
+  {
+   "source": "CNN on MSN",
+   "title": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
+   "published": "Sat, 26 Dec 2026 21:27:42 GMT",
+   "snippet": "Hezbollah military commander Bilal Abu Issa was killed in an Israeli strike south of Beirut, Lebanon, on Saturday.",
+   "url": "https://www.msn.com/en-us/news/other/israel-says-it-targeted-hezbollah-military-chief-in-first-strike-near-beirut-since-june/ar-AA2knGxt"
+  },
+  {
+   "source": "Sky News on MSN",
+   "title": "Israel says it 'struck' Hezbollah chief at 'hideout' near Beirut",
+   "published": "Sat, 26 Dec 2026 21:27:00 GMT",
+   "snippet": "Hezbollah's chief of staff has been \"struck\" at a \"hideout\" in an airstrike south of Beirut, Israel's military has said.",
+   "url": "https://www.msn.com/en-gb/news/other/israel-says-it-struck-hezbollah-chief-at-hideout-near-beirut/ar-AA2koDj1"
+  },
+  {
+   "source": "thehawk",
+   "title": "Israel Strikes Hezbollah Chief of Staff Bilal Abu Issa Near Beirut; Military Says He Was Likely Killed",
+   "published": "Sat, 26 Dec 2026 20:58:00 GMT",
+   "snippet": "Israel strikes Hezbollah Chief of Staff Bilal Abu Issa near Beirut; military says he was likely killed in the attack. Details here.",
+   "url": "https://www.thehawk.in/news/world/middle-east/israel-strikes-hezbollah-chief-of-staff-bilal-abu-issa-near-beirut-military-says-he-was-likely-killed"
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Israeli military kills Hezbollah commander, group says",
+   "published": "Sat, 26 Dec 2026 20:23:00 GMT",
+   "snippet": "Israeli military kills Hezbollah commander, group says The Straits Times"
+  },
+  {
+   "source": "radioroyal",
+   "title": "Hezbollah chief killed after Israeli strike near Beirut in Lebanon, militant group say",
+   "published": "Sat, 26 Dec 2026 20:23:00 GMT",
+   "snippet": "Hezbollah's chief of staff has been killed in an Israeli airstrike south of Beirut, the militant group said. It marks the first such strike by the new Israeli government, formed by Gadi Eisenkot ...",
+   "url": "https://www.radioroyal.org/news/world-news/hezbollah-chief-killed-after-israeli-strike-near-beirut-in-lebanon-militant-group-say/",
+   "article": "Hezbollah's chief of staff has been killed in an Israeli airstrike south of Beirut, the militant group has said.\nIt marks the first such strike by the new Israeli government, formed by Gadi Eisenkot earlier this month, deep into Lebanon.\nIn a statement at 6am (4am in the UK), Hezbollah said chief of staff Bilal Abu Issa was killed in the attack.\nAnnouncing the strike earlier, the Israel Defence Force (IDF) said it was not immediately clear whether the Hezbollah official was dead, but said \"his activities pose a direct threat to Israeli civilians\".\nCivil defence workers from the Hezbollah-affiliated Islamic Health Authority were searching for bodies at a low-rise apartment building in the Dohet al Hoss area following the strike.\nMohammad Shokor, who lives in another block in the same apartment complex as the targeted building, said: \"It was something terrifying. We came down and saw martyrs on the ground, martyrs in the building.\"\nHe said he had seen at least two bodies and that a woman was taken to the hospital.\nThe strike marks the closest strike to the capital since Israel and Lebanon agreed to a US-proposed ceasefire in June. Hezbollah did not agree to the ceasefire.\nIn the wake of its war with Hamas in 2023 and with Iran in February, Israel under Benjamin Netanyahu repeatedly struck sites in Lebanon, saying it was to target Hezbollah.\nSky's Data x Forensics team found in December 2025 that after a ceasefire was agreed in 2024, Israel had launched daily attacks on Lebanon."
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Hezbollah chief of staff Bilal Abu Issa killed",
+   "outlets": [
+    "CBS News",
+    "Sky News"
+   ]
+  },
+  {
+   "fact": "Strike occurred south of Beirut",
+   "outlets": [
+    "NewsCord",
+    "The Independent"
+   ]
+  }
+ ],
+ "created": "2026-12-27T11:15:50.241089+05:30"
+}
