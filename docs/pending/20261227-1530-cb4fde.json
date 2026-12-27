@@ -1,0 +1,225 @@
+{
+ "id": "20261227-1530-cb4fde",
+ "title": "'यॉर्कर' के बाद सियासी पिच पर मोहम्मद शमी? 2027 के लिए पश्चिमी यूपी में भाजपा-रालोद का बड़ा दांव!",
+ "category": "Tamil Nadu",
+ "score": 80,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google Trends 200+ searches",
+  "Google News tn_hindu: 1+ outlets, 4.8h old",
+  "Google News tn_politics: 1+ outlets, 3.1h old"
+ ],
+ "caption": "Mohammed Shami, the Indian fast‑bowling star, has entered politics by joining the Rashtriya Lok Dal in his native Amroha.\nThis move adds a high‑profile name to the RLD ahead of the 2027 Uttar Pradesh assembly elections, potentially reshaping local dynamics.\nWhat do you think his entry means for the upcoming polls?\nSources: The Hindu, Hindustan Times, The Economic Times\n#trendwala #politics #MohammedShami #RLD #UPElections #2027 #IndiaNews #Breaking #UP #Amroha #JayantChaudhary #PoliticalDebut #News #India",
+ "image": "docs/cards/20261227-1530-cb4fde.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "27 Dec 2026",
+  "sticker_label": "Political debut",
+  "sticker_value": "1",
+  "headline": "[Shami] joins RLD ahead of 2027 UP polls",
+  "context": "Cricketer Mohammed Shami officially joined the Rashtriya Lok Dal in Amroha, Uttar Pradesh, with party chief Jayant Chaudhary present.",
+  "take": "A fast bowler steps onto the political pitch; his constituency is still under wraps.",
+  "sources": "The Hindu, Hindustan Times, The Economic Times",
+  "caption": "Mohammed Shami, the Indian fast‑bowling star, has entered politics by joining the Rashtriya Lok Dal in his native Amroha.\nThis move adds a high‑profile name to the RLD ahead of the 2027 Uttar Pradesh assembly elections, potentially reshaping local dynamics.\nWhat do you think his entry means for the upcoming polls?\nSources: The Hindu, Hindustan Times, The Economic Times\n#trendwala #politics #MohammedShami #RLD #UPElections #2027 #IndiaNews #Breaking #UP #Amroha #JayantChaudhary #PoliticalDebut #News #India",
+  "image_prompt": "A dusk‑lit village road in Amroha with a modest gathering of people standing behind a simple wooden podium. Distant silhouettes of attendees are seen, with a few wearing traditional caps. The focus is on the podium area where a microphone stands, bathed in soft floodlight, no faces are clearly visible, no logos or flags.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Uttar Pradesh: cricketer Mohammed Shami has officially joined the Rashtriya Lok Dal today in his hometown Amroha, with party chief Jayant Chaudhary by his side. His constituency for the 2027 state elections is yet to be decided. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Mohammed Shami",
+   "point": "joined Rashtriya Lok Dal in Amroha with Jayant Chaudhary present; constituency to be decided"
+  },
+  "facts_checked": [
+   {
+    "fact": "Mohammed Shami joined Rashtriya Lok Dal",
+    "outlets": [
+     "The Hindu",
+     "Hindustan Times"
+    ]
+   },
+   {
+    "fact": "Event took place in Amroha, Uttar Pradesh on 27 Dec 2026",
+    "outlets": [
+     "The Hindu",
+     "The Economic Times"
+    ]
+   },
+   {
+    "fact": "Jayant Chaudhary was present at the ceremony",
+    "outlets": [
+     "The Hindu",
+     "Hindustan Times"
+    ]
+   },
+   {
+    "fact": "Constituency not yet announced",
+    "outlets": [
+     "The Economic Times",
+     "Rediff.com"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261227-1530-cb4fde.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "G Plus News",
+   "title": "Mohammed Shami Joins RLD, Speculation Grows Over Electoral Debut in Uttar Pradesh",
+   "published": "Sun, 27 Dec 2026 09:57:58 GMT",
+   "snippet": "Mohammed Shami Joins RLD, Speculation Grows Over Electoral Debut in Uttar Pradesh G Plus News"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "Shami hints at political debut, says RLD to decide constituency",
+   "published": "Sun, 27 Dec 2026 09:42:09 GMT",
+   "snippet": "Shami hints at political debut, says RLD to decide constituency Rediff.com"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Cricketer Mohammed Shami joins RLD in presence of Jayant Chaudhary",
+   "published": "Sun, 27 Dec 2026 09:41:03 GMT",
+   "snippet": "Cricketer Mohammed Shami joins RLD in presence of Jayant Chaudhary The Economic Times"
+  },
+  {
+   "source": "The Pioneer",
+   "title": "Mohammed Shami joins RLD ahead of 2027 UP polls; constituency yet to be announced",
+   "published": "Sun, 27 Dec 2026 09:24:56 GMT",
+   "snippet": "Mohammed Shami joins RLD ahead of 2027 UP polls; constituency yet to be announced The Pioneer"
+  },
+  {
+   "source": "The Statesman",
+   "title": "‘Time for a fresh start’: Mohammed Shami joins RLD, Jayant Chaudhary confirms cricketer’s political entry",
+   "published": "Sun, 27 Dec 2026 09:15:00 GMT",
+   "snippet": "‘Time for a fresh start’: Mohammed Shami joins RLD, Jayant Chaudhary confirms cricketer’s political entry The Statesman"
+  },
+  {
+   "source": "NDTV Profit",
+   "title": "Cricketer Mohammed Shami Joins RLD In Presence Of Jayant Chaudhary At Native Village In Amroha",
+   "published": "Sun, 27 Dec 2026 09:11:56 GMT",
+   "snippet": "Cricketer Mohammed Shami Joins RLD In Presence Of Jayant Chaudhary At Native Village In Amroha NDTV Profit"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "Mohammed Shami joins RLD ahead of 2027 Uttar Pradesh elections",
+   "published": "Sun, 27 Dec 2026 09:05:20 GMT",
+   "snippet": "Mohammed Shami joins RLD ahead of 2027 Uttar Pradesh elections Mathrubhumi English"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Cricketer Mohammed Shami joins RLD in presence of party chief Jayant Chaudhary in UP's Amroha | India News",
+   "published": "Sun, 27 Dec 2026 08:51:43 GMT",
+   "snippet": "Cricketer Mohammed Shami joins RLD in presence of party chief Jayant Chaudhary in UP's Amroha | India News Hindustan Times"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Mohammed Shami joins RLD in Jayant Chaudhary's presence at his native village in U.P.'s Amroha",
+   "published": "Sun, 27 Dec 2026 08:46:20 GMT",
+   "snippet": "Mohammed Shami joins RLD in Jayant Chaudhary's presence at his native village in U.P.'s Amroha The Hindu"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Mohammed Shami joins RLD in native Amroha amid speculation over candidature for 2027 UP Assembly polls",
+   "published": "Sun, 27 Dec 2026 08:44:18 GMT",
+   "snippet": "Mohammed Shami joins RLD in native Amroha amid speculation over candidature for 2027 UP Assembly polls The New Indian Express"
+  },
+  {
+   "source": "The Times of India",
+   "title": "'Now, opponents will be clean bowled by him': Cricketer Mohammed Shami makes political debut, joins RLD a",
+   "published": "Sun, 27 Dec 2026 08:41:00 GMT",
+   "snippet": "'Now, opponents will be clean bowled by him': Cricketer Mohammed Shami makes political debut, joins RLD a The Times of India"
+  },
+  {
+   "source": "Daily Excelsior",
+   "title": "Mohammed Shami joins RLD in Jayant Chaudharys presence at his native village in UPs Amroha",
+   "published": "Sun, 27 Dec 2026 08:36:56 GMT",
+   "snippet": "Mohammed Shami joins RLD in Jayant Chaudharys presence at his native village in UPs Amroha Daily Excelsior"
+  },
+  {
+   "source": "ETV Bharat",
+   "title": "Cricketer Mohammed Shami Joins RLD In UP's Amroha",
+   "published": "Sun, 27 Dec 2026 08:32:10 GMT",
+   "snippet": "Cricketer Mohammed Shami Joins RLD In UP's Amroha ETV Bharat"
+  },
+  {
+   "source": "The News Mill",
+   "title": "Mohammed Shami says RLD to decide his election seat",
+   "published": "Sun, 27 Dec 2026 08:17:57 GMT",
+   "snippet": "Mohammed Shami says RLD to decide his election seat The News Mill"
+  },
+  {
+   "source": "NDTV",
+   "title": "'Mohammed Shami's In Our Team, Will Tell If He's In XI': RLD's Jayant Chaudhary",
+   "published": "Sun, 27 Dec 2026 07:42:53 GMT",
+   "snippet": "'Mohammed Shami's In Our Team, Will Tell If He's In XI': RLD's Jayant Chaudhary NDTV"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "Fast bowler Mohammed Shami likely to join RLD during Jayant Chaudhary's visit to his native village",
+   "published": "Sun, 27 Dec 2026 01:57:02 GMT",
+   "snippet": "Amroha (UP), Dec 27 (PTI) Fast bowler Mohammed Shami is likely to join the Rashtriya Lok Dal (RLD) on Sunday, with party president and Union Minister Jayant Chaudhary scheduled to visit his native vil ...",
+   "url": "https://www.msn.com/en-in/sports/general/fast-bowler-mohammed-shami-likely-to-join-rld-during-jayant-chaudhary-s-visit-to-his-native-village/ar-AA2koGjk"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "Mohammed Shami joins RLD in Jayant Chaudhary's presence at his native village in UP's Amroha",
+   "published": "Sun, 27 Dec 2026 00:56:00 GMT",
+   "snippet": "Amroha (UP), Dec 27 (PTI) Cricketer Mohammed Shami on Sunday joined the Rashtriya Lok Dal (RLD) in the presence of party president and Union minister Jayant Chaudhary at his native village in Uttar Pr ...",
+   "url": "https://www.msn.com/en-in/news/other/mohammed-shami-joins-rld-in-jayant-chaudhary-s-presence-at-his-native-village-in-up-s-amroha/ar-AA2kpiTI"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "Cricketer Mohammed Shami joins RLD in presence of party chief Jayant Chaudhary in UP's Amroha",
+   "published": "Sun, 27 Dec 2026 00:51:43 GMT",
+   "snippet": "Cricketer Mohammed Shami joins RLD in presence of party chief Jayant Chaudhary at his native village in UP's Amroha.",
+   "url": "https://www.msn.com/en-in/news/India/cricketer-mohammed-shami-joins-rld-in-presence-of-party-chief-jayant-chaudhary-in-ups-amroha/ar-AA2kp9o7"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Mohammed Shami joined Rashtriya Lok Dal",
+   "outlets": [
+    "The Hindu",
+    "Hindustan Times"
+   ]
+  },
+  {
+   "fact": "Event took place in Amroha, Uttar Pradesh on 27 Dec 2026",
+   "outlets": [
+    "The Hindu",
+    "The Economic Times"
+   ]
+  },
+  {
+   "fact": "Jayant Chaudhary was present at the ceremony",
+   "outlets": [
+    "The Hindu",
+    "Hindustan Times"
+   ]
+  },
+  {
+   "fact": "Constituency not yet announced",
+   "outlets": [
+    "The Economic Times",
+    "Rediff.com"
+   ]
+  }
+ ],
+ "created": "2026-12-27T15:30:57.127544+05:30"
+}
