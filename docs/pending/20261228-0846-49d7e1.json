@@ -1,0 +1,118 @@
+{
+ "id": "20261228-0846-49d7e1",
+ "title": "Midnight crackdown in Jashore as Hasina pushes ahead with homecoming plan | LIVE",
+ "category": "Politics",
+ "score": 80,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.3h old"
+ ],
+ "caption": "A midnight crackdown hit Jashore as security forces moved in on supporters amid rising tensions over Sheikh Hasina's planned homecoming.\n\nThe move underscores the volatile border politics and could strain India‑Bangladesh ties ahead of the Bangladeshi leader's return.\n\nWhat impact will this have on the upcoming homecoming?\nSources: Asianet News, Mena FN, ANI News\n#trendwala #Bangladesh #Jashore #Hasina #politics #border #IndiaBangladesh #news #breaking #southasia #politicalunrest #Asia",
+ "image": "docs/cards/20261228-0846-49d7e1.png",
+ "card": {
+  "category": "Politics",
+  "sensitive": true,
+  "date": "27 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "[Jashore] Midnight crackdown as Hasina pushes homecoming",
+  "context": "Security forces deployed in Jashore at midnight amid anti‑Hasina protests, with the Awami League reporting a crackdown as the homecoming plan proceeds.",
+  "take": "Tensions rise as Bangladesh’s border towns see forceful police action ahead of Hasina’s return.",
+  "sources": "Asianet News, Mena FN",
+  "caption": "A midnight crackdown hit Jashore as security forces moved in on supporters amid rising tensions over Sheikh Hasina's planned homecoming.\n\nThe move underscores the volatile border politics and could strain India‑Bangladesh ties ahead of the Bangladeshi leader's return.\n\nWhat impact will this have on the upcoming homecoming?\nSources: Asianet News, Mena FN, ANI News\n#trendwala #Bangladesh #Jashore #Hasina #politics #border #IndiaBangladesh #news #breaking #southasia #politicalunrest #Asia",
+  "image_prompt": "Nighttime street in Jashore with police vans and uniformed officers moving past dimly lit shops, distant silhouettes of crowds, rain‑slick road reflecting floodlights, shot from a low angle, shallow depth of field, no recognizable faces or logos",
+  "focus_y": 0.42,
+  "mood": "news",
+  "voiceover": "Big news from the Bangladesh border: at midnight security forces rolled into Jashore, cracking down on supporters as Sheikh Hasina’s homecoming plan moves forward. Tensions are rising and the region watches closely. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Awami League",
+   "point": "reports midnight security crackdown in Jashore as Hasina's homecoming plan proceeds"
+  },
+  "facts_checked": [
+   {
+    "fact": "Midnight crackdown in Jashore",
+    "outlets": [
+     "Asianet News",
+     "Mena FN"
+    ]
+   },
+   {
+    "fact": "Hasina's homecoming plan being pushed forward",
+    "outlets": [
+     "ANI News",
+     "The Hindu"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-0846-49d7e1.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "ANI News",
+   "title": "\"State-sponsored terrorism\": Awami League alleges BGB firing in Narail, Kalna Bridge ahead of Hasina's planned return",
+   "published": "Mon, 28 Dec 2026 02:21:00 GMT",
+   "snippet": "\"State-sponsored terrorism\": Awami League alleges BGB firing in Narail, Kalna Bridge ahead of Hasina's planned return ANI News"
+  },
+  {
+   "source": "NDTV",
+   "title": "Sheikh Hasina Return Live Updates: Sheikh Hasina In Kolkata For Homecoming As Violence Grips Bangladesh",
+   "published": "Sun, 27 Dec 2026 18:43:00 GMT",
+   "snippet": "Bangladesh's chief prosecutor, Md Aminul Islam, warned on Sunday that Hasina would be arrested immediately if she was spotted near the border.",
+   "url": "https://www.ndtv.com/world-news/sheikh-hasina-return-bangladesh-live-updates-awami-league-india-bangladesh-border-dhaka-news-12518197"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Former Bangladesh PM Sheikh Hasina arrives in Kolkata | LIVE",
+   "published": "Sun, 27 Dec 2026 17:04:00 GMT",
+   "snippet": "Follow live updates from The Hindu as former Bangladesh PM Sheikh Hasina returns to her country even as she faces a death sentence, triggering fresh tensions and speculations in Bangladesh.",
+   "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
+   "article": "- December 28, 2026 08:28Sheikh Hasina’s return to Dhaka: What it means for India-Bangladesh ties | Worldview\nSheikh Hasina has postponed her planned December 16 return to Bangladesh, but insists she will go back. As tensions with the Tarique Rehman government persist, her presence in India continues to complicate bilateral ties.\n- December 28, 2026 08:18Lethal weapons fired, supporters targeted, claims Awami League\nThe Awami League posted videos on its social media accounts claiming that the Bangladesh Border Police were using live ammunition to target AL cadres who were making their way to Beenapole to welcome Sheikh Hasina.\n“BGB used lethal weapons and fired military grade live rounds to kill civilians for supporting Sheikh Hasina’s return To suppress groundswell of public support for march to Benapole to welcome Sheikh Hasina, BGB has turned against citizens of Bangladesh, using live rounds and lethal weapons at a march of civilians in Narail just hours before the honourable party president Sheikh Hasina’s planned homecoming. The stream of ordinary citizens were marching for Benapole, the announced location for homecoming, did not have any lethal weapon yet BGB opened fire at the behest of BNP. This killing spree has left hundreds critically wounded and at least one killed. We urge the global community to take note of the weaponisation of security forces and reliance on lethal weapons by BNP regime to liquidate citizens only to stay in power. This is state sponsored terro"
+  },
+  {
+   "source": "Newsable Asianet News on MSN",
+   "title": "Political Unrest Intensifies as Awami League Reports Crackdown in Jashore",
+   "published": "Sun, 27 Dec 2026 16:30:03 GMT",
+   "snippet": "Political tensions in Bangladesh surge as the Awami League alleges a midnight crackdown on supporters in Jashore. Security forces have been deployed amid anti-Hasina protests and potential ...",
+   "url": "https://www.msn.com/en-in/news/other/political-unrest-intensifies-as-awami-league-reports-crackdown-in-jashore/ar-AA2kqMWE"
+  },
+  {
+   "source": "Mena FN",
+   "title": "Political Unrest Intensifies As Awami League Reports Crackdown In Jashore",
+   "published": "Sun, 27 Dec 2026 12:45:08 GMT",
+   "snippet": "Political Unrest Intensifies As Awami League Reports Crackdown In Jashore Mena FN"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.42
+ ],
+ "facts_checked": [
+  {
+   "fact": "Midnight crackdown in Jashore",
+   "outlets": [
+    "Asianet News",
+    "Mena FN"
+   ]
+  },
+  {
+   "fact": "Hasina's homecoming plan being pushed forward",
+   "outlets": [
+    "ANI News",
+    "The Hindu"
+   ]
+  }
+ ],
+ "created": "2026-12-28T08:46:00.966548+05:30"
+}
