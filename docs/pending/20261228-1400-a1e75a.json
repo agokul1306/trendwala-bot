@@ -26,7 +26,7 @@
   "image_prompt": "A press‑photographer style shot of the Cauvery river near a construction site, with the Mekedatu dam structure in the background under natural light. Distant silhouettes of officials in formal attire stand on a riverbank, faces turned away, focusing on the water and dam. The scene is centered in the upper‑middle of the frame, shallow depth of field blurs the background slightly.",
   "focus_y": 0.4,
   "mood": "news",
-  "voiceover": "Big news from Chennai. Karnataka’s chief minister D K Shivakumar says the state will honour the Supreme Court order and ensure Tamil Nadu gets its Cauvery share while the Mekedatu project proceeds. Follow Trendwala for more.",
+  "voiceover": "Big news from Bengaluru. Karnataka’s chief minister D K Shivakumar says the state will honour the Supreme Court order and ensure Tamil Nadu gets its Cauvery share while the Mekedatu project proceeds. Follow Trendwala for more.",
   "template": "statement",
   "score": {},
   "poster": {},
@@ -47,13 +47,11 @@
  "reel": "docs/reels/20261228-1400-a1e75a.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The voiceover states 'Big news from Chennai', but Karnataka CM D.K. Shivakumar made the statement to reporters near his residence in Sadashivanagar in Bengaluru, not Chennai."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "The Statesman",
