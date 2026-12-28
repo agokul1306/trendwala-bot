@@ -1,12 +1,5 @@
 [
  {
-  "id": "20261221-2231-71a9b0",
-  "title": "Stalin welcomes government’s all-party meeting, cancels DMK meeting",
-  "query": "party stalin meeting cancels dmk government",
-  "category": "Tamil Nadu",
-  "created": "2026-12-21T22:31:22.673997+05:30"
- },
- {
   "id": "20261221-2346-66f305",
   "title": "T.N. Ministerial team inspects crop damage in Cuddalore; to file detailed report to CM",
   "query": "damage detailed ministerial team file report",
@@ -642,5 +635,12 @@
   "query": "कल का मौसम",
   "category": "Tamil Nadu",
   "created": "2026-12-28T21:31:12.344321+05:30"
+ },
+ {
+  "id": "20261228-2246-e36c3a",
+  "title": "U.S. strikes Cuba LIVE updates: Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
+  "query": "retaliates updates devastating strikes crippling trump",
+  "category": "World",
+  "created": "2026-12-28T22:46:01.581528+05:30"
  }
 ]

@@ -1,0 +1,198 @@
+{
+ "id": "20261228-2246-e36c3a",
+ "title": "U.S. strikes Cuba LIVE updates: Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
+ "category": "World",
+ "score": 77,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.2h old",
+  "Google News world: 5+ outlets, 1.8h old"
+ ],
+ "caption": "The US military hit a facility in Havana today, saying it was targeting weapons development.\nPresident Trump warned Havana that any retaliation would meet a crippling, devastating attack, raising tensions in the region.\nWhat impact could this escalation have on US‑Cuba relations?\nSources: TRT World, NDTV, India TV News\n#trendwala #WorldNews #US #Cuba #Trump #Military #Breaking #Politics #Asia #News #Update",
+ "image": "docs/cards/20261228-2246-e36c3a.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "28 Dec 2026",
+  "sticker_label": "US warning",
+  "sticker_value": "0",
+  "headline": "[US Cuba strike] Trump warns devastating retaliation",
+  "context": "US forces struck a Havana military facility; Trump said any Cuban retaliation would face a crippling, devastating attack.",
+  "take": "A warning that could spark a new Cold War flashpoint.",
+  "sources": "TRT World, NDTV, India TV News",
+  "caption": "The US military hit a facility in Havana today, saying it was targeting weapons development.\nPresident Trump warned Havana that any retaliation would meet a crippling, devastating attack, raising tensions in the region.\nWhat impact could this escalation have on US‑Cuba relations?\nSources: TRT World, NDTV, India TV News\n#trendwala #WorldNews #US #Cuba #Trump #Military #Breaking #Politics #Asia #News #Update",
+  "image_prompt": "A dusk-lit aerial view of Havana harbor with smoke rising from a naval dock, distant silhouettes of ships, and a US fighter jet silhouette in the sky, shot in a realistic news‑photo style with shallow depth of field, main focus on the harbor area in the upper‑middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from the Americas – the US just struck a military site in Havana. President Trump warned that any Cuban retaliation will be met with a crippling, devastating attack like never seen before. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Donald Trump",
+   "point": "warned Cuba of a crippling, devastating attack if it retaliates after US strikes on Havana"
+  },
+  "facts_checked": [
+   {
+    "fact": "US launched strikes on a Havana military facility",
+    "outlets": [
+     "TRT World",
+     "NDTV"
+    ]
+   },
+   {
+    "fact": "Trump warned of a crippling, devastating retaliation if Cuba responds",
+    "outlets": [
+     "India TV News",
+     "ABC News"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-2246-e36c3a.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "TRT World",
+   "title": "Trump threatens Cuba with 'overwhelming' attack if Havana retaliates",
+   "published": "Mon, 28 Dec 2026 17:14:18 GMT",
+   "snippet": "Trump threatens Cuba with 'overwhelming' attack if Havana retaliates TRT World"
+  },
+  {
+   "source": "The Standard (HK)",
+   "title": "Trump says US 'may go all the way' on Cuba, warns against retaliation",
+   "published": "Mon, 28 Dec 2026 17:02:38 GMT",
+   "snippet": "Trump says US 'may go all the way' on Cuba, warns against retaliation The Standard (HK)"
+  },
+  {
+   "source": "NDTV",
+   "title": "Video | Trump On Cuba | Trump Warns Cuba Of 'Crippling' US Attacks If It Retaliates Against Strike",
+   "published": "Mon, 28 Dec 2026 15:59:18 GMT",
+   "snippet": "Video | Trump On Cuba | Trump Warns Cuba Of 'Crippling' US Attacks If It Retaliates Against Strike NDTV"
+  },
+  {
+   "source": "RBC-Ukraine",
+   "title": "Trump threatens Cuba with more strikes in case of retaliation",
+   "published": "Mon, 28 Dec 2026 15:55:00 GMT",
+   "snippet": "Trump threatens Cuba with more strikes in case of retaliation RBC-Ukraine"
+  },
+  {
+   "source": "The Shillong Times",
+   "title": "Trump warns Cuba of devastating retaliation",
+   "published": "Mon, 28 Dec 2026 15:51:54 GMT",
+   "snippet": "Trump warns Cuba of devastating retaliation The Shillong Times"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "Trump warns Cuba against retaliation, claims Havana was developing ‘unbelievably sophisticated’ weapons",
+   "published": "Mon, 28 Dec 2026 15:49:24 GMT",
+   "snippet": "Trump warns Cuba against retaliation, claims Havana was developing ‘unbelievably sophisticated’ weapons Mathrubhumi English"
+  },
+  {
+   "source": "Free Malaysia Today",
+   "title": "Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
+   "published": "Mon, 28 Dec 2026 15:48:00 GMT",
+   "snippet": "Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates Free Malaysia Today"
+  },
+  {
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "title": "Donald Trump says Cuba faces 'overwhelming attack' if it retaliates against strike",
+   "published": "Mon, 28 Dec 2026 15:30:34 GMT",
+   "snippet": "Donald Trump says Cuba faces 'overwhelming attack' if it retaliates against strike ABC News & Headlines – Australian Broadcasting Corporation"
+  },
+  {
+   "source": "Vanguard News",
+   "title": "Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
+   "published": "Mon, 28 Dec 2026 15:30:14 GMT",
+   "snippet": "Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates Vanguard News"
+  },
+  {
+   "source": "News24",
+   "title": "Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
+   "published": "Mon, 28 Dec 2026 15:23:37 GMT",
+   "snippet": "Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates News24"
+  },
+  {
+   "source": "A News",
+   "title": "Trump says Cuba was being used as base by 'foreign powers'",
+   "published": "Mon, 28 Dec 2026 15:18:58 GMT",
+   "snippet": "Trump says Cuba was being used as base by 'foreign powers' A News"
+  },
+  {
+   "source": "DW.com",
+   "title": "Trump says Cuba will be hit with 'crippling' US attack if it retaliates",
+   "published": "Mon, 28 Dec 2026 15:15:39 GMT",
+   "snippet": "Trump says Cuba will be hit with 'crippling' US attack if it retaliates DW.com"
+  },
+  {
+   "source": "Daily Sabah",
+   "title": "Trump warns Cuba of 'crippling, devastating' attack if it retaliates | Daily Sabah",
+   "published": "Mon, 28 Dec 2026 15:03:00 GMT",
+   "snippet": "Trump warns Cuba of 'crippling, devastating' attack if it retaliates | Daily Sabah Daily Sabah"
+  },
+  {
+   "source": "India Today",
+   "title": "Trump threatens 'devastating, overwhelming attack' if Cuba retaliates after US strike",
+   "published": "Mon, 28 Dec 2026 15:02:10 GMT",
+   "snippet": "Trump threatens 'devastating, overwhelming attack' if Cuba retaliates after US strike India Today"
+  },
+  {
+   "source": "Moneycontrol.com",
+   "title": "‘Foothold for US adversaries’: Trump defends Cuba strikes, threatens ‘crippling, devastating’...",
+   "published": "Mon, 28 Dec 2026 14:58:30 GMT",
+   "snippet": "‘Foothold for US adversaries’: Trump defends Cuba strikes, threatens ‘crippling, devastating’... Moneycontrol.com"
+  },
+  {
+   "source": "India TV News",
+   "title": "'Most foolish thing Cuba could do is retaliate': Trump issues fresh warning after US military strikes",
+   "published": "Mon, 28 Dec 2026 09:02:00 GMT",
+   "snippet": "US President Donald Trump has warned Cuba against retaliating following American military strikes on Havana, threatening a devastating response if the country launches a counterattack. He also ...",
+   "url": "https://www.indiatvnews.com/news/world/most-foolish-thing-cuba-could-do-is-retaliate-trump-issues-fresh-warning-after-us-military-strikes-2026-12-28-1063078"
+  },
+  {
+   "source": "ABC30 News",
+   "title": "Cuba live updates: Trump calls strikes on Cuba a 'complete success'",
+   "published": "Mon, 28 Dec 2026 08:31:00 GMT",
+   "snippet": "Trump said the U.S. military objective was \"accomplished\" and warned Cuba that retaliation would \"be met with a force like they've never seen.\" ...",
+   "url": "https://abc30.com/live-updates/us-launches-strike-cuba-trump-says-targeted-cuban-drones-missiles-havana/20201529/entry/20201897/",
+   "article": "Trump says response would be 'crippling' if Cuba retaliates\nTrump said the U.S. military objective was \"accomplished\" and warned Cuba that retaliation would \"be met with a force like they've never seen.\"\n\"They'll face a crippling, devastating and overwhelming attack, the likes of which they have never even contemplated,\" he said."
+  },
+  {
+   "source": "News24",
+   "title": "Trump issues chilling warning to Cuba, threatens devastating attack if Havana retaliates against US strikes",
+   "published": "Mon, 28 Dec 2026 08:27:00 GMT",
+   "snippet": "Donald Trump has warned Cuba of a devastating military attack if Havana retaliates against US strikes on a military facility. Cuba has rejected Washington's claims and threatened self-defence.",
+   "url": "https://news24online.com/world/trump-issues-chilling-warning-to-cuba-threatens-devastating-attack-if-havana-retaliates-against-us-strikes/966794/",
+   "article": "New Delhi, News24 Digital: US President Donald Trump has warned Cuba against retaliating after American forces carried out military strikes on a facility in Havana. Trump said the US was ready to launch an even stronger attack if the Cuban government responded to the operation. Speaking at a press conference at his Mar-a-Lago resort in Florida, Trump described the military operation as a “complete success”. He also said he did not expect any further action to be needed unless Cuba decided to strike back.\nThe warning has increased tensions between Washington and Havana, with both countries exchanging strong statements following the American military operation.\nWhy did the US attack Cuba?\nTrump claimed that American forces targeted a military facility and naval shipyard at the port of Havana. According to the US President, the location was being used to build and test attack drones and other weapons.\nHe accused the Cuban government of secretly developing an offensive weapons programme that included drones, missiles and underwater attack systems. Trump said these weapons could pose a direct threat to American national security.\nThe US President argued that Washington could not allow a country so close to American territory to develop weapons that could be used against it.\nTrump also praised the American military and claimed that all weapons used during the operation had successfully hit their intended targets. He said the facility storing the alleged offensive weapons had been c"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "US launched strikes on a Havana military facility",
+   "outlets": [
+    "TRT World",
+    "NDTV"
+   ]
+  },
+  {
+   "fact": "Trump warned of a crippling, devastating retaliation if Cuba responds",
+   "outlets": [
+    "India TV News",
+    "ABC News"
+   ]
+  }
+ ],
+ "created": "2026-12-28T22:46:01.581528+05:30"
+}
