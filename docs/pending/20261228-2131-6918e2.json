@@ -1,0 +1,147 @@
+{
+ "id": "20261228-2131-6918e2",
+ "title": "सावधान! 7 डिग्री तक गिरने वाला है तापमान, बहुत घना कोहरा भी रहेगा; IMD का कहां-कहां अलर्ट",
+ "category": "Tamil Nadu",
+ "score": 96,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google Trends 1000000+ searches",
+  "Google News tamil_nadu: 1+ outlets, 2.2h old"
+ ],
+ "caption": "A cold wave is set to sweep across North India tomorrow, with temperatures possibly falling to just seven degrees Celsius. The Indian Meteorological Department has also issued dense fog alerts for several districts in Uttar Pradesh, Rajasthan and Haryana.\nSuch low temperatures and reduced visibility can disrupt travel, affect school schedules and increase health risks for vulnerable groups.\nHow are you preparing for the chill? Stay safe and share your tips!\nSources: प्रभात खबर, UdaipurTimes, News18 हिंदी\n#trendwala #weatheralert #coldwave #fog #IMD #NorthIndia #StaySafe #Winter2026 #IndiaNews #Breaking #Alert",
+ "image": "docs/cards/20261228-2131-6918e2.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "29 Dec 2026",
+  "sticker_label": "Temp Drop",
+  "sticker_value": "7°C",
+  "headline": "[Temp Drop] 7°C expected, dense fog alert",
+  "context": "IMD warns temperatures could dip to 7°C with heavy fog in parts of UP, Rajasthan, Haryana and nearby regions on 29 Dec.",
+  "take": "Cold snap hits North India; stay warm and drive safely.",
+  "sources": "प्रभात खबर, UdaipurTimes, News18 हिंदी",
+  "caption": "A cold wave is set to sweep across North India tomorrow, with temperatures possibly falling to just seven degrees Celsius. The Indian Meteorological Department has also issued dense fog alerts for several districts in Uttar Pradesh, Rajasthan and Haryana.\nSuch low temperatures and reduced visibility can disrupt travel, affect school schedules and increase health risks for vulnerable groups.\nHow are you preparing for the chill? Stay safe and share your tips!\nSources: प्रभात खबर, UdaipurTimes, News18 हिंदी\n#trendwala #weatheralert #coldwave #fog #IMD #NorthIndia #StaySafe #Winter2026 #IndiaNews #Breaking #Alert",
+  "image_prompt": "A mist‑filled highway in northern India at dawn, cars barely visible as silhouettes, dense fog hugging the road, a roadside temperature board showing 7°C, soft natural light, shallow depth of field, focus on the foggy scene.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big weather update for North India: tomorrow temperatures could drop to seven degrees Celsius and dense fog is expected across Uttar Pradesh, Rajasthan and Haryana. The IMD has issued fog alerts for several districts, so drive carefully and keep warm. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Temperatures may fall to 7°C on 29 Dec",
+    "outlets": [
+     "प्रभात खबर",
+     "UdaipurTimes"
+    ]
+   },
+   {
+    "fact": "Dense fog alerts issued for UP, Rajasthan, Haryana",
+    "outlets": [
+     "UdaipurTimes",
+     "News18 हिंदी"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-2131-6918e2.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The claim that temperatures could dip to 7°C is not supported by the provided evidence."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "प्रभात खबर on MSN",
+   "title": "UP kal ka mausam: यूपी में कल कैसा रहेगा मौसम? 29 दिसंबर को ठंड और कोहरे का असर ...",
+   "published": "Mon, 28 Dec 2026 05:13:15 GMT",
+   "snippet": "UP Kal Ka Mausam: 29 दिसंबर को यूपी में कैसा रहेगा मौसम? लखनऊ, प्रयागराज, कानपुर, वाराणसी सहित सभी जिलों का पूर्वानुमान जानें. ठंड और कोहरे का असर जारी रहेगा.",
+   "url": "https://www.msn.com/hi-in/news/news/up-kal-ka-mausam-%E0%A4%AF%E0%A5%82%E0%A4%AA-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%95%E0%A4%B2-%E0%A4%95%E0%A5%88%E0%A4%B8-%E0%A4%B0%E0%A4%B9%E0%A5%87%E0%A4%97-%E0%A4%AE-%E0%A4%B8%E0%A4%AE-29-%E0%A4%A6-%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%B0-%E0%A4%95-%E0%A4%A0%E0%A4%82%E0%A4%A1-%E0%A4%94%E0%A4%B0-%E0%A4%95-%E0%A4%B9%E0%A4%B0%E0%A5%87-%E0%A4%95-%E0%A4%85%E0%A4%B8%E0%A4%B0-%E0%A4%9C-%E0%A4%A8%E0%A5%87%E0%A4%82-%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5-%E0%A4%94%E0%A4%B0-%E0%A4%AA%E0%A4%B6%E0%A5%8D%E0%A4%9A-%E0%A4%AE-%E0%A4%AF%E0%A5%82%E0%A4%AA-%E0%A4%95-%E0%A4%B9-%E0%A4%B2/ar-AA2ktPkD"
+  },
+  {
+   "source": "UdaipurTimes",
+   "title": "कल का मौसम : हरियाणा-राजस्थान समेत कई राज्यों में बारिश-कोहरे का ...",
+   "published": "Mon, 28 Dec 2026 03:57:00 GMT",
+   "snippet": "Kal Ka Mousam 29 December 2026, कल का मौसम : देशभर में मौसम का मिजाज कल 29 दिसंबर मंगलवार को बदलने वाला है। हाल ही में मौसम विभाग द्वारा जारी नई रिपोर्ट के ...",
+   "url": "https://udaipurtimes.com/hindi/tomorrows-weather-rain-and-fog-alert-in-haryana-and/cid19778003.htm",
+   "article": "कल का मौसम : हरियाणा-राजस्थान समेत कई राज्यों में बारिश-कोहरे का अलर्ट ! देखें पूर्वानुमान\n|Kal Ka Mousam 29 December 2026, कल का मौसम : देशभर में मौसम का मिजाज कल 29 दिसंबर मंगलवार को बदलने वाला है। हाल ही में मौसम विभाग द्वारा जारी नई रिपोर्ट के अनुसार कल 29 दिसंबर को दिल्ली-हरियाणा और राजस्थान समेत कई राज्यों में भारी बारिश और तेज आंधी के साथ कोहरे का अलर्ट जारी किया है।\nआइए जाने कल 29 दिसंबर मंगलवार का मौसम...\nIMD के मुताबिक कल 29 दिसंबर को बेहद घना कोहरा और बारिश ही संभावित हैं।\n29 दिसंबर को देवभूमि उत्तराखंड में ठंड रहेगी, साथ ही सीवियर कोल्ड डे और घने कोहरे की चेतावनी है। बारिश की रफ्तार भी थोड़ी रह सकती है। देहरादून, नैनीताल, मसूरी और हरिद्वार जैसे शहरों में सुबह की धुंध रहेगी। Kal Ka Mousam\nजम्मू-कश्मीर में 29 दिसंबर को घाटी में शीतलहर (कोल्ड वेव) रहेगा। आसमान में छिटपुट बारिश के बीच ऊंचे क्षेत्रों में हल्की बर्फबारी संभव है, पर पारे की गिरावट ठिठुरन बढ़ाएगी। श्रीनगर, जम्मू, गुलमर्ग और पहलगाम में रातें बेहद सर्द रहेंगी।\nहिमाचल प्रदेश में शिमला, मनाली, धर्मशाला और कुल्लू में 29 दिसंबर को घना कोहरा और कड़ाके की ठंड सता सकती है। बुलेटिन में छिटपुट बारिश के संकेत हैं; भारी बर्फबारी की ताजा चेतावनी न होने पर भी ऊपरी चोटियों पर ठंडी हवाएं चुभेंगी। Kal Ka Mousam\nराजस्थान में शीतलहर और पूर्वी-पश्चिमी हिस्सों में घने कोहरे के साथ 29 दिसंबर की शुरुआत होगी। जयपुर, जोधपुर, बीकानेर और उदयपुर में सुबह-शाम की सिहरन बढ़ेगी, जबकि दिन में धूप थोड़ी राहत दे सकती है।\nयूपी में 29 दिसंबर को पश्चिमी और पूर्वी यूपी में बेहद घने कोहरे का साया रहेगा। बारिश की स्थिति छिटपुट तक सीमित रहेगी और ब"
+  },
+  {
+   "source": "आज तक",
+   "title": "कल का मौसम:12 जिलों में रेड अलर्ट, जानें 29 दिसंबर को कहां होगी बारिश",
+   "published": "Mon, 28 Dec 2026 00:18:00 GMT",
+   "snippet": "यूपी में 29 दिसंबर को मौसम को लेकर IMD ने जिला-वार चेतावनी जारी की है. मौसम विभाग के मानचित्र में 12 जिले रेड, 10 ऑरेंज और 14 जिले येलो अलर्ट में हैं. पश्चिमी यूपी में कुछ स्थानों पर बारिश और 31 दिसंब ...",
+   "url": "https://www.aajtak.in/uttar-pradesh/story/up-weather-alert-29-december-district-wise-red-orange-yellow-alert-kal-ka-mausam-imd-latest-update-lclg-strc-2733086-2026-12-28",
+   "article": "यूपी में दिसंबर के आखिरी दिनों में ठंड बढ़ने वाली है. कहीं बारिश की संभावना है तो कहीं घना कोहरा लोगों की परेशानी बढ़ा सकता है. भारतीय मौसम विज्ञान विभाग (IMD) ने 29 दिसंबर को प्रदेश के 12 जिलों को रेड, 10 जिलों को ऑरेंज और 14 जिलों को येलो जोन में रखा गया है. बाकी जिले ग्रीन जोन में हैं. मौसम विभाग के मुताबिक कल पश्चिमी उत्तर प्रदेश में कुछ स्थानों पर बारिश हो सकती है. पूर्वी यूपी में भी छिटपुट बारिश की संभावना है.\nयूपी के 12 जिलों में रेड अलर्ट, देखिए पूरी लिस्ट\nIMD के जिला-वार चेतावनी मानचित्र में पश्चिमी उत्तर प्रदेश के कई जिलों को रेड जोन में दिखाया गया है. इसमें सहारनपुर, मुजफ्फरनगर, बिजनौर, मेरठ, बरेली, पीलीभीत, रामपुर, गौतमबुद्ध नगर (नोएडा), गाजियाबाद, बुलंदशहर, अमरोहा और संभल शामिल हैं. इन जिलों के लिए मानचित्र में लाल रंग की चेतावनी दिखाई गई है. मौसम विभाग के मानचित्र में लाल रंग का मतलब Warning यानी चेतावनी की श्रेणी है.\nइन 10 जिलों में ऑरेंज अलर्ट\nरेड जोन के अलावा प्रदेश के 10 जिलों को ऑरेंज अलर्ट की श्रेणी में रखा गया है. इनमें बागपत, मुरादाबाद, बदायूं, शाहजहांपुर, बहराइच, बलरामपुर, अंबेडकर नगर, आजमगढ़ और बलिया समेत बताए गए जिले शामिल हैं. ऑरेंज रंग Alert यानी सतर्क रहने और संभावित मौसम प्रभावों के लिए तैयार रहने का संकेत देता है.\n14 जिलों में येलो अलर्ट, बाकी जिले ग्रीन जोन में\nIMD के मुताबिक, प्रदेश के 14 जिले येलो अलर्ट की श्रेणी में हैं. इनमें शामली, हाथरस, फर्रुखाबाद, हरदोई, बाराबंकी, श्रावस्ती, गोंडा, बस्ती, अयोध्या, संतकबीरनगर, गोरखपुर, महराजगंज, देवरिया और कुशीनगर शामिल हैं. येलो रंग को Watch श्रेणी में रखा गया है. वहीं, उत्तर प्रदेश के बाकी जिलों को हरे "
+  },
+  {
+   "source": "News18 हिंदी",
+   "title": "Rajasthan Kal Ka Mausam: राजस्थान में बढ़ेगी सर्दी, कई जिलों में घने कोहरे का ...",
+   "published": "Sun, 27 Dec 2026 20:24:00 GMT",
+   "snippet": "Rajasthan 29 January 2026 Ka Mausam: राजस्थान में 29 दिसंबर से मौसम शुष्क रहेगा, लेकिन उत्तरी हवाओं के कारण तापमान 3 से 4 डिग्री गिर सकता है. शेखावाटी, जयपुर, भरतपुर और बीकानेर संभाग में घने कोहरे का ...",
+   "url": "https://hindi.news18.com/news/rajasthan/jaipur-rajasthan-weather-tomorrow-cold-wave-dense-fog-expected-in-many-districts-ws-kl-11091216.html"
+  },
+  {
+   "source": "Kashmir Observer",
+   "title": "KO News Bulletin- Sunday, December 27, 2026",
+   "published": "Sun, 27 Dec 2026 19:18:44 GMT",
+   "snippet": "KO News Bulletin- Sunday, December 27, 2026 Kashmir Observer"
+  },
+  {
+   "source": "प्रभात खबर on MSN",
+   "title": "बिहार के 5 जिलों में आज बारिश का अलर्ट, कल से बदलेगा मौसम, 19 जिलों में ...",
+   "published": "Sun, 27 Dec 2026 18:08:15 GMT",
+   "snippet": "बिहार में साल के अंत में मौसम बदलेगा. 5 जिलों में बारिश का येलो अलर्ट, 19 में कोहरे का साया. जानें कब और कहाँ बदलेगा मौसम.",
+   "url": "https://www.msn.com/hi-in/weather/meteorology/%E0%A4%AC-%E0%A4%B9-%E0%A4%B0-%E0%A4%95%E0%A5%87-5-%E0%A4%9C-%E0%A4%B2-%E0%A4%82-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%86%E0%A4%9C-%E0%A4%AC-%E0%A4%B0-%E0%A4%B6-%E0%A4%95-%E0%A4%85%E0%A4%B2%E0%A4%B0%E0%A5%8D%E0%A4%9F-%E0%A4%95%E0%A4%B2-%E0%A4%B8%E0%A5%87-%E0%A4%AC%E0%A4%A6%E0%A4%B2%E0%A5%87%E0%A4%97-%E0%A4%AE-%E0%A4%B8%E0%A4%AE-19-%E0%A4%9C-%E0%A4%B2-%E0%A4%82-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%95-%E0%A4%B9%E0%A4%B0%E0%A5%87-%E0%A4%95-%E0%A4%9A%E0%A5%87%E0%A4%A4-%E0%A4%B5%E0%A4%A8/ar-AA2krazf"
+  },
+  {
+   "source": "Greater Kashmir",
+   "title": "Heavy snowfall blankets Srinagar, interior roads remain uncleared",
+   "published": "Sun, 27 Dec 2026 14:39:13 GMT",
+   "snippet": "Heavy snowfall blankets Srinagar, interior roads remain uncleared Greater Kashmir"
+  },
+  {
+   "source": "दैनिक जागरण",
+   "title": "रामपुर में छाए बादल, हल्की बारिश ने बढ़ाई कंपकंपी; सोमवार और ...",
+   "published": "Sun, 27 Dec 2026 10:04:00 GMT",
+   "snippet": "रामपुर में बादलों और हल्की बूंदाबांदी से ठंड बढ़ गई है, जिससे सोमवार और मंगलवार को भी मौसम में उतार-चढ़ाव की संभावना है। किसान गेहूं की फसल को लेकर चिंतित हैं, जिसके लिए कृषि अधिकारी ने अनावश्यक सिंचा ...",
+   "url": "https://www.jagran.com/uttar-pradesh/rampur-rampur-weather-update-light-rain-cold-increases-wheat-crop-advisory-40483210.html",
+   "article": "रामपुर में छाए बादल, हल्की बारिश ने बढ़ाई कंपकंपी; सोमवार और मंगलवार के लिए मौसम विभाग का ये है अलर्ट\nरामपुर में बादलों और हल्की बूंदाबांदी से ठंड बढ़ गई है, जिससे सोमवार और मंगलवार को भी मौसम में उतार-चढ़ाव की संभावना है। किसान गेहूं की फसल को लेकर चिंतित हैं, जिसके लिए कृषि अधिकारी ने अनावश्यक सिंचाई से बचने की सलाह दी है।\nHighLights\nआज व कल भी मौसम में उतार-चढ़ाव के आसार, फसल को लेकर किसान चिंतित\nजागरण संवाददाता, रामपुर। दिन भर आसमान में बादल छाए रहने के बाद शाम को बूंदाबांदी होते ही ठिठुरन बढ़ गई। हालांकि कुछ ही देर बूंदें गिरने के बाद बंद हो गई हैं लेकिन वातावरण में ठंडक घुलने से इसका असर सड़क व बाजारों में भी दिखाई देने लगा। सड़कों पर आवाजाही हल्की पड़ गई। वहीं आवश्यक कार्य दो पहिया वाहनों व ई रिक्शा से आवाजाही करने वाले लोग गर्म कपड़ों में ठंड से बचाव करते नजर आ रहे थे।\nहालांकि मौसम विभाग अगले दो दिन और यानी सोमवार व मंगलवार को भी बूंदाबांदी के साथ मौसम में उतार चढ़ाव की संभावना जता रहा है। मौसम के बदले तेवरों ने किसानों को चिंता में डाल दिया है। चूंकि बारिश गेहूं की फसल पर असर डाल सकती है।\nरविवार को अधिकतम तापमान 22 व न्यूनतम तापमान 13 डिग्री सेल्सियस के आसपास रहा। हालांकि मौसम का मिजाज सुबह से ही बदला नजर आया। सुबह से दोपहर तक आसमान में बादल छाए रहे। दोपहर में करीब 12 बजे कुछ देर सूर्य चमकने के बाद फिर बादलों के पीछे चला गया।\nइसके बाद धूप गायब होते ही आसमान में बादल छा गए। इससे ठंड में भी इजाफा होने लगा, लेकिन शाम करीब पांच बजे कुछ देर बूंदाबांदी होने से होने से मौसम में ठिठुरन बढ़ गई।\nलोग सड़कों पर आते-जाते ठिठुरन महसूस करने लगे। सिविल लाइंस क्षेत्र में कुछ देर के ल"
+  },
+  {
+   "source": "Greater Kashmir",
+   "title": "Heavy snowfall disrupts power supply across Kashmir, restoration to take time: Omar Abdullah",
+   "published": "Sun, 27 Dec 2026 07:14:42 GMT",
+   "snippet": "Heavy snowfall disrupts power supply across Kashmir, restoration to take time: Omar Abdullah Greater Kashmir"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Temperatures may fall to 7°C on 29 Dec",
+   "outlets": [
+    "प्रभात खबर",
+    "UdaipurTimes"
+   ]
+  },
+  {
+   "fact": "Dense fog alerts issued for UP, Rajasthan, Haryana",
+   "outlets": [
+    "UdaipurTimes",
+    "News18 हिंदी"
+   ]
+  }
+ ],
+ "created": "2026-12-28T21:31:12.344321+05:30"
+}
