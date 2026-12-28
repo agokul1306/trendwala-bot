@@ -1,0 +1,105 @@
+{
+ "id": "20261228-1031-77ff1f",
+ "title": "Tamil Nadu’s water squeeze leaves Chittur’s paddy farmers high and dry",
+ "category": "Tamil Nadu",
+ "score": 69,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.2h old"
+ ],
+ "caption": "Chittur’s paddy fields are running low on water as Tamil Nadu delays releases under the Parambikulam‑Aliyar Project.\nThe shortage hits the crucial second rice crop, risking lower yields and farmer income.\nCan the two states sort out the water share before the harvest?\nSources: The South First, Chennaionline\n#trendwala #TamilNadu #watercrisis #paddy #farmers #Kerala #TN #agriculture #news #India #water #crop #Chittur",
+ "image": "docs/cards/20261228-1031-77ff1f.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "28 Dec 2026",
+  "sticker_label": "Water shortage",
+  "sticker_value": "",
+  "headline": "[Water squeeze] Chittur paddy farms hit",
+  "context": "Farmers in Chittur, Kerala say Tamil Nadu’s reduced water release under the PAP threatens their second rice crop.",
+  "take": "When upstream holds back water, downstream fields go dry.",
+  "sources": "The South First, Chennaionline",
+  "caption": "Chittur’s paddy fields are running low on water as Tamil Nadu delays releases under the Parambikulam‑Aliyar Project.\nThe shortage hits the crucial second rice crop, risking lower yields and farmer income.\nCan the two states sort out the water share before the harvest?\nSources: The South First, Chennaionline\n#trendwala #TamilNadu #watercrisis #paddy #farmers #Kerala #TN #agriculture #news #India #water #crop #Chittur",
+  "image_prompt": "A dry irrigation canal with cracked earth beside it, distant silhouettes of farmers walking away, green fields in the background, early morning light, shot like a press photo, 35mm lens, shallow depth of field, main view of the canal in upper middle.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – farmers in Chittur, Kerala are warning that Tamil Nadu’s hold on water releases under the Parambikulam‑Aliyar Project is drying up their fields and endangering the second rice crop. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Tamil Nadu not releasing sufficient water to Chittur under PAP",
+    "outlets": [
+     "The South First",
+     "Chennaionline"
+    ]
+   },
+   {
+    "fact": "Chittur paddy farmers face risk to second rice crop due to water shortage",
+    "outlets": [
+     "The South First",
+     "Chennaionline"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-1031-77ff1f.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "Voiceover states 'Big news from Chennai', but the evidence places the affected farmers in Chittur, Palakkad district of Kerala, and the sources relate to Tamil Nadu and Kerala water sharing."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The South First",
+   "title": "Tamil Nadu’s water squeeze leaves Chittur’s paddy farmers high and dry",
+   "published": "Mon, 28 Dec 2026 04:46:43 GMT",
+   "snippet": "Tamil Nadu’s water squeeze leaves Chittur’s paddy farmers high and dry The South First"
+  },
+  {
+   "source": "Chennaionline",
+   "title": "Water Crisis Threatens Paddy Farmers in Chittur",
+   "published": "Sun, 27 Dec 2026 16:00:00 GMT",
+   "snippet": "Paddy farmers in Chittur, Palakkad district of Kerala, are facing uncertainty over their second rice crop due to a shortage of irrigation water. A long-standing water-sharing agreement between Tamil ...",
+   "url": "https://www.chennaionline.com/news/water-crisis-threatens-paddy-farmers-in-chittur/",
+   "article": "Water Crisis Threatens Paddy Farmers in Chittur\nPaddy farmers in Chittur, Palakkad district of Kerala, are facing uncertainty over their second rice crop due to a shortage of irrigation water. A long-standing water-sharing agreement between Tamil Nadu and Kerala under the Parambikulam-Aliyar Project (PAP) has become a major concern as farmers struggle to receive the water needed for cultivation.\nThe agreement, which was established several decades ago, determines how water from the project is distributed between the two states. However, farmers have raised concerns that the existing arrangement has not been properly updated to address changing water requirements and present-day conditions.\nAccording to farmers, Tamil Nadu has not been releasing sufficient water to meet Kerala’s allotted share under the agreement. This has created difficulties for agricultural activities in Chittur, where paddy cultivation depends heavily on a regular supply of irrigation water. The shortage has become particularly worrying as the second rice crop enters an important stage of cultivation.\nWater availability plays a major role in paddy farming, especially during the growing period when crops require sufficient moisture. Any interruption in irrigation can affect plant growth, reduce production and cause financial losses for farmers. With limited water resources, many farmers are finding it difficult to manage their agricultural activities.\nThe situation has also been made worse by prolonged dry "
+  },
+  {
+   "source": "The Hindu",
+   "title": "Innovation for canal-irrigated farmers",
+   "published": "Sun, 27 Dec 2026 11:06:00 GMT",
+   "snippet": "Pilot shows gravity-based piped irrigation boosts farmer control, diversification, and prosperity in canal command areas.",
+   "url": "https://www.thehindu.com/opinion/op-ed/innovation-for-canal-irrigated-farmers/article71861809.ece",
+   "article": "India has invested in reservoirs and canals as a cornerstone of agricultural development over the past eight decades. Today, farmers in canal command areas grow two to three staple crops across millions of hectares thanks to reliable irrigation. Canal irrigation has reduced dependence on the vagaries of rainfall and improved farmer incomes and climate resilience.\nWhile canal projects are meant to irrigate dry crops, in reality, most canal areas are dominated by water intensive crops like paddy and sugar cane. Head-end farmers draw more than their share of water; tail-end areas remain water-deprived, characterised by poverty and distress migration. In recent years, prosperity gains from canal networks have plateaued. Even in head-end areas, smallholder farmers growing rice are facing rising input costs, declining soil health from over-irrigation and declining incomes.\nPublished - December 28, 2026 12:36 am IST"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Tamil Nadu not releasing sufficient water to Chittur under PAP",
+   "outlets": [
+    "The South First",
+    "Chennaionline"
+   ]
+  },
+  {
+   "fact": "Chittur paddy farmers face risk to second rice crop due to water shortage",
+   "outlets": [
+    "The South First",
+    "Chennaionline"
+   ]
+  }
+ ],
+ "created": "2026-12-28T10:31:34.531564+05:30"
+}
