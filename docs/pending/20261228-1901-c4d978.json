@@ -17,7 +17,7 @@
   "sticker_label": "Market dip",
   "sticker_value": "",
   "headline": "[Chip worries] US strike on Cuba lifts dollar, stocks dip",
-  "context": "Tech stocks slipped up to four percent and the dollar rose about three‑tenths of a percent after the US strike on Cuba.",
+  "context": "Tech stocks slipped up to four percent and the dollar edged higher after the US strike on Cuba.",
   "take": "Geopolitics rattles markets; chips and Cuba both weigh on investors.",
   "sources": "Mint, Bloomberg, Reuters",
   "caption": "Global markets fell on Monday as chip export worries and a US military strike on Cuba spooked investors.\nTech giants like Nvidia and Broadcom saw shares drop up to four percent, while the dollar edged higher, tightening liquidity for Indian traders.\nWill this geopolitical flare‑up keep the rupee under pressure?\nSources: Mint, Bloomberg, Reuters\n#trendwala #stocks #chips #Cuba #dollar #marketnews #India #business #finance #global #tech #economy",
@@ -52,7 +52,7 @@
     ]
    },
    {
-    "fact": "Dollar rose about three‑tenths of a percent after Cuba strike",
+    "fact": "Dollar edged higher after Cuba strike",
     "outlets": [
      "Bloomberg",
      "Reuters"
@@ -63,13 +63,11 @@
  "reel": "docs/reels/20261228-1901-c4d978.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The claim that the dollar rose about three-tenths of a percent is not supported by the evidence."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "Reuters",
