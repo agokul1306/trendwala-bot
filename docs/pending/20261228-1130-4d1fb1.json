@@ -1,0 +1,197 @@
+{
+ "id": "20261228-1130-4d1fb1",
+ "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+ "category": "Business",
+ "score": 85,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 4.6h old",
+  "Google News business: 5+ outlets, 4.6h old",
+  "Google News world: 5+ outlets, 4.6h old"
+ ],
+ "caption": "President Donald Trump announced he will not sign the China AI chip export control bill, yet he will not veto it, meaning the legislation will become law on its own.\n\nThe decision underscores growing US concerns over advanced AI chip technology reaching China and signals strong bipartisan support for tighter export controls.\n\nWhat impact do you think this will have on US‑China tech relations?\nSources: Reuters, BBC, Bloomberg\n#trendwala #USpolitics #AIchips #techpolicy #globalnews #breaking #policy #news #world #technology",
+ "image": "docs/cards/20261228-1130-4d1fb1.png",
+ "card": {
+  "category": "Business",
+  "sensitive": true,
+  "date": "28 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "[China AI chip] Trump lets bill become law without signing",
+  "context": "President Trump said he won’t sign the China AI chip export control bill but won’t veto it, so it will become law automatically.",
+  "take": "A rare move: letting a bill pass without presidential assent shows bipartisan push on tech security.",
+  "sources": "Reuters, BBC, Bloomberg",
+  "caption": "President Donald Trump announced he will not sign the China AI chip export control bill, yet he will not veto it, meaning the legislation will become law on its own.\n\nThe decision underscores growing US concerns over advanced AI chip technology reaching China and signals strong bipartisan support for tighter export controls.\n\nWhat impact do you think this will have on US‑China tech relations?\nSources: Reuters, BBC, Bloomberg\n#trendwala #USpolitics #AIchips #techpolicy #globalnews #breaking #policy #news #world #technology",
+  "image_prompt": "A news‑photo style shot of the US Capitol dome under overcast sky, with a distant silhouette of a lone figure standing behind a wooden desk in the House chamber, papers stacked, no faces visible, natural light, shallow depth of field, main focus in upper middle of frame",
+  "focus_y": 0.5,
+  "mood": "news",
+  "voiceover": "Big news from Washington – President Trump said he won’t sign the China AI chip export control bill, but he also won’t veto it, so it will become law automatically. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "President Donald Trump",
+   "point": "will not sign China AI chip export bill but will let it become law without his signature"
+  },
+  "facts_checked": [
+   {
+    "fact": "Trump will not sign the China AI chip export bill",
+    "outlets": [
+     "Reuters",
+     "BBC"
+    ]
+   },
+   {
+    "fact": "Trump will not veto the bill, allowing it to become law",
+    "outlets": [
+     "Bloomberg",
+     "BBC"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-1130-4d1fb1.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "BBC",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "published": "Mon, 28 Dec 2026 04:52:41 GMT",
+   "snippet": "Trump says he will not sign bill that puts tight limits on AI chip exports BBC"
+  },
+  {
+   "source": "Bloomberg.com",
+   "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+   "published": "Mon, 28 Dec 2026 04:12:00 GMT",
+   "snippet": "Trump Signals He’ll Allow China Chip Curbs to Become Law Bloomberg.com"
+  },
+  {
+   "source": "WION",
+   "title": "Trump says signing China chip export bill 'not necessary', lets it become law",
+   "published": "Mon, 28 Dec 2026 03:55:00 GMT",
+   "snippet": "Trump says signing China chip export bill 'not necessary', lets it become law WION"
+  },
+  {
+   "source": "Reuters",
+   "title": "Trump will not sign China AI chip bill but will let it become law",
+   "published": "Mon, 28 Dec 2026 03:53:17 GMT",
+   "snippet": "Trump will not sign China AI chip bill but will let it become law Reuters"
+  },
+  {
+   "source": "India Today",
+   "title": "Trump to let bill curbing Chinese access to AI chips become law without his assent",
+   "published": "Mon, 28 Dec 2026 01:37:50 GMT",
+   "snippet": "Trump to let bill curbing Chinese access to AI chips become law without his assent India Today"
+  },
+  {
+   "source": "Awani International",
+   "title": "Trump will not sign China AI chip bill but will let it become law",
+   "published": "Mon, 28 Dec 2026 01:27:09 GMT",
+   "snippet": "Trump will not sign China AI chip bill but will let it become law Awani International"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Trump signals China chip curbs will become law despite refusing to sign",
+   "published": "Mon, 28 Dec 2026 01:09:27 GMT",
+   "snippet": "Trump signals China chip curbs will become law despite refusing to sign The Economic Times"
+  },
+  {
+   "source": "CNBC TV18",
+   "title": "Trump says he won’t sign chips export control bill but it will become law without him",
+   "published": "Mon, 28 Dec 2026 01:08:44 GMT",
+   "snippet": "Trump says he won’t sign chips export control bill but it will become law without him CNBC TV18"
+  },
+  {
+   "source": "ClashReport",
+   "title": "Trump Refuses to Sign China AI Chip Bill but Will Let It Become Law",
+   "published": "Mon, 28 Dec 2026 00:42:00 GMT",
+   "snippet": "Trump Refuses to Sign China AI Chip Bill but Will Let It Become Law ClashReport"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+   "published": "Mon, 28 Dec 2026 00:39:00 GMT",
+   "snippet": "Trump says he will not veto bill to toughen controls on AI chip exports The Guardian"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Donald Trump says China export controls bill will become law without his signature",
+   "published": "Sun, 27 Dec 2026 22:18:51 GMT",
+   "snippet": "Donald Trump says China export controls bill will become law without his signature Financial Times"
+  },
+  {
+   "source": "PBS",
+   "title": "Trump says he won’t sign AI chips export control bill but it will become law without him",
+   "published": "Sun, 27 Dec 2026 22:11:32 GMT",
+   "snippet": "Trump says he won’t sign AI chips export control bill but it will become law without him PBS"
+  },
+  {
+   "source": "South China Morning Post",
+   "title": "Trump won’t sign ‘misguided’ China chip bill, reversing pledge from 3 days ago",
+   "published": "Sun, 27 Dec 2026 22:04:26 GMT",
+   "snippet": "Trump won’t sign ‘misguided’ China chip bill, reversing pledge from 3 days ago South China Morning Post"
+  },
+  {
+   "source": "NBC News",
+   "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
+   "published": "Sun, 27 Dec 2026 22:03:34 GMT",
+   "snippet": "In a reversal, Trump says he will not sign export control bill but will allow it to become law NBC News"
+  },
+  {
+   "source": "NOTUS",
+   "title": "Trump Says He Won’t Sign the Chip Export Bill, But Won’t Veto It Either",
+   "published": "Sun, 27 Dec 2026 21:50:48 GMT",
+   "snippet": "Trump Says He Won’t Sign the Chip Export Bill, But Won’t Veto It Either NOTUS"
+  },
+  {
+   "source": "ABP News on MSN",
+   "title": "Trump Refuses To Sign China AI Chip Export Bill, But Allows It To Become Law",
+   "published": "Sun, 27 Dec 2026 21:40:00 GMT",
+   "snippet": "US President Donald Trump said on Sunday he would not sign a bill passed overwhelmingly by the US Congress to curb China's access to advanced Artificial Intelligence (AI) chips. Despite his rejection ...",
+   "url": "https://www.msn.com/en-in/news/other/trump-refuses-to-sign-china-ai-chip-export-bill-but-allows-it-to-become-law/ar-AA2ksmdp"
+  },
+  {
+   "source": "India TV News",
+   "title": "Trump calls Taiwan part of China while rejecting US chip export bill: 'So bad and dangerous'",
+   "published": "Sun, 27 Dec 2026 21:31:00 GMT",
+   "snippet": "Donald Trump calls Taiwan part of China while opposing a US chip export controls bill. His remarks draw criticism from Taiwan as he warns the legislation could damage US-China ties and increase the ...",
+   "url": "https://www.indiatvnews.com/news/world/trump-calls-taiwan-part-of-china-while-rejecting-us-chip-export-bill-so-bad-and-dangerous-2026-12-28-1063021"
+  },
+  {
+   "source": "Reuters on MSN",
+   "title": "Trump will not sign China AI chip bill but will let it become law",
+   "published": "Sun, 27 Dec 2026 21:15:05 GMT",
+   "snippet": "Dec 27 (Reuters) - US President Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing his position from ...",
+   "url": "https://www.msn.com/en-gb/news/other/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/ar-AA2krZa7"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.5
+ ],
+ "facts_checked": [
+  {
+   "fact": "Trump will not sign the China AI chip export bill",
+   "outlets": [
+    "Reuters",
+    "BBC"
+   ]
+  },
+  {
+   "fact": "Trump will not veto the bill, allowing it to become law",
+   "outlets": [
+    "Bloomberg",
+    "BBC"
+   ]
+  }
+ ],
+ "created": "2026-12-28T11:30:52.110778+05:30"
+}
