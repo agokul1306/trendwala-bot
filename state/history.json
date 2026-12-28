@@ -1,12 +1,5 @@
 [
  {
-  "id": "20261221-1330-2b825e",
-  "title": "'80% of time wasted in Parl is because of Rahul'",
-  "query": "wasted rahul because parl time",
-  "created": "2026-12-21T13:30:45.876738+05:30",
-  "category": "Politics"
- },
- {
   "id": "20261221-1415-ee7aed",
   "title": "Bangladesh Shields Army With Special Border Power Ahead Of Sheikh Hasina's Return",
   "query": "army ahead border return power hasina",
@@ -642,5 +635,12 @@
   "query": "vijay death tribute vijayakanth anniversary his",
   "category": "Cinema",
   "created": "2026-12-28T13:16:02.425444+05:30"
+ },
+ {
+  "id": "20261228-1400-a1e75a",
+  "title": "Will ensure Tamil Nadu gets its share of water without affecting Karnataka: CM DK Shivakumar",
+  "query": "tamil gets nadu affecting shivakumar water",
+  "category": "Tamil Nadu",
+  "created": "2026-12-28T14:00:59.231402+05:30"
  }
 ]

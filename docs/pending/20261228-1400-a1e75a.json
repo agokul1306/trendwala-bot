@@ -1,0 +1,151 @@
+{
+ "id": "20261228-1400-a1e75a",
+ "title": "Will ensure Tamil Nadu gets its share of water without affecting Karnataka: CM DK Shivakumar",
+ "category": "Tamil Nadu",
+ "score": 102,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 1.0h old",
+  "Google News tamil_nadu: 1+ outlets, 0.6h old",
+  "Google News tn_hindu: 1+ outlets, 0.6h old"
+ ],
+ "caption": "Karnataka CM D.K. Shivakumar says the state will honour the Supreme Court verdict and ensure Tamil Nadu gets its allocated Cauvery water as the Mekedatu reservoir moves ahead.\n\nThe promise comes amid rising tensions over the project that Karnataka says will boost Bengaluru’s water supply.\n\nWill this reassurance calm the water dispute or just a political promise? Share your thoughts.\nSources: The Hindu, The New Indian Express, Asianet Newsable\n#trendwala #TamilNadu #Cauvery #Mekedatu #WaterShare #Karnataka #Politics #IndiaNews #Breaking #WaterWar",
+ "image": "docs/cards/20261228-1400-a1e75a.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "28 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "[Mekedatu talks] Karnataka vows TN water share",
+  "context": "Karnataka CM D.K. Shivakumar said the state will ensure Tamil Nadu receives its allocated Cauvery water while the Mekedatu project proceeds.",
+  "take": "Talks may ease the Cauvery row, but the real test is implementation.",
+  "sources": "The Hindu, The New Indian Express, Asianet Newsable",
+  "caption": "Karnataka CM D.K. Shivakumar says the state will honour the Supreme Court verdict and ensure Tamil Nadu gets its allocated Cauvery water as the Mekedatu reservoir moves ahead.\n\nThe promise comes amid rising tensions over the project that Karnataka says will boost Bengaluru’s water supply.\n\nWill this reassurance calm the water dispute or just a political promise? Share your thoughts.\nSources: The Hindu, The New Indian Express, Asianet Newsable\n#trendwala #TamilNadu #Cauvery #Mekedatu #WaterShare #Karnataka #Politics #IndiaNews #Breaking #WaterWar",
+  "image_prompt": "A press‑photographer style shot of the Cauvery river near a construction site, with the Mekedatu dam structure in the background under natural light. Distant silhouettes of officials in formal attire stand on a riverbank, faces turned away, focusing on the water and dam. The scene is centered in the upper‑middle of the frame, shallow depth of field blurs the background slightly.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai. Karnataka’s chief minister D K Shivakumar says the state will honour the Supreme Court order and ensure Tamil Nadu gets its Cauvery share while the Mekedatu project proceeds. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Karnataka CM D.K. Shivakumar",
+   "point": "Karnataka will ensure Tamil Nadu receives its allocated Cauvery water while the Mekedatu project proceeds"
+  },
+  "facts_checked": [
+   {
+    "fact": "Karnataka CM D.K. Shivakumar said the state will ensure Tamil Nadu receives its allocated Cauvery water while the Mekedatu project proceeds",
+    "outlets": [
+     "The New Indian Express",
+     "The Hindu"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-1400-a1e75a.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The voiceover states 'Big news from Chennai', but Karnataka CM D.K. Shivakumar made the statement to reporters near his residence in Sadashivanagar in Bengaluru, not Chennai."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The Statesman",
+   "title": "Vijay rallies political parties against Karnataka’s Mekedatu dam project amid escalating Cauvery row",
+   "published": "Mon, 28 Dec 2026 07:53:00 GMT",
+   "snippet": "Vijay rallies political parties against Karnataka’s Mekedatu dam project amid escalating Cauvery row The Statesman"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Two sanitation workers die after inhaling toxic gas inside septic tank in Jaipur; 12 deaths in five years",
+   "published": "Mon, 28 Dec 2026 07:41:00 GMT",
+   "snippet": "Two sanitation workers die after inhaling toxic gas inside septic tank in Jaipur; 12 deaths in five years The New Indian Express"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Will ensure Tamil Nadu gets its share of water without affecting Karnataka: CM DK Shivakumar",
+   "published": "Mon, 28 Dec 2026 07:32:34 GMT",
+   "snippet": "Will ensure Tamil Nadu gets its share of water without affecting Karnataka: CM DK Shivakumar The New Indian Express"
+  },
+  {
+   "source": "ANI News",
+   "title": "TN CM Vijay to chair all-party meeting on Karnataka's proposed Mekedatu dam project",
+   "published": "Mon, 28 Dec 2026 04:33:00 GMT",
+   "snippet": "TN CM Vijay to chair all-party meeting on Karnataka's proposed Mekedatu dam project ANI News"
+  },
+  {
+   "source": "Telangana Today",
+   "title": "CM Vijay to chair Mekedatu meeting",
+   "published": "Mon, 28 Dec 2026 03:22:28 GMT",
+   "snippet": "CM Vijay to chair Mekedatu meeting Telangana Today"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Ready to talk to Tamil Nadu leaders on Mekedatu: Karnataka CM D.K. Shivakumar",
+   "published": "Sun, 27 Dec 2026 23:51:00 GMT",
+   "snippet": "Karnataka CM Shivakumar says he's ready to table Mekedatu talks with Tamil Nadu leaders, amid all-party meet, while reaffirming water-sharing commitments.",
+   "url": "https://www.thehindu.com/news/national/karnataka/ready-to-talk-to-tamil-nadu-leaders-on-mekedatu-karnataka-cm-dk-shivakumar/article71864355.ece",
+   "article": "Chief Minister D.K. Shivakumar on Monday (December 28, 2026) said he was ready to sit down with the leaders of Tamil Nadu to discuss the proposed Mekedatu balancing reservoir across the river Cauvery in Karnataka and address their concerns and apprehensions.\nHe was speaking to reporters near his residence in Sadashivanagar in Bengaluru, in response to a question on the all-party meeting convened on December 28 by Tamil Nadu Chief Minister C. Joseph Vijay.\nThe Karnataka government has proposed to build the Mekedatu balancing reservoir with an aim to draw additional 4.75 tmcft for catering drinking water to Bengaluru Metropolitan Region and its adjoining area.\n‘Tamil Nadu will get its allocated share’\n“The Chief Minister of Tamil Nadu is speaking up for his State; it is natural for any leader to fight for the interests of his State. There is no question of protecting anyone here. The law of the land is clear and the verdict is in our favour. Everyone must respect it,” Mr. Shivakumar said.\nHe said the Karnataka government remained committed to ensuring that Tamil Nadu received its allocated share of water every year.\n“The Supreme Court delivered its verdict during the tenure of the DMK government. A review petition challenging it was dismissed, and we have consistently honoured the court’s direction to release 177 tmcft of water. Now the court has examined the submissions of both States on the Mekedatu project and delivered a verdict based on facts. Tamil Nadu should accept it w"
+  },
+  {
+   "source": "Asianet Newsable on MSN",
+   "title": "DK Shivakumar Ready for Talks With Tamil Nadu on Mekedatu Issue",
+   "published": "Sun, 27 Dec 2026 23:30:03 GMT",
+   "snippet": "Karnataka CM DK Shivakumar affirms commitment to Tamil Nadu's water share while pursuing dialogue. Additionally, he announces a strategic political alliance with the Goa Forward Party and ...",
+   "url": "https://www.msn.com/en-in/news/other/dk-shivakumar-ready-for-talks-with-tamil-nadu-on-mekedatu-issue/ar-AA2krywB"
+  },
+  {
+   "source": "Asianet Newsable on MSN",
+   "title": "Tamil Nadu Chief Minister to Hold All-Party Meeting on Mekedatu Dam Plan",
+   "published": "Sun, 27 Dec 2026 21:01:00 GMT",
+   "snippet": "Tamil Nadu CM C Joseph Vijay is convening an all-party meeting in Chennai to discuss opposing Karnataka's Mekedatu dam project, while Karnataka's DK Shivakumar urges cooperation and adherence to court ...",
+   "url": "https://www.msn.com/en-in/news/other/tamil-nadu-chief-minister-to-hold-all-party-meeting-on-mekedatu-dam-plan/ar-AA2krRvd"
+  },
+  {
+   "source": "thehawk",
+   "title": "Mekedatu dam row: CM Vijay to chair all-party meeting today to safeguard TN interests",
+   "published": "Sun, 27 Dec 2026 19:06:00 GMT",
+   "snippet": "Tamil Nadu CM Vijay chairs an all-party meeting in Chennai to forge a united stand against Karnataka's proposed Mekedatu dam on the Cauvery.",
+   "url": "https://www.thehawk.in/news/states-and-uts/tamil-nadu/mekedatu-dam-row-cm-vijay-to-chair-all-party-meeting-today-to-safeguard-tn-interests"
+  },
+  {
+   "source": "The Hans India",
+   "title": "DMK hits back at Rahul Gandhi’s ‘traitor’ remark",
+   "published": "Sat, 26 Dec 2026 20:32:35 GMT",
+   "snippet": "DMK hits back at Rahul Gandhi’s ‘traitor’ remark The Hans India"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "Pongal diplomacy: Keralam, Karnataka CMs accept TN CM Vijay's invite; water, dam rows persist",
+   "published": "Sat, 26 Dec 2026 16:28:41 GMT",
+   "snippet": "Pongal diplomacy: Keralam, Karnataka CMs accept TN CM Vijay's invite; water, dam rows persist Mathrubhumi English"
+  },
+  {
+   "source": "tennews.in",
+   "title": "No funds to implement Mekedatu project: K’taka BJP",
+   "published": "Sat, 26 Dec 2026 12:04:34 GMT",
+   "snippet": "No funds to implement Mekedatu project: K’taka BJP tennews.in"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Karnataka CM D.K. Shivakumar said the state will ensure Tamil Nadu receives its allocated Cauvery water while the Mekedatu project proceeds",
+   "outlets": [
+    "The New Indian Express",
+    "The Hindu"
+   ]
+  }
+ ],
+ "created": "2026-12-28T14:00:59.231402+05:30"
+}
