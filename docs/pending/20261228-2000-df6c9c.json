@@ -1,0 +1,100 @@
+{
+ "id": "20261228-2000-df6c9c",
+ "title": "African swine fever outbreak among wild boar population confirmed in the Nilgiris",
+ "category": "Tamil Nadu",
+ "score": 78,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 0.5h old"
+ ],
+ "caption": "The Nilgiris district administration has confirmed an African Swine Fever outbreak among wild boars after laboratory tests.\n\nASF can devastate pig populations and threaten local livestock, so early detection is crucial for farmers and wildlife officials.\n\nWhat steps should authorities take to protect farms and wildlife?\nSources: The Hindu, NewsBytes\n#trendwala #TamilNadu #Nilgiris #ASF #WildlifeHealth #PigFarming #Agriculture #IndiaNews #AnimalHealth #EcoAlert",
+ "image": "docs/cards/20261228-2000-df6c9c.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "28 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "[ASF] outbreak hits Nilgiris wild boars",
+  "context": "The Nilgiris district administration confirmed African Swine Fever in wild boars after lab tests on recent carcasses.",
+  "take": "A wildlife health alert for Tamil Nadu; early action can protect farms and forests.",
+  "sources": "The Hindu, NewsBytes",
+  "caption": "The Nilgiris district administration has confirmed an African Swine Fever outbreak among wild boars after laboratory tests.\n\nASF can devastate pig populations and threaten local livestock, so early detection is crucial for farmers and wildlife officials.\n\nWhat steps should authorities take to protect farms and wildlife?\nSources: The Hindu, NewsBytes\n#trendwala #TamilNadu #Nilgiris #ASF #WildlifeHealth #PigFarming #Agriculture #IndiaNews #AnimalHealth #EcoAlert",
+  "image_prompt": "A misty Nilgiris forest clearing at dawn, with distant silhouettes of wild boars grazing near fallen logs; a forest ranger in a high‑visibility jacket stands near the edge, holding a clipboard, natural light filtering through trees, shallow depth of field, 35mm look, no faces visible",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the Nilgiris hills – officials have confirmed African Swine Fever in the local wild boar population after lab tests. The disease can spread to farms, threatening livestock. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "African Swine Fever outbreak confirmed among wild boars in Nilgiris",
+    "outlets": [
+     "The Hindu",
+     "NewsBytes"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-2000-df6c9c.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "African swine fever outbreak among wild boar population confirmed in the Nilgiris",
+   "published": "Mon, 28 Dec 2026 13:58:17 GMT",
+   "snippet": "African swine fever outbreak among wild boar population confirmed in the Nilgiris The Hindu"
+  },
+  {
+   "source": "Bota Sot",
+   "title": "AUVA indicates whether African swine fever poses a risk to human health",
+   "published": "Mon, 28 Dec 2026 12:07:32 GMT",
+   "snippet": "AUVA indicates whether African swine fever poses a risk to human health Bota Sot"
+  },
+  {
+   "source": "Philippine Information Agency",
+   "title": "Camarines Norte declares state of emergency due to ASF outbreak",
+   "published": "Mon, 28 Dec 2026 07:37:02 GMT",
+   "snippet": "Camarines Norte declares state of emergency due to ASF outbreak Philippine Information Agency"
+  },
+  {
+   "source": "NewsBytes",
+   "title": "African swine fever confirmed in Nilgiris wild boars after necropsies",
+   "published": "Sun, 27 Dec 2026 21:51:00 GMT",
+   "snippet": "The Nilgiris district administration confirmed an African Swine Fever outbreak among wild boars, with laboratory tests verifying the cause of recent deaths.",
+   "url": "https://www.newsbytesapp.com/news/india/african-swine-fever-confirmed-in-nilgiris-wild-boars-after-necropsies/tldr"
+  },
+  {
+   "source": "The Morung Express",
+   "title": "ASF continues to bleed Nagaland’s piggery sector; over 15,200 pigs lost in 2025–26",
+   "published": "Sun, 27 Dec 2026 09:02:00 GMT",
+   "snippet": "African Swine Fever (ASF) continues to exact a heavy toll on Nagaland’s piggery sector, with 15,219 pigs recorded dead across 13 districts during 2025–26 and at least 4,738 farmers reported affected, ...",
+   "url": "https://www.morungexpress.com/asf-continues-to-bleed-nagalands-piggery-sector-over-15200-pigs-lost-in-202526",
+   "article": "ASF continues to bleed Nagaland’s piggery sector; over 15,200 pigs lost in 2025–26\nMorung Express News\nDimapur | December 27\nAfrican Swine Fever (ASF) continues to exact a heavy toll on Nagaland’s piggery sector, with 15,219 pigs recorded dead across 13 districts during 2025–26 and at least 4,738 farmers reported affected, according to official data.\nThe Nagaland Disaster Statistics 2026, published by the Directorate of Economics & Statistics (DES) based on records from the Directorate of Animal Husbandry & Veterinary Services (AH&VS), recorded 16,217 pigs affected by confirmed and suspected ASF outbreaks during the year.\nThis included 15,649 animals affected by confirmed ASF and 568 by suspected ASF. Of these, 14,651 and 568 respectively were recorded dead, taking the combined mortality to 15,219, or 93.8% of the affected animals.\nThe recorded deaths represent nearly 3.6 times the 4,251 reported in 2024–25, when 5,573 pigs were affected by confirmed ASF and suspected or combined ASF and Swine Fever/Classical Swine Fever (CSF) outbreaks.\nThe losses were already substantial in 2023–24, when 12,039 pigs died out of 24,061 affected across the State. However, the AH&VS dataset for that year did not identify ASF separately, classifying the porcine incidents under the broader category of “Biological” disasters.\nTuensang bears the brunt\nIn 2025–26, 10 districts recorded confirmed ASF cases, while suspected outbreaks were reported in Niuland, Meluri and Shamator.\nTuensang was the wor"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "African Swine Fever outbreak confirmed among wild boars in Nilgiris",
+   "outlets": [
+    "The Hindu",
+    "NewsBytes"
+   ]
+  }
+ ],
+ "created": "2026-12-28T20:00:58.601101+05:30"
+}
