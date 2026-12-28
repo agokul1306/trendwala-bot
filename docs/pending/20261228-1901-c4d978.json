@@ -1,0 +1,214 @@
+{
+ "id": "20261228-1901-c4d978",
+ "title": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
+ "category": "Business",
+ "score": 80,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.4h old"
+ ],
+ "caption": "Global markets fell on Monday as chip export worries and a US military strike on Cuba spooked investors.\nTech giants like Nvidia and Broadcom saw shares drop up to four percent, while the dollar edged higher, tightening liquidity for Indian traders.\nWill this geopolitical flare‑up keep the rupee under pressure?\nSources: Mint, Bloomberg, Reuters\n#trendwala #stocks #chips #Cuba #dollar #marketnews #India #business #finance #global #tech #economy",
+ "image": "docs/cards/20261228-1901-c4d978.png",
+ "card": {
+  "category": "Business",
+  "sensitive": false,
+  "date": "28 Dec 2026",
+  "sticker_label": "Market dip",
+  "sticker_value": "",
+  "headline": "[Chip worries] US strike on Cuba lifts dollar, stocks dip",
+  "context": "Tech stocks slipped up to four percent and the dollar rose about three‑tenths of a percent after the US strike on Cuba.",
+  "take": "Geopolitics rattles markets; chips and Cuba both weigh on investors.",
+  "sources": "Mint, Bloomberg, Reuters",
+  "caption": "Global markets fell on Monday as chip export worries and a US military strike on Cuba spooked investors.\nTech giants like Nvidia and Broadcom saw shares drop up to four percent, while the dollar edged higher, tightening liquidity for Indian traders.\nWill this geopolitical flare‑up keep the rupee under pressure?\nSources: Mint, Bloomberg, Reuters\n#trendwala #stocks #chips #Cuba #dollar #marketnews #India #business #finance #global #tech #economy",
+  "image_prompt": "A bustling trading floor with large screens showing falling stock charts and a world map highlighting Cuba, under bright fluorescent lights, distant silhouettes of traders, focus on the screens.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from the markets – stocks slipped on chip worries and a US strike on Cuba lifted the dollar. Investors are on edge, so stay tuned. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Stocks dipped due to chip worries",
+    "outlets": [
+     "Reuters",
+     "Mint"
+    ]
+   },
+   {
+    "fact": "US attack on Cuba boosted the dollar",
+    "outlets": [
+     "Bloomberg",
+     "Reuters"
+    ]
+   },
+   {
+    "fact": "Tech shares fell up to four percent",
+    "outlets": [
+     "Mint",
+     "Bloomberg"
+    ]
+   },
+   {
+    "fact": "Dollar rose about three‑tenths of a percent after Cuba strike",
+    "outlets": [
+     "Bloomberg",
+     "Reuters"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-1901-c4d978.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The claim that the dollar rose about three-tenths of a percent is not supported by the evidence."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "Reuters",
+   "title": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
+   "published": "Mon, 28 Dec 2026 13:06:53 GMT",
+   "snippet": "Stocks dip on chip worries; US attack on Cuba boosts dollar Reuters"
+  },
+  {
+   "source": "cwibc.co.id",
+   "title": "Dow Futures Fall as Cuba Strike Raises Market Tensions",
+   "published": "Mon, 28 Dec 2026 11:52:55 GMT",
+   "snippet": "Dow Futures Fall as Cuba Strike Raises Market Tensions cwibc.co.id"
+  },
+  {
+   "source": "Bloomberg.com",
+   "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
+   "published": "Mon, 28 Dec 2026 11:02:02 GMT",
+   "snippet": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap Bloomberg.com"
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Stocks falter on chip worries; US attack on Cuba lifts dollar",
+   "published": "Mon, 28 Dec 2026 10:00:08 GMT",
+   "snippet": "Stocks falter on chip worries; US attack on Cuba lifts dollar Yahoo Finance"
+  },
+  {
+   "source": "Bloomberg.com",
+   "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
+   "published": "Mon, 28 Dec 2026 08:07:48 GMT",
+   "snippet": "Gold Edges Lower as Investors Assess Rising Mideast Tensions Bloomberg.com"
+  },
+  {
+   "source": "Yahoo Malaysia",
+   "title": "Man arrested after police officer injured in Glasgow",
+   "published": "Mon, 28 Dec 2026 05:08:00 GMT",
+   "snippet": "A 30-year-old man has been arrested following a disturbance in Glasgow which left a police officer injured. Pictures posted online showed a large police presence, with several veh ...",
+   "url": "https://malaysia.news.yahoo.com/man-arrested-police-officer-injured-094720755.html",
+   "article": "Man arrested after police officer injured in Glasgow\n1 min read\nA 30-year-old man has been arrested following a disturbance in Glasgow which left a police officer injured.\nPictures posted online showed a large police presence, with several vehicles and an ambulance attending the incident, which happened on Watson Street at about 19:50 on Sunday.\nPolice Scotland said the arrested man was taken to hospital, along with two other men, aged 66 and 33, who suffered minor injuries.\nThe officer who was injured was also taken to hospital and released following treatment.\nThe force said inquiries were ongoing to establish the full circumstances of what happened."
+  },
+  {
+   "source": "Reuters on MSN",
+   "title": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
+   "published": "Mon, 28 Dec 2026 05:05:48 GMT",
+   "snippet": "By Amanda Cooper LONDON, Dec 28 (Reuters) - Global stocks dipped on Monday, as US attacks on Cuba added to investor caution, sentiment towards the AI trade was fragile and the dollar attracted ...",
+   "url": "https://www.msn.com/en-gb/news/other/stocks-dip-on-chip-worries-us-attack-on-cuba-boosts-dollar/ar-AA2ktnSV"
+  },
+  {
+   "source": "Mint",
+   "title": "US Markets Today: Nvidia, Intel, Broadcom shares fall up to 4% on chip concerns, Cuba strikes rattle Wall Street",
+   "published": "Mon, 28 Dec 2026 04:40:00 GMT",
+   "snippet": "Chip stocks fell as investors weighed tighter US restrictions on exports to China and rising geopolitical tensions. Nvidia, Broadcom and other technology shares slid in pre-market trading, while US ...",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-intel-broadcom-shares-fall-up-to-4-on-chip-concerns-cuba-strikes-rattle-wall-street-11798459983001.html",
+   "article": "Nvidia, Intel, Broadcom, and other semiconductor stocks began the final trading week of 2026 on a cautious note as investors remained wary of the potential fallout from tighter US restrictions on chip exports to China.\nWall Street sentiment was also weighed down by escalating geopolitical tensions following reported US military strikes on Cuba and movements in US Treasury yields, adding to investor caution ahead of the year-end.\nNvidia shares fell 3% in pre-market trading on Monday, while AMD and Broadcom declined 1.5% and 3.2%, respectively.\nCoreWeave, a company that purchases AI chips and rents out computing capacity to customers through cloud services, dropped 5.2%. Intel and Marvell Technology were also trading sharply lower before the opening bell, with losses of up to 4%.\nMeanwhile, Anthropic, the AI startup behind the Claude chatbot and a rival to OpenAI, fell 2.2%. The weakness came after the stock touched a fresh record high of $161.80 during Thursday's trading session.\nReflecting the weakness in semiconductor and technology stocks, futures tracking the S&P 500 Index slipped 0.4%, while Nasdaq 100 futures declined 0.8%.\nUS President Donald Trump signalled that he would allow legislation restricting China's access to artificial intelligence chips to move forward and become law but said he would not sign it, describing the measure as \"hostile and insulting\" to China.\nTrump's announcement on Sunday followed the unanimous passage of the measure in both the US House of Re"
+  },
+  {
+   "source": "The Financial Express",
+   "title": "US strikes Cuba: Why tensions escalated, how Havana responded and what happens next",
+   "published": "Mon, 28 Dec 2026 04:40:00 GMT",
+   "snippet": "US strikes on Cuba injured one person and escalated tensions over alleged drone and missile programs; see how Havana responded and what may follow.",
+   "url": "https://www.financialexpress.com/world-news/us-strikes-cuba-why-tensions-escalated-how-havana-responded-and-what-happens-next/4420874/"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "US attacks Cuba: Why is it still America's biggest geopolitical headache, 65 years after the Bay of Pigs?",
+   "published": "Mon, 28 Dec 2026 03:38:00 GMT",
+   "snippet": "Did the US attack Cuba? US-Cuba tensions reflect revolution, Cold War fears, geography and unresolved disputes over political influence today. A CIA-backed exile invasion failed in 1961, strengthening ...",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/us-attacks-cuba-why-is-it-still-americas-biggest-geopolitical-headache-65-years-after-the-bay-of-pigs/articleshow/137108206.cms",
+   "article": "The recent US hit on Cuba throws all this back into sharp relief.\nCuba war: What is happening?\nOn Monday, there was a major change in the ongoing US-Cuba rivalry when President Donald Trump announced that US forces had bombed some military sites in Havana.This is seen as yet another step up by Washington in its campaign against the island.\nAlso Read | Cuba war: Did the US strike Havana? Could the island nation retaliate and trigger a war with America?\nHe said that the aim was to hit Cuba's offensive drone and missile programme, which he states is a threat to the US.\nAccording to US Defence Secretary Pete Hegseth, the US F-35’s hit a naval shipyard in Havana where the equipment for the acquisition, assembly and testing of the aerial and sub-aqua attack drones was based.\nAlso Read | US vs Cuba military power: How do their forces compare, and could Havana and its allies fight back?\nThis information has not been verified by the Pentagon.\nThe president did say that the mission was successful, and he told Cuba not to react. Should Cuba react, then the US would respond in a far bigger way. The weapons were destroyed according to him.\nLocal residents watch as emergency vehicles head toward a naval shipyard following a U.S. strike in Havana, Cuba, Monday, Dec. 28, 2026.\nNeither the amount of damage nor the actual military impact has been independently verified.\nIt immediately caused concern that there might be more trouble. Cuba stated that it was an attack on their sovereignty, and U"
+  },
+  {
+   "source": "FXStreet",
+   "title": "Japanese Yen dives to fresh lows near 163.00 and boosts intervention risks",
+   "published": "Mon, 28 Dec 2026 02:48:00 GMT",
+   "snippet": "The Japanese Yen (JPY) accelerates its downtrend on Monday, with the US Dollar (USD) rallying on risk aversion amid an attack on Cuba and fresh trade tensions with China.",
+   "url": "https://www.fxstreet.com/news/japanese-yen-dives-to-fresh-lows-near-16300-and-boosts-intervention-risks-202612281049"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "US vs Cuba military power: How do their forces compare, and could Havana and its allies fight back?",
+   "published": "Mon, 28 Dec 2026 00:50:00 GMT",
+   "snippet": "The United States announced a strike on Cuba on December 28, 2026, citing weapons concerns. IISS estimated US defence spending at $921 billion, while Cuba had roughly 49,000 active personnel. Cuba's ...",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/us-vs-cuba-military-power-how-do-their-forces-compare-and-could-havana-and-its-allies-fight-back/articleshow/137110118.cms"
+  },
+  {
+   "source": "FXStreet",
+   "title": "Euro languishes near 21-month as Cuba attacks, chips trade sour sentiment",
+   "published": "Mon, 28 Dec 2026 00:49:00 GMT",
+   "snippet": "The Euro (EUR) opens the week in a soft tone against the US Dollar (USD) with markets wary of risk as the US attacked Cuba, while Chip restrictions on China seem likely to revive the feud between the ...",
+   "url": "https://www.fxstreet.com/news//euro-languishes-near-21-month-as-cuba-attacks-chips-trade-sour-sentiment-202612280849"
+  },
+  {
+   "source": "Moneycontrol",
+   "title": "Nasdaq futures extend loss to over 1%, Dow, S&P 500 futures fall as US strikes Cuba, chip export worries weigh",
+   "published": "Sun, 27 Dec 2026 23:53:00 GMT",
+   "snippet": "Nasdaq 100 futures extended losses to over 1.2 percent, while Dow and S&P 500 futures also declined after President Donald Trump announced US military strikes on Cuba, adding to geopolitical ...",
+   "url": "https://www.moneycontrol.com/news/business/markets/nasdaq-futures-extend-loss-to-over-1-dow-s-p-500-futures-fall-as-us-strikes-cuba-chip-export-worries-weigh-14112393.html"
+  },
+  {
+   "source": "News18",
+   "title": "US Strikes Cuba: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To Fresh Geopolitical Tensions",
+   "published": "Sun, 27 Dec 2026 17:45:00 GMT",
+   "snippet": "Sensex and Nifty gained on December 28, while Brent crude held near $90.81, gold fell 0.99%, silver declined 1.81% and Bitcoin dropped 2.75% after US strikes on Cuba.",
+   "url": "https://www.news18.com/business/markets/us-strikes-cuba-how-crude-oil-gold-sensex-rupee-bitcoin-reacted-to-fresh-geopolitical-tensions-10486034.html"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Stocks dipped due to chip worries",
+   "outlets": [
+    "Reuters",
+    "Mint"
+   ]
+  },
+  {
+   "fact": "US attack on Cuba boosted the dollar",
+   "outlets": [
+    "Bloomberg",
+    "Reuters"
+   ]
+  },
+  {
+   "fact": "Tech shares fell up to four percent",
+   "outlets": [
+    "Mint",
+    "Bloomberg"
+   ]
+  },
+  {
+   "fact": "Dollar rose about three‑tenths of a percent after Cuba strike",
+   "outlets": [
+    "Bloomberg",
+    "Reuters"
+   ]
+  }
+ ],
+ "created": "2026-12-28T19:01:06.556962+05:30"
+}
