@@ -9,7 +9,7 @@
   "Google News tamil_nadu: 1+ outlets, 0.7h old",
   "Google News tn_hindu: 1+ outlets, 0.7h old"
  ],
- "caption": "A recent CPCB report flags nine river stretches in Tamil Nadu as critically polluted, with the Adyar and Cooum rivers topping the list.\nThese waterways feed millions and their degradation threatens health, biodiversity and tourism, urging urgent action.\nWhat steps should the state take to restore our rivers?\nSources: The Hindu, DT Next\n#trendwala #TamilNadu #Chennai #Rivers #Pollution #Environment #CPCB #Adyar #Cooum #CleanWater #TNNews",
+ "caption": "A recent CPCB report flags nine river stretches in Tamil Nadu as critically polluted, with the Adyar and Cooum rivers topping the list.\nThese waterways feed millions and their degradation may affect health, biodiversity and tourism, urging urgent action.\nWhat steps should the state take to restore our rivers?\nSources: The Hindu, DT Next\n#trendwala #TamilNadu #Chennai #Rivers #Pollution #Environment #CPCB #Adyar #Cooum #CleanWater #TNNews",
  "image": "docs/cards/20261228-1646-a93cf1.png",
  "card": {
   "category": "Tamil Nadu",
@@ -21,11 +21,11 @@
   "context": "CPCB report identified nine heavily polluted river stretches in Tamil Nadu, with Adyar and Cooum among the worst.",
   "take": "Chennai’s rivers need a cleanup sprint, not a sprint‑finish.",
   "sources": "The Hindu, DT Next",
-  "caption": "A recent CPCB report flags nine river stretches in Tamil Nadu as critically polluted, with the Adyar and Cooum rivers topping the list.\nThese waterways feed millions and their degradation threatens health, biodiversity and tourism, urging urgent action.\nWhat steps should the state take to restore our rivers?\nSources: The Hindu, DT Next\n#trendwala #TamilNadu #Chennai #Rivers #Pollution #Environment #CPCB #Adyar #Cooum #CleanWater #TNNews",
+  "caption": "A recent CPCB report flags nine river stretches in Tamil Nadu as critically polluted, with the Adyar and Cooum rivers topping the list.\nThese waterways feed millions and their degradation may affect health, biodiversity and tourism, urging urgent action.\nWhat steps should the state take to restore our rivers?\nSources: The Hindu, DT Next\n#trendwala #TamilNadu #Chennai #Rivers #Pollution #Environment #CPCB #Adyar #Cooum #CleanWater #TNNews",
   "image_prompt": "A murky stretch of the Adyar river in Chennai, with floating trash and polluted water, distant silhouettes of people standing on the bank, overcast sky, natural light, shallow depth of field, the river occupying the upper‑middle of the frame.",
   "focus_y": 0.4,
   "mood": "news",
-  "voiceover": "Big news from Chennai – the CPCB just released a report naming nine river stretches in Tamil Nadu as critically polluted. The Adyar and Cooum rivers are among the worst. This threatens health and tourism. Follow Trendwala for more.",
+  "voiceover": "Big news from Chennai – the CPCB just released a report naming nine river stretches in Tamil Nadu as critically polluted. The Adyar and Cooum rivers are among the worst. This may affect health and tourism. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
@@ -50,13 +50,11 @@
  "reel": "docs/reels/20261228-1646-a93cf1.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The voiceover claim that the pollution 'threatens health and tourism' is not supported by the evidence."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "The Chenab Times",
