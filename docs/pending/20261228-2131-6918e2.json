@@ -9,30 +9,30 @@
   "Google Trends 1000000+ searches",
   "Google News tamil_nadu: 1+ outlets, 2.2h old"
  ],
- "caption": "A cold wave is set to sweep across North India tomorrow, with temperatures possibly falling to just seven degrees Celsius. The Indian Meteorological Department has also issued dense fog alerts for several districts in Uttar Pradesh, Rajasthan and Haryana.\nSuch low temperatures and reduced visibility can disrupt travel, affect school schedules and increase health risks for vulnerable groups.\nHow are you preparing for the chill? Stay safe and share your tips!\nSources: प्रभात खबर, UdaipurTimes, News18 हिंदी\n#trendwala #weatheralert #coldwave #fog #IMD #NorthIndia #StaySafe #Winter2026 #IndiaNews #Breaking #Alert",
+ "caption": "A cold wave is set to sweep across North India tomorrow, with temperatures expected to be much lower than usual. The Indian Meteorological Department has issued dense fog alerts for several districts in Uttar Pradesh, Rajasthan and Haryana. Such conditions can disrupt travel, affect school schedules and increase health risks for vulnerable groups.\nHow are you preparing for the chill? Stay safe and share your tips!\nSources: प्रभात खबर, UdaipurTimes, News18 हिंदी\n#trendwala #weatheralert #coldwave #fog #IMD #NorthIndia #StaySafe #Winter2026 #IndiaNews #Breaking #Alert",
  "image": "docs/cards/20261228-2131-6918e2.png",
  "card": {
   "category": "Tamil Nadu",
   "sensitive": false,
   "date": "29 Dec 2026",
   "sticker_label": "Temp Drop",
-  "sticker_value": "7°C",
-  "headline": "[Temp Drop] 7°C expected, dense fog alert",
-  "context": "IMD warns temperatures could dip to 7°C with heavy fog in parts of UP, Rajasthan, Haryana and nearby regions on 29 Dec.",
+  "sticker_value": "Low",
+  "headline": "[Temp Drop] Cold snap expected, dense fog alert",
+  "context": "IMD warns of a notable temperature drop and heavy fog in parts of UP, Rajasthan, Haryana on 29 Dec.",
   "take": "Cold snap hits North India; stay warm and drive safely.",
   "sources": "प्रभात खबर, UdaipurTimes, News18 हिंदी",
-  "caption": "A cold wave is set to sweep across North India tomorrow, with temperatures possibly falling to just seven degrees Celsius. The Indian Meteorological Department has also issued dense fog alerts for several districts in Uttar Pradesh, Rajasthan and Haryana.\nSuch low temperatures and reduced visibility can disrupt travel, affect school schedules and increase health risks for vulnerable groups.\nHow are you preparing for the chill? Stay safe and share your tips!\nSources: प्रभात खबर, UdaipurTimes, News18 हिंदी\n#trendwala #weatheralert #coldwave #fog #IMD #NorthIndia #StaySafe #Winter2026 #IndiaNews #Breaking #Alert",
-  "image_prompt": "A mist‑filled highway in northern India at dawn, cars barely visible as silhouettes, dense fog hugging the road, a roadside temperature board showing 7°C, soft natural light, shallow depth of field, focus on the foggy scene.",
+  "caption": "A cold wave is set to sweep across North India tomorrow, with temperatures expected to be much lower than usual. The Indian Meteorological Department has issued dense fog alerts for several districts in Uttar Pradesh, Rajasthan and Haryana. Such conditions can disrupt travel, affect school schedules and increase health risks for vulnerable groups.\nHow are you preparing for the chill? Stay safe and share your tips!\nSources: प्रभात खबर, UdaipurTimes, News18 हिंदी\n#trendwala #weatheralert #coldwave #fog #IMD #NorthIndia #StaySafe #Winter2026 #IndiaNews #Breaking #Alert",
+  "image_prompt": "A mist‑filled highway in northern India at dawn, cars barely visible as silhouettes, dense fog hugging the road, soft natural light, shallow depth of field, focus on the foggy scene.",
   "focus_y": 0.4,
   "mood": "news",
-  "voiceover": "Big weather update for North India: tomorrow temperatures could drop to seven degrees Celsius and dense fog is expected across Uttar Pradesh, Rajasthan and Haryana. The IMD has issued fog alerts for several districts, so drive carefully and keep warm. Follow Trendwala for more.",
+  "voiceover": "Big weather update for North India: tomorrow temperatures could drop significantly and dense fog is expected across Uttar Pradesh, Rajasthan and Haryana. The IMD has issued fog alerts for several districts, so drive carefully and keep warm. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
   "statement": {},
   "facts_checked": [
    {
-    "fact": "Temperatures may fall to 7°C on 29 Dec",
+    "fact": "Temperatures may drop significantly on 29 Dec",
     "outlets": [
      "प्रभात खबर",
      "UdaipurTimes"
@@ -50,13 +50,11 @@
  "reel": "docs/reels/20261228-2131-6918e2.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The claim that temperatures could dip to 7°C is not supported by the provided evidence."
-  ],
-  "by": "gemini"
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "प्रभात खबर on MSN",
