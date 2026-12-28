@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:24:22.848678+05:30",
+ "updated": "2026-12-28T23:08:15.186407+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Politics (1 posts)",
@@ -12,22 +12,22 @@
  ],
  "category_weight": {
   "Sports": 1.3,
-  "Tamil Nadu": 0.91,
-  "Other": 0.88,
-  "Business": 0.86,
-  "World": 0.86
+  "Tamil Nadu": 0.9,
+  "Other": 0.9,
+  "Business": 0.87,
+  "World": 0.81
  },
  "best_hours_ist": [
   "06-09",
-  "21-24",
-  "09-12"
+  "09-12",
+  "15-18"
  ],
  "formats": [
   {
    "name": "Reel",
    "posts": 58,
-   "avg_reach": 58,
-   "avg_value": 58,
+   "avg_reach": 57,
+   "avg_value": 57,
    "shares": 0,
    "saves": 1
   },
@@ -42,6 +42,14 @@
  ],
  "templates": [
   {
+   "name": "score",
+   "posts": 2,
+   "avg_reach": 114,
+   "avg_value": 114,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "name": "poster",
    "posts": 2,
    "avg_reach": 114,
@@ -50,26 +58,18 @@
    "saves": 0
   },
   {
-   "name": "score",
-   "posts": 2,
-   "avg_reach": 113,
-   "avg_value": 113,
-   "shares": 0,
-   "saves": 0
-  },
-  {
    "name": "standard",
-   "posts": 23,
-   "avg_reach": 59,
-   "avg_value": 60,
+   "posts": 24,
+   "avg_reach": 58,
+   "avg_value": 58,
    "shares": 0,
    "saves": 1
   },
   {
    "name": "statement",
-   "posts": 19,
-   "avg_reach": 44,
-   "avg_value": 44,
+   "posts": 18,
+   "avg_reach": 43,
+   "avg_value": 43,
    "shares": 0,
    "saves": 0
   }
@@ -86,7 +86,7 @@
   {
    "name": "Sports",
    "posts": 6,
-   "avg_reach": 95,
+   "avg_reach": 96,
    "avg_value": 96,
    "shares": 0,
    "saves": 1
@@ -102,16 +102,16 @@
   {
    "name": "Tamil Nadu",
    "posts": 24,
-   "avg_reach": 51,
-   "avg_value": 51,
+   "avg_reach": 50,
+   "avg_value": 50,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Other",
    "posts": 14,
-   "avg_reach": 49,
-   "avg_value": 49,
+   "avg_reach": 50,
+   "avg_value": 50,
    "shares": 0,
    "saves": 0
   },
@@ -126,8 +126,8 @@
   {
    "name": "World",
    "posts": 9,
-   "avg_reach": 48,
-   "avg_value": 48,
+   "avg_reach": 45,
+   "avg_value": 45,
    "shares": 0,
    "saves": 0
   }
@@ -138,14 +138,6 @@
    "posts": 8,
    "avg_reach": 94,
    "avg_value": 94,
-   "shares": 0,
-   "saves": 0
-  },
-  {
-   "name": "21-24",
-   "posts": 9,
-   "avg_reach": 61,
-   "avg_value": 61,
    "shares": 0,
    "saves": 0
   },
@@ -166,10 +158,18 @@
    "saves": 0
   },
   {
+   "name": "21-24",
+   "posts": 9,
+   "avg_reach": 55,
+   "avg_value": 55,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "name": "18-21",
    "posts": 13,
-   "avg_reach": 43,
-   "avg_value": 43,
+   "avg_reach": 44,
+   "avg_value": 44,
    "shares": 0,
    "saves": 1
   },
@@ -190,19 +190,31 @@
   "Southern Railway announced that from 1 January 2027, 74 trains across "
  ],
  "weak_headlines": [
-  "Clash DMK, Congress workers in Thoothukudi",
+  "US Cuba strike Trump warns devastating retaliation",
   "Vijayakanth CM Vijay pays tribute on death anniversary",
   "Tamil Nadu Chief Minister C Joseph Vijay chaired an all‑party meeting "
  ],
  "notes": [
-  "Breaking posts get 1.2x the response of others."
+  "Breaking posts get 1.1x the response of others."
  ],
- "competitor_lessons": [],
- "caption_style": "",
- "post_review_changes": [],
+ "competitor_lessons": [
+  "Target high-engagement prime time slots between 18:00 and 24:00 IST to match top competitor activity and maximize initial reach.",
+  "Draft emotional, direct-address captions that speak personally to Tamil cinema fans to drive massive shareability and high like counts.",
+  "Combine breaking local news events with compelling custom AI visuals to capture high-intent comment traffic like the top viral murder updates.",
+  "Keep caption text concise around 300 characters with minimal emojis and hashtags to let the visual storytelling instantly hook viewers."
+ ],
+ "caption_style": "The winning caption style uses concise, emotional direct-addressing to beloved regional celebrities paired with minimal emojis and almost no hashtags to maximize emotional resonance.",
+ "post_review_changes": [
+  "Add a 300-char, fan-focused caption with a hook and a few emojis to boost likes and shares.",
+  "Post during 20-22 IST with a punchy 300‑char caption targeting Tamil cinema fans",
+  "Use a concise, emotional caption addressing Tamil cinema fans to boost likes and shares",
+  "Post at 19:00‑22:00 with a concise, direct‑address caption to boost engagement.",
+  "Schedule reels for 20:00 IST and add a direct, emotional caption to boost engagement.",
+  "Post reels between 18:00-24:00 with a punchy 300-char caption"
+ ],
  "next_steps": [
-  "Reduce daily volume to 3 high-quality Cinema and Tamil Nadu Reels posted between 6-9 AM and 6-9 PM to prevent spamming and improve algorithm reach.",
-  "Switch to the poster template for breaking news updates because it yielded your highest average reach of 114 compared to other visual formats.",
-  "Add 3 hyper-local Tamil Nadu hashtags and an engaging question to every caption to boost discovery and encourage shares on low-reach posts."
+  "Post 2 extra Politics and Sports Reels between 6 AM and 9 AM because these categories currently drive double the average reach for the page.",
+  "Reduce low-performing standard statement posts and focus entirely on high-reaching Reel formats to improve low discovery and visibility rates.",
+  "Leverage hyper-local breaking Tamil Nadu news stories with strong visual hooks to spark initial engagement and attract organic new followers."
  ]
 }
