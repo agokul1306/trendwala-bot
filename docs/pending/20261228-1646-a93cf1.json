@@ -1,0 +1,108 @@
+{
+ "id": "20261228-1646-a93cf1",
+ "title": "Nine polluted river stretches identified in Tamil Nadu; Adyar, Cooum among most polluted",
+ "category": "Tamil Nadu",
+ "score": 91,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.7h old",
+  "Google News tn_hindu: 1+ outlets, 0.7h old"
+ ],
+ "caption": "A recent CPCB report flags nine river stretches in Tamil Nadu as critically polluted, with the Adyar and Cooum rivers topping the list.\nThese waterways feed millions and their degradation threatens health, biodiversity and tourism, urging urgent action.\nWhat steps should the state take to restore our rivers?\nSources: The Hindu, DT Next\n#trendwala #TamilNadu #Chennai #Rivers #Pollution #Environment #CPCB #Adyar #Cooum #CleanWater #TNNews",
+ "image": "docs/cards/20261228-1646-a93cf1.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": false,
+  "date": "28 Dec 2026",
+  "sticker_label": "Polluted rivers",
+  "sticker_value": "9",
+  "headline": "[Polluted Rivers] 9 stretches flagged",
+  "context": "CPCB report identified nine heavily polluted river stretches in Tamil Nadu, with Adyar and Cooum among the worst.",
+  "take": "Chennai’s rivers need a cleanup sprint, not a sprint‑finish.",
+  "sources": "The Hindu, DT Next",
+  "caption": "A recent CPCB report flags nine river stretches in Tamil Nadu as critically polluted, with the Adyar and Cooum rivers topping the list.\nThese waterways feed millions and their degradation threatens health, biodiversity and tourism, urging urgent action.\nWhat steps should the state take to restore our rivers?\nSources: The Hindu, DT Next\n#trendwala #TamilNadu #Chennai #Rivers #Pollution #Environment #CPCB #Adyar #Cooum #CleanWater #TNNews",
+  "image_prompt": "A murky stretch of the Adyar river in Chennai, with floating trash and polluted water, distant silhouettes of people standing on the bank, overcast sky, natural light, shallow depth of field, the river occupying the upper‑middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – the CPCB just released a report naming nine river stretches in Tamil Nadu as critically polluted. The Adyar and Cooum rivers are among the worst. This threatens health and tourism. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Nine river stretches identified as polluted",
+    "outlets": [
+     "The Hindu",
+     "DT Next"
+    ]
+   },
+   {
+    "fact": "Adyar and Cooum among most polluted stretches",
+    "outlets": [
+     "The Hindu",
+     "DT Next"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-1646-a93cf1.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The voiceover claim that the pollution 'threatens health and tourism' is not supported by the evidence."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The Chenab Times",
+   "title": "Tamil Nadu Rivers Critically Polluted: CPCB Report",
+   "published": "Mon, 28 Dec 2026 10:44:20 GMT",
+   "snippet": "Tamil Nadu Rivers Critically Polluted: CPCB Report The Chenab Times"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Nine polluted river stretches identified in Tamil Nadu; Adyar, Cooum among most polluted",
+   "published": "Mon, 28 Dec 2026 10:32:29 GMT",
+   "snippet": "Nine polluted river stretches identified in Tamil Nadu; Adyar, Cooum among most polluted The Hindu"
+  },
+  {
+   "source": "DT Next",
+   "title": "TVK responsible for slipping investment projects to Andhra Pradesh: BJP",
+   "published": "Mon, 28 Dec 2026 02:42:00 GMT",
+   "snippet": "TVK responsible for slipping investment projects to Andhra Pradesh: BJP DT Next"
+  },
+  {
+   "source": "DT Next",
+   "title": "Nine polluted river stretches identified in Tamil Nadu; Adyar, Cooum among worst-hit",
+   "published": "Mon, 28 Dec 2026 01:36:39 GMT",
+   "snippet": "Nine polluted river stretches identified in Tamil Nadu; Adyar, Cooum among worst-hit DT Next"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Nine river stretches identified as polluted",
+   "outlets": [
+    "The Hindu",
+    "DT Next"
+   ]
+  },
+  {
+   "fact": "Adyar and Cooum among most polluted stretches",
+   "outlets": [
+    "The Hindu",
+    "DT Next"
+   ]
+  }
+ ],
+ "created": "2026-12-28T16:46:02.577407+05:30"
+}

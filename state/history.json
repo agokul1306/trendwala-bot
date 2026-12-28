@@ -1,12 +1,5 @@
 [
  {
-  "id": "20261221-1615-a68e8d",
-  "title": "Flooding stalls recovery of missing miners after India coal mine blast",
-  "query": "missing coal blast flooding mine stalls",
-  "created": "2026-12-21T16:15:53.537378+05:30",
-  "category": "India"
- },
- {
   "id": "20261221-1716-9c900e",
   "title": "Tamil Nadu MLAs to get up to ₹2 lakh a month for administrative, office expenses",
   "query": "month get lakh administrative nadu mlas",
@@ -635,5 +628,12 @@
   "query": "reaction faces gautam goes gambhir chants",
   "category": "Sports",
   "created": "2026-12-28T16:01:01.819695+05:30"
+ },
+ {
+  "id": "20261228-1646-a93cf1",
+  "title": "Nine polluted river stretches identified in Tamil Nadu; Adyar, Cooum among most polluted",
+  "query": "tamil nine nadu cooum river identified",
+  "category": "Tamil Nadu",
+  "created": "2026-12-28T16:46:02.577407+05:30"
  }
 ]
