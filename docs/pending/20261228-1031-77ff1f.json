@@ -24,7 +24,7 @@
   "image_prompt": "A dry irrigation canal with cracked earth beside it, distant silhouettes of farmers walking away, green fields in the background, early morning light, shot like a press photo, 35mm lens, shallow depth of field, main view of the canal in upper middle.",
   "focus_y": 0.4,
   "mood": "news",
-  "voiceover": "Big news from Chennai – farmers in Chittur, Kerala are warning that Tamil Nadu’s hold on water releases under the Parambikulam‑Aliyar Project is drying up their fields and endangering the second rice crop. Follow Trendwala for more.",
+  "voiceover": "Farmers in Chittur, Kerala warn that Tamil Nadu’s hold on water releases under the Parambikulam‑Aliyar Project is drying up their fields and endangering the second rice crop. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
@@ -49,13 +49,11 @@
  "reel": "docs/reels/20261228-1031-77ff1f.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "Voiceover states 'Big news from Chennai', but the evidence places the affected farmers in Chittur, Palakkad district of Kerala, and the sources relate to Tamil Nadu and Kerala water sharing."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "The South First",
