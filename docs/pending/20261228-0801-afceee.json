@@ -1,0 +1,196 @@
+{
+ "id": "20261228-0801-afceee",
+ "title": "Axis Bank Flags Cyber Security Incident; Says No Impact On Operations As Assessment Continues",
+ "category": "Business",
+ "score": 78,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google Trends 200+ searches",
+  "Google News business: 5+ outlets, 1.6h old"
+ ],
+ "caption": "Axis Bank disclosed a cybersecurity incident on 27 December. The bank says its digital platforms and payment services are unaffected.\n\nWith several Indian lenders reporting attacks lately, a clear operational impact reassures customers and the market.\n\nDo you think banks are doing enough to protect your data? Let us know!\nSources: Reuters, Hindustan Times, Livemint\n#trendwala #AxisBank #cybersecurity #banking #IndiaNews #Tech #Finance #DigitalBanking #Breaking #News",
+ "image": "docs/cards/20261228-0801-afceee.png",
+ "card": {
+  "category": "Business",
+  "sensitive": false,
+  "date": "27 Dec 2026",
+  "sticker_label": "No impact",
+  "sticker_value": "0%",
+  "headline": "[Cyber Incident] Axis Bank says services unchanged",
+  "context": "Axis Bank detected a cybersecurity incident on 27 Dec but says digital banking, payments and customer services remain uninterrupted.",
+  "take": "Even as banks face cyber threats, Axis keeps its services running smoothly.",
+  "sources": "Reuters, Hindustan Times, Livemint",
+  "caption": "Axis Bank disclosed a cybersecurity incident on 27 December. The bank says its digital platforms and payment services are unaffected.\n\nWith several Indian lenders reporting attacks lately, a clear operational impact reassures customers and the market.\n\nDo you think banks are doing enough to protect your data? Let us know!\nSources: Reuters, Hindustan Times, Livemint\n#trendwala #AxisBank #cybersecurity #banking #IndiaNews #Tech #Finance #DigitalBanking #Breaking #News",
+  "image_prompt": "A modern bank server room with rows of blinking servers, empty workstations, and a distant silhouette of a person reviewing a monitor; natural light from a window, shallow depth of field, the central aisle positioned in the upper middle of the frame, no logos or identifiable faces.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from the finance sector: Axis Bank flagged a cyber security incident on Sunday. It says digital banking and payment services are running fine with no impact on customers. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Axis Bank detected a cybersecurity incident",
+    "outlets": [
+     "Reuters",
+     "Hindustan Times"
+    ]
+   },
+   {
+    "fact": "Bank operations and digital services remained unaffected",
+    "outlets": [
+     "Reuters",
+     "NDTV Profit"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-0801-afceee.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "CyberSecurityNews",
+   "title": "Axis Bank Confirms Cybersecurity Incident, Says Digital Banking and Payments Unaffected",
+   "published": "Mon, 28 Dec 2026 02:14:03 GMT",
+   "snippet": "Axis Bank Confirms Cybersecurity Incident, Says Digital Banking and Payments Unaffected CyberSecurityNews"
+  },
+  {
+   "source": "Goa Chronicle",
+   "title": "Axis Bank reports cybersecurity incident, says operations not affected",
+   "published": "Mon, 28 Dec 2026 02:13:33 GMT",
+   "snippet": "Axis Bank reports cybersecurity incident, says operations not affected Goa Chronicle"
+  },
+  {
+   "source": "News18",
+   "title": "Axis Bank Reports Cybersecurity Incident, Says Banking Services Unaffected Amid Spate Of Attacks On Banks",
+   "published": "Mon, 28 Dec 2026 01:48:26 GMT",
+   "snippet": "Axis Bank Reports Cybersecurity Incident, Says Banking Services Unaffected Amid Spate Of Attacks On Banks News18"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Axis Bank says it detected cybersecurity incident but no impact on operations | India News",
+   "published": "Mon, 28 Dec 2026 01:22:03 GMT",
+   "snippet": "Axis Bank says it detected cybersecurity incident but no impact on operations | India News Hindustan Times"
+  },
+  {
+   "source": "Livemint",
+   "title": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders",
+   "published": "Mon, 28 Dec 2026 01:16:29 GMT",
+   "snippet": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders Livemint"
+  },
+  {
+   "source": "Reuters",
+   "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+   "published": "Mon, 28 Dec 2026 00:56:54 GMT",
+   "snippet": "Axis Bank says it detected cybersecurity incident but no impact on operations Reuters"
+  },
+  {
+   "source": "Erithazhal News",
+   "title": "Axis Bank reports a cybersecurity incident but confirms no impact on business or banking operations",
+   "published": "Mon, 28 Dec 2026 00:47:03 GMT",
+   "snippet": "Axis Bank reports a cybersecurity incident but confirms no impact on business or banking operations Erithazhal News"
+  },
+  {
+   "source": "TOKENPOST",
+   "title": "Axis Bank Detects Cybersecurity Incident, Takes Precautions",
+   "published": "Mon, 28 Dec 2026 00:25:00 GMT",
+   "snippet": "Axis Bank Detects Cybersecurity Incident, Takes Precautions TOKENPOST"
+  },
+  {
+   "source": "CNBC TV18",
+   "title": "Axis Bank becomes ninth lender in two weeks to report cyberattacks, says no impact on operations",
+   "published": "Sun, 27 Dec 2026 23:17:12 GMT",
+   "snippet": "Axis Bank becomes ninth lender in two weeks to report cyberattacks, says no impact on operations CNBC TV18"
+  },
+  {
+   "source": "The Financial Express",
+   "title": "Axis Bank detects cyberattack; No impacts on operations, services working",
+   "published": "Sun, 27 Dec 2026 20:08:45 GMT",
+   "snippet": "Axis Bank detects cyberattack; No impacts on operations, services working The Financial Express"
+  },
+  {
+   "source": "NDTV Profit",
+   "title": "Axis Bank Flags Cyber Security Incident; Says No Impact On Operations As Assessment Continues",
+   "published": "Sun, 27 Dec 2026 19:55:19 GMT",
+   "snippet": "Axis Bank Flags Cyber Security Incident; Says No Impact On Operations As Assessment Continues NDTV Profit"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Axis Bank discloses cybersecurity incident, read the bank's 'disclosure statement' to stock exchanges",
+   "published": "Sun, 27 Dec 2026 19:38:00 GMT",
+   "snippet": "Axis Bank discloses cybersecurity incident, read the bank's 'disclosure statement' to stock exchanges The Times of India"
+  },
+  {
+   "source": "Moneycontrol.com",
+   "title": "Axis Bank detects cybersecurity incident, says banking services remain unaffected",
+   "published": "Sun, 27 Dec 2026 18:45:30 GMT",
+   "snippet": "Axis Bank detects cybersecurity incident, says banking services remain unaffected Moneycontrol.com"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "Axis Bank detects cyber security incident; banking services remain unaffected",
+   "published": "Sun, 27 Dec 2026 18:31:43 GMT",
+   "snippet": "Axis Bank detects cyber security incident; banking services remain unaffected The Economic Times"
+  },
+  {
+   "source": "Business Standard",
+   "title": "Axis Bank reports cyber incident amid spate of attacks on Indian lenders",
+   "published": "Sun, 27 Dec 2026 18:07:06 GMT",
+   "snippet": "Axis Bank reports cyber incident amid spate of attacks on Indian lenders Business Standard"
+  },
+  {
+   "source": "Mint",
+   "title": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders",
+   "published": "Sun, 27 Dec 2026 17:16:00 GMT",
+   "snippet": "Axis Bank has disclosed a cybersecurity incident, joining a growing list of Indian lenders to report such events in recent weeks. While the bank said its operations and customer services remain ...",
+   "url": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html",
+   "article": "rse\nIndia's third-largest private-sector lender, Axis Bank, on Sunday (December 27) disclosed that it had detected a cybersecurity incident, becoming the latest Indian bank to report such an incident.\nThe bank informed the stock exchanges late on Sunday that its operations and customer services had not been affected. Its exchange filing read, \"Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we would like to inform you that the Bank has detected a cyber security incident.\"\nQuick answers to key questions\nAxis Bank disclosed that it had detected a cybersecurity incident and promptly began precautionary and remedial measures. The bank said a detailed assessment was underway.\nAxis Bank said its operations, customer services and business continuity were unaffected. Digital banking and payment services continued uninterrupted.\nThe bank’s filing did not say whether customer data had been accessed or compromised. It said a detailed assessment was underway.\nAxis Bank had not asked customers to take any specific action. Customers who spot unauthorised transactions should notify the bank through its official channels or call the national cybercrime helpline at 1930.\nThe filing further stated, \"The Bank, upon detection of the incident, promptly initiated necessary precautionary and remedial measures. While a detailed assessment is currently underway, based on the preliminary assessment, there is no impact on the Bank’s operations/"
+  },
+  {
+   "source": "Cyber Security News",
+   "title": "Axis Bank Confirms Cybersecurity Incident, Says Digital Banking and Payments Unaffected",
+   "published": "Sun, 27 Dec 2026 16:00:00 GMT",
+   "snippet": "Axis Bank confirms a cybersecurity incident and says digital banking and payments remain unaffected. The bank has not said whether customer data was accessed.",
+   "url": "https://cybersecuritynews.com/axis-bank-cybersecurity-incident/",
+   "article": "Axis Bank has confirmed that it detected a cybersecurity incident, but says digital banking and payment services continued without interruption. In its December 27 stock exchange filing, the lender said its initial assessment found no impact on operations. A detailed review is underway, and the bank has not said whether customer information was accessed.\nThe disclosure was addressed to the National Stock Exchange of India and BSE under Regulation 30 of India’s stock exchange listing rules. Company Secretary Sandeep Poddar signed the filing, which said the bank took precautionary and corrective measures as soon as it detected the incident.\nThe bank did not describe those measures or say when it first noticed the activity. December 27 is the disclosure date, not necessarily the date the incident began.\nAxis Bank Confirms Cybersecurity Incident\nThe filing does not identify the systems involved, explain how the incident occurred or say whether the bank has contained it. It also does not say whether anyone viewed or copied customer records. The bank did not ask customers to take any specific action in its initial statement.\nBanks can keep services running while they investigate possible data exposure. In October, for example, State Bank of India notified customers whose information it identified during a separate review while reporting no disruption to banking services.\nThat case is not known to be linked to Axis Bank. It shows why uninterrupted payments do not, on their own, esta"
+  },
+  {
+   "source": "CNBCTV18",
+   "title": "Axis Bank becomes ninth lender in two weeks to report cyberattacks, says no impact on operations",
+   "published": "Sun, 27 Dec 2026 15:18:00 GMT",
+   "snippet": "Axis Bank became the ninth lender in the last two weeks to report cybersecurity incidents, joining the likes of state-run lenders like Bank of India, Bank of Maharashtra, Indian Bank, Punjab & Sind ...",
+   "url": "https://www.cnbctv18.com/market/axis-bank-share-price-cyber-security-incident-no-impact-on-operations-long-list-of-lenders-facing-issues-20061165.htm",
+   "article": "Axis Bank becomes ninth lender in two weeks to report cyberattacks, says no impact on operations\n- Published OnDec 28, 2026 | 04:47 IST\n- Last Updated OnDec 28, 2026 | 04:47 IST\nAxis Bank also reiterated that all banking services, including digital banking and payment services are unimpacted and are continuing interruptedly.\nMumbai-based private lender Axis Bank Ltd., informed the exchanges on the evening of Sunday, December 27, that it has detected a cybersecurity incident, joining the growing list of lenders which have detected and acted upon similar incidents.\nIn its filing, Axis Bank stated that it promptly initiated necessary precautionary and remedial measures upon detection of the incident.\n\"While a detailed assessment is currently underway, based on the preliminary assessment, there is no impact on the bank’s operations / business continuity,\" the lender added in the filing.\nAxis Bank also reiterated that all banking services, including digital banking and payment services are unimpacted and are continuing interruptedly.\nThe lender became the ninth one in the last two weeks, joining the list of multiple PSU Banks such as Bank of India, who reported an attempted cyber incident on December 24, Bank Of Maharashtra, which disclosed a ₹92.54 crore fraud on December 19, with the Pune Police also making their first arrests on Sunday, Punjab and Sind Bank on December 22, which saw no preliminary impact, and Indian bank on December 23, which had disabled internet banking servi"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Axis Bank detected a cybersecurity incident",
+   "outlets": [
+    "Reuters",
+    "Hindustan Times"
+   ]
+  },
+  {
+   "fact": "Bank operations and digital services remained unaffected",
+   "outlets": [
+    "Reuters",
+    "NDTV Profit"
+   ]
+  }
+ ],
+ "created": "2026-12-28T08:01:06.134281+05:30"
+}
