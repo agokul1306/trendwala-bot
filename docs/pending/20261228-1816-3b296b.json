@@ -1,0 +1,190 @@
+{
+ "id": "20261228-1816-3b296b",
+ "title": "Sheikh Hasina Bangladesh return LIVE: Awami League headquarters in Dhaka demolished; Hasina returns to Kolkata | Hindustan Times",
+ "category": "World",
+ "score": 72,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.4h old",
+  "Google News world: 5+ outlets, 0.4h old"
+ ],
+ "caption": "Sheikh Hasina, the ousted former prime minister of Bangladesh, arrived in Kolkata and is preparing to cross the Petrapole‑Benapole border today.\n\nThe Awami League has announced a 48‑hour shutdown in Bangladesh and both sides have beefed up security, making the move highly contentious.\n\nWhat impact could her return have on Bangladesh‑India ties?\nSources: Hindustan Times, India TV News, Republic World\n#trendwala #Bangladesh #SheikhHasina #BorderTension #AwamiLeague #Kolkata #IndiaBangladesh #Politics #BreakingNews #WorldNews",
+ "image": "docs/cards/20261228-1816-3b296b.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "28 Dec 2026",
+  "sticker_label": "Bandh announced",
+  "sticker_value": "48 hrs",
+  "headline": "[Hasina] Return attempt stalls at border",
+  "context": "Hasina reached Kolkata; Awami League calls a 48‑hour bandh; security tightened at Petrapole border.",
+  "take": "A high‑stakes border move that could reshape regional politics.",
+  "sources": "Hindustan Times, India TV News, Republic World",
+  "caption": "Sheikh Hasina, the ousted former prime minister of Bangladesh, arrived in Kolkata and is preparing to cross the Petrapole‑Benapole border today.\n\nThe Awami League has announced a 48‑hour shutdown in Bangladesh and both sides have beefed up security, making the move highly contentious.\n\nWhat impact could her return have on Bangladesh‑India ties?\nSources: Hindustan Times, India TV News, Republic World\n#trendwala #Bangladesh #SheikhHasina #BorderTension #AwamiLeague #Kolkata #IndiaBangladesh #Politics #BreakingNews #WorldNews",
+  "image_prompt": "A busy border checkpoint at Petrapole in early morning light, with distant silhouettes of officials and vehicles, a few flags blurred in the background, the main road leading to the crossing occupies the upper middle of the frame, captured in a realistic news‑photo style with natural lighting and shallow depth of field.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from the India‑Bangladesh border – former Bangladesh PM Sheikh Hasina is in Kolkata and is set to head to Petrapole today. The Awami League has called a 48‑hour bandh and security is tight. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Sheikh Hasina",
+   "point": "Preparing to re‑enter Bangladesh via Petrapole as Awami League announces 48‑hour bandh"
+  },
+  "facts_checked": [
+   {
+    "fact": "Hasina arrived in Kolkata",
+    "outlets": [
+     "Hindustan Times",
+     "Mint"
+    ]
+   },
+   {
+    "fact": "Awami League announced 48‑hour bandh",
+    "outlets": [
+     "India TV News",
+     "Republic World"
+    ]
+   },
+   {
+    "fact": "Security tightened at Petrapole border",
+    "outlets": [
+     "Press Trust of India",
+     "Hindustan Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-1816-3b296b.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Hindustan Times",
+   "title": "‘Will try again next month’: Sheikh Hasina after failed bid to enter Bangladesh from Petrapole | India News",
+   "published": "Mon, 28 Dec 2026 07:26:37 GMT",
+   "snippet": "‘Will try again next month’: Sheikh Hasina after failed bid to enter Bangladesh from Petrapole | India News Hindustan Times"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Avoid non-essential travel to Bangladesh: MEA tells Indians in travel advisory | India News",
+   "published": "Mon, 28 Dec 2026 06:31:32 GMT",
+   "snippet": "Avoid non-essential travel to Bangladesh: MEA tells Indians in travel advisory | India News Hindustan Times"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Kolkata: Awami League Leaders Gather For Border Trip Ahead Of Hasina’s Planned Return | Videos",
+   "published": "Mon, 28 Dec 2026 06:27:14 GMT",
+   "snippet": "Kolkata: Awami League Leaders Gather For Border Trip Ahead Of Hasina’s Planned Return | Videos Hindustan Times"
+  },
+  {
+   "source": "The Quint",
+   "title": "Sheikh Hasina's Historic Return to Bangladesh Sparks Border Tensions",
+   "published": "Mon, 28 Dec 2026 05:58:18 GMT",
+   "snippet": "Sheikh Hasina's Historic Return to Bangladesh Sparks Border Tensions The Quint"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "Sheikh Hasina Bangladesh return LIVE: Ousted PM likely to renew bid to return via Petrapole-Benapole border today",
+   "published": "Mon, 28 Dec 2026 03:52:00 GMT",
+   "snippet": "Sheikh Hasina Bangladesh return LIVE: The former Bangladesh prime minister fled to India following her ouster in the 2024 student-led uprising. The 79-year-old was later sentenced to death in absentia ...",
+   "url": "https://www.msn.com/en-in/news/world/sheikh-hasina-bangladesh-return-live-ousted-pm-likely-to-renew-bid-to-return-via-petrapole-benapole-border-today/ar-AA2kqDaw"
+  },
+  {
+   "source": "India TV News",
+   "title": "Sheikh Hasina Return: Ousted PM heads back to Kolkata; Awami League calls 48-hour bandh in Bangladesh",
+   "published": "Mon, 28 Dec 2026 03:47:00 GMT",
+   "snippet": "LIVE Sheikh Hasina Bangladesh Return Updates: 79-year-old Hasina is eyeing a return to Bangladesh on Monday, and would attempt to enter her country through the Petrapole-Benapole border. But ...",
+   "url": "https://www.indiatvnews.com/news/world/sheikha-hasina-bangladesh-return-live-updates-petrapole-benapole-border-security-awami-league-tarique-rahman-bnp-live-blog-1063008"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "Awami League supporters descend on heavily guarded Petrapole for Hasina's return to Bangladesh",
+   "published": "Mon, 28 Dec 2026 01:53:37 GMT",
+   "snippet": "Petrapole (West Bengal), Dec 28 (PTI) \"Jananetri Sheikh Hasina welcome\", said a poster held up by Awami League supporters who have descended on the Petrapole-Benapole border land port thick with a cha ...",
+   "url": "https://www.msn.com/en-in/news/other/awami-league-supporters-descend-on-heavily-guarded-petrapole-for-hasinas-return-to-bangladesh/ar-AA2kr8r9"
+  },
+  {
+   "source": "Republic World",
+   "title": "Sheikh Hasina Return LIVE: Ousted PM Heads To Kolkata As Awami League Announces 48-Hour Bangladesh Shutdown",
+   "published": "Mon, 28 Dec 2026 00:41:00 GMT",
+   "snippet": "Sheikh Hasina's proposed return to Bangladesh after over 2 years in exile in India has triggered political uncertainty, heightened border security and fresh tensions. Follow Republic World Digital for ...",
+   "url": "https://www.republicworld.com/india/sheikh-hasina-bangladesh-return-live-ex-pm-s-homecoming-plan-border-security-awami-league-mobilisation-and-latest-updates-live-news-2026-12-28-144227",
+   "article": "Sheikh Hasina Return LIVE: Ousted PM Heads To Kolkata As Awami League Announces 48-Hour Bangladesh Shutdown\nSheikh Hasina's proposed return to Bangladesh after over 2 years in exile in India has triggered political uncertainty, heightened border security and fresh tensions. Follow Republic World Digital for the latest developments surrounding her anticipated homecoming, the Awami League's preparations and Dhaka's response.\n- India News\n- 14 min read\nBangladesh is bracing for a politically consequential development as former Prime Minister Sheikh Hasina prepares for her proposed return to the country after spending over 2 years in India. The Awami League has announced December 28 as the date of her planned homecoming, identifying the Benapole land port on the India-Bangladesh border as her intended entry point.\nThe announcement has placed Bangladesh's political establishment, security agencies and Hasina's supporters on heightened alert. The proposed return comes against the backdrop of deep political divisions, legal proceedings against the former Prime Minister and renewed tensions between rival political groups. Her party has called upon supporters to assemble near the border, while Bangladesh's authorities have maintained that she would face legal action after she enters the country.\nHasina's return also carries diplomatic implications for India and Bangladesh, particularly amid Dhaka's demand for her extradition and New Delhi's position that the matter must be dealt with "
+  },
+  {
+   "source": "ETV Bharat",
+   "title": "Sheikh Hasina Bangladesh Return LIVE: 22 Awami League Leaders, Activists Killed In Firing; Security Heightened Near Border",
+   "published": "Sun, 27 Dec 2026 19:23:00 GMT",
+   "snippet": "Bangladesh border on Monday ahead of former Bangladesh Prime Minister and Awami League president Sheikh Hasina's planned return to Bangladesh. Hasina's aircraft arrived at Kolkata's Netaji Subhas ...",
+   "url": "https://www.etvbharat.com/en/international/live-blog--sheikh-hasina-bangladesh-return-live-updates-december-28-kolkata-security-tightened-at-petrapole-benapole-border-clash-awami-league-enn26122800818",
+   "article": "No One Can Stop Me From Going Back To My Motherland: Sheikh Hasina After Failing To Return Home\nPublished : December 28, 2026 at 8:53 AM IST\n|Updated : December 28, 2026 at 3:49 PM IST\nOusted Bangladesh prime minister Sheikh Hasina was forced to turn back from the Petrapole-Benapole land terminal in West Bengal around 12:30 pm on Monday after heavy protests and stone pelting by ruling Bangladesh Nationalist Party (BNP) activists near the Benapole border crossing.\nBangladesh meanwhile doubled down on its refusal to allow Hasina to return, asserting that even if she dies, they won't allow her body to be buried in the country. Bangladesh PM Tarique Rehman's political assistant Rashed Khan, in a press conference this afternoon, warned that Hasina will never be allowed to return to the country. \"Hasina will never return. Even after Hasina dies, her body will not be allowed to be buried on the soil of Bengal. Doesn't this send a message? If anyone attempts to occupy even one inch of Bangladesh's land, or conspires against Bangladesh's independence, sovereignty, security or integrity, or sets even one foot inside Bangladesh, they will not be able to return alive. Plain and simple.\"\nHasina, 79, was unable to cross the Benapole border on Monday after hours of anticipation ended in an abrupt return to the Petrapole land port in West Bengal, deepening uncertainty over her political future. She initially took refuge at the Indian border check post before leaving the area as the pelting i"
+  },
+  {
+   "source": "Mint on MSN",
+   "title": "Sheikh Hasina’s Bangladesh return: Ex-PM in Kolkata, likely to cross border today; Dhaka deploys army in Jashore",
+   "published": "Sun, 27 Dec 2026 18:21:57 GMT",
+   "snippet": "Sheikh Hasina’s Bangladesh return: While an Awami League confirmed that Hasina arrived in Kolkata in Sunday, neither the Centre nor the West Bengal government has publicly confirmed her presence in ...",
+   "url": "https://www.msn.com/en-in/news/other/sheikh-hasina-s-bangladesh-return-ex-pm-in-kolkata-likely-to-cross-border-today-dhaka-deploys-army-in-jashore/ar-AA2kr7Dr"
+  },
+  {
+   "source": "Oneindia",
+   "title": "Sheikh Hasina’s Return LIVE: Bangladesh Political Aide Warns She Will Never Be Allowed To Return",
+   "published": "Sun, 27 Dec 2026 17:49:00 GMT",
+   "snippet": "Sheikh Hasina is expected to travel from Kolkata to the Petrapole-Benapole border on Monday amid heightened security, political unrest and tensions in Bangladesh.",
+   "url": "https://www.oneindia.com/international/sheikh-hasina-bangladesh-return-live-hasina-to-travel-from-kolkata-to-benapole-security-tightened-8301737.html",
+   "article": "Sheikh Hasina Bangladesh Return LIVE: Sheikh Hasina, Bangladesh's ousted former prime minister, is expected to travel from Kolkata to the Petrapole-Benapole border on Monday morning, amid heightened security on both sides of the India-Bangladesh frontier and continuing unrest in the neighbouring country.\nAwami League leader and former Bangladesh foreign minister Hasan Mahmud told ANI that Hasina's journey to the border is scheduled to begin at 6 am. She is expected to be accompanied by hundreds of supporters, party workers and journalists. Mahmud also said Hasina may address the media, although the venue has not yet been confirmed.\nAI Summary\nAI-generated summary, reviewed by editors\nOusted former Bangladesh Prime Minister Sheikh Hasina is travelling from Kolkata to the Petrapole-Benapole border on Monday, marking her planned return after exile and sentencing amid unrest and heightened security in Bangladesh.\nIn a message shared by the Awami League on X on Sunday, Hasina urged party workers and supporters to mobilise towards Benapole. The appeal was reportedly made during an address in Gopalganj.\nThe party described the announcement as the beginning of Hasina's anticipated homecoming, claiming that her return would end nearly two years of exile and counter attempts by opposition groups to prevent it.\nPreparations for Hasina's anticipated arrival have also affected activity around the Petrapole border. Shops in the border area have been instructed to remain closed on Monday, H"
+  },
+  {
+   "source": "Outlook India",
+   "title": "Sheikh Hasina To Spend Night At Safe House In Bengal Before Bangladesh Return: Report",
+   "published": "Sun, 27 Dec 2026 11:44:00 GMT",
+   "snippet": "Sheikh Hasina is in West Bengal and will make her way to the Bangladesh border on Monday morning after an overnight stay at a safe house, a senior Awami League leader has claimed, as security agencies ...",
+   "url": "https://www.outlookindia.com/international/sheikh-hasina-to-spend-night-at-safe-house-in-bengal-before-bangladesh-return-report",
+   "article": "Sheikh Hasina is reportedly in Bengal and will spend Sunday night at a safe house.\nShe is expected to travel to Petrapole on Monday before entering Bangladesh.\nSecurity has been tightened on both sides of the India-Bangladesh border ahead of her arrival.\nSheikh Hasina is in West Bengal and will make her way to the Bangladesh border on Monday morning after an overnight stay at a safe house, a senior Awami League leader has claimed, as security agencies on either side of the frontier prepare for her proposed return from exile.\nThe former Bangladesh prime minister is expected to set out from Kolkata in the company of party leaders and travel nearly 100 km to Petrapole, in North 24 Parganas district, from where she intends to enter Bangladesh through Benapole.\nSpeaking to Hindustan Times, the unnamed Awami League functionary said Hasina was already in the state and that arrangements had been made for her onward journey.\nThere was, however, no confirmation of her arrival from Indian authorities. Officials at Kolkata’s Netaji Subhas Chandra Bose International Airport said the Airports Authority of India had no record of Hasina passing through the airport on Sunday.\nFormer Bangladesh foreign minister Hasan Mahmud had earlier indicated that Hasina would reach Kolkata on Sunday, though the party was withholding details of her arrival on security grounds. He said the delegation would proceed to the border the following morning.\nAnother Awami League leader, Sofiq Babu, also asserted on "
+  },
+  {
+   "source": "Mint on MSN",
+   "title": "Sheikh Hasina's return: Ousted Bangladesh PM likely reached Kolkata, says Awami League leader — What we know so far",
+   "published": "Sun, 27 Dec 2026 01:29:00 GMT",
+   "snippet": "The Awami League had reportedly indicated that Hasina would spend Sunday in Kolkata before proceeding towards the border with party leaders and supporters.",
+   "url": "https://www.msn.com/en-in/news/other/sheikh-hasinas-return-ousted-bangladesh-pm-likely-reached-kolkata-says-awami-league-leader-what-we-know-so-far/ar-AA2kpgAS"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Hasina arrived in Kolkata",
+   "outlets": [
+    "Hindustan Times",
+    "Mint"
+   ]
+  },
+  {
+   "fact": "Awami League announced 48‑hour bandh",
+   "outlets": [
+    "India TV News",
+    "Republic World"
+   ]
+  },
+  {
+   "fact": "Security tightened at Petrapole border",
+   "outlets": [
+    "Press Trust of India",
+    "Hindustan Times"
+   ]
+  }
+ ],
+ "created": "2026-12-28T18:16:03.091707+05:30"
+}

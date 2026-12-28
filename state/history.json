@@ -1,12 +1,5 @@
 [
  {
-  "id": "20261221-1815-3f4bed",
-  "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
-  "query": "path power strategy protests back netanyahu",
-  "category": "World",
-  "created": "2026-12-21T18:15:46.299658+05:30"
- },
- {
   "id": "20261221-2030-8326ef",
   "title": "CM Vijay announces all-party meeting on Mekedatu on December 28",
   "query": "december meeting all vijay announces party",
@@ -628,5 +621,12 @@
   "query": "tamil nine nadu cooum river identified",
   "category": "Tamil Nadu",
   "created": "2026-12-28T16:46:02.577407+05:30"
+ },
+ {
+  "id": "20261228-1816-3b296b",
+  "title": "Sheikh Hasina Bangladesh return LIVE: Awami League headquarters in Dhaka demolished; Hasina returns to Kolkata | Hindustan Times",
+  "query": "return league kolkata bangladesh hindustan hasina",
+  "category": "World",
+  "created": "2026-12-28T18:16:03.091707+05:30"
  }
 ]
