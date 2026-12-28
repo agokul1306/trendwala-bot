@@ -1,0 +1,146 @@
+{
+ "id": "20261228-1316-add33d",
+ "title": "CM Vijay pays tribute to Vijayakanth on his death anniversary",
+ "category": "Cinema",
+ "score": 85,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News kollywood: 1+ outlets, 0.2h old",
+  "Google News kollywood: 1+ outlets, 3.7h old",
+  "Google News kollywood: 1+ outlets, 2.9h old"
+ ],
+ "caption": "CM Vijay paid tribute to veteran actor‑politician Vijayakanth on his third death anniversary, praising his humanitarian work.\n\nVijayakanth, a beloved figure in Tamil cinema and politics, continues to influence public sentiment, showing how cultural icons shape Tamil Nadu’s political narrative.\n\nWhat do you think his legacy means for today’s leaders?\nSources: DT Next, News Today, The Hawk\n#trendwala #TamilNadu #Vijayakanth #CMVijay #politics #tribute #TamilCinema #legacy #TNnews #India",
+ "image": "docs/cards/20261228-1316-add33d.png",
+ "card": {
+  "category": "Cinema",
+  "sensitive": true,
+  "date": "28 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "[Vijayakanth] CM Vijay pays tribute on death anniversary",
+  "context": "CM Vijay posted a tribute to veteran actor‑politician Vijayakanth on his third death anniversary, noting his humanitarian legacy.",
+  "take": "A reminder of Vijayakanth’s lasting impact beyond cinema.",
+  "sources": "DT Next, News Today, The Hawk",
+  "caption": "CM Vijay paid tribute to veteran actor‑politician Vijayakanth on his third death anniversary, praising his humanitarian work.\n\nVijayakanth, a beloved figure in Tamil cinema and politics, continues to influence public sentiment, showing how cultural icons shape Tamil Nadu’s political narrative.\n\nWhat do you think his legacy means for today’s leaders?\nSources: DT Next, News Today, The Hawk\n#trendwala #TamilNadu #Vijayakanth #CMVijay #politics #tribute #TamilCinema #legacy #TNnews #India",
+  "image_prompt": "A press‑photographer’s shot of the Tamil Nadu assembly steps at dusk, with a silhouette of a figure in a suit holding a microphone, a blurred banner reading 'Tribute to Vijayakanth' in the background, natural light, shallow depth of field, 35mm look",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – Chief Minister Vijay has honored veteran actor‑politician Vijayakanth on his third death anniversary, recalling his humanitarian contributions. The tribute underscores the lasting bond between cinema and politics in Tamil Nadu. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "CM Vijay",
+   "point": "paid tribute to Vijayakanth on his third death anniversary, highlighting his humanitarian legacy"
+  },
+  "facts_checked": [
+   {
+    "fact": "CM Vijay paid tribute to Vijayakanth on his death anniversary",
+    "outlets": [
+     "DT Next",
+     "News Today"
+    ]
+   },
+   {
+    "fact": "Tribute marked Vijayakanth's third death anniversary",
+    "outlets": [
+     "The Hawk",
+     "Lokmat Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-1316-add33d.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "DT Next",
+   "title": "CM Vijay pays tribute to Vijayakanth on his death anniversary",
+   "published": "Mon, 28 Dec 2026 07:33:54 GMT",
+   "snippet": "CM Vijay pays tribute to Vijayakanth on his death anniversary DT Next"
+  },
+  {
+   "source": "News Today",
+   "title": "Tamil Nadu pays tribute on Vijayakanth’s death anniversary",
+   "published": "Mon, 28 Dec 2026 04:54:14 GMT",
+   "snippet": "Tamil Nadu pays tribute on Vijayakanth’s death anniversary News Today"
+  },
+  {
+   "source": "tennews.in",
+   "title": "Criminal with Rs 50,000 bounty killed in Bihar Police encounter in Gaya; two arrested",
+   "published": "Mon, 28 Dec 2026 04:03:55 GMT",
+   "snippet": "Criminal with Rs 50,000 bounty killed in Bihar Police encounter in Gaya; two arrested tennews.in"
+  },
+  {
+   "source": "The Hawk",
+   "title": "CM Vijay to launch development projects in Tirunelveli on Tuesday, distribute welfare assistance",
+   "published": "Mon, 28 Dec 2026 03:51:03 GMT",
+   "snippet": "CM Vijay to launch development projects in Tirunelveli on Tuesday, distribute welfare assistance The Hawk"
+  },
+  {
+   "source": "The Hawk",
+   "title": "Manickam Tagore pays tribute to Vijayakanth on death anniversary; recalls his humanitarian legacy",
+   "published": "Mon, 28 Dec 2026 03:46:04 GMT",
+   "snippet": "Manickam Tagore pays tribute to Vijayakanth on death anniversary; recalls his humanitarian legacy The Hawk"
+  },
+  {
+   "source": "thehawk",
+   "title": "CM Vijay pays tribute to Vijayakanth on death anniversary",
+   "published": "Sun, 27 Dec 2026 23:01:00 GMT",
+   "snippet": "CM Vijay and MK Stalin pay tribute to Vijayakanth on his third death anniversary, remembering his humanitarian work and public service.",
+   "url": "https://www.thehawk.in/news/states-and-uts/tamil-nadu/cm-vijay-pays-tribute-to-vijayakanth-on-his-death-anniversary"
+  },
+  {
+   "source": "Lokmat Times",
+   "title": "Manickam Tagore pays tribute to Vijayakanth on death anniversary, recalls humanitarian legacy",
+   "published": "Sun, 27 Dec 2026 19:50:00 GMT",
+   "snippet": "Manickam Tagore pays tribute to Vijayakanth on death anniversary, recalls humanitarian legacy - Chennai, Dec 28: Tamil Nadu Congress Committee president and Member of Parliament Manickam Tagore on ...",
+   "url": "https://www.lokmattimes.com/national/manickam-tagore-pays-tribute-to-vijayakanth-on-death-anniversary-recalls-humanitarian-legacy-a001-w02/",
+   "article": "Manickam Tagore pays tribute to Vijayakanth on death anniversary, recalls humanitarian legacy\nBy IANS | Updated: December 28, 2026 09:20 IST2026-12-28T09:11:05+5:302026-12-28T09:20:23+5:30\nChennai, Dec 28: Tamil Nadu Congress Committee president and Member of Parliament Manickam Tagore on Monday paid rich tributes ...\nChennai, Dec 28: Tamil Nadu Congress Committee president and Member of Parliament Manickam Tagore on Monday paid rich tributes to actor-turned-politician and Desiya Murpokku Dravida Kazhagam founder Vijayakanth on his third death anniversary, describing him as a symbol of courage, simplicity and humanitarian values in Tamil cinema and public life.\nIn a post on social media platform X, Tagore said Vijayakanth’s generosity, commitment to alleviating hunger and willingness to raise his voice for ordinary citizens, transcending political boundaries, had left an indelible impression on the people of Tamil Nadu.\n“The memories of this great humanitarian, who was honoured with the Padma Bhushan, will always remain with us,” Tagore said, extending his heartfelt tributes to the leader popularly known as ‘Captain’.\nVijayakanth, who passed away on December 28, 2023, at the age of 71, was one of the most influential personalities in Tamil cinema and politics. Born as Vijayaraj Alagarswami in Madurai in 1952, he rose to prominence through his powerful screen presence and portrayal of characters championing social justice, patriotism and the rights of ordinary people.\nDuring h"
+  },
+  {
+   "source": "thehawk",
+   "title": "Manickam Tagore pays tribute to Vijayakanth on death anniversary; recalls his humanitarian legacy",
+   "published": "Sun, 27 Dec 2026 19:46:00 GMT",
+   "snippet": "Manickam Tagore pays tribute to Vijayakanth on his third death anniversary, recalling his humanitarian legacy in Tamil cinema and politics.",
+   "url": "https://www.thehawk.in/news/states-and-uts/tamil-nadu/manickam-tagore-pays-tribute-to-vijayakanth-on-death-anniversary-recalls-his-humanitarian-legacy"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Thousands bid farewell to veteran Congress leader V.S. Vijayaraghavan",
+   "published": "Sun, 27 Dec 2026 06:06:00 GMT",
+   "snippet": "Thousands bid farewell to veteran Congress leader V.S. Vijayaraghavan in Palakkad, with tributes from across parties and leaders.",
+   "url": "https://www.thehindu.com/news/national/kerala/thousands-bid-farewell-to-veteran-congress-leader-vs-vijayaraghavan/article71862144.ece",
+   "article": "Hundreds of people from across the political spectrum attended the funeral of veteran Congress leader V.S. Vijayaraghavan at Erimayur, near Alathur, in Palakkad on Sunday. The 85-year-old leader, who played a key role in building the party in Palakkad, was laid to rest at his house by 6 p.m.\nVijayaraghavan died at a private hospital at Alathur on Saturday night. His body was brought to his home at Erimayur on Sunday morning before being taken in a procession to the Palakkad District Congress Committee (DCC) office.\nDCC president A. Thankappan, V.K. Sreekandan, MP, SC, ST and Backward Classes Welfare Minister K.A. Thulasi and other Congress leaders led the procession.\nThe body was kept for public viewing at Jawahar Bhavan, where hundreds of people paid their last respects during a two-and-a-half-hour session. People also gathered at Erimayur Service Cooperative Bank and his residence to pay tribute.\nChief Minister V.D. Satheesan visited the house and paid his last respects. He recalled Vijayaraghavan’s role in building the Congress in Palakkad and said he remained active in party affairs even when he was not an elected representative.\nMr. Satheesan said Vijayaraghavan had served as the convener of Keralam MPs and raised issues related to the State’s development during his parliamentary career. He also recalled their close personal association and their last meeting at a hospital in Kochi two days before the former MP’s death.\nVijayaraghavan entered public life as a student thr"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "CM Vijay paid tribute to Vijayakanth on his death anniversary",
+   "outlets": [
+    "DT Next",
+    "News Today"
+   ]
+  },
+  {
+   "fact": "Tribute marked Vijayakanth's third death anniversary",
+   "outlets": [
+    "The Hawk",
+    "Lokmat Times"
+   ]
+  }
+ ],
+ "created": "2026-12-28T13:16:02.425444+05:30"
+}
