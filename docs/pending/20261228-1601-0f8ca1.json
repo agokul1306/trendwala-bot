@@ -1,0 +1,199 @@
+{
+ "id": "20261228-1601-0f8ca1",
+ "title": "Gautam Gambhir faces Kohli chants at Pune stadium, India coach's reaction goes viral",
+ "category": "Sports",
+ "score": 104,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News sports: 5+ outlets, 8.0h old",
+  "Google News viral: 1+ outlets, 8.0h old",
+  "Google News viral: 1+ outlets, 3.5h old"
+ ],
+ "caption": "Gautam Gambhir was met with a chorus of “Kohli, Kohli” outside the dressing‑room at the Maharashtra Cricket Association Stadium after India’s T20I win over Sri Lanka.\nThe coach’s quick gesture and a light‑hearted reply turned the moment into a viral video, highlighting how fan passion follows the team beyond the field.\nWhat do you think – should players engage with chants or keep the focus on the game?\nSources: IceCric News, Sportskeeda, Lokmat Times\n#cricket #IndiaVsSriLanka #Pune #GautamGambhir #KohliChants #viral #sportsnews #trendwala #india #t20 #fans #coach",
+ "image": "docs/cards/20261228-1601-0f8ca1.png",
+ "card": {
+  "category": "Sports",
+  "sensitive": false,
+  "date": "27 Dec 2026",
+  "sticker_label": "",
+  "sticker_value": "",
+  "headline": "[Kohli Chants] Gambhir’s reaction goes viral in Pune",
+  "context": "Fans shouted “Kohli, Kohli” outside the Indian dressing room at Pune stadium after the 3rd T20I win; Gambhir gestured and the clip spread online.",
+  "take": "Even a coach can’t dodge a fan’s chant when Kohli’s name is on everyone’s lips.",
+  "sources": "IceCric News, Sportskeeda, Lokmat Times",
+  "caption": "Gautam Gambhir was met with a chorus of “Kohli, Kohli” outside the dressing‑room at the Maharashtra Cricket Association Stadium after India’s T20I win over Sri Lanka.\nThe coach’s quick gesture and a light‑hearted reply turned the moment into a viral video, highlighting how fan passion follows the team beyond the field.\nWhat do you think – should players engage with chants or keep the focus on the game?\nSources: IceCric News, Sportskeeda, Lokmat Times\n#cricket #IndiaVsSriLanka #Pune #GautamGambhir #KohliChants #viral #sportsnews #trendwala #india #t20 #fans #coach",
+  "image_prompt": "A night‑time cricket stadium under floodlights, the empty dressing‑room entrance in the background, distant silhouettes of fans chanting, a blurred figure of a coach from behind gesturing, shallow depth of field, 35mm look",
+  "focus_y": 0.45,
+  "mood": "energetic",
+  "voiceover": "Big news from Pune – after India’s win, fans erupted with “Kohli, Kohli” chants outside the dressing room. Coach Gautam Gambhir gave a quick gesture, the moment went viral on social media. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Fans chanted “Kohli, Kohli” outside the Indian dressing room at Pune stadium",
+    "outlets": [
+     "IceCric News",
+     "Sportskeeda",
+     "Lokmat Times"
+    ]
+   },
+   {
+    "fact": "Gambhir gestured and the video went viral",
+    "outlets": [
+     "News24Online",
+     "The Hawk.in",
+     "Moneycontrol.com"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-1601-0f8ca1.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "IceCric News",
+   "title": "Watch: Gautam Gambhir Laughs Off ‘Kohli, Kohli’ Chants as Fans Try to Get His Attention",
+   "published": "Mon, 28 Dec 2026 08:36:50 GMT",
+   "snippet": "Watch: Gautam Gambhir Laughs Off ‘Kohli, Kohli’ Chants as Fans Try to Get His Attention IceCric News"
+  },
+  {
+   "source": "News24Online",
+   "title": "WATCH: Gautam Gambhir's reaction goes viral as fans chant 'Kohli-Kohli' outside Indian dressing room during IND vs SL 3rd T20I",
+   "published": "Mon, 28 Dec 2026 07:31:05 GMT",
+   "snippet": "WATCH: Gautam Gambhir's reaction goes viral as fans chant 'Kohli-Kohli' outside Indian dressing room during IND vs SL 3rd T20I News24Online"
+  },
+  {
+   "source": "Asianet Newsable",
+   "title": "IND vs SL, 3rd T20I: Gautam Gambhir Faces Fresh 'Kohli, Kohli' Chants in Pune, Video Goes Viral (WATCH)",
+   "published": "Mon, 28 Dec 2026 07:26:18 GMT",
+   "snippet": "IND vs SL, 3rd T20I: Gautam Gambhir Faces Fresh 'Kohli, Kohli' Chants in Pune, Video Goes Viral (WATCH) Asianet Newsable"
+  },
+  {
+   "source": "Sportskeeda",
+   "title": "Fans taunt Gautam Gambhir with 'Kohli, Kohli' chants in Pune during IND vs SL 2026 3rd T20I; head coach's reaction goes viral [Watch]",
+   "published": "Mon, 28 Dec 2026 06:09:42 GMT",
+   "snippet": "Fans taunt Gautam Gambhir with 'Kohli, Kohli' chants in Pune during IND vs SL 2026 3rd T20I; head coach's reaction goes viral [Watch] Sportskeeda"
+  },
+  {
+   "source": "www.thehawk.in",
+   "title": "Fans chant 'Kohli... Kohli' infront of Gambhir in Pune, India coach’s response catches attention",
+   "published": "Mon, 28 Dec 2026 06:06:11 GMT",
+   "snippet": "Fans chant 'Kohli... Kohli' infront of Gambhir in Pune, India coach’s response catches attention www.thehawk.in"
+  },
+  {
+   "source": "Khel Now",
+   "title": "Gautam Gambhir gets irked again by 'Kohli-Kohli\" chants in 3rd IND vs SL T20I; video goes viral",
+   "published": "Mon, 28 Dec 2026 05:58:00 GMT",
+   "snippet": "Gautam Gambhir gets irked again by 'Kohli-Kohli\" chants in 3rd IND vs SL T20I; video goes viral Khel Now"
+  },
+  {
+   "source": "Firstpost",
+   "title": "Gautam Gambhir’s gesture to spectator amid strong Kohli chants goes viral during Pune T20I | WATCH",
+   "published": "Mon, 28 Dec 2026 05:57:44 GMT",
+   "snippet": "Gautam Gambhir’s gesture to spectator amid strong Kohli chants goes viral during Pune T20I | WATCH Firstpost"
+  },
+  {
+   "source": "Cricket Addictor",
+   "title": "Gautam Gambhir loses cool as fans chant Virat Kohli's name during IND vs SL 3rd T20I",
+   "published": "Mon, 28 Dec 2026 05:23:02 GMT",
+   "snippet": "Gautam Gambhir loses cool as fans chant Virat Kohli's name during IND vs SL 3rd T20I Cricket Addictor"
+  },
+  {
+   "source": "News Karnataka",
+   "title": "Gambhir Faces Kohli Chants Again in Pune",
+   "published": "Mon, 28 Dec 2026 05:04:12 GMT",
+   "snippet": "Gambhir Faces Kohli Chants Again in Pune News Karnataka"
+  },
+  {
+   "source": "Moneycontrol.com",
+   "title": "WATCH: Gautam Gambhir faces Virat Kohli chants again, reaction goes viral",
+   "published": "Mon, 28 Dec 2026 04:48:00 GMT",
+   "snippet": "WATCH: Gautam Gambhir faces Virat Kohli chants again, reaction goes viral Moneycontrol.com"
+  },
+  {
+   "source": "Yahoo Sports",
+   "title": "'Kohli, Kohli' chants in front of Gautam Gambhir: Pune crowd goes berserk for Virat, mocks India coach during 3rd T20I",
+   "published": "Mon, 28 Dec 2026 04:43:00 GMT",
+   "snippet": "'Kohli, Kohli' chants in front of Gautam Gambhir: Pune crowd goes berserk for Virat, mocks India coach during 3rd T20I Yahoo Sports"
+  },
+  {
+   "source": "Free Press Journal",
+   "title": "Gautam Gambhir Faces ‘Kohli, Kohli’ Chants, Sarcastically Invites Fan Into Dressing Room | VIDEO",
+   "published": "Mon, 28 Dec 2026 03:34:47 GMT",
+   "snippet": "Gautam Gambhir Faces ‘Kohli, Kohli’ Chants, Sarcastically Invites Fan Into Dressing Room | VIDEO Free Press Journal"
+  },
+  {
+   "source": "Outlook India",
+   "title": "Gautam Gambhir Loses Calm Again? Head Coach Gestures At Spectator Amid Kohli Chants During India’s Pune T20I | Watch",
+   "published": "Mon, 28 Dec 2026 03:28:02 GMT",
+   "snippet": "Gautam Gambhir Loses Calm Again? Head Coach Gestures At Spectator Amid Kohli Chants During India’s Pune T20I | Watch Outlook India"
+  },
+  {
+   "source": "Times Now",
+   "title": "Gautam Gambhir's Reaction To Virat Kohli Chants Outside Dressing Room Goes Viral - WATCH",
+   "published": "Mon, 28 Dec 2026 03:03:31 GMT",
+   "snippet": "Gautam Gambhir's Reaction To Virat Kohli Chants Outside Dressing Room Goes Viral - WATCH Times Now"
+  },
+  {
+   "source": "India Today",
+   "title": "Gautam Gambhir faces Kohli chants at Pune stadium, India coach's reaction goes viral",
+   "published": "Mon, 28 Dec 2026 02:33:10 GMT",
+   "snippet": "Gautam Gambhir faces Kohli chants at Pune stadium, India coach's reaction goes viral India Today"
+  },
+  {
+   "source": "Lokmat Times",
+   "title": "IND vs SL: Gautam Gambhir Faces ‘Kohli-Kohli’ Chants During India vs Sri Lanka 3rd T20I In Pune, Video Goes Viral",
+   "published": "Mon, 28 Dec 2026 02:09:00 GMT",
+   "snippet": "Kohli’ chants from spectators during the India vs Sri Lanka 3rd T20I in Pune. A video of the head coach’s exchange with fans, including their No. 18 jersey taunt, has surfaced on social media.",
+   "url": "https://www.lokmattimes.com/cricket/news/ind-vs-sl-gautam-gambhir-faces-kohli-kohli-chants-during-india-vs-sri-lanka-3rd-t20i-in-pune-video-goes-viral-a507/",
+   "article": "India National Cricket Team head coach Gautam Gambhir was involved in another exchange with spectators during the third and final T20I against Sri Lanka National Cricket Team at the Maharashtra Cricket Association Stadium in Pune on Sunday, December 27. A section of the crowd was heard chanting ‘Kohli-Kohli’ as Gambhir walked towards the dressing room after the match. Some spectators also appeared to taunt the coach by waving an 18-number jersey.\nThe incident reportedly occurred after the game when Gambhir was walking from the team dugout. He appeared visibly annoyed during the exchange and was seen making a phone call before gesturing towards the spectator. Gambhir also appeared to ask the fan to come closer. However, he was later seen laughing. India vice-captain Tilak Varma was alongside him during the incident.\nThis was not the first time Gambhir had faced such chants from spectators. A similar episode was reported during the third ODI between India and Sri Lanka in Ahmedabad, where some fans were heard chanting Virat Kohli’s name in front of the head coach. Gambhir was later seen expressing his displeasure towards a section of the crowd.\nGautam Gambhir and Virat Kohli’s Relationship Remains a Talking Point\nThe repeated incidents have brought renewed attention to speculation surrounding Gambhir and Kohli’s relationship. Their handshake following Kohli’s century during the ODI series also became a talking point on social media, where videos of the interaction were widely s"
+  },
+  {
+   "source": "Newspoint on MSN",
+   "title": "IND vs SL 3rd T20I: Gautam Gambhir faces 'Kohli, Kohli' chants in Pune, video goes viral",
+   "published": "Mon, 28 Dec 2026 00:55:49 GMT",
+   "snippet": "Team India head coach Gautam Gambhir once again found himself at the centre of attention after spectators broke into loud ‘Kohli, Kohli’ chants outside the dressing room during the third and final ...",
+   "url": "https://www.msn.com/en-in/sports/cricket/ind-vs-sl-3rd-t20i-gautam-gambhir-faces-kohli-kohli-chants-in-pune-video-goes-viral/ar-AA2ksZEz"
+  },
+  {
+   "source": "Times Now on MSN",
+   "title": "Gautam Gambhir's Reaction To Virat Kohli Chants Outside Dressing Room Goes Viral - WATCH",
+   "published": "Mon, 28 Dec 2026 00:21:00 GMT",
+   "snippet": "The third T20I match between India and Sri Lanka led to tensions between fans and head coach Gautam Gambhir after India won by 17 runs. Supporters gathered outside Gambhir's dressing room, chanting ...",
+   "url": "https://www.msn.com/en-in/news/other/gautam-gambhirs-reaction-to-virat-kohli-chants-outside-dressing-room-goes-viral-watch/ar-AA2krwYi"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Fans chanted “Kohli, Kohli” outside the Indian dressing room at Pune stadium",
+   "outlets": [
+    "IceCric News",
+    "Sportskeeda",
+    "Lokmat Times"
+   ]
+  },
+  {
+   "fact": "Gambhir gestured and the video went viral",
+   "outlets": [
+    "News24Online",
+    "The Hawk.in",
+    "Moneycontrol.com"
+   ]
+  }
+ ],
+ "created": "2026-12-28T16:01:01.819695+05:30"
+}
