@@ -1,0 +1,195 @@
+{
+ "id": "20261228-2045-504194",
+ "title": "DMK, Congress cadres clash in Thoothukudi",
+ "category": "Tamil Nadu",
+ "score": 82,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_districts: 1+ outlets, 0.3h old",
+  "Google News tn_politics: 1+ outlets, 0.3h old",
+  "Google News tn_politics: 1+ outlets, 3.4h old"
+ ],
+ "caption": "DMK and Congress workers clashed in Thoothukudi after a protest over an alleged burning of a Rahul Gandhi effigy.\n\nThe fight turned violent with stone‑pelting, several injuries and more than 20 arrests, highlighting rising tensions ahead of upcoming elections.\n\nWhat do you think this means for the political landscape in Tamil Nadu?\nSources: The Hindu, ThePrint, The South First\n#trendwala #TamilNadu #Thoothukudi #DMK #Congress #politics #clash #news #India #election2027",
+ "image": "docs/cards/20261228-2045-504194.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "28 Dec 2026",
+  "sticker_label": "Arrests",
+  "sticker_value": "20",
+  "headline": "[Clash] DMK, Congress workers in Thoothukudi",
+  "context": "A protest over a burnt Rahul Gandhi effigy sparked stone‑pelting, injuring several and leading to over 20 arrests.",
+  "take": "Political tempers flared, but law enforcement stepped in to restore order.",
+  "sources": "The Hindu, ThePrint, The South First",
+  "caption": "DMK and Congress workers clashed in Thoothukudi after a protest over an alleged burning of a Rahul Gandhi effigy.\n\nThe fight turned violent with stone‑pelting, several injuries and more than 20 arrests, highlighting rising tensions ahead of upcoming elections.\n\nWhat do you think this means for the political landscape in Tamil Nadu?\nSources: The Hindu, ThePrint, The South First\n#trendwala #TamilNadu #Thoothukudi #DMK #Congress #politics #clash #news #India #election2027",
+  "image_prompt": "A dimly lit street in Thoothukudi at night, police barricade in the upper middle of the frame, distant silhouettes of crowds and officers, stone‑pelted debris on the ground, no faces or logos visible.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Thoothukudi – DMK and Congress workers erupted into a clash after a protest over a burnt Rahul Gandhi effigy. Stone‑pelting, injuries and over twenty arrests were reported. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "DMK and Congress workers",
+   "point": "clashed in Thoothukudi over alleged burning of a Rahul Gandhi effigy, resulting in injuries and over 20 arrests"
+  },
+  "facts_checked": [
+   {
+    "fact": "DMK and Congress workers clashed in Thoothukudi",
+    "outlets": [
+     "The Hindu",
+     "ThePrint"
+    ]
+   },
+   {
+    "fact": "Clash triggered by alleged burning of Rahul Gandhi effigy",
+    "outlets": [
+     "ThePrint",
+     "Press Trust of India"
+    ]
+   },
+   {
+    "fact": "Several injured during the clash",
+    "outlets": [
+     "The South First",
+     "Hindustan Times"
+    ]
+   },
+   {
+    "fact": "Over 20 arrests made",
+    "outlets": [
+     "The South First",
+     "ThePrint"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-2045-504194.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "DMK, Congress cadres clash in Thoothukudi",
+   "published": "Mon, 28 Dec 2026 14:54:48 GMT",
+   "snippet": "DMK, Congress cadres clash in Thoothukudi The Hindu"
+  },
+  {
+   "source": "The Times of India",
+   "title": "On Foundation Day, Congress sets sights on 2027",
+   "published": "Mon, 28 Dec 2026 13:57:00 GMT",
+   "snippet": "On Foundation Day, Congress sets sights on 2027 The Times of India"
+  },
+  {
+   "source": "ThePrint",
+   "title": "DMK, Cong workers clash in TN’s Thoothukudi over alleged burning of Rahul Gandhi effigy",
+   "published": "Mon, 28 Dec 2026 13:49:10 GMT",
+   "snippet": "DMK, Cong workers clash in TN’s Thoothukudi over alleged burning of Rahul Gandhi effigy ThePrint"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Tamil Nadu: Violent Clashes Erupt Between DMK And Congress Workers In Thoothukudi #Shorts | Videos",
+   "published": "Mon, 28 Dec 2026 12:59:15 GMT",
+   "snippet": "Tamil Nadu: Violent Clashes Erupt Between DMK And Congress Workers In Thoothukudi #Shorts | Videos Hindustan Times"
+  },
+  {
+   "source": "The South First",
+   "title": "DMK-Congress workers clash in Thoothukudi, several injured; over 20 arrested",
+   "published": "Mon, 28 Dec 2026 11:48:45 GMT",
+   "snippet": "DMK-Congress workers clash in Thoothukudi, several injured; over 20 arrested The South First"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Cow Dung, Stones, Slippers: DMK, Congress Workers Clash In Tamil Nadu | MK Stalin | Rahul Gandhi",
+   "published": "Mon, 28 Dec 2026 08:15:01 GMT",
+   "snippet": "Cow Dung, Stones, Slippers: DMK, Congress Workers Clash In Tamil Nadu | MK Stalin | Rahul Gandhi The Times of India"
+  },
+  {
+   "source": "Asianet Newsable",
+   "title": "Tension Grips Thoothukudi as DMK and Congress Workers Clash Over Protests",
+   "published": "Mon, 28 Dec 2026 07:00:11 GMT",
+   "snippet": "Tension Grips Thoothukudi as DMK and Congress Workers Clash Over Protests Asianet Newsable"
+  },
+  {
+   "source": "ANI News",
+   "title": "'Snatching away tribal land, handing it to industrialist friends': Priyanka Gandhi accuses BJP of exploiting Adivasis",
+   "published": "Mon, 28 Dec 2026 06:42:00 GMT",
+   "snippet": "'Snatching away tribal land, handing it to industrialist friends': Priyanka Gandhi accuses BJP of exploiting Adivasis ANI News"
+  },
+  {
+   "source": "ANI News",
+   "title": "CM Vijay chairs all-party meeting on Mekedatu dam; Tamil Nadu parties discuss steps to oppose Karnataka project",
+   "published": "Mon, 28 Dec 2026 06:30:00 GMT",
+   "snippet": "CM Vijay chairs all-party meeting on Mekedatu dam; Tamil Nadu parties discuss steps to oppose Karnataka project ANI News"
+  },
+  {
+   "source": "ANI News",
+   "title": "\"BJP attacking pillars of our constitution:\" Congress President Mallikarjun Kharge at INC's 141st Foundation Day",
+   "published": "Mon, 28 Dec 2026 06:27:00 GMT",
+   "snippet": "\"BJP attacking pillars of our constitution:\" Congress President Mallikarjun Kharge at INC's 141st Foundation Day ANI News"
+  },
+  {
+   "source": "The Times of India on MSN",
+   "title": "Cow Dung, Stones, Slippers: DMK, Congress Workers Clash In Tamil Nadu | MK Stalin | Rahul Gandhi",
+   "published": "Mon, 28 Dec 2026 05:45:01 GMT",
+   "snippet": "Tension erupted in Tamil Nadu's Thoothukudi after a confrontation between DMK and Congress workers escalated into protests, stone-pelting and vandalism. The situation intensified after Congress ...",
+   "url": "https://www.msn.com/en-in/news/other/cow-dung-stones-slippers-dmk-congress-workers-clash-in-tamil-nadu-mk-stalin-rahul-gandhi/vi-AA2kssue"
+  },
+  {
+   "source": "Newsable Asianet News on MSN",
+   "title": "Tension Grips Thoothukudi as DMK and Congress Workers Clash Over Protests",
+   "published": "Mon, 28 Dec 2026 00:41:00 GMT",
+   "snippet": "Thoothukudi faced severe tension as DMK and Congress workers engaged in clashes, stone-pelting, and vandalism. The conflict escalated following symbolic protests involving effigies and mutual ...",
+   "url": "https://www.msn.com/en-in/news/other/tension-grips-thoothukudi-as-dmk-and-congress-workers-clash-over-protests/ar-AA2ksmFN"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "DMK, Cong workers clash in TN’s Thoothukudi over alleged burning of Rahul Gandhi effigy",
+   "published": "Sun, 27 Dec 2026 21:18:00 GMT",
+   "snippet": "Thoothukudi (Tamil Nadu), Dec 28 (PTI) A protest by Congress workers outside the DMK's north district office in Thoothukudi over the alleged burning of an effigy of party leader Rahul Gandhi led to ...",
+   "url": "https://www.msn.com/en-in/news/other/dmk-cong-workers-clash-in-tn-s-thoothukudi-over-alleged-burning-of-rahul-gandhi-effigy/ar-AA2ktqpV"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "DMK and Congress workers clashed in Thoothukudi",
+   "outlets": [
+    "The Hindu",
+    "ThePrint"
+   ]
+  },
+  {
+   "fact": "Clash triggered by alleged burning of Rahul Gandhi effigy",
+   "outlets": [
+    "ThePrint",
+    "Press Trust of India"
+   ]
+  },
+  {
+   "fact": "Several injured during the clash",
+   "outlets": [
+    "The South First",
+    "Hindustan Times"
+   ]
+  },
+  {
+   "fact": "Over 20 arrests made",
+   "outlets": [
+    "The South First",
+    "ThePrint"
+   ]
+  }
+ ],
+ "created": "2026-12-28T20:45:56.688486+05:30"
+}
