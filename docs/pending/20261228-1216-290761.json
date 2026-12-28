@@ -1,0 +1,143 @@
+{
+ "id": "20261228-1216-290761",
+ "title": "Tamil Nadu all-party meeting on Mekedatu gets under way in Chennai",
+ "category": "Tamil Nadu",
+ "score": 106,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.4h old",
+  "Google News tamil_nadu: 1+ outlets, 0.3h old",
+  "Google News chennai: 1+ outlets, 0.4h old",
+  "Google News tn_hindu: 1+ outlets, 0.1h old"
+ ],
+ "caption": "Tamil Nadu Chief Minister C Joseph Vijay chaired an all‑party meeting in Chennai on 28 Dec 2026 to discuss the Mekedatu dam dispute.\nThe gathering aims to forge a unified legal and political strategy to challenge Karnataka’s proposed dam, which could affect Cauvery water flow to the state.\nWhat do you think the outcome will be for the water‑sharing battle?\nSources: The Hindu, The Print, Deccan Chronicle\n#trendwala #TamilNadu #Mekedatu #WaterRights #Chennai #Politics #AllParty #Cauvery #Karnataka #IndiaNews",
+ "image": "docs/cards/20261228-1216-290761.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "28 Dec 2026",
+  "sticker_label": "All-Party Meet",
+  "sticker_value": "",
+  "headline": "[Mekedatu] All-party meet in Chennai",
+  "context": "CM C Joseph Vijay chairs a Chennai meeting of all Tamil Nadu parties to craft a joint legal challenge against Karnataka's Mekedatu dam project.",
+  "take": "Tamil Nadu unites to push back on Karnataka's water project.",
+  "sources": "The Hindu, The Print, Deccan Chronicle",
+  "caption": "Tamil Nadu Chief Minister C Joseph Vijay chaired an all‑party meeting in Chennai on 28 Dec 2026 to discuss the Mekedatu dam dispute.\nThe gathering aims to forge a unified legal and political strategy to challenge Karnataka’s proposed dam, which could affect Cauvery water flow to the state.\nWhat do you think the outcome will be for the water‑sharing battle?\nSources: The Hindu, The Print, Deccan Chronicle\n#trendwala #TamilNadu #Mekedatu #WaterRights #Chennai #Politics #AllParty #Cauvery #Karnataka #IndiaNews",
+  "image_prompt": "A press‑photographer’s shot of the Tamil Nadu assembly hall in Chennai, empty seats with distant silhouettes of politicians seated, a podium at center, natural light streaming, focus on the podium area, no visible faces or flags.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – Tamil Nadu chief minister C Joseph Vijay chairs an all‑party meeting to lock in a joint stand against Karnataka’s Mekedatu dam. Leaders will map a legal fight to protect Cauvery water. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "C Joseph Vijay",
+   "point": "chairs all‑party meeting to craft unified legal challenge against Karnataka’s Mekedatu dam"
+  },
+  "facts_checked": [
+   {
+    "fact": "CM C Joseph Vijay chairs all‑party meeting in Chennai on 28 Dec 2026",
+    "outlets": [
+     "The Hindu",
+     "The Print"
+    ]
+   },
+   {
+    "fact": "Meeting aims to formulate unified legal and political strategy against Karnataka’s Mekedatu dam",
+    "outlets": [
+     "The Print",
+     "Chennaionline"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261228-1216-290761.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "Tamil Nadu all-party meeting on Mekedatu gets under way in Chennai",
+   "published": "Mon, 28 Dec 2026 06:23:50 GMT",
+   "snippet": "Tamil Nadu all-party meeting on Mekedatu gets under way in Chennai The Hindu"
+  },
+  {
+   "source": "National Herald",
+   "title": "Mekedatu dam row: Vijay to chair all-party meeting to defend Tamil Nadu’s water rights",
+   "published": "Mon, 28 Dec 2026 04:44:03 GMT",
+   "snippet": "Mekedatu dam row: Vijay to chair all-party meeting to defend Tamil Nadu’s water rights National Herald"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "CM Vijay To Hold All-Party Meet To Discuss Mekedatu Dam Project Issues",
+   "published": "Sun, 27 Dec 2026 22:45:00 GMT",
+   "snippet": "Tamil Nadu CM Vijay is set to chair an all-party meeting to formulate a joint legal and political strategy against Karnataka's proposed Mekedatu dam project ...",
+   "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/cm-vijay-to-hold-all-party-meet-to-discuss-mekedatu-dam-project-issues-2017994"
+  },
+  {
+   "source": "The Print",
+   "title": "TN CM to chair all-party meet on Mekedatu issue",
+   "published": "Sun, 27 Dec 2026 22:16:00 GMT",
+   "snippet": "Preferred Source Google Discover Chennai, Dec 28 (PTI) Tamil Nadu Chief Minister C Joseph Vijay will chair a crucial all-party meeting on Karnataka’s proposed Mekedatu dam project, on Monday to work ...",
+   "url": "https://theprint.in/india/tn-cm-to-chair-all-party-meet-on-mekedatu-issue/3137975/",
+   "article": "Chennai, Dec 28 (PTI) Tamil Nadu Chief Minister C Joseph Vijay will chair a crucial all-party meeting on Karnataka’s proposed Mekedatu dam project, on Monday to work out a unified stance to oppose the project.\nAll political parties having their presence in the Assembly are expected to attend the meeting to formulate a unified resolution, especially deliberating on a joint legal and political strategy to challenge the National Board for Wildlife standing committee’s recommendation permitting the neighbouring state to drill 20 boreholes of upto 30 meters depth, for survey inside the Cauvery Wildlife Sanctuary.\nWith Karnataka Chief Minister D K Shivakumar confirming that the state will go ahead with the preparatory work including arranging about 5,000 hectares of land, drilling and finalising the detailed project report, Tamil Nadu Water Resources Minister N Anand stated that the state will legally challenge the project and asserted that the government will not allow Karnataka to “lay even a single brick”.\nOn December 21, Chief Minister Vijay wrote to Prime Minister Narendra Modi strongly opposing the NBWL Standing Committee’s conditional clearance for the preliminary survey and drilling and urged him to instruct the Union Environment and Forest Ministry to revoke the recommendation and prevent Karnataka from proceeding without Tamil Nadu’s consent as a lower riparian state. PTI JSP JSP ROH\nThis report is auto-generated from PTI news service. ThePrint holds no responsibility for"
+  },
+  {
+   "source": "thehawk",
+   "title": "Mekedatu dam row: CM Vijay to chair all-party meeting today to safeguard TN interests",
+   "published": "Sun, 27 Dec 2026 19:06:00 GMT",
+   "snippet": "Tamil Nadu CM Vijay chairs an all-party meeting in Chennai to forge a united stand against Karnataka's proposed Mekedatu dam on the Cauvery.",
+   "url": "https://www.thehawk.in/news/states-and-uts/tamil-nadu/mekedatu-dam-row-cm-vijay-to-chair-all-party-meeting-today-to-safeguard-tn-interests"
+  },
+  {
+   "source": "Chennaionline",
+   "title": "Tamil Nadu Calls All-Party Meet Over Mekedatu Dam Dispute",
+   "published": "Sun, 27 Dec 2026 16:00:00 GMT",
+   "snippet": "The all-party meeting is expected to help the Tamil Nadu government finalise its position and bring political leaders together on the issue. The discussions will mainly focus on legal action, ...",
+   "url": "https://www.chennaionline.com/news/tamil-nadu-calls-all-party-meet-over-mekedatu-dam-dispute/",
+   "article": "Tamil Nadu Calls All-Party Meet Over Mekedatu Dam Dispute\nCHENNAI: Tamil Nadu Chief Minister C Joseph Vijay will chair an important all-party meeting on Monday to discuss Karnataka’s proposed Mekedatu dam project. The meeting aims to bring all political parties in the State together and develop a common strategy to oppose the project.\nRepresentatives of all political parties with members in the Tamil Nadu Legislative Assembly are expected to take part in the meeting. The main objective is to discuss the possible impact of the proposed dam on Tamil Nadu and decide on a united political and legal response.\nThe meeting will also focus on the recent recommendation by the National Board for Wildlife’s Standing Committee. The committee has recommended allowing Karnataka to drill 20 boreholes, each up to 30 metres deep, inside the Cauvery Wildlife Sanctuary for survey purposes. This has raised concerns in Tamil Nadu, as the proposed survey is connected to Karnataka’s plans for the Mekedatu dam project.\nTamil Nadu is expected to discuss legal options to challenge the recommendation and prevent Karnataka from moving forward with the project. The State government believes that the proposed dam could affect the flow of Cauvery water to Tamil Nadu and create further disputes between the two neighbouring States.\nMeanwhile, Karnataka Deputy Chief Minister D K Shivakumar has confirmed that the State will continue its preparatory work for the project. The work includes arranging around 5,000"
+  },
+  {
+   "source": "Mena FN",
+   "title": "Mekedatu Dam Row: CM Vijay To Chair All-Party Meeting Today To Safeguard TN Interests",
+   "published": "Sun, 27 Dec 2026 15:15:26 GMT",
+   "snippet": "Mekedatu Dam Row: CM Vijay To Chair All-Party Meeting Today To Safeguard TN Interests Mena FN"
+  },
+  {
+   "source": "Daijiworld",
+   "title": "Stalin accuses TVK government of neglecting farmers",
+   "published": "Sun, 27 Dec 2026 12:00:00 GMT",
+   "snippet": "DMK president and former Tamil Nadu chief minister M K Stalin on Sunday accused the TVK government of focusing on publicity instead of addressing the distress of farmers struggling to protect their ...",
+   "url": "https://www.daijiworld.com/news/newsDisplay?newsID=1340142",
+   "article": "Daijiworld Media Network - Chennai\nChennai, Dec 28: DMK president and former Tamil Nadu chief minister M K Stalin on Sunday accused the TVK government of focusing on publicity instead of addressing the distress of farmers struggling to protect their crops, citing a Tamil daily report about the deaths of three farmers in a single day.\nIn a statement on X, Stalin questioned Chief Minister C Joseph Vijay over whether he had read the newspaper report, describing it as deeply distressing. He asked how the situation could improve when the government, which should be supporting farmers watching their crops wither, was instead preoccupied with publicity.\n“While every passing day may be ordinary for you and your ‘incompetent government’; for farmers, each day is a battle between life and death,” Stalin said.\nHe demanded adequate compensation for the families of the three deceased farmers and urged the government to take appropriate decisions at the all-party meeting scheduled for Monday.\nStalin called on the government to hear the views of all stakeholders and take steps to protect standing crops. He also urged it to prevent Karnataka's proposed Mekedatu dam project.\nMeanwhile, Leader of Opposition Udhayanidhi Stalin alleged that farmers' suicides, which he claimed had not been reported in Tamil Nadu during the DMK regime, had occurred within the first seven months of the present government."
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "CM C Joseph Vijay chairs all‑party meeting in Chennai on 28 Dec 2026",
+   "outlets": [
+    "The Hindu",
+    "The Print"
+   ]
+  },
+  {
+   "fact": "Meeting aims to formulate unified legal and political strategy against Karnataka’s Mekedatu dam",
+   "outlets": [
+    "The Print",
+    "Chennaionline"
+   ]
+  }
+ ],
+ "created": "2026-12-28T12:16:00.623251+05:30"
+}
