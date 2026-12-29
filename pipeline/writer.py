@@ -34,13 +34,18 @@ GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
 
 def _groq(prompt, json_mode=True):
     """Primary writer when GROQ_API_KEY is set: Groq's free tier, fast and rarely overloaded."""
-    body = {"model": GROQ_MODEL, "temperature": 0.4, "max_tokens": 2500,
+    body = {"model": GROQ_MODEL, "temperature": 0.4, "max_tokens": 6000,
             "messages": [{"role": "system", "content": "Reply with valid JSON only, no prose." if json_mode
                           else "You are a careful news editor."},
                          {"role": "user", "content": prompt}]}
     if json_mode: body["response_format"] = {"type": "json_object"}
-    r = requests.post("https://api.groq.com/openai/v1/chat/completions", timeout=60,
-                      headers={"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}"}, json=body)
+    url, hdr = "https://api.groq.com/openai/v1/chat/completions", {"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}"}
+    r = requests.post(url, timeout=90, headers=hdr, json=body)
+    if r.status_code == 400 and json_mode:
+        # Groq rejects replies that fail its JSON check (json_validate_failed); retry without it, we parse ourselves
+        print(f"[writer] Groq 400: {r.text[:160]}; retrying without JSON mode")
+        body.pop("response_format", None)
+        r = requests.post(url, timeout=90, headers=hdr, json=body)
     r.raise_for_status()
     return r.json()["choices"][0]["message"]["content"]
 
