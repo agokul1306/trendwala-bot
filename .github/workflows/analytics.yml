@@ -44,5 +44,5 @@ jobs:
         run: |
           git config user.name "trendwala-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add state/analytics.json state/learning.json state/dashboard.json; git add state/competition.json state/reviews.json 2>/dev/null || true
+          git add state/analytics.json state/learning.json state/dashboard.json; for f in state/competition.json state/reviews.json; do [ -f $f ] && git add $f; done
           git diff --cached --quiet || (git commit -m "analytics $(date -u +%F)" && git pull -q --rebase && git push)
