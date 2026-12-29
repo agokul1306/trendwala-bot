@@ -1,0 +1,199 @@
+{
+ "id": "20261229-1016-153090",
+ "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
+ "category": "World",
+ "score": 87,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 5.0h old",
+  "Google News world: 5+ outlets, 0.3h old"
+ ],
+ "caption": "Thousands took to the streets of Havana after President Trump ordered overnight air strikes on a military site.\n\nThe protest highlights growing anti‑US sentiment in Cuba and could strain diplomatic ties.\n\nWill the US rethink its approach?\nSources: Reuters, The Hindu, Yahoo\n#Cuba #Havana #USStrike #Protest #WorldNews #Trendwala #Breaking #Politics",
+ "image": "docs/cards/20261229-1016-153090.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "28 Dec 2026",
+  "sticker_label": "Havana protest",
+  "sticker_value": "",
+  "headline": "[Cuba Protest] Thousands march in Havana against US strike",
+  "context": "Protests erupted after President Trump ordered overnight air strikes on a Havana military site.",
+  "take": "Cuban citizens rally, showing the limits of US pressure.",
+  "sources": "Reuters, The Hindu, Yahoo",
+  "caption": "Thousands took to the streets of Havana after President Trump ordered overnight air strikes on a military site.\n\nThe protest highlights growing anti‑US sentiment in Cuba and could strain diplomatic ties.\n\nWill the US rethink its approach?\nSources: Reuters, The Hindu, Yahoo\n#Cuba #Havana #USStrike #Protest #WorldNews #Trendwala #Breaking #Politics",
+  "image_prompt": "A wide-angle news photo of a Havana boulevard at dusk, crowds of people seen as dark silhouettes moving along the street, distant buildings with colonial architecture, faint orange streetlights, no faces recognizable, the scene centered in the upper middle of the frame",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Havana: after President Trump ordered overnight air strikes on a military site, thousands of Cubans marched through the streets to protest the attack. The rally shows rising anti‑US sentiment on the island. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Thousands marched in Havana to protest the US strike",
+    "outlets": [
+     "Reuters",
+     "Yahoo",
+     "The Hindu"
+    ]
+   },
+   {
+    "fact": "President Trump ordered overnight air strikes on a Havana military site",
+    "outlets": [
+     "Reuters",
+     "The Star"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261229-1016-153090.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Reuters",
+   "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+   "published": "Tue, 29 Dec 2026 04:33:43 GMT",
+   "snippet": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana Reuters"
+  },
+  {
+   "source": "Yahoo",
+   "title": "Thousands of Cubans march in Havana to oppose US attack",
+   "published": "Tue, 29 Dec 2026 04:04:43 GMT",
+   "snippet": "Thousands of Cubans march in Havana to oppose US attack Yahoo"
+  },
+  {
+   "source": "Republic World",
+   "title": "Cuban President Díaz-Canel Joins Havana Protest Against US Strikes, Vows Resistance to 'Imperial Aggression'",
+   "published": "Tue, 29 Dec 2026 03:58:06 GMT",
+   "snippet": "Cuban President Díaz-Canel Joins Havana Protest Against US Strikes, Vows Resistance to 'Imperial Aggression' Republic World"
+  },
+  {
+   "source": "Goa Chronicle",
+   "title": "Thousands march in Havana against US strikes as Diaz-Canel urges readiness to fight",
+   "published": "Tue, 29 Dec 2026 01:14:33 GMT",
+   "snippet": "Thousands march in Havana against US strikes as Diaz-Canel urges readiness to fight Goa Chronicle"
+  },
+  {
+   "source": "Vietnam.vn",
+   "title": "Thousands of Cuban citizens marched in protest against the US airstrike.",
+   "published": "Tue, 29 Dec 2026 01:00:03 GMT",
+   "snippet": "Thousands of Cuban citizens marched in protest against the US airstrike. Vietnam.vn"
+  },
+  {
+   "source": "The Star",
+   "title": "Trump gives shifting justifications for Cuba strikes",
+   "published": "Tue, 29 Dec 2026 00:56:00 GMT",
+   "snippet": "Trump gives shifting justifications for Cuba strikes The Star"
+  },
+  {
+   "source": "DZRH",
+   "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+   "published": "Tue, 29 Dec 2026 00:33:00 GMT",
+   "snippet": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana DZRH"
+  },
+  {
+   "source": "DZRH",
+   "title": "European Union urges de-escalation on Cuba",
+   "published": "Tue, 29 Dec 2026 00:31:59 GMT",
+   "snippet": "European Union urges de-escalation on Cuba DZRH"
+  },
+  {
+   "source": "DZRH",
+   "title": "Explainer-Is the US attack on Cuba legal?",
+   "published": "Tue, 29 Dec 2026 00:28:55 GMT",
+   "snippet": "Explainer-Is the US attack on Cuba legal? DZRH"
+  },
+  {
+   "source": "联合早报",
+   "title": "Thousands of Cubans take to Havana’s streets to protest against US air strikes",
+   "published": "Tue, 29 Dec 2026 00:10:02 GMT",
+   "snippet": "Thousands of Cubans take to Havana’s streets to protest against US air strikes 联合早报"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
+   "published": "Mon, 28 Dec 2026 23:45:18 GMT",
+   "snippet": "Thousands of Cubans march in Havana to oppose U.S. attack The Hindu"
+  },
+  {
+   "source": "Internazionale",
+   "title": "Thousands of Cubans march in Havana to oppose US attack",
+   "published": "Mon, 28 Dec 2026 23:35:51 GMT",
+   "snippet": "Thousands of Cubans march in Havana to oppose US attack Internazionale"
+  },
+  {
+   "source": "Links",
+   "title": "Statements: Oppose US military attacks on Cuba!",
+   "published": "Mon, 28 Dec 2026 20:46:00 GMT",
+   "snippet": "Statements opposing the US bombing of Cuba on December 28 by the Socialist Alliance (Australia), Malaysian civil society organisations, Communist Party of India (Marxist-Leninist) Liberation, Partido ...",
+   "url": "https://links.org.au/statements-oppose-us-military-attacks-cuba",
+   "article": "Statements: Oppose US military attacks on Cuba!\nSocialist Alliance (Australia): Hands off Cuba! Australia must demand the US stop the bombings, end illegal blockade\nThe United States’ unprovoked attack on Cuba on December 28 is the latest chapter in its more than six decades of illegal aggression, intimidation and economic warfare against the sovereign country.\nUS President Donald Trump’s supposed evidence of Cuba’s “dangerous” drone manufacturing — its excuse for the attack — is a replay of the US’ “weapons of mass destruction” lie before it invaded Iraq in 2003, killing millions and destroying that country.\nThe Cuban government responded that it has “neither acquired nor developed offensive weapons to attack US territory, and it will not do so in the future”.\nDespite nearly a year of US oil restrictions, which have drastically worsened the country’s economic and energy crisis, including widespread blackouts and shortages of food, fuel, water and medicine, Cubans are resisting.\nCuba has sought to establish a people and planet-oriented economic and social system.\nIt has provided aid to many of the poorest countries and it has consistently stood up against war and exploitation.\nThe only threat it poses to the US imperialism is one of setting a good example to the rest of the world.\nCuba has also provided a leading example of internationalism — including sending doctors and educators to all parts of the world, including Australia.\nPrime Minister Anthony Albanese’s statement opp"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "US-Cuba Tensions Live Updates: Protesters display Cuban and Iranian flags outside White House as crowd grows",
+   "published": "Mon, 28 Dec 2026 20:35:00 GMT",
+   "snippet": "Global protests: People have marched against the strikes in cities including Rome, Berlin, Paris, Madrid, Athens and Bogotá. Flights stopped: The US Federal Aviation Administration has extended its ...",
+   "url": "https://indianexpress.com/article/world/us-strikes-cuba-iran-israel-live-updates-trump-warns-attack-global-protest-hormuz-shipping-india-oil-prices-today-11024803/",
+   "article": "Protesters are gather at a \"Hands Off Cuba\" protest rally at Lafayette Park near the White House. (Photo: AP)The United States carried out air strikes on a military site and naval shipyard in Havana on Monday, triggering protests in Cuba and cities around the world. President Donald Trump said the aim was to destroy Cuba’s attack drone and missile programme. Cuba denies having weapons meant to attack the US, and President Miguel Díaz-Canel has announced that his country is cutting diplomatic ties with Washington.\nWhat we know so far. Trump said US fighter jets dropped 32 precision-guided bombs and hit all their targets. Díaz-Canel said one person was hurt and a small fire was put out. Speaking at a rally in Havana, he said Cuba would never give in to the US and would always be ready to defend itself, the BBC reported. Trump has warned that the US “may go all the way” and has hinted at further action, but his final goal remains unclear. In Washington, top Democrat Chuck Schumer said officials could not point to a “shred” of any direct or immediate threat to the US.\nKey Updates\n- UN meeting: The UN Security Council will hold an emergency meeting on Tuesday at 15:00 GMT. Russia’s UN mission said Russia and China had asked for it, and Cuba also made a request, the BBC reported.\n- World divided: China, Russia, Brazil and Mexico have opposed the strikes, while Colombia’s President Abelardo de la Espriella said he welcomed the action. Canada called for restraint and talks.\n- Global "
+  },
+  {
+   "source": "USA TODAY",
+   "title": "Trump threatens more Cuba strikes as Democrats vow to intervene: Updates",
+   "published": "Mon, 28 Dec 2026 20:21:00 GMT",
+   "snippet": "The operation follows months of pressure on Cuba by Washington, which wants to see political and economic change on the island.",
+   "url": "https://www.usatoday.com/story/news/world/2026/12/28/trump-us-military-strike-cuba-updates--live/90044430007/"
+  },
+  {
+   "source": "Antigua News",
+   "title": "Thousands march in Havana against US strike on Cuba",
+   "published": "Mon, 28 Dec 2026 19:32:24 GMT",
+   "snippet": "Thousands march in Havana against US strike on Cuba Antigua News"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Cuban president says country won’t be intimidated into talks with US; Havana isolated as airlines cancel flights – live",
+   "published": "Mon, 28 Dec 2026 19:16:00 GMT",
+   "snippet": "US president says military facility and naval shipyard in Port of Havana were targeted as Miguel Díaz-Canel says attack carried out under ‘false’ pretext ...",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates?amp;page=with%3Ablock-6b3243928f0850f334e66bb1"
+  },
+  {
+   "source": "Free Malaysia Today on MSN",
+   "title": "Thousands of Cubans march in Havana to oppose US attack",
+   "published": "Mon, 28 Dec 2026 17:37:00 GMT",
+   "snippet": "The march began after a speech by President Miguel Díaz-Canel, who urged the public to remain calm and prepare to fight in the event of an invasion.",
+   "url": "https://www.msn.com/en-my/news/other/thousands-of-cubans-march-in-havana-to-oppose-us-attack/ar-AA2kvqfN"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Thousands marched in Havana to protest the US strike",
+   "outlets": [
+    "Reuters",
+    "Yahoo",
+    "The Hindu"
+   ]
+  },
+  {
+   "fact": "President Trump ordered overnight air strikes on a Havana military site",
+   "outlets": [
+    "Reuters",
+    "The Star"
+   ]
+  }
+ ],
+ "created": "2026-12-29T10:16:38.683962+05:30"
+}
