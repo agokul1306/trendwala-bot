@@ -173,6 +173,12 @@ export default {
         : event.cron === "27 14 * * *" ? "roundup.yml" : "analytics.yml";
       const inputs = event.cron === "37 17 * * *" ? { report: "1" } : (workflow === "analytics.yml" ? { report: "0" } : {});
       const status = await dispatch(env, workflow, inputs);
+      // Explainer carousels ride on the 12:22 IST dashboard refresh: EXPLAINED Tue/Fri, TN IN NUMBERS Sun
+      if (event.cron === "52 */3 * * *" && new Date().getUTCHours() === 6) {
+        const day = new Date().getUTCDay();
+        const kind = day === 2 || day === 5 ? "explained" : day === 0 ? "numbers" : null;
+        if (kind) await dispatch(env, "explainer.yml", { kind, publish: "1" });
+      }
       if (status !== 204) {
         const last = Number(await env.KV.get("dispatch_alert") || 0);
         if (Date.now() - last > 3 * 3600 * 1000) {        // at most one alert every 3 hours

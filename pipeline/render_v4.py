@@ -106,7 +106,7 @@ def render(card, img_bytes, out_png, focus=(0.5, 0.4), breaking=False, credit="A
             f'<text x="{X1 - cat_w / 2}" y="91" text-anchor="middle" font-family="Inter" font-weight="800" font-size="25" '
             f'fill="{tag_fg}">{esc(cat)}</text>')
     if rank:
-        rw = 150
+        rw = int(tw(rank, "Inter-ExtraBold.otf", 25) + 40)
         rx = X1 - cat_w - 12 - rw
         tags += (f'<rect x="{rx}" y="58" width="{rw}" height="48" rx="24" fill="{SAFF}"/>'
                  f'<text x="{rx + rw / 2}" y="91" text-anchor="middle" font-family="Inter" font-weight="800" '
