@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-29T11:30:54.620861+05:30",
+ "updated": "2026-12-29T11:54:31.803204+05:30",
  "profiles": [
   {
    "username": "mokkaengineer_",
    "name": "Mokka Engineer",
-   "followers": 497335,
+   "followers": 497333,
    "posts_per_day": 10.3,
-   "avg_engagement": 1932,
+   "avg_engagement": 1939,
    "eng_rate_pct": 0.39,
    "formats": {
     "Reel": {
      "posts": 13,
-     "avg": 856
+     "avg": 860
     },
     "Carousel": {
      "posts": 4,
-     "avg": 2495
+     "avg": 2510
     },
     "Image": {
      "posts": 13,
-     "avg": 2835
+     "avg": 2842
     }
    },
    "best_hours_ist": [
@@ -33,7 +33,7 @@
    "top_posts": [
     {
      "caption": "Director Ramkumar has revealed that he believes his best film is yet to be made. Despite earning appreciation for his work in Tamil cinema, the filmmaker remains focused on delivering something even better.",
-     "likes": 12897,
+     "likes": 12905,
      "comments": 17,
      "format": "Image",
      "permalink": "https://www.instagram.com/p/Dhc6rNjhCm5/",
@@ -41,7 +41,7 @@
     },
     {
      "caption": "Vaibhav Sooryavanshi produced a sensational batting display in Pune, reaching his half-century in just 17 balls against Srilanka. The young batter’s explosive innings has left cricket fans amazed.",
-     "likes": 7671,
+     "likes": 7676,
      "comments": 10,
      "format": "Image",
      "permalink": "https://www.instagram.com/p/DhdGJuTBRyR/",
@@ -49,7 +49,7 @@
     },
     {
      "caption": "🫡🫡🫡",
-     "likes": 6779,
+     "likes": 6780,
      "comments": 39,
      "format": "Image",
      "permalink": "https://www.instagram.com/p/DhZ2ZAIhTg8/",
@@ -65,7 +65,7 @@
     },
     {
      "caption": "Drop here 👇",
-     "likes": 4140,
+     "likes": 4145,
      "comments": 19,
      "format": "Carousel",
      "permalink": "https://www.instagram.com/p/Dheeoz4GGRD/",
@@ -76,36 +76,36 @@
   {
    "username": "itssarathhere",
    "name": "Sarath Kumar Baskaran",
-   "followers": 1146026,
+   "followers": 1146023,
    "posts_per_day": 8.4,
-   "avg_engagement": 28654,
-   "eng_rate_pct": 2.5,
+   "avg_engagement": 27381,
+   "eng_rate_pct": 2.39,
    "formats": {
     "Image": {
-     "posts": 22,
-     "avg": 26455
+     "posts": 23,
+     "avg": 25721
     },
     "Reel": {
-     "posts": 3,
-     "avg": 64789
+     "posts": 2,
+     "avg": 73258
     },
     "Carousel": {
      "posts": 5,
-     "avg": 16650
+     "avg": 16665
     }
    },
    "best_hours_ist": [
     "18-21",
     "21-24"
    ],
-   "avg_caption_len": 305,
+   "avg_caption_len": 319,
    "emoji_per_post": 0.9,
    "hashtags_per_post": 0.3,
    "tamil_share_pct": 0,
    "top_posts": [
     {
      "caption": "Dear thevishnuvishal , you were always on our list. ❤️ From Vennila Kabadi Kuzhu to Ratsasan, you’ve given us so many unforgettable memories. It honestly hurts to see you wondering where you belong after everything you’v",
-     "likes": 113571,
+     "likes": 113690,
      "comments": 74,
      "format": "Reel",
      "permalink": "https://www.instagram.com/reel/Dhc_w43y4YQ/",
@@ -113,7 +113,7 @@
     },
     {
      "caption": "mamitha_baiju ♥️♥️♥️",
-     "likes": 63803,
+     "likes": 64194,
      "comments": 43,
      "format": "Image",
      "permalink": "https://www.instagram.com/p/Dhfk-OAypbZ/",
@@ -121,36 +121,36 @@
     },
     {
      "caption": "Unexpected ❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥",
-     "likes": 56318,
+     "likes": 56350,
      "comments": 60,
      "format": "Image",
      "permalink": "https://www.instagram.com/p/DhceqD5ShqS/",
      "when": "27 Dec 13:47"
     },
     {
-     "caption": "Coimbatore Swathi m**der case: Accused Sanjay arrested in Goa. Visuals of him in police custody are now out.",
-     "likes": 47867,
-     "comments": 146,
-     "format": "Reel",
-     "permalink": "https://www.instagram.com/reel/DhYI6lxyGAU/",
-     "when": "25 Dec 21:20"
-    },
-    {
      "caption": "Goodnight ♥️",
-     "likes": 41694,
+     "likes": 41703,
      "comments": 32,
      "format": "Image",
      "permalink": "https://www.instagram.com/p/DhYXp0CSsjz/",
      "when": "25 Dec 23:29"
+    },
+    {
+     "caption": "Irandu Vaanam, starring Vishnu Vishal and Mamitha Baiju, is growing strongly at the Tamil Nadu box office, collecting Rs 8.25 crore in the state on Day 3, up from Rs 5.50 crore on Day 2. Its 3-day Tamil Nadu total is abo",
+     "likes": 41258,
+     "comments": 30,
+     "format": "Image",
+     "permalink": "https://www.instagram.com/p/Dhe5xznDX7j/",
+     "when": "28 Dec 12:22"
     }
    ]
   }
  ],
  "lessons": [
-  "Post reels during the 15‑18 IST and 18‑21 IST windows, matching the top‑hour spikes of competitors, to boost reach beyond the current random schedule.",
-  "Expand captions to 300‑400 characters and sprinkle 2‑3 emojis per post, mirroring mokkaengineer_'s style that drives higher likes and comments.",
-  "Introduce carousel carousels with 3‑5 AI‑illustrated slides per topic, as they earn 2‑3× more likes for rivals, expanding beyond pure reels.",
-  "Start captions with a bold news hook and end with a direct CTA (“Drop your thoughts below”), a tactic that lifts comment counts on competitor reels."
+  "Blend reels with carousel posts that summarize key points, because competitors earn 2‑3× more likes on carousels and images than on reels alone.",
+  "Schedule uploads for the 18:00‑21:00 IST window (or 15:00‑18:00) when rivals see peak engagement, aligning reels and captions to those hours.",
+  "Expand captions to 300‑400 characters, add 1‑2 emojis and 2‑3 relevant hashtags per post, mirroring top accounts’ higher caption length and tag usage.",
+  "Add a clear call‑to‑action like “Drop your thoughts below” or a poll prompt to boost comments, as competitors’ top posts show higher interaction with CTAs."
  ],
- "caption_style": "A concise, hook‑first caption followed by emojis and a single, clear call‑to‑action, keeping length under 150 characters."
+ "caption_style": "Use a hook‑first, emoji‑spiced, conversational tone with concise context and a direct call‑to‑action, staying under 350 characters."
 }

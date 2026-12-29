@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-29T11:30:52.140412+05:30",
+ "updated": "2026-12-29T11:54:30.632423+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Politics (1 posts)",
   "Sports (5 posts)",
   "Cinema (3 posts)",
   "World (10 posts)",
-  "Tamil Nadu (24 posts)",
-  "Other (12 posts)",
+  "Tamil Nadu (23 posts)",
+  "Other (13 posts)",
   "Business (5 posts)"
  ],
  "category_weight": {
   "Sports": 1.3,
   "Cinema": 1.3,
   "World": 0.94,
-  "Tamil Nadu": 0.89,
-  "Other": 0.85,
+  "Tamil Nadu": 0.93,
+  "Other": 0.8,
   "Business": 0.8
  },
  "best_hours_ist": [
@@ -26,9 +26,17 @@
  "formats": [
   {
    "name": "Reel",
-   "posts": 58,
-   "avg_reach": 58,
-   "avg_value": 58,
+   "posts": 57,
+   "avg_reach": 59,
+   "avg_value": 59,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "Carousel",
+   "posts": 1,
+   "avg_reach": 0,
+   "avg_value": 0,
    "shares": 0,
    "saves": 0
   },
@@ -60,9 +68,9 @@
   },
   {
    "name": "standard",
-   "posts": 24,
-   "avg_reach": 59,
-   "avg_value": 59,
+   "posts": 23,
+   "avg_reach": 61,
+   "avg_value": 61,
    "shares": 0,
    "saves": 0
   },
@@ -110,17 +118,17 @@
   },
   {
    "name": "Tamil Nadu",
-   "posts": 24,
-   "avg_reach": 50,
-   "avg_value": 50,
+   "posts": 23,
+   "avg_reach": 52,
+   "avg_value": 52,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Other",
-   "posts": 12,
-   "avg_reach": 48,
-   "avg_value": 48,
+   "posts": 13,
+   "avg_reach": 45,
+   "avg_value": 45,
    "shares": 0,
    "saves": 0
   },
@@ -159,8 +167,8 @@
    "saves": 0
   },
   {
-   "name": "09-12",
-   "posts": 10,
+   "name": "18-21",
+   "posts": 11,
    "avg_reach": 45,
    "avg_value": 45,
    "shares": 0,
@@ -175,10 +183,10 @@
    "saves": 0
   },
   {
-   "name": "18-21",
-   "posts": 12,
-   "avg_reach": 42,
-   "avg_value": 42,
+   "name": "09-12",
+   "posts": 11,
+   "avg_reach": 41,
+   "avg_value": 41,
    "shares": 0,
    "saves": 0
   }
@@ -196,26 +204,26 @@
   "Tamil Nadu Chief Minister C Joseph Vijay chaired an all‑party meeting "
  ],
  "notes": [
-  "Breaking posts get 1.2x the response of others."
+  "Breaking posts get 1.3x the response of others."
  ],
  "competitor_lessons": [
-  "Post reels during the 15‑18 IST and 18‑21 IST windows, matching the top‑hour spikes of competitors, to boost reach beyond the current random schedule.",
-  "Expand captions to 300‑400 characters and sprinkle 2‑3 emojis per post, mirroring mokkaengineer_'s style that drives higher likes and comments.",
-  "Introduce carousel carousels with 3‑5 AI‑illustrated slides per topic, as they earn 2‑3× more likes for rivals, expanding beyond pure reels.",
-  "Start captions with a bold news hook and end with a direct CTA (“Drop your thoughts below”), a tactic that lifts comment counts on competitor reels."
+  "Blend reels with carousel posts that summarize key points, because competitors earn 2‑3× more likes on carousels and images than on reels alone.",
+  "Schedule uploads for the 18:00‑21:00 IST window (or 15:00‑18:00) when rivals see peak engagement, aligning reels and captions to those hours.",
+  "Expand captions to 300‑400 characters, add 1‑2 emojis and 2‑3 relevant hashtags per post, mirroring top accounts’ higher caption length and tag usage.",
+  "Add a clear call‑to‑action like “Drop your thoughts below” or a poll prompt to boost comments, as competitors’ top posts show higher interaction with CTAs."
  ],
- "caption_style": "A concise, hook‑first caption followed by emojis and a single, clear call‑to‑action, keeping length under 150 characters.",
+ "caption_style": "Use a hook‑first, emoji‑spiced, conversational tone with concise context and a direct call‑to‑action, staying under 350 characters.",
  "post_review_changes": [
-  "Post at 16:00 IST, add hook + emojis, use carousel format",
-  "Post reels at 15‑18 IST with emoji‑rich caption & CTA",
-  "Shift posting time to the 15-18 IST peak window and fix the caption hook.",
-  "Post during 15-18 IST peak hours with a clear CTA to convert reach into likes and comments.",
-  "Post reels during 15-18 IST instead of 8 IST and add a CTA caption.",
-  "Post during peak hours (15-18 IST) instead of 23:00 to increase reach."
+  "Switch to carousel, add 350‑char caption with emojis, hashtags, and a CTA; post at 19:00",
+  "Use carousel format with summary, longer caption and a CTA next time",
+  "Add carousel summary & CTA, schedule 18-21h for higher engagement.",
+  "Post as carousel at 19:00 with 350‑char caption, emojis, CTA",
+  "Post as carousel at 19:00 with CTA and longer caption",
+  "Post at 18:00‑21:00 IST with a carousel and longer caption + CTA."
  ],
  "next_steps": [
-  "Post 3 extra Tamil Nadu and Politics Reels between 6 and 9 AM because that window yielded our highest average reach this week.",
-  "Reduce daily output from 18 to 6 automated Reels to avoid algorithm spam and focus on high-impact breaking regional news stories.",
-  "Add localized Chennai and Tamil Nadu hashtags to every Reel description to fix our near-zero discovery and attract active local followers."
+  "Post 2 new political Reels between 06-09 IST: highest reach, add CTA 'Drop thoughts below' to boost comments.",
+  "Add a 300‑400 char carousel on Bhavani River drownings at 18:00 IST, include 3 hashtags and CTA 'Share if you care' to increase reach.",
+  "Post 5 sports Reels at 15:00‑18:00 IST, each with 300‑400 char caption, 2 emojis, 2 hashtags, and CTA 'Comment your pick' to boost engagement."
  ]
 }
