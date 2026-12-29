@@ -30,11 +30,14 @@ def _cloudflare(prompt):
     out = res.get("response", res)
     return out if isinstance(out, str) else json.dumps(out)
 
-GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
+# Groq free tier: each model has its own per-minute token limit, so on a limit (429) or a retired
+# model (404) move to the next one. Big prompts (evidence) often exceed gpt-oss-120b's small limit.
+GROQ_MODELS = [m for m in os.environ.get("GROQ_MODELS", "openai/gpt-oss-120b,meta-llama/llama-4-maverick-17b-128e-instruct,"
+               "meta-llama/llama-4-scout-17b-16e-instruct,openai/gpt-oss-20b").split(",") if m]
+_GROQ_SKIP = set()
 
-def _groq(prompt, json_mode=True):
-    """Primary writer when GROQ_API_KEY is set: Groq's free tier, fast and rarely overloaded."""
-    body = {"model": GROQ_MODEL, "temperature": 0.4, "max_tokens": 6000,
+def _groq_one(model, prompt, json_mode):
+    body = {"model": model, "temperature": 0.4, "max_tokens": 6000,
             "messages": [{"role": "system", "content": "Reply with valid JSON only, no prose." if json_mode
                           else "You are a careful news editor."},
                          {"role": "user", "content": prompt}]}
@@ -43,11 +46,27 @@ def _groq(prompt, json_mode=True):
     r = requests.post(url, timeout=90, headers=hdr, json=body)
     if r.status_code == 400 and json_mode:
         # Groq rejects replies that fail its JSON check (json_validate_failed); retry without it, we parse ourselves
-        print(f"[writer] Groq 400: {r.text[:160]}; retrying without JSON mode")
+        print(f"[writer] Groq 400 ({model}): {r.text[:120]}; retrying without JSON mode")
         body.pop("response_format", None)
         r = requests.post(url, timeout=90, headers=hdr, json=body)
     r.raise_for_status()
     return r.json()["choices"][0]["message"]["content"]
+
+def _groq(prompt, json_mode=True):
+    """Primary writer when GROQ_API_KEY is set: Groq's free tier, fast and rarely overloaded."""
+    last = None
+    for m in GROQ_MODELS:
+        if m in _GROQ_SKIP: continue
+        try:
+            return _groq_one(m, prompt, json_mode)
+        except requests.HTTPError as e:
+            code = e.response.status_code if e.response is not None else 0
+            last = e
+            if code in (404, 429, 413):
+                print(f"[writer] Groq {m}: {code}; trying the next Groq model")
+                _GROQ_SKIP.add(m); continue
+            raise
+    raise last or RuntimeError("no Groq model available")
 
 _GROQ_DOWN = not os.environ.get("GROQ_API_KEY")
 
@@ -81,7 +100,7 @@ def _call(prompt, json_mode=True, search=False):
             out = _groq(prompt, json_mode); LAST_ENGINE = "groq"; return out
         except Exception as e:
             print(f"[writer] Groq failed ({str(e)[:120]}); trying Gemini")
-            if not isinstance(e, requests.HTTPError) or "429" in str(e): _GROQ_DOWN = True
+            if len(_GROQ_SKIP) >= len(GROQ_MODELS) or not isinstance(e, requests.HTTPError): _GROQ_DOWN = True
     if _GEMINI_DOWN:
         if search: raise requests.HTTPError("gemini down this run")
         LAST_ENGINE = "cloudflare"; return _cloudflare(prompt)

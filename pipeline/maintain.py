@@ -26,7 +26,7 @@ elif action == "groqtest":
                           headers={"Authorization": f"Bearer {os.environ.get('GROQ_API_KEY','')}"}).json()
         print("GROQ models:", sorted(m["id"] for m in ms.get("data", [])))
     except Exception as e: print("GROQ models error:", e)
-    try: print("GROQ reply:", writer._groq('Return {"ok": true, "model": "say hi"}')[:200])
+    try: print("GROQ reply:", writer._groq('Return JSON {"ok": true}')[:200], "| skipped:", writer._GROQ_SKIP)
     except Exception as e: print("GROQ error:", str(e)[:300])
 elif action == "bg":
     # make background images for design samples: IDS = pending card ids
