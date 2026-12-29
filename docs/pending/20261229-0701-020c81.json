@@ -1,0 +1,140 @@
+{
+ "id": "20261229-0701-020c81",
+ "title": "TVK MLAs submit petition to Speaker against Udhayanidhi Stalin",
+ "category": "Tamil Nadu",
+ "score": 76,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 6.3h old",
+  "Google News tn_politics: 1+ outlets, 7.0h old",
+  "Google News tn_politics: 1+ outlets, 10.1h old"
+ ],
+ "caption": "Thirteen women MLAs from TVK and Congress have submitted a privilege petition to Assembly Speaker J.C.D. Prabhakar, demanding action against Opposition leader Udhayanidhi Stalin for his remarks made at a recent event.\n\nThe petition highlights growing friction between the ruling party and opposition, and could lead to a debate on parliamentary decorum ahead of the upcoming legislative session.\n\nWhat impact will this political clash have on governance in Tamil Nadu?\nSources: The Hindu, The Times of India, The Hans India\n#trendwala #TamilNadu #Politics #Assembly #UdhayanidhiStalin #WomenMLAs #TVK #Congress #Breaking #News #India",
+ "image": "docs/cards/20261229-0701-020c81.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "28 Dec 2026",
+  "sticker_label": "Women MLAs",
+  "sticker_value": "13",
+  "headline": "[Women MLAs] Petition against Udhayanidhi Stalin",
+  "context": "Thirteen TVK and Congress women MLAs filed a privilege petition with Speaker J.C.D. Prabhakar over Udhayanidhi Stalin’s remarks.",
+  "take": "The move underscores rising tensions in the Assembly ahead of the new session.",
+  "sources": "The Hindu, The Times of India, The Hans India",
+  "caption": "Thirteen women MLAs from TVK and Congress have submitted a privilege petition to Assembly Speaker J.C.D. Prabhakar, demanding action against Opposition leader Udhayanidhi Stalin for his remarks made at a recent event.\n\nThe petition highlights growing friction between the ruling party and opposition, and could lead to a debate on parliamentary decorum ahead of the upcoming legislative session.\n\nWhat impact will this political clash have on governance in Tamil Nadu?\nSources: The Hindu, The Times of India, The Hans India\n#trendwala #TamilNadu #Politics #Assembly #UdhayanidhiStalin #WomenMLAs #TVK #Congress #Breaking #News #India",
+  "image_prompt": "A dimly lit Tamil Nadu Legislative Assembly chamber, focus on the Speaker's desk with official papers stacked, distant silhouettes of women legislators standing behind the desk, no faces visible, natural indoor lighting, shallow depth of field, the upper‑middle of the frame captures the desk and papers.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai’s Assembly – thirteen women MLAs from TVK and Congress have lodged a privilege petition against Opposition leader Udhayanidhi Stalin over his recent remarks. The petition is now with Speaker J.C.D. Prabhakar. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Udhayanidhi Stalin",
+   "point": "13 women MLAs filed a privilege petition against him over alleged derogatory remarks"
+  },
+  "facts_checked": [
+   {
+    "fact": "Thirteen women MLAs from TVK and Congress submitted a privilege petition to Assembly Speaker J.C.D. Prabhakar",
+    "outlets": [
+     "The Hindu",
+     "The Hans India",
+     "The Times of India"
+    ]
+   },
+   {
+    "fact": "The petition targets Udhayanidhi Stalin over his remarks",
+    "outlets": [
+     "The Hindu",
+     "The Times of India"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261229-0701-020c81.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "theopenpress.in",
+   "title": "Udhayanidhi Stalin Faces Privilege Notice as 14 Women MLAs Seek Action Over Remarks",
+   "published": "Tue, 29 Dec 2026 00:55:45 GMT",
+   "snippet": "Udhayanidhi Stalin Faces Privilege Notice as 14 Women MLAs Seek Action Over Remarks theopenpress.in"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Congress’s Tharahai Cuthbert, 13 TVK women MLAs move privilege notice against Udhaya",
+   "published": "Mon, 28 Dec 2026 23:58:00 GMT",
+   "snippet": "Congress’s Tharahai Cuthbert, 13 TVK women MLAs move privilege notice against Udhaya The Times of India"
+  },
+  {
+   "source": "The Hindu",
+   "title": "TVK, Congress MLAs submit petition to Speaker against Udhayanidhi Stalin",
+   "published": "Mon, 28 Dec 2026 18:31:31 GMT",
+   "snippet": "TVK, Congress MLAs submit petition to Speaker against Udhayanidhi Stalin The Hindu"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "13 Women MLAs Complain Against Udhayanidhi",
+   "published": "Mon, 28 Dec 2026 14:35:07 GMT",
+   "snippet": "13 Women MLAs Complain Against Udhayanidhi Deccan Chronicle"
+  },
+  {
+   "source": "Indiatimes",
+   "title": "Edappadi K Palaniswami",
+   "published": "Mon, 28 Dec 2026 13:28:00 GMT",
+   "snippet": "The council’s resolutions cast a broad challenge to the TVK administration, citing public-safety incidents alongside farmers’ distress, high prices and gaps in welfare delivery. AIADMK members opposed ...",
+   "url": "https://economictimes.indiatimes.com/news/edappadi-k-palaniswami",
+   "article": "Edappadi K Palaniswami\nAIADMK general council adopts 19 resolutions targeting TVK govt, reaffirms faith in Palaniswami\nThe council’s resolutions cast a broad challenge to the TVK administration, citing public-safety incidents alongside farmers’ distress, high prices and gaps in welfare delivery. AIADMK members opposed Mekedatu dam comments and faulted Vijay for not defending the state’s Cauvery claims. They called for a full waiver of cooperative crop loans, scrutiny of library procurement, backed Edappadi K Palaniswami, approved 85 district units and extended internal polls to December 2027.\nAIADMK general council adopts 19 resolutions targeting TVK govt, reaffirms faith in Palaniswami\nAIADMK’s General Council criticised the TVK government over law and order, farmers’ concerns, prices and the Mekedatu dam issue. The council adopted 19 resolutions, backed Edappadi K Palaniswami, and pledged to work towards returning AIADMK to power. Resolutions cited deaths, assaults, prison escapes and drug-related killings as evidence of alleged failures in policing and public safety.\nAIADMK conference commences in Tamil Nadu's Madurai, Edappadi K Palaniswami hoists party flag\nA state conference of AIADMK commenced in Madurai's Valayankulam on Sunday with former Tamil Nadu CM and AIADMK general secretary Edappadi K Palaniswami hoisting the party flag. This is the first state conference of the party after Edappadi K Palaniswami was sworn in as general secretary of AIADMK after he prevailed i"
+  },
+  {
+   "source": "Social News XYZ",
+   "title": "TN: Women MLAs move privilege complaint against Udhayanidhi Stalin over controversial remarks",
+   "published": "Mon, 28 Dec 2026 13:09:50 GMT",
+   "snippet": "TN: Women MLAs move privilege complaint against Udhayanidhi Stalin over controversial remarks Social News XYZ"
+  },
+  {
+   "source": "Erithazhal News",
+   "title": "Congress MLA Tharahai Cuthbert and two ministers file privilege motion against Udhayanidhi Stalin in assembly",
+   "published": "Mon, 28 Dec 2026 11:31:50 GMT",
+   "snippet": "Congress MLA Tharahai Cuthbert and two ministers file privilege motion against Udhayanidhi Stalin in assembly Erithazhal News"
+  },
+  {
+   "source": "The Hans India",
+   "title": "TN: Women MLAs move privilege complaint against Udhayanidhi Stalin over controversial remarks",
+   "published": "Mon, 28 Dec 2026 06:18:00 GMT",
+   "snippet": "The legislators sought action against Udhayanidhi for his allegedly derogatory remarks about the Congress MLA during a Christmas celebration organised by the DMK at Pulianthope in Chennai.",
+   "url": "https://www.thehansindia.com/news/cities/chennai/tn-women-mlas-move-privilege-complaint-against-udhayanidhi-stalin-over-controversial-remarks-1156890",
+   "article": "TN: Women MLAs move privilege complaint against Udhayanidhi Stalin over controversial remarks\nIn Short\nThe legislators sought action against Udhayanidhi for his allegedly derogatory remarks about the Congress MLA during a Christmas celebration organised by the DMK at Pulianthope in Chennai.\nChennai: The controversy surrounding Tamil Nadu Leader of the Opposition Udhayanidhi Stalin’s remarks against Congress legislator Tharagai Cuthbert intensified on Monday, with 13 women MLAs submitting a privilege complaint against the DMK leader to Assembly Speaker J.C.D. Prabhakar.\nThe legislators sought action against Udhayanidhi for his allegedly derogatory remarks about the Congress MLA during a Christmas celebration organised by the DMK at Pulianthope in Chennai.\nThe latest complaint comes days after Tharagai Cuthbert, who represents the Colachel Assembly constituency and heads the Congress Legislature Party, personally met the Speaker and submitted a written complaint seeking privilege proceedings against the Leader of the Opposition.\nThe controversy erupted after a video of Udhayanidhi’s speech circulated widely on social media, triggering strong criticism from political leaders across party lines.\nSeveral leaders condemned the remarks, maintaining that elected representatives should exercise restraint while speaking about fellow legislators and uphold the dignity of women in public life.\nFollowing the widespread criticism, Udhayanidhi issued a clarification regarding his speech and"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Thirteen women MLAs from TVK and Congress submitted a privilege petition to Assembly Speaker J.C.D. Prabhakar",
+   "outlets": [
+    "The Hindu",
+    "The Hans India",
+    "The Times of India"
+   ]
+  },
+  {
+   "fact": "The petition targets Udhayanidhi Stalin over his remarks",
+   "outlets": [
+    "The Hindu",
+    "The Times of India"
+   ]
+  }
+ ],
+ "created": "2026-12-29T07:01:20.350570+05:30"
+}
