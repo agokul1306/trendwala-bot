@@ -26,14 +26,14 @@ HIST = os.path.join(ROOT, "state", "history.json")
 LEARN = os.path.join(ROOT, "state", "learning.json")
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 
-THRESHOLD = int(os.environ.get("BREAKING_SCORE", "70"))
-QUIET_DAY_THRESHOLD = int(os.environ.get("QUIET_DAY_SCORE", "55"))
+THRESHOLD = int(os.environ.get("BREAKING_SCORE", "85"))
+QUIET_DAY_THRESHOLD = int(os.environ.get("QUIET_DAY_SCORE", "70"))
 QUIET_DAY_HOURS = float(os.environ.get("QUIET_DAY_HOURS", "4"))
-MIN_GAP_MIN = int(os.environ.get("MIN_GAP_MIN", "40"))
+MIN_GAP_MIN = int(os.environ.get("MIN_GAP_MIN", "100"))
 PRIORITY_BOOST = int(os.environ.get("TN_BOOST", "30"))    # Tamil Nadu is the page's main focus
-MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "16"))
+MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "6"))
 # Keep slots for the evening peak (best reach 6 PM - midnight): before 6 PM use at most this many
-DAYTIME_CAP = int(os.environ.get("DAYTIME_CAP", "9"))
+DAYTIME_CAP = int(os.environ.get("DAYTIME_CAP", "3"))
 QUIET_START, QUIET_END = int(os.environ.get("QUIET_START", "0")), int(os.environ.get("QUIET_END", "7"))
 
 STOP = set(("the a an of to in on for and or is are was were be by with at from as after over into new "
@@ -166,6 +166,16 @@ TN_RE = re.compile(r"tamil nadu|\btn\b|chennai|madurai|coimbatore|trichy|tiruchi
                    r"tambaram|hosur|cuddalore|thanjavur|karur|dindigul|puducherry|kollywood|stalin|udhayanidhi|"
                    r"palaniswami|\beps\b|annamalai|seeman|\bntk\b|kanimozhi|vijay|\btvk\b|\bdmk\b|aiadmk|"
                    r"தமிழ|சென்னை|மதுரை|கோவை|திருச்சி")
+# Routine news that got almost no reach on our page: party meetings, leaders trading barbs,
+# petitions, daily prices, weather alerts. Heavily down-weighted; only truly huge ones get through.
+ROUTINE_RE = re.compile(r"gold (rate|price)|silver (rate|price)|petrol|diesel price|vegetable price|"
+                        r"weather|fog|cold wave|cold snap|rain alert|\bcouncil\b|resolution|general body|"
+                        r"\bslams\b|hits out|lashes out|responds to|reacts to|retorts|petition|memorandum|"
+                        r"condemns|demands|urges|appointed|appointment|meeting|meets")
+HUMAN_RE = re.compile(r"drown|rescue|killed|dies|death|record|wins|won|viral|escape|arrest|crash|fire|"
+                      r"box office|collection|first ever|historic|crore|lakh|students|children|family")
+ROUTINE_PENALTY, HUMAN_BONUS = 30, 10
+
 TN_EVERY = int(os.environ.get("TN_EVERY", "2"))   # if the last TN_EVERY posts were not TN, a TN story gets priority
 TN_MARGIN = 15                                     # ...as long as it is within this many points of the bar
 
@@ -191,6 +201,10 @@ def main():
 
     for c in cands:
         c["score"] = round(c["score"] * category_boost(c.get("cat_hint")))
+        t = c["title"].lower()
+        if ROUTINE_RE.search(t): c["score"] -= ROUTINE_PENALTY; c["signals"].append("routine topic -30")
+        if HUMAN_RE.search(t): c["score"] += HUMAN_BONUS; c["signals"].append("human/drama +10")
+    cands.sort(key=lambda c: -c["score"])
     fresh = [c for c in cands if not any(similar(c["title"], h["title"]) or
                                           similar(c["search_query"], h.get("query", h["title"]))
                                           for h in covered)]

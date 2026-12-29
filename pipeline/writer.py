@@ -143,6 +143,26 @@ def _call_json(prompt, **kw):
         print(f"[writer] reply was not valid JSON ({e}); retrying once")
         return _json(_call(prompt + "\n\nReturn ONLY one valid JSON object. Escape newlines inside strings as \\n.", **kw))
 
+def fix_label_headline(card):
+    """The model sometimes writes '[Label] rest of headline'. Rewrite those into one natural sentence."""
+    h = (card.get("headline") or "").strip()
+    if not h.startswith("["):
+        return card
+    prompt = (f"Rewrite this Instagram news headline as ONE natural English sentence of 6-9 words (max 60 "
+              f"characters): who did what, with the most surprising detail. Keep every fact, add none. Put "
+              f"[square brackets] around the 1-3 most striking words INSIDE the sentence, not at the start.\n"
+              f"Headline: {h}\nContext: {card.get('context', '')}\n"
+              f'Return JSON: {{"headline": str}}')
+    try:
+        new = (_call_json(prompt) or {}).get("headline", "").strip()
+        if new and len(new) <= 64 and not new.startswith("["):
+            print(f"[writer] headline rewritten: {h} -> {new}")
+            card["headline"] = new
+    except Exception as e:
+        print(f"[writer] headline rewrite failed: {e}")
+    return card
+
+
 def learnings():
     """What the analytics loop has learned (state/learning.json), as a short prompt section."""
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "state", "learning.json")
@@ -198,6 +218,11 @@ def write(pick, evidence, today):
 Write one Trendwala news card about: {pick['title']}
 First decide if this is worth a post: skip pure rumours, graphic crime, celebrity personal
 tragedies, and anything you cannot confirm. Return {{"skip": "reason"}} in that case.
+Our page grows on stories people FEEL something about and want to share: human stories, big wins,
+shocking incidents, money in people's pockets, big film moments. Also skip ("routine") anything that
+is only: a party meeting or resolution, one leader criticising another, a petition or memorandum,
+daily gold/petrol/vegetable prices, a routine weather alert, a minor appointment. Post those only if
+they are truly big news across Tamil Nadu (e.g. a record price, a cyclone, a government falling).
 Today's date: {today}
 
 EVIDENCE (headlines and snippets from different outlets):
@@ -220,7 +245,13 @@ HARD RULES
 - For political, religious, death, crime or disaster stories keep the take neutral and factual.
 
 CARD FIELDS (keep within limits)
-- headline: max 60 characters. Put [square brackets] around the 1-3 word key phrase to highlight.
+- headline: 6-9 words, max 60 characters, one natural English sentence a person would say out loud:
+  WHO did WHAT, with the most surprising detail. Put [square brackets] around the 1-3 most striking
+  words INSIDE the sentence (never a label stuck on the front, never the first word alone).
+  GOOD: "4 TN students [drown] in Kerala's Bhavani river" | "Kohli chants: Gambhir's [reaction] goes viral"
+        "Gold falls to [₹11,545] in Coimbatore today" | "TN wins [double gold] at national basketball"
+  BAD (never write like this): "[Gold] Coimbatore price drops to ₹11,545" | "[Clash] DMK, Congress workers
+        in Thoothukudi" | "[Temp Drop] Cold snap expected" | "[Chip worries] US strike lifts dollar"
 - sticker_label: max 22 characters, e.g. "Record IPL bid"
 - sticker_value: max 7 characters and MUST contain a digit: the key number, e.g. "₹28 Cr",
   "2 Bn", "#1", "99%", "28.5K". If the story has no confirmed number, use "" (no sticker).
@@ -228,8 +259,10 @@ CARD FIELDS (keep within limits)
 - take: max 95 characters.
 - sources: 2-3 outlet names that confirm the facts, comma separated.
 - date: the date of the event, like "16 Dec 2026".
-- caption: Instagram caption, 3 short paragraphs: the news, why it matters, a question to the
-  reader. Then "Sources: ..." line, then 8-12 relevant hashtags including #trendwala. Max 1500 chars.
+- caption: Instagram caption. Line 1: a hook under 90 characters that makes people tap "more"
+  (a surprising fact or a question, 1 emoji). Then 2 short paragraphs: the news, why it matters to
+  people in Tamil Nadu / India. Then ONE easy question people can answer in a word or emoji,
+  like "Who's winning this series? 🏏 Comment below" or "Fair decision? Reply YES or NO 👇". Then "Sources: ..." line, then 8-12 relevant hashtags including #trendwala. Max 1500 chars.
 - image_prompt: a realistic, news-photo-style SCENE of where/what the story is about: the stadium under
   lights, the film premiere stage, the Chennai street, the assembly building, the factory floor, the
   phone on a desk. Shot like a press photographer: natural light or floodlights, shallow depth of field,

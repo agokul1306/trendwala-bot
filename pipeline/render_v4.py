@@ -62,8 +62,9 @@ def fit_headline(text, max_lines=3):
     return lines[:max_lines], size
 
 
-def render(card, img_bytes, out_png, focus=(0.5, 0.4), breaking=False, credit="AI illustration", part="all"):
-    if card.get("template") in ("score", "poster"):
+def render(card, img_bytes, out_png, focus=(0.5, 0.4), breaking=False, credit="AI illustration", part="all",
+           rank=None, footer_cue="Full story in caption ↓"):
+    if rank is None and card.get("template") in ("score", "poster"):
         return v3.render(card, img_bytes, out_png, focus, breaking, credit, part)
 
     headline = card["headline"]
@@ -104,7 +105,13 @@ def render(card, img_bytes, out_png, focus=(0.5, 0.4), breaking=False, credit="A
     tags = (f'<rect x="{X1 - cat_w}" y="58" width="{cat_w}" height="48" rx="24" fill="{tag_bg}"/>'
             f'<text x="{X1 - cat_w / 2}" y="91" text-anchor="middle" font-family="Inter" font-weight="800" font-size="25" '
             f'fill="{tag_fg}">{esc(cat)}</text>')
-    if breaking:
+    if rank:
+        rw = 150
+        rx = X1 - cat_w - 12 - rw
+        tags += (f'<rect x="{rx}" y="58" width="{rw}" height="48" rx="24" fill="{SAFF}"/>'
+                 f'<text x="{rx + rw / 2}" y="91" text-anchor="middle" font-family="Inter" font-weight="800" '
+                 f'font-size="25" fill="{IND}">{esc(rank)}</text>')
+    elif breaking:
         bw = 196
         bx = X1 - cat_w - 12 - bw
         tags += (f'<rect x="{bx}" y="58" width="{bw}" height="48" rx="24" fill="#E11D2E"/>'
@@ -134,7 +141,7 @@ def render(card, img_bytes, out_png, focus=(0.5, 0.4), breaking=False, credit="A
 {head}
 {ctx_svg}
 <text x="{X0}" y="{foot - 12}" font-family="Inter" font-weight="500" font-size="20" fill="{QUIET}">{esc("Source: " + card["sources"] + "   ·   Image: " + credit)}</text>
-<text x="{X0}" y="{foot + 40}" font-family="Inter" font-weight="800" font-size="24" fill="{SAFF}">Full story in caption ↓</text>
+<text x="{X0}" y="{foot + 40}" font-family="Inter" font-weight="800" font-size="24" fill="{SAFF}">{esc(footer_cue)}</text>
 <text x="{X1}" y="{foot + 40}" text-anchor="end" font-family="Unbounded" font-weight="800" font-size="23" fill="{CREAM}">@trendwala_in</text>'''
     body = {"all": bg + fg, "bg": bg, "fg": fg}[part]
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">

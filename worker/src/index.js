@@ -169,7 +169,8 @@ export default {
   async scheduled(event, env) {
     if (event.cron !== env.TOKEN_REFRESH_CRON) {
       // Start the right GitHub workflow (GitHub's own cron is unreliable).
-      const workflow = event.cron === "*/15 * * * *" ? "radar.yml" : "analytics.yml";
+      const workflow = event.cron === "*/15 * * * *" ? "radar.yml"
+        : event.cron === "27 14 * * *" ? "roundup.yml" : "analytics.yml";
       const inputs = event.cron === "37 17 * * *" ? { report: "1" } : (workflow === "analytics.yml" ? { report: "0" } : {});
       const status = await dispatch(env, workflow, inputs);
       if (status !== 204) {

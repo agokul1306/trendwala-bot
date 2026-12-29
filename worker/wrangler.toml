@@ -3,7 +3,7 @@ main = "src/index.js"
 compatibility_date = "2026-12-01"
 
 [triggers]
-crons = ["17 3 * * 1", "*/15 * * * *", "37 17 * * *", "52 */3 * * *"]  # token check; radar 15 min; review 23:07 IST; dashboard refresh 3h
+crons = ["17 3 * * 1", "*/15 * * * *", "37 17 * * *", "52 */3 * * *", "27 14 * * *"]  # token check; radar 15 min; review 23:07 IST; dashboard refresh 3h; Top 5 carousel 7:57 PM IST
 
 [[kv_namespaces]]
 binding = "KV"

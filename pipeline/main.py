@@ -99,6 +99,7 @@ def make_card(p, now, hist):
     if "skip" in card:
         print(f"[skip] {p['title']}: {card['skip']}"); remember_skip(p, now); return None
     card["category"] = p.get("category") or card.get("category") or "Trends"
+    card = writer.fix_label_headline(card)
     err = valid(card, manual=bool(p.get("manual")))
     if err:
         print(f"[skip] {p['title']}: {err}"); remember_skip(p, now); return None
