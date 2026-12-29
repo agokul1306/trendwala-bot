@@ -1,0 +1,53 @@
+{
+ "kind": "explained",
+ "title": "TN drought relief package",
+ "story": "Tamil Nadu declares 24 districts drought-hit, allocates Rs 1,000 crore for relief",
+ "slides": [
+  "docs/explainers/20261229-1147-explained/00-cover.png",
+  "docs/explainers/20261229-1147-explained/01.png",
+  "docs/explainers/20261229-1147-explained/02.png",
+  "docs/explainers/20261229-1147-explained/03.png",
+  "docs/explainers/20261229-1147-explained/04.png",
+  "docs/explainers/20261229-1147-explained/05.png",
+  "docs/explainers/20261229-1147-explained/99-follow.png"
+ ],
+ "caption": "🚨 Tamil Nadu declares every district drought‑hit, rolls out ₹6,000 cr aid!\nThe northeast monsoon failed, leaving reservoirs at just 31% capacity. The state will use the money for crop help, drinking water and jobs for farm workers.\nGood move? YES or NO 👇\nSources: ETV Bharat, Hindustan Times, Moneycontrol, New Indian Express\n#trendwala #tamilnadu #drought #relief #TN #farmers #monsoon #jobs #water #news",
+ "facts_checked": [
+  {
+   "fact": "Tamil Nadu declared all 38 districts drought‑hit",
+   "outlets": [
+    "ETV Bharat",
+    "Hindustan Times"
+   ]
+  },
+  {
+   "fact": "₹6,000 crore allocated for drought relief",
+   "outlets": [
+    "ETV Bharat",
+    "Hindustan Times"
+   ]
+  },
+  {
+   "fact": "Northeast monsoon deficit left reservoirs at about 31% capacity",
+   "outlets": [
+    "Moneycontrol",
+    "Asianet Newsable"
+   ]
+  },
+  {
+   "fact": "Relief aims to help farmers, provide drinking water and generate employment",
+   "outlets": [
+    "New Indian Express",
+    "Asianet Newsable"
+   ]
+  },
+  {
+   "fact": "Employment scheme includes Village Employment Guarantee",
+   "outlets": [
+    "New Indian Express",
+    "Moneycontrol"
+   ]
+  }
+ ],
+ "dir": "docs/explainers/20261229-1147-explained"
+}
