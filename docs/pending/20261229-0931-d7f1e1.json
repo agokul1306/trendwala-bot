@@ -1,0 +1,199 @@
+{
+ "id": "20261229-0931-d7f1e1",
+ "title": "Tamil Nadu parties unite against Karnataka’s Mekedatu dam, decide to meet PM Modi",
+ "category": "Tamil Nadu",
+ "score": 75,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.2h old",
+  "Google News tamil_nadu: 1+ outlets, 4.2h old",
+  "Google News tn_hindu: 1+ outlets, 11.9h old",
+  "Google News tn_politics: 1+ outlets, 0.2h old"
+ ],
+ "caption": "Tamil Nadu’s major parties gathered in Chennai and unanimously voted to oppose Karnataka’s Mekedatu dam, planning a delegation to meet Prime Minister Narendra Modi.\n\nThe move underscores the growing water‑share tensions on the Cauvery and could shape inter‑state negotiations ahead of the upcoming monsoon.\n\nWhat do you think – will the centre intervene in the dispute?\n\nSources: The Hindu, DT Next, The New Indian Express\n\n#trendwala #TamilNadu #Mekedatu #Cauvery #WaterDispute #Politics #IndiaNews #Breaking #PMModi #Karnataka",
+ "image": "docs/cards/20261229-0931-d7f1e1.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "28 Dec 2026",
+  "sticker_label": "All-party meet",
+  "sticker_value": "",
+  "headline": "[Mekedatu Row] Tamil Nadu parties unite, plan to meet PM",
+  "context": "12 parties adopted six resolutions urging Modi to stop Karnataka’s Mekedatu dam on the Cauvery.",
+  "take": "Unified front shows water dispute is now a top priority for Tamil Nadu.",
+  "sources": "The Hindu, DT Next, The New Indian Express",
+  "caption": "Tamil Nadu’s major parties gathered in Chennai and unanimously voted to oppose Karnataka’s Mekedatu dam, planning a delegation to meet Prime Minister Narendra Modi.\n\nThe move underscores the growing water‑share tensions on the Cauvery and could shape inter‑state negotiations ahead of the upcoming monsoon.\n\nWhat do you think – will the centre intervene in the dispute?\n\nSources: The Hindu, DT Next, The New Indian Express\n\n#trendwala #TamilNadu #Mekedatu #Cauvery #WaterDispute #Politics #IndiaNews #Breaking #PMModi #Karnataka",
+  "image_prompt": "A press‑photographer’s view of the Tamil Nadu Legislative Assembly steps at dusk, distant silhouettes of politicians gathered in a semi‑circle, the building’s dome illuminated, no faces recognizable, natural light with subtle floodlight wash, main focus on the assembly façade in the upper‑middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai: Tamil Nadu’s parties have united against Karnataka’s Mekedatu dam, adopting six resolutions and sending a delegation led by CM Vijay to meet Prime Minister Modi. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Tamil Nadu all‑party coalition",
+   "point": "adopted resolutions to oppose Karnataka’s Mekedatu dam and will meet PM Modi for intervention"
+  },
+  "facts_checked": [
+   {
+    "fact": "12 parties attended the meeting and adopted six resolutions",
+    "outlets": [
+     "DT Next",
+     "The Hindu"
+    ]
+   },
+   {
+    "fact": "CM Vijay will lead a delegation to meet Prime Minister Narendra Modi",
+    "outlets": [
+     "The New Indian Express",
+     "The Hindu"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261229-0931-d7f1e1.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The News Minute",
+   "title": "Tamil Nadu parties unite against Karnataka’s Mekedatu dam, decide to meet PM Modi",
+   "published": "Tue, 29 Dec 2026 03:46:26 GMT",
+   "snippet": "Tamil Nadu parties unite against Karnataka’s Mekedatu dam, decide to meet PM Modi The News Minute"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Mekedatu dam row: CM C Joseph Vijay-led all-party team to meet PM",
+   "published": "Tue, 29 Dec 2026 02:44:01 GMT",
+   "snippet": "Mekedatu dam row: CM C Joseph Vijay-led all-party team to meet PM The New Indian Express"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "At Vijay’s all-party meet, Tamil Nadu united against Mekedatu dam, divided over a Pongal guest",
+   "published": "Mon, 28 Dec 2026 23:50:09 GMT",
+   "snippet": "At Vijay’s all-party meet, Tamil Nadu united against Mekedatu dam, divided over a Pongal guest The Indian Express"
+  },
+  {
+   "source": "DT Next",
+   "title": "CM Vijay to lead all-party delegation to meet PM over Mekedatu",
+   "published": "Mon, 28 Dec 2026 18:54:00 GMT",
+   "snippet": "CHENNAI: Accepting the request of legislative party leaders, the Tamil Nadu Government has decided to send an all legislative party delegation, led by Chief Min ...",
+   "url": "https://www.dtnext.in/news/tamilnadu/cm-vijay-to-lead-all-party-delegation-to-meet-pm-over-mekedatu",
+   "article": "CHENNAI: Accepting the request of legislative party leaders, the Tamil Nadu Government has decided to send an all legislative party delegation, led by Chief Minister C Joseph Vijay to meet Prime Minister Narendra Modi and urge the Centre to prevent Karnataka from proceeding with the proposed Mekedatu dam project.\nThe decision was made at an all-party meeting chaired by the chief minister on Monday to discuss Karnataka's move to construct the proposed dam across the Cauvery.\nSix resolutions were unanimously adopted at the meeting. The leaders expressed support for the legal measures to be initiated by the State Government to protect the livelihoods of farmers and prevent Karnataka from proceeding with the project.\nThe meeting resolved that the Union Government should not consider any project proposals submitted by Karnataka concerning the Cauvery river without obtaining the consent of other riparian States, including Tamil Nadu.\nIt also urged the Centre to instruct Karnataka not to undertake drilling, survey or construction activities at Mekedatu or any other location along the Cauvery without obtaining the necessary legal approvals and consent from the riparian States.\nThe meeting strongly condemned the approval granted by the National Board for Wildlife to Karnataka for the proposed project in the Cauvery Wildlife Sanctuary. It also criticised the Union Government's ministries and boards for granting approvals and clearances related to the project, stating that such decision"
+  },
+  {
+   "source": "The New Indian Express on MSN",
+   "title": "Mekedatu dam row: CM C Joseph Vijay-led all-party team to meet PM",
+   "published": "Mon, 28 Dec 2026 18:44:01 GMT",
+   "snippet": "CHENNAI: Chief Minister C Joseph Vijay will lead an all-party delegation to meet Prime Minister Narendra Modi to convey Tamil Nadu’s opposition to Karnataka’s attempts to build a dam at Mekedatu ...",
+   "url": "https://www.msn.com/en-in/news/other/mekedatu-dam-row-cm-c-joseph-vijay-led-all-party-team-to-meet-pm/ar-AA2kw0rw"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "Tamil Nadu CM Vijay to lead all-party delegation to meet PM Modi amid Mekedatu row with Karnataka",
+   "published": "Mon, 28 Dec 2026 13:51:05 GMT",
+   "snippet": "Tamil Nadu CM Vijay to lead all-party delegation to meet PM Modi amid Mekedatu row with Karnataka Deccan Herald"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Tamil Nadu all-party meet opposes Mekedatu dam, to send delegation to meet Modi | India News",
+   "published": "Mon, 28 Dec 2026 12:52:33 GMT",
+   "snippet": "Tamil Nadu all-party meet opposes Mekedatu dam, to send delegation to meet Modi | India News Hindustan Times"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "Tamil Nadu unites against K'taka's Mekedatu dam, delegation to meet Modi",
+   "published": "Mon, 28 Dec 2026 12:41:54 GMT",
+   "snippet": "Tamil Nadu unites against K'taka's Mekedatu dam, delegation to meet Modi Rediff.com"
+  },
+  {
+   "source": "Outlook India",
+   "title": "Mekedatu Dam Row: Political Rivals Unite In Tamil Nadu, Turn To PM Modi For Intervention",
+   "published": "Mon, 28 Dec 2026 12:09:31 GMT",
+   "snippet": "Mekedatu Dam Row: Political Rivals Unite In Tamil Nadu, Turn To PM Modi For Intervention Outlook India"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Tamil Nadu all-party meet unanimously opposes Mekedatu dam, to seek PM Modi’s intervention",
+   "published": "Mon, 28 Dec 2026 12:07:53 GMT",
+   "snippet": "Tamil Nadu all-party meet unanimously opposes Mekedatu dam, to seek PM Modi’s intervention The New Indian Express"
+  },
+  {
+   "source": "India Today",
+   "title": "Tamil Nadu moves against Mekedatu dam, Shivakumar says ready to discuss concerns",
+   "published": "Mon, 28 Dec 2026 12:06:56 GMT",
+   "snippet": "Tamil Nadu moves against Mekedatu dam, Shivakumar says ready to discuss concerns India Today"
+  },
+  {
+   "source": "ETV Bharat",
+   "title": "Tamil Nadu Parties Adopt Resolution Against Mekedatu Dam Project; CM Vijay-Led Delegation To Meet PM Modi",
+   "published": "Mon, 28 Dec 2026 11:50:14 GMT",
+   "snippet": "Tamil Nadu Parties Adopt Resolution Against Mekedatu Dam Project; CM Vijay-Led Delegation To Meet PM Modi ETV Bharat"
+  },
+  {
+   "source": "The Times of India",
+   "title": "All-party meeting adopts six resolutions against Karnataka’s Mekedatu dam project, Tamil Nadu CM Vijay to",
+   "published": "Mon, 28 Dec 2026 11:22:00 GMT",
+   "snippet": "All-party meeting adopts six resolutions against Karnataka’s Mekedatu dam project, Tamil Nadu CM Vijay to The Times of India"
+  },
+  {
+   "source": "National Herald",
+   "title": "Mekedatu dam row: Tamil Nadu adopts unanimous resolution, Vijay to meet Modi",
+   "published": "Mon, 28 Dec 2026 10:15:00 GMT",
+   "snippet": "Mekedatu dam row: Tamil Nadu adopts unanimous resolution, Vijay to meet Modi National Herald"
+  },
+  {
+   "source": "The Federal",
+   "title": "TN parties adopt resolution opposing Mekedatu Dam project; Vijay-led delegation to meet PM",
+   "published": "Mon, 28 Dec 2026 10:08:04 GMT",
+   "snippet": "TN parties adopt resolution opposing Mekedatu Dam project; Vijay-led delegation to meet PM The Federal"
+  },
+  {
+   "source": "ANI News",
+   "title": "CM Vijay chairs all-party meeting on Mekedatu dam; Tamil Nadu parties discuss steps to oppose Karnataka project",
+   "published": "Mon, 28 Dec 2026 06:30:00 GMT",
+   "snippet": "CM Vijay chairs all-party meeting on Mekedatu dam; Tamil Nadu parties discuss steps to oppose Karnataka project ANI News"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Tamil Nadu all-party meeting, chaired by CM Vijay, adopts resolution against Mekedatu",
+   "published": "Mon, 28 Dec 2026 06:23:50 GMT",
+   "snippet": "Tamil Nadu all-party meeting, chaired by CM Vijay, adopts resolution against Mekedatu The Hindu"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "Tamil Nadu all-party meet opposes Mekedatu dam, to send delegation to meet Modi",
+   "published": "Mon, 28 Dec 2026 04:52:33 GMT",
+   "snippet": "A Rajmohan said representatives of 12 political parties attended the meeting and unanimously adopted the draft resolutions moved by Vijay ...",
+   "url": "https://www.msn.com/en-in/news/India/tamil-nadu-all-party-meet-opposes-mekedatu-dam-to-send-delegation-to-meet-modi/ar-AA2kt8Tc"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "12 parties attended the meeting and adopted six resolutions",
+   "outlets": [
+    "DT Next",
+    "The Hindu"
+   ]
+  },
+  {
+   "fact": "CM Vijay will lead a delegation to meet Prime Minister Narendra Modi",
+   "outlets": [
+    "The New Indian Express",
+    "The Hindu"
+   ]
+  }
+ ],
+ "created": "2026-12-29T09:31:08.671119+05:30"
+}

@@ -1,12 +1,5 @@
 [
  {
-  "id": "20261222-0930-486aa4",
-  "title": "Tremors Felt For 4-5 Seconds In Karnataka After 4.0 Magnitude Earthquake",
-  "query": "magnitude tremors felt earthquake seconds karnataka",
-  "category": "India",
-  "created": "2026-12-22T09:30:49.153661+05:30"
- },
- {
   "id": "20261222-1030-538f1c",
   "title": "Annamalai slams TVK-led government for hiking MLA salaries and allowances",
   "query": "government allowances hiking led tvk salaries",
@@ -642,5 +635,12 @@
   "query": "vijay karan deverakonda backlash misunderstood reflects",
   "category": "Cinema",
   "created": "2026-12-29T08:31:07.199326+05:30"
+ },
+ {
+  "id": "20261229-0931-d7f1e1",
+  "title": "Tamil Nadu parties unite against Karnataka’s Mekedatu dam, decide to meet PM Modi",
+  "query": "parties tamil meet karnataka modi dam",
+  "category": "Tamil Nadu",
+  "created": "2026-12-29T09:31:08.671119+05:30"
  }
 ]
