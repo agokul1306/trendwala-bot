@@ -44,7 +44,7 @@ jobs:
         run: |
           git config user.name "trendwala-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add -A docs/explainers state/explained.json state/explainer_ready.txt
+          git add -A docs/explainers state/explained.json state/explainer_ready.txt state/explained_days.json
           git diff --cached --quiet || (git commit -m "explainer carousel $(date -u +%F)" && git pull -q --rebase && git push)
       - name: Publish carousel
         if: inputs.publish == '1'

@@ -86,14 +86,14 @@ def cover(stories, date_label, out):
     svg_png(svg, out)
 
 
-def closing(out):
+def closing(out, line1="WHICH STORY HIT YOU", line2="THE MOST?", ask="Comment the number, 1 to 5"):
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 {DEFS}
 <rect width="{W}" height="{H}" fill="{IND}"/><rect width="{W}" height="{H}" fill="url(#glow)"/>
 {icon(W / 2 - 75, 330, 1.5)}
-<text x="{W / 2}" y="640" text-anchor="middle" font-family="Anton" font-size="104" fill="#FFFFFF">WHICH STORY HIT YOU</text>
-<text x="{W / 2}" y="760" text-anchor="middle" font-family="Anton" font-size="104" fill="{SAFF}">THE MOST?</text>
-<text x="{W / 2}" y="850" text-anchor="middle" font-family="Inter" font-weight="600" font-size="36" fill="{CREAM}">Comment the number, 1 to 5</text>
+<text x="{W / 2}" y="640" text-anchor="middle" font-family="Anton" font-size="104" fill="#FFFFFF">{esc(line1)}</text>
+<text x="{W / 2}" y="760" text-anchor="middle" font-family="Anton" font-size="104" fill="{SAFF}">{esc(line2)}</text>
+<text x="{W / 2}" y="850" text-anchor="middle" font-family="Inter" font-weight="600" font-size="36" fill="{CREAM}">{esc(ask)}</text>
 <rect x="{W / 2 - 330}" y="960" width="660" height="110" rx="55" fill="url(#bar)"/>
 <text x="{W / 2}" y="1032" text-anchor="middle" font-family="Unbounded" font-weight="800" font-size="40" fill="#FFFFFF">Follow @trendwala_in</text>
 <text x="{W / 2}" y="1140" text-anchor="middle" font-family="Inter" font-weight="500" font-size="30" fill="{QUIET}">Tamil Nadu and India news, fast and fact-checked. Every night: Top 5.</text>

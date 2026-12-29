@@ -34,7 +34,7 @@ def choose(kind):
     for h in hist:
         if h.get("category") != "Tamil Nadu" or NOT_EXPLAINER.search(h["title"]): continue
         repeats = sum(1 for o in hist if o is not h and writer_similar(h["title"], o["title"], 2))
-        if any(writer_similar(h["title"], d) for d in done): continue
+        if any(writer_similar(h["title"], d, 2) for d in done): continue
         m = ru.load(os.path.join(ROOT, "docs", "pending", h["id"] + ".json"), None)
         if not m: continue
         nums = len(re.findall(r"\d", json.dumps(m.get("card", {}))))
@@ -142,9 +142,9 @@ def cover_slide(x, kind, img, out):
 
 
 def text_slide(i, total, s, out, kind):
-    lines = wrap(s["body"], "Inter-Medium.otf", 44, X1 - X0)[:5]
+    lines = wrap(s["body"], "Inter-Medium.otf", 50, X1 - X0)[:5]
     head = wrap(s["heading"].upper(), HEAD, 96, X1 - X0)[:2]
-    body = "".join(f'<text x="{X0}" y="{860 + 62 * j}" font-family="Inter" font-weight="500" font-size="44" '
+    body = "".join(f'<text x="{X0}" y="{870 + 70 * j}" font-family="Inter" font-weight="500" font-size="50" '
                    f'fill="{CREAM}">{esc(l)}</text>' for j, l in enumerate(lines))
     heads = "".join(f'<text x="{X0}" y="{690 + 104 * j - 104 * (len(head) - 1)}" font-family="Anton" font-size="96" '
                     f'fill="#FFFFFF">{esc(l)}</text>' for j, l in enumerate(head))
@@ -198,6 +198,9 @@ def chart_slide(chart, sources, out):
 
 def build(kind):
     now = dt.datetime.now(IST)
+    days = ru.load(os.path.join(ROOT, "state", "explained_days.json"), [])
+    if now.strftime("%Y-%m-%d") in days and not os.environ.get("FORCE"):
+        print("[explainer] already made one today"); return
     for m in choose(kind):
         x, ev = write(kind, m)
         if isinstance(x, list): x = next((i for i in x if isinstance(i, dict)), None)
@@ -216,10 +219,13 @@ def build(kind):
             if i == 1 and x.get("chart"):
                 c = os.path.join(out_dir, "01b-chart.png")
                 if chart_slide(x["chart"], x.get("sources", ""), c): slides.append(c)
-        slides.append(os.path.join(out_dir, "99-follow.png")); ru.closing(slides[-1])
+        slides.append(os.path.join(out_dir, "99-follow.png"))
+        ru.closing(slides[-1], "NOW YOU KNOW.", "WHAT DO YOU THINK?", "Tell us in the comments")
         meta = {"kind": kind, "title": x["title"], "story": m["title"], "slides": [os.path.relpath(s, ROOT) for s in slides],
                 "caption": x["caption"], "facts_checked": x.get("facts_checked"), "dir": os.path.relpath(out_dir, ROOT)}
         json.dump(meta, open(os.path.join(out_dir, "carousel.json"), "w"), ensure_ascii=False, indent=1)
+        days.append(now.strftime("%Y-%m-%d"))
+        json.dump(days[-30:], open(os.path.join(ROOT, "state", "explained_days.json"), "w"))
         done = ru.load(DONE, []); done.append(m["title"]); json.dump(done[-60:], open(DONE, "w"), ensure_ascii=False, indent=1)
         print(f"[explainer] built {kind}: {x['title']} ({len(slides)} slides) -> {out_dir}")
         open(os.path.join(ROOT, "state", "explainer_ready.txt"), "w").write(os.path.relpath(out_dir, ROOT))
