@@ -1,0 +1,156 @@
+{
+ "updated": "2026-12-29T11:30:54.620861+05:30",
+ "profiles": [
+  {
+   "username": "mokkaengineer_",
+   "name": "Mokka Engineer",
+   "followers": 497335,
+   "posts_per_day": 10.3,
+   "avg_engagement": 1932,
+   "eng_rate_pct": 0.39,
+   "formats": {
+    "Reel": {
+     "posts": 13,
+     "avg": 856
+    },
+    "Carousel": {
+     "posts": 4,
+     "avg": 2495
+    },
+    "Image": {
+     "posts": 13,
+     "avg": 2835
+    }
+   },
+   "best_hours_ist": [
+    "15-18",
+    "18-21"
+   ],
+   "avg_caption_len": 421,
+   "emoji_per_post": 1.9,
+   "hashtags_per_post": 2.0,
+   "tamil_share_pct": 0,
+   "top_posts": [
+    {
+     "caption": "Director Ramkumar has revealed that he believes his best film is yet to be made. Despite earning appreciation for his work in Tamil cinema, the filmmaker remains focused on delivering something even better.",
+     "likes": 12897,
+     "comments": 17,
+     "format": "Image",
+     "permalink": "https://www.instagram.com/p/Dhc6rNjhCm5/",
+     "when": "27 Dec 17:52"
+    },
+    {
+     "caption": "Vaibhav Sooryavanshi produced a sensational batting display in Pune, reaching his half-century in just 17 balls against Srilanka. The young batter’s explosive innings has left cricket fans amazed.",
+     "likes": 7671,
+     "comments": 10,
+     "format": "Image",
+     "permalink": "https://www.instagram.com/p/DhdGJuTBRyR/",
+     "when": "27 Dec 19:32"
+    },
+    {
+     "caption": "🫡🫡🫡",
+     "likes": 6779,
+     "comments": 39,
+     "format": "Image",
+     "permalink": "https://www.instagram.com/p/DhZ2ZAIhTg8/",
+     "when": "26 Dec 13:17"
+    },
+    {
+     "caption": "Jiiva ❤️\n\n#Thangapulla #Jeeva #MarshallRobinson #Thagappan",
+     "likes": 4311,
+     "comments": 1,
+     "format": "Reel",
+     "permalink": "https://www.instagram.com/reel/DhaDB1NgS8c/",
+     "when": "26 Dec 15:07"
+    },
+    {
+     "caption": "Drop here 👇",
+     "likes": 4140,
+     "comments": 19,
+     "format": "Carousel",
+     "permalink": "https://www.instagram.com/p/Dheeoz4GGRD/",
+     "when": "28 Dec 08:25"
+    }
+   ]
+  },
+  {
+   "username": "itssarathhere",
+   "name": "Sarath Kumar Baskaran",
+   "followers": 1146026,
+   "posts_per_day": 8.4,
+   "avg_engagement": 28654,
+   "eng_rate_pct": 2.5,
+   "formats": {
+    "Image": {
+     "posts": 22,
+     "avg": 26455
+    },
+    "Reel": {
+     "posts": 3,
+     "avg": 64789
+    },
+    "Carousel": {
+     "posts": 5,
+     "avg": 16650
+    }
+   },
+   "best_hours_ist": [
+    "18-21",
+    "21-24"
+   ],
+   "avg_caption_len": 305,
+   "emoji_per_post": 0.9,
+   "hashtags_per_post": 0.3,
+   "tamil_share_pct": 0,
+   "top_posts": [
+    {
+     "caption": "Dear thevishnuvishal , you were always on our list. ❤️ From Vennila Kabadi Kuzhu to Ratsasan, you’ve given us so many unforgettable memories. It honestly hurts to see you wondering where you belong after everything you’v",
+     "likes": 113571,
+     "comments": 74,
+     "format": "Reel",
+     "permalink": "https://www.instagram.com/reel/Dhc_w43y4YQ/",
+     "when": "27 Dec 18:37"
+    },
+    {
+     "caption": "mamitha_baiju ♥️♥️♥️",
+     "likes": 63803,
+     "comments": 43,
+     "format": "Image",
+     "permalink": "https://www.instagram.com/p/Dhfk-OAypbZ/",
+     "when": "28 Dec 18:40"
+    },
+    {
+     "caption": "Unexpected ❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥",
+     "likes": 56318,
+     "comments": 60,
+     "format": "Image",
+     "permalink": "https://www.instagram.com/p/DhceqD5ShqS/",
+     "when": "27 Dec 13:47"
+    },
+    {
+     "caption": "Coimbatore Swathi m**der case: Accused Sanjay arrested in Goa. Visuals of him in police custody are now out.",
+     "likes": 47867,
+     "comments": 146,
+     "format": "Reel",
+     "permalink": "https://www.instagram.com/reel/DhYI6lxyGAU/",
+     "when": "25 Dec 21:20"
+    },
+    {
+     "caption": "Goodnight ♥️",
+     "likes": 41694,
+     "comments": 32,
+     "format": "Image",
+     "permalink": "https://www.instagram.com/p/DhYXp0CSsjz/",
+     "when": "25 Dec 23:29"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  "Post reels during the 15‑18 IST and 18‑21 IST windows, matching the top‑hour spikes of competitors, to boost reach beyond the current random schedule.",
+  "Expand captions to 300‑400 characters and sprinkle 2‑3 emojis per post, mirroring mokkaengineer_'s style that drives higher likes and comments.",
+  "Introduce carousel carousels with 3‑5 AI‑illustrated slides per topic, as they earn 2‑3× more likes for rivals, expanding beyond pure reels.",
+  "Start captions with a bold news hook and end with a direct CTA (“Drop your thoughts below”), a tactic that lifts comment counts on competitor reels."
+ ],
+ "caption_style": "A concise, hook‑first caption followed by emojis and a single, clear call‑to‑action, keeping length under 150 characters."
+}
