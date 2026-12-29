@@ -3,6 +3,8 @@ name: Nightly Top 5 carousel
 # Started at 7:57 PM IST by the Cloudflare Worker.
 on:
   workflow_dispatch:
+    inputs:
+      test_date: {default: ""}
 
 permissions:
   contents: write
@@ -25,6 +27,7 @@ jobs:
       TG_ADMIN_CHAT_ID: ${{ secrets.TG_ADMIN_CHAT_ID }}
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      ROUNDUP_DATE: ${{ inputs.test_date }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -44,4 +47,5 @@ jobs:
           git add -A docs/roundup
           git diff --cached --quiet || (git commit -m "top 5 carousel $(date -u +%F)" && git pull -q --rebase && git push)
       - name: Publish carousel
+        if: inputs.test_date == ''
         run: python pipeline/roundup.py publish

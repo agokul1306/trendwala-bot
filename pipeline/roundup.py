@@ -114,6 +114,8 @@ def caption(stories, date_label):
 
 def build():
     now = dt.datetime.now(IST)
+    if os.environ.get("ROUNDUP_DATE"):                 # test a past day: build only, never publish
+        now = dt.datetime.fromisoformat(os.environ["ROUNDUP_DATE"] + "T20:00:00+05:30")
     today = now.strftime("%Y-%m-%d")
     stories = pick(today)
     import writer
