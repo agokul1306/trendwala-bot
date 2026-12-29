@@ -1,0 +1,166 @@
+{
+ "id": "20261229-1800-2af3d6",
+ "title": "Tamil Nadu seafarer killed in US drone attack near Cuba: Minister Srinath",
+ "category": "Tamil Nadu",
+ "score": 108,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 4.6h old",
+  "Google News india_top: 5+ outlets, 4.6h old",
+  "human/drama +10"
+ ],
+ "caption": "A Tamil Nadu sailor lost his life in a US strike 🌊\nTudar Bellarmine Fernando, a bosun from Thoothukudi, was killed when a US drone struck the Antigua‑Barbuda flagged MV Ocean Freedom near Cuba on Dec 28.\nHis death underscores the dangers Indian seafarers face on global routes and the government's swift move to repatriate his remains.\nHow should India protect its seafarers? Reply YES or NO 👇\nSources: BusinessLine, Rediff.com, The Hindu BusinessLine\n#trendwala #TamilNadu #seafarer #USstrike #Cuba #maritime #news #India #humanstory #safety",
+ "image": "docs/cards/20261229-1800-2af3d6.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "28 Dec 2026",
+  "sticker_label": "Seafarer death",
+  "sticker_value": "1",
+  "headline": "TN seafarer [killed] in US drone strike near Cuba",
+  "context": "Tudar Bellarmine Fernando, a bosun from Thoothukudi, died when a US drone hit the MV Ocean Freedom near Cuba on Dec 28; officials are arranging repatriation.",
+  "take": "A Tamil Nadu family's loss highlights risks faced by Indian seafarers abroad.",
+  "sources": "BusinessLine, Rediff.com, The Hindu BusinessLine",
+  "caption": "A Tamil Nadu sailor lost his life in a US strike 🌊\nTudar Bellarmine Fernando, a bosun from Thoothukudi, was killed when a US drone struck the Antigua‑Barbuda flagged MV Ocean Freedom near Cuba on Dec 28.\nHis death underscores the dangers Indian seafarers face on global routes and the government's swift move to repatriate his remains.\nHow should India protect its seafarers? Reply YES or NO 👇\nSources: BusinessLine, Rediff.com, The Hindu BusinessLine\n#trendwala #TamilNadu #seafarer #USstrike #Cuba #maritime #news #India #humanstory #safety",
+  "image_prompt": "A distant cargo ship sailing on a calm ocean under a cloudy sky, with faint silhouettes of crew visible from behind; the focus is on the ship's hull in the upper‑middle of the frame, captured in natural light, no faces or logos.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Tamil Nadu – a seafarer from Thoothukudi was killed in a US drone strike near Cuba. The vessel Ocean Freedom was hit on Dec twenty‑eight. Officials are arranging to bring his body home. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Tudar Bellarmine Fernando, a Tamil Nadu seafarer, was killed in a US drone strike near Cuba",
+    "outlets": [
+     "BusinessLine",
+     "Rediff.com"
+    ]
+   },
+   {
+    "fact": "The strike occurred on Dec 28 2026 on the MV Ocean Freedom",
+    "outlets": [
+     "BusinessLine",
+     "The Hindu BusinessLine"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261229-1800-2af3d6.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Social News XYZ",
+   "title": "Cuba attack: TN sailor dies; Minister expresses grief",
+   "published": "Tue, 29 Dec 2026 11:24:32 GMT",
+   "snippet": "Cuba attack: TN sailor dies; Minister expresses grief Social News XYZ"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "TN seafarer killed in US attack near Cuba",
+   "published": "Tue, 29 Dec 2026 10:26:59 GMT",
+   "snippet": "TN seafarer killed in US attack near Cuba Rediff.com"
+  },
+  {
+   "source": "BusinessLine",
+   "title": "Tamil Nadu seafarer killed in US attack near Cuba: Minister Srinath",
+   "published": "Tue, 29 Dec 2026 09:58:37 GMT",
+   "snippet": "Tamil Nadu seafarer killed in US attack near Cuba: Minister Srinath BusinessLine"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Tamil Nadu seafarer killed in US drone attack near Cuba: Minister Srinath",
+   "published": "Tue, 29 Dec 2026 07:52:44 GMT",
+   "snippet": "Tamil Nadu seafarer killed in US drone attack near Cuba: Minister Srinath The New Indian Express"
+  },
+  {
+   "source": "News18 on MSN",
+   "title": "Tamil Nadu sailor killed in US strike near Cuba; DMK MP Kanimozhi seeks safe return of body",
+   "published": "Tue, 29 Dec 2026 03:54:02 GMT",
+   "snippet": "A sailor from Tamil Nadu’s Thoothukudi district has reportedly been killed in a US military strike near Cuba, prompting DMK MP Kanimozhi Karunanidhi to express condolences to his family and urge the ...",
+   "url": "https://www.msn.com/en-in/news/other/tamil-nadu-sailor-killed-in-us-strike-near-cuba-dmk-mp-kanimozhi-seeks-safe-return-of-body/ar-AA2kxsEK"
+  },
+  {
+   "source": "thehawk",
+   "title": "Cuba attack: TN sailor dies; Minister expresses grief",
+   "published": "Tue, 29 Dec 2026 03:32:00 GMT",
+   "snippet": "A Tamil Nadu sailor from Thoothukudi died in a reported US drone attack on the vessel Ocean Freedom near Cuba; Minister Srinath expresses grief.",
+   "url": "https://www.thehawk.in/news/india/cuba-attack-tn-sailor-dies-minister-expresses-grief"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "US strikes Cuba LIVE: China condemns strike as 'arbitrary' use of force; Trump issues ‘we aren’t done' threat",
+   "published": "Tue, 29 Dec 2026 03:13:00 GMT",
+   "snippet": "US strikes Cuba LIVE: China's Foreign Minister Wang Yi on Tuesday criticised the US military strikes against Cuba, calling them an \"arbitrary\" use of force and reiterating Beijing's support for the ...",
+   "url": "https://www.msn.com/en-in/news/world/us-strikes-cuba-live-china-condemns-strike-as-arbitrary-use-of-force-trump-issues-we-arent-done-threat/ar-AA2kvYbw"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "Tamil Nadu seafarer dies in US drone attack near Cuba",
+   "published": "Tue, 29 Dec 2026 03:08:00 GMT",
+   "snippet": "Tudar Bellarmine Fernando, an Indian seafarer from Tamil Nadu, was killed in a US drone strike near Cuba on8. Fisheries Minister A Srinath and Union Minister Sarbananda Sonowal confirmed the death and ...",
+   "url": "https://www.rediff.com/news/report/tamil-nadu-seafarer-dies-in-us-drone-attack-near-cuba/20261229.htm",
+   "article": "An Indian seafarer from Tamil Nadu, Tudar Bellarmine Fernando, tragically died in a US drone strike near Cuba on December 28, prompting government action for repatriation and crew safety.\nKey Points\n- Tudar Bellarmine Fernando, an Indian seafarer from Tamil Nadu's Tuticorin District, was killed in a US drone strike near Cuba.\n- The incident occurred on December 28, targeting the ship Ocean Freedom, where Fernando worked as a bosun.\n- Fisheries Minister A Srinath confirmed the death on Tuesday and instructed officials to repatriate the body swiftly.\n- Union Minister Sarbananda Sonowal stated that the Antigua & Barbuda-flagged MV Ocean Freedom, carrying 17 Indian seafarers, was diverted to Khor Fakkan, UAE, after the attack.\n- Arrangements are underway for the repatriation of Fernando's mortal remains to India, with continuous monitoring for the safety and well-being of other crew members.\nTudar Bellarmine Fernando, a native of Tuticorin District of Tamil Nadu and a crew member of a ship, was killed in a United States drone strike near Cuba, Fisheries Minister A Srinath said on Tuesday.\nExpressing grief over the death of the Tamil Nadu native, and conveying his condolences to the bereaved family, Srinath said he has instructed officials to bring home the body of the crewman swiftly.\nIndian Seafarer's Tragic Demise\nTudar Bellarmine Fernando was a native of Manappadu fishing village in Tuticorin District. He was working on the ship Ocean Freedom as a bosun, and he was killed on D"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "Indian seafarer killed in drone attack on vessel off UAE coast; 16 others on board",
+   "published": "Tue, 29 Dec 2026 01:11:00 GMT",
+   "snippet": "Union minister Sarbananda Sonowal identified the deceased as Tudar Bellarmine Fernando and said the seafarer succumbed to serious injuries in the attack.",
+   "url": "https://www.msn.com/en-in/news/India/indian-seafarer-killed-in-drone-attack-on-vessel-off-uae-coast-16-others-on-board/ar-AA2kw8Ke"
+  },
+  {
+   "source": "The Hindu BusinessLine",
+   "title": "Tamil Nadu seafarer killed in US attack near Cuba: Minister Srinath",
+   "published": "Mon, 28 Dec 2026 19:28:00 GMT",
+   "snippet": "Tamil Nadu seafarer killed in US drone strike near Cuba; authorities plan swift repatriation and condolences from officials.",
+   "url": "https://www.thehindubusinessline.com/news/national/tamil-nadu-seafarer-killed-in-us-attack-near-cuba-minister-srinath/article71868242.ece",
+   "article": "Tudar Bellarmine Fernando, a native of Thoothukudi District of Tamil Nadu and a crew member of a ship, was killed in a US drone strike near Cuba, Fisheries Minister A Srinath said on Tuesday.\nExpressing grief over the death of the Tamil Nadu native, and conveying his condolences to the bereaved family, Srinath said he has instructed officials to bring home the body of the crewman swiftly.\nTudar Bellarmine Fernando was a native of Manappadu fishing village in Thoothukudi District. He was working on the ship Ocean Freedom as a bosun, and he was killed on December 28, the minister added.\n\"It has been conveyed (to the state government) that the ship Ocean Freedom, which was sailing near Cuba, was targeted in a US drone strike, and due to that he (Tudar) was killed,\" Srinath said in a statement posted on 'X '.\nUnion Minister for Ports, Srbananda Sonowal, said in a social media post that on December 28, an Antigua & Barbuda-flagged vessel MV Ocean Freedom, carrying 17 Indian seafarers, was targeted in a drone attack and subsequently diverted to Khor Fakkan, UAE.\nHe said: \"I am deeply saddened to report that Indian seafarer Tudar Bellarmine Fernando sustained serious injuries in the attack and tragically passed away. My heartfelt condolences to his family in this hour of grief.\nI want to assure his family that arrangements are underway for the repatriation of his mortal remains to India.\nWe are continuously monitoring the situation and remain in close coordination with authorities a"
+  },
+  {
+   "source": "m.rediff.com",
+   "title": "Nvidia effect: US removes Chinese chipmaker CXMT from Pentagon's list",
+   "published": "Mon, 28 Dec 2026 19:18:00 GMT",
+   "snippet": "The US Department of Defense has decided to remove Chinese memory chipmaker ChangXin Memory Technologies (CXMT) from its list of designated Chinese military companies operating in ...",
+   "url": "https://m.rediff.com/news/commentary/2026/dec/29/nvidia-effect-us-removes-chinese-chipmaker-cxmt-from-pentagons-list/1b6e93284881edf3015ca91133f9f6fa",
+   "article": "17:18\nA chip. File pic\nThe US Department of Defense has decided to remove Chinese memory chipmaker ChangXin Memory Technologies (CXMT) from its list of designated Chinese military companies operating in the United States, according to a notice published in the Federal Register.\nThe decision follows an August 18, 2026, ruling by the United States Court of Appeals for the District of Columbia Circuit in the case of Hesai Technology Co Ltd versus the Department of Defense.\nHowever, the Pentagon has retained the authority to relist the Chinese semiconductor manufacturer in the future on additional or supplementary grounds.\n\"The Deputy Secretary of Defense has decided to delist the following entity from the list of 'Chinese military companies' in accordance with section 1260H, without prejudice to relisting the entity on additional or supplementary grounds,\" the notice stated, identifying CXMT.\nThe company is being removed from the most recent Section 1260H list, which was announced in the Federal Register on June 10, 2026."
+  },
+  {
+   "source": "NewsBytes",
+   "title": "Indian seafarer killed in US drone strike near Cuba",
+   "published": "Mon, 28 Dec 2026 17:42:00 GMT",
+   "snippet": "Tudar Bellarmine Fernando, a crew member from Tamil Nadu, was killed in a US drone strike near Cuba while aboard the ship Ocean Freedom, Fisheries Minister A Srinath confirmed.",
+   "url": "https://www.newsbytesapp.com/news/india/indian-seafarer-killed-in-us-drone-strike-near-cuba/tldr"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Tudar Bellarmine Fernando, a Tamil Nadu seafarer, was killed in a US drone strike near Cuba",
+   "outlets": [
+    "BusinessLine",
+    "Rediff.com"
+   ]
+  },
+  {
+   "fact": "The strike occurred on Dec 28 2026 on the MV Ocean Freedom",
+   "outlets": [
+    "BusinessLine",
+    "The Hindu BusinessLine"
+   ]
+  }
+ ],
+ "created": "2026-12-29T18:00:55.041847+05:30"
+}
