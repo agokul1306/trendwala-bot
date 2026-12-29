@@ -1,0 +1,222 @@
+{
+ "id": "20261229-1100-41ac33",
+ "title": "Tamil Nadu CM Vijay Announces Rs 6,000-Crore Drought Package as All Districts Declared Affected",
+ "category": "Tamil Nadu",
+ "score": 88,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.7h old",
+  "Google News tamil_nadu: 1+ outlets, 1.1h old",
+  "Google News tamil_nadu: 1+ outlets, 1.2h old",
+  "Google News tn_hindu: 1+ outlets, 0.1h old",
+  "Google News tn_tamil: 1+ outlets, 8.0h old",
+  "Google News tn_tamil: 1+ outlets, 0.6h old",
+  "Google News tn_districts: 1+ outlets, 0.7h old"
+ ],
+ "caption": "Chief Minister C. Joseph Vijay declared all 38 districts of Tamil Nadu drought‑affected and unveiled a ₹6,000 crore relief package.\nThe fund is split evenly: ₹3,000 crore for crop loss compensation and drinking‑water projects, and ₹3,000 crore for rural employment under the VB‑G RAM‑G scheme.\nWill the money reach the farmers before the next monsoon? Share your thoughts.\nSources: The Hindu, Moneycontrol, BusinessLine\n#trendwala #TamilNadu #DroughtRelief #CMVijay #Agriculture #WaterCrisis #RuralJobs #IndiaNews #Breaking #Policy",
+ "image": "docs/cards/20261229-1100-41ac33.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "29 Dec 2026",
+  "sticker_label": "Drought Relief",
+  "sticker_value": "6K Cr",
+  "headline": "[Drought] TN CM Announces 6K Cr Relief Package",
+  "context": "All 38 districts are now drought‑affected; ₹6,000 crore split equally between crop‑water relief and rural employment schemes.",
+  "take": "A state‑wide drought call forces a massive cash push, but execution will be the real test.",
+  "sources": "The Hindu, Moneycontrol, BusinessLine",
+  "caption": "Chief Minister C. Joseph Vijay declared all 38 districts of Tamil Nadu drought‑affected and unveiled a ₹6,000 crore relief package.\nThe fund is split evenly: ₹3,000 crore for crop loss compensation and drinking‑water projects, and ₹3,000 crore for rural employment under the VB‑G RAM‑G scheme.\nWill the money reach the farmers before the next monsoon? Share your thoughts.\nSources: The Hindu, Moneycontrol, BusinessLine\n#trendwala #TamilNadu #DroughtRelief #CMVijay #Agriculture #WaterCrisis #RuralJobs #IndiaNews #Breaking #Policy",
+  "image_prompt": "A wide shot of the Tamil Nadu Legislative Assembly building at dusk, floodlights illuminating the façade, with distant silhouettes of officials entering the entrance, no visible faces or flags.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai: Tamil Nadu’s chief minister has declared every district drought‑affected and announced a six thousand crore rupee relief plan, half for crop and water aid and half for rural jobs. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Chief Minister C. Joseph Vijay",
+   "point": "declared all 38 districts drought‑affected and announced a ₹6,000 crore relief package split between crop‑water aid and rural employment"
+  },
+  "facts_checked": [
+   {
+    "fact": "All 38 districts declared drought‑affected",
+    "outlets": [
+     "The Hindu",
+     "Moneycontrol"
+    ]
+   },
+   {
+    "fact": "₹6,000 crore relief package announced",
+    "outlets": [
+     "The Hindu",
+     "Moneycontrol"
+    ]
+   },
+   {
+    "fact": "Package split: ₹3,000 crore for relief and ₹3,000 crore for rural employment",
+    "outlets": [
+     "The Hindu",
+     "BusinessLine"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261229-1100-41ac33.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The South First",
+   "title": "2026 Northeast Monsoon deficit: Tamil Nadu declares 14 more districts drought hit",
+   "published": "Tue, 29 Dec 2026 05:14:37 GMT",
+   "snippet": "2026 Northeast Monsoon deficit: Tamil Nadu declares 14 more districts drought hit The South First"
+  },
+  {
+   "source": "DT Next",
+   "title": "Tamil Nadu declares all 38 districts drought-affected; CM Vijay allocates Rs 6,000 crore for relief",
+   "published": "Tue, 29 Dec 2026 04:55:33 GMT",
+   "snippet": "Tamil Nadu declares all 38 districts drought-affected; CM Vijay allocates Rs 6,000 crore for relief DT Next"
+  },
+  {
+   "source": "Open Magazine",
+   "title": "Tamil Nadu CM Vijay Announces Rs 6,000-Crore Drought Package as All Districts Declared Affected",
+   "published": "Tue, 29 Dec 2026 04:50:06 GMT",
+   "snippet": "Tamil Nadu CM Vijay Announces Rs 6,000-Crore Drought Package as All Districts Declared Affected Open Magazine"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Northeast monsoon deficit: Tamil Nadu govt. declares entire State drought-affected",
+   "published": "Tue, 29 Dec 2026 04:42:12 GMT",
+   "snippet": "Northeast monsoon deficit: Tamil Nadu govt. declares entire State drought-affected The Hindu"
+  },
+  {
+   "source": "NewsBytes",
+   "title": "Tamil Nadu declares all 38 districts drought-affected after weak monsoon",
+   "published": "Tue, 29 Dec 2026 04:40:10 GMT",
+   "snippet": "Tamil Nadu declares all 38 districts drought-affected after weak monsoon NewsBytes"
+  },
+  {
+   "source": "Moneycontrol.com",
+   "title": "All 38 Tamil Nadu districts now drought-hit, CM Vijay announces Rs 6,000 crore relief package",
+   "published": "Tue, 29 Dec 2026 04:23:15 GMT",
+   "snippet": "All 38 Tamil Nadu districts now drought-hit, CM Vijay announces Rs 6,000 crore relief package Moneycontrol.com"
+  },
+  {
+   "source": "BusinessLine",
+   "title": "Tamil Nadu declares all 38 districts drought-affected due to deficient northeast monsoon",
+   "published": "Tue, 29 Dec 2026 04:22:59 GMT",
+   "snippet": "Tamil Nadu declares all 38 districts drought-affected due to deficient northeast monsoon BusinessLine"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Tamil Nadu declares all 38 districts drought-hit, announces Rs 6,000 crore relief",
+   "published": "Tue, 29 Dec 2026 04:18:58 GMT",
+   "snippet": "Tamil Nadu declares all 38 districts drought-hit, announces Rs 6,000 crore relief The New Indian Express"
+  },
+  {
+   "source": "DT Next",
+   "title": "Why Pongal red carpet for Mekedatu promoter sans TN nod, asks LoP Udhayanidhi Stalin",
+   "published": "Tue, 29 Dec 2026 02:29:12 GMT",
+   "snippet": "Why Pongal red carpet for Mekedatu promoter sans TN nod, asks LoP Udhayanidhi Stalin DT Next"
+  },
+  {
+   "source": "DT Next",
+   "title": "CM Vijay taking roadshow as farmers die: Edappadi K Palaniswami",
+   "published": "Tue, 29 Dec 2026 02:24:59 GMT",
+   "snippet": "CM Vijay taking roadshow as farmers die: Edappadi K Palaniswami DT Next"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Tamil Nadu govt. declares entire State drought-affected",
+   "published": "Mon, 28 Dec 2026 21:22:00 GMT",
+   "snippet": "Tamil Nadu declares entire state drought-affected due to northeast monsoon deficit; allocates ₹6,000 crore for relief, water, and rural employment.",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece",
+   "article": "The Tamil Nadu government on Tuesday (December 29, 2026) declared all 38 districts in the State drought-affected due to the northeast monsoon deficit. Chief Minister C. Joseph Vijay ordered the allocation of ₹3,000 crore as relief to farmers and for drinking water purposes and another ₹3,000 crore for rural employment generation.\nLast week, the State government had declared 24 districts drought-affected, and the Chief Minister had ordered the allocation of ₹1,000 crore as relief to farmers affected in these districts in the first phase.\nIn the second phase, the State government declared 14 more districts drought-affected, thereby bringing the entire State under the drought-affected category, and sanctioned an additional ₹2,000 crore as relief to farmers and for drinking water purposes, according to an official release.\nThe districts declared drought-hit in the second phase were Chennai, Coimbatore, Dindigul, Ramanathapuram, Sivaganga, Tenkasi, the Nilgiris, Theni, Tiruchi, Tirunelveli, Tirupattur, Thoothukudi, Vellore and Virudhunagar.\nEarlier, on December 23, the government had declared Ariyalur, Cuddalore, Dharmapuri, Erode, Chengalpattu, Kancheepuram, Kanniyakumari, Karur, Krishnagiri, Madurai, Mayiladuthurai, Nagapattinam, Namakkal, Perambalur, Pudukkottai, Salem, Thanjavur, Tiruvallur, Tiruvannamalai, Tiruvarur, Tiruppur, Ranipet, Kallakurichi and Villupuram districts drought-affected.\nThe major activities to be undertaken using the ₹3,000-crore allocation include assess"
+  },
+  {
+   "source": "Moneycontrol",
+   "title": "All 38 Tamil Nadu districts now drought-hit, CM Vijay announces Rs 6,000 crore relief package",
+   "published": "Mon, 28 Dec 2026 20:23:00 GMT",
+   "snippet": "Chennai’s five major reservoirs are at just 31 percent of capacity, with officials warning that existing water stocks may last only till April following the Northeast monsoon failure.",
+   "url": "https://www.moneycontrol.com/news/business/all-38-tamil-nadu-districts-now-drought-hit-cm-vijay-announces-rs-6-000-crore-relief-package-14112832.html"
+  },
+  {
+   "source": "The New Indian Express on MSN",
+   "title": "Tamil Nadu declares all 38 districts drought-hit, announces Rs 6,000 crore relief",
+   "published": "Mon, 28 Dec 2026 20:18:58 GMT",
+   "snippet": "CHENNAI: Chief Minister C Joseph Vijay on Tuesday declared 14 more districts in Tamil Nadu drought-affected, taking the total to 38 districts in the State, and ordered the allocation of Rs 6,000 crore ...",
+   "url": "https://www.msn.com/en-in/money/government-support-and-welfare/tamil-nadu-declares-all-38-districts-drought-hit-announces-rs-6-000-crore-relief/ar-AA2kvHds"
+  },
+  {
+   "source": "english.dainikjagranmpcg",
+   "title": "Tamil Nadu CM Vijay Announces Rs 6,000 Crore Drought Relief Package",
+   "published": "Mon, 28 Dec 2026 12:04:00 GMT",
+   "snippet": "Tamil Nadu CM Vijay announces a Rs 6,000 crore drought relief package as 14 more districts are declared affected, covering farmers, water supply and rural jobs.",
+   "url": "https://english.dainikjagranmpcg.com/national/tamil-nadu-cm-vijay-announces-rs-6000-crore-drought-relief/article-55025",
+   "article": "Tamil Nadu CM Vijay Announces Rs 6,000 Crore Drought Relief Package\nAjay.K\nThe Rs 6,000 crore package covers crop damage relief, drinking water supply and rural employment as all 38 districts in Tamil Nadu come under the drought declaration.\nTamil Nadu Chief Minister C Joseph Vijay on Tuesday ordered a Rs 6,000 crore drought relief package after 14 more districts were declared drought-affected, extending the declaration to all 38 districts in the state. The announcement comes amid growing concerns over crop losses, declining reservoir levels and drinking water availability following the failure of the northeast monsoon.\nThe financial package is aimed at supporting farmers, protecting drinking water supplies and providing employment opportunities to agricultural labourers and other affected sections of the rural population.\nOf the total allocation, Rs 3,000 crore has been earmarked for drought-related crop relief and drinking water works. Another Rs 3,000 crore will be directed towards rural employment generation through the Rural Development Department under the VB-G RAM G scheme.\nThe latest announcement marks a significant expansion of the government's earlier relief measures. The state had initially allocated Rs 1,000 crore after declaring 24 districts drought-affected. With another 14 districts brought under the declaration, an additional Rs 2,000 crore has been allocated for drought mitigation, taking the total allocation under this component to Rs 3,000 crore.\nThe newly "
+  },
+  {
+   "source": "The Hindu BusinessLine",
+   "title": "Tamil Nadu declares all 38 districts drought-affected due to deficient northeast monsoon",
+   "published": "Mon, 28 Dec 2026 11:53:00 GMT",
+   "snippet": "Tamil Nadu declares all 38 districts drought-affected, allocating 6,000 crore for crop loss relief, drinking water, and rural livelihood support.",
+   "url": "https://www.thehindubusinessline.com/news/national/tamil-nadu-declares-all-38-districts-drought-affected-due-to-deficient-northeast-monsoon/article71867383.ece",
+   "article": "The Tamil Nadu Government has declared all 38 districts in the State as drought-affected following a deficit in northeast monsoon rainfall and today ordered an allocation of ₹6,000 crore to provide crop loss relief to farmers, undertake drinking water works and protect the livelihoods of agricultural workers and other rural communities.\nOn December 23, the State government declared 24 of the 38 districts in the State as drought-affected due to the Northeast monsoon deficit. Chief Minister C. Joseph Vijay ordered the allocation of ₹1,000 crore in the first phase as relief to farmers affected in these districts.\nToday, the State government declared the balance 14 districts as drought affected. Vijay has ordered the allocation of ₹3,000 crore for drought relief measures, including crop loss compensation and drinking water works, and another ₹3,000 crore for rural employment and livelihood protection measures under the VB-G RAM G scheme, says a release.\nOf the ₹3,000 crore earmarked for drought relief, ₹1,000 crore had already been allocated in the first phase for 24 districts. With 14 additional districts now declared drought-affected following an assessment of the impact of the northeast monsoon, the Chief Minister has ordered an additional allocation of ₹2,000 crore.\nThe relief measures will include assessment of crop losses, compensation to affected farmers, drinking water supply in urban and rural areas, restoration of water bodies and conversion of eligible farmers’ short-t"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Tamil Nadu all-party meet unanimously opposes Mekedatu dam, to seek PM Modi’s intervention",
+   "published": "Mon, 28 Dec 2026 04:07:00 GMT",
+   "snippet": "CHENNAI: An all-party meeting chaired by Tamil Nadu Chief Minister C Joseph Vijay on Monday unanimously adopted a resolution opposing the construction of the Me ...",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/28/tamil-nadu-parties-unanimously-oppose-mekedatu-project-vijay-to-lead-delegation-to-meet-modi",
+   "article": "CHENNAI: An all-party meeting chaired by Tamil Nadu Chief Minister C Joseph Vijay on Monday unanimously adopted a resolution opposing the construction of the Mekedatu dam across the Cauvery river and decided to pursue the issue through legal and political means.\nBriefing reporters after the meeting, School Education Minister A Raj Mohan said Vijay had assured the participating parties that he would take up the issue with Prime Minister Narendra Modi and arrange an early meeting with him.\nRaj Mohan said representatives of 12 political parties participated in the meeting and offered suggestions on the draft resolution moved by the Chief Minister. Several of these suggestions were incorporated before the resolution was adopted unanimously, he said.\nHe added that party leaders had urged Vijay to lead an all-party delegation to meet the Prime Minister. The Chief Minister had taken note of the request and would announce the arrangements shortly.\nThe minister said the deliberations had focused not merely on condemning Karnataka but also on pursuing the issue through political and legal means, including taking it up with the Prime Minister and continuing the legal battle in court.\nResponding to a question on the absence of an explicit condemnation of the Karnataka government in the resolution, Raj Mohan said the meeting had emphasised the need for political unity in representing Tamil Nadu's interests. He noted that meetings between chief ministers and their counterparts had been a l"
+  },
+  {
+   "source": "The Week",
+   "title": "CPI M urges TN govt to cancel Rs 38-cr Madurai festival amid drought",
+   "published": "Sun, 27 Dec 2026 12:30:10 GMT",
+   "snippet": "CPI M urges TN govt to cancel Rs 38-cr Madurai festival amid drought The Week"
+  },
+  {
+   "source": "ANI News",
+   "title": "\"Do you only save agriculture in movies?\": Kanimozhi launches targets Tamil Nadu CM Vijay over farmer distress",
+   "published": "Sun, 27 Dec 2026 11:09:00 GMT",
+   "snippet": "\"Do you only save agriculture in movies?\": Kanimozhi launches targets Tamil Nadu CM Vijay over farmer distress ANI News"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "All 38 districts declared drought‑affected",
+   "outlets": [
+    "The Hindu",
+    "Moneycontrol"
+   ]
+  },
+  {
+   "fact": "₹6,000 crore relief package announced",
+   "outlets": [
+    "The Hindu",
+    "Moneycontrol"
+   ]
+  },
+  {
+   "fact": "Package split: ₹3,000 crore for relief and ₹3,000 crore for rural employment",
+   "outlets": [
+    "The Hindu",
+    "BusinessLine"
+   ]
+  }
+ ],
+ "created": "2026-12-29T11:00:55.856779+05:30"
+}
