@@ -18,28 +18,52 @@ IST = ru.IST
 DONE = os.path.join(ROOT, "state", "explained.json")
 
 
+NOT_EXPLAINER = re.compile(r"drown|killed|dies|death|murder|arrest|escape|accident|crash|rape|suicide|"
+                           r"custody|stabbed|gold|petrol|weather|fog|council|resolution|innuendo|remark|slams|petition", re.I)
+
+
 def choose(kind):
+    """Stories worth explaining: Tamil Nadu issues that keep coming back (we posted about them more
+    than once this week), not one-off accidents or crimes."""
     now = dt.datetime.now(IST)
-    cutoff = (now - dt.timedelta(days=3)).isoformat()
+    cutoff = (now - dt.timedelta(days=7)).isoformat()
     done = ru.load(DONE, [])
     hist = [h for h in ru.load(os.path.join(ROOT, "state", "history.json"), []) if h["created"] >= cutoff]
     reach = {p.get("card_id"): p.get("reach", 0) for p in ru.load(os.path.join(ROOT, "state", "dashboard.json"), {}).get("posts", [])}
     best = []
     for h in hist:
-        if h.get("category") != "Tamil Nadu": continue
+        if h.get("category") != "Tamil Nadu" or NOT_EXPLAINER.search(h["title"]): continue
+        repeats = sum(1 for o in hist if o is not h and writer_similar(h["title"], o["title"], 2))
         if any(writer_similar(h["title"], d) for d in done): continue
         m = ru.load(os.path.join(ROOT, "docs", "pending", h["id"] + ".json"), None)
         if not m: continue
         nums = len(re.findall(r"\d", json.dumps(m.get("card", {}))))
-        score = reach.get(h["id"], 0) + (m.get("score") or 0) + (min(nums, 20) * 3 if kind == "numbers" else 0)
+        score = 100 * repeats + reach.get(h["id"], 0) + (m.get("score") or 0) + (min(nums, 20) * 3 if kind == "numbers" else 0)
         best.append((score, m))
     best.sort(key=lambda x: -x[0])
-    return [m for _, m in best[:4]]
+    cands = [m for _, m in best[:10]]
+    if len(cands) <= 1: return cands
+    want = ("an ISSUE that affects many people in Tamil Nadu (water, money, prices, jobs, schemes, a big "
+            "policy or dispute) and that people want to understand" if kind == "explained" else
+            "a story that is mostly about NUMBERS that matter to people (money, budgets, counts, shares)")
+    q = ("Pick the stories that would make the best Instagram explainer carousel: " + want +
+         ". Not film reviews, sports results, accidents or one politician's remark.\n" +
+         "\n".join(f"{i}. {m['title']}" for i, m in enumerate(cands)) +
+         '\nReturn JSON: {"picks": [index, ...]} best first, at most 3; [] if none fit.')
+    try:
+        picks = [i for i in (writer._call_json(q) or {}).get("picks", []) if isinstance(i, int) and 0 <= i < len(cands)]
+        print("[explainer] editor picked: " + " | ".join(cands[i]["title"][:50] for i in picks))
+        return [cands[i] for i in picks]
+    except Exception as e:
+        print(f"[explainer] pick failed ({e}); using the score order")
+        return cands[:4]
 
 
-def writer_similar(a, b):
-    wa, wb = set(re.findall(r"\w{4,}", a.lower())), set(re.findall(r"\w{4,}", b.lower()))
-    return len(wa & wb) >= 3
+def writer_similar(a, b, need=3):
+    stop = {"tamil", "nadu", "chennai", "with", "from", "over", "after", "says", "govt", "government"}
+    wa = set(re.findall(r"\w{4,}", a.lower())) - stop
+    wb = set(re.findall(r"\w{4,}", b.lower())) - stop
+    return len(wa & wb) >= need
 
 
 PROMPT = """You write an Instagram carousel for Trendwala, a Tamil Nadu news page for young readers.
@@ -101,7 +125,7 @@ def check(x, ev):
         return False, ["a fact has fewer than two outlets"]
     card = {"headline": x["title"], "context": " ".join(f"{s['heading']}: {s['body']}" for s in x["slides"]) +
             (" Chart: " + json.dumps(x.get("chart"), ensure_ascii=False) if x.get("chart") else ""),
-            "sources": x.get("sources", ""), "date": dt.datetime.now(IST).strftime("%d %b %Y")}
+            "sources": x.get("sources", ""), "date": ""}
     r = writer.verify(card, ev)
     return r["ok"], r.get("problems", [])
 
@@ -176,6 +200,7 @@ def build(kind):
     now = dt.datetime.now(IST)
     for m in choose(kind):
         x, ev = write(kind, m)
+        if isinstance(x, list): x = next((i for i in x if isinstance(i, dict)), None)
         if not x or "skip" in x or not x.get("slides"):
             print(f"[explainer] skipped {m['title']}: {(x or {}).get('skip')}"); continue
         ok, problems = check(x, ev)
