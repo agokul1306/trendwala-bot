@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:24:19.759670+05:30",
+ "updated": "2026-12-29T06:24:31.885112+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Politics (1 posts)",
@@ -12,15 +12,15 @@
  ],
  "category_weight": {
   "Sports": 1.3,
-  "World": 0.97,
-  "Tamil Nadu": 0.9,
-  "Other": 0.88,
+  "World": 1.01,
+  "Tamil Nadu": 0.89,
+  "Other": 0.87,
   "Business": 0.8
  },
  "best_hours_ist": [
   "06-09",
-  "09-12",
-  "21-24"
+  "21-24",
+  "09-12"
  ],
  "formats": [
   {
@@ -68,8 +68,8 @@
   {
    "name": "statement",
    "posts": 18,
-   "avg_reach": 48,
-   "avg_value": 48,
+   "avg_reach": 50,
+   "avg_value": 50,
    "shares": 0,
    "saves": 0
   }
@@ -102,8 +102,8 @@
   {
    "name": "World",
    "posts": 9,
-   "avg_reach": 55,
-   "avg_value": 55,
+   "avg_reach": 58,
+   "avg_value": 58,
    "shares": 0,
    "saves": 0
   },
@@ -142,18 +142,18 @@
    "saves": 0
   },
   {
-   "name": "09-12",
-   "posts": 8,
-   "avg_reach": 61,
-   "avg_value": 61,
+   "name": "21-24",
+   "posts": 10,
+   "avg_reach": 63,
+   "avg_value": 63,
    "shares": 0,
    "saves": 0
   },
   {
-   "name": "21-24",
-   "posts": 10,
-   "avg_reach": 60,
-   "avg_value": 60,
+   "name": "09-12",
+   "posts": 8,
+   "avg_reach": 61,
+   "avg_value": 61,
    "shares": 0,
    "saves": 0
   },
@@ -168,8 +168,8 @@
   {
    "name": "18-21",
    "posts": 13,
-   "avg_reach": 45,
-   "avg_value": 45,
+   "avg_reach": 46,
+   "avg_value": 46,
    "shares": 0,
    "saves": 1
   },
