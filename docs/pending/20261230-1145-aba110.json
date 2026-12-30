@@ -10,7 +10,7 @@
   "Google News chennai_tamil: 1+ outlets, 0.9h old",
   "Google News india_top: 1+ outlets, 5.1h old"
  ],
- "caption": "Maldives aide blocked at Chennai airport – six hour hold! ✈️\nA senior aide to President Mohamed Muizzu was denied entry at Chennai airport, held for six hours and then sent back to Maldives.\nThe incident has the MEA investigating possible links to China and could strain India‑Maldives ties, affecting travel and trade for Tamil Nadu’s coastal community.\nWhat do you think India should do? Reply YES or NO 👇\nSources: The Hindu, NDTV\n#trendwala #Chennai #Maldives #Diplomacy #IndiaNews #Breaking #Travel #SouthAsia #Politics #News",
+ "caption": "Maldives aide blocked at Chennai airport – six hour hold! ✈️\nA senior aide to President Mohamed Muizzu was denied entry at Chennai airport, held for six hours and then sent back to Maldives.\nThe incident has the MEA investigating the matter and could strain India‑Maldives ties, affecting travel and trade for Tamil Nadu’s coastal community.\nWhat do you think India should do? Reply YES or NO 👇\nSources: The Hindu, NDTV\n#trendwala #Chennai #Maldives #Diplomacy #IndiaNews #Breaking #Travel #SouthAsia #Politics #News",
  "image": "docs/cards/20261230-1145-aba110.png",
  "card": {
   "category": "Tamil Nadu",
@@ -22,11 +22,11 @@
   "context": "The aide to Maldives President Muizzu was stopped at Chennai airport, questioned for six hours and sent back, prompting a diplomatic probe.",
   "take": "A diplomatic snag at Chennai highlights growing India‑Maldives tensions.",
   "sources": "The Hindu, NDTV, The Print",
-  "caption": "Maldives aide blocked at Chennai airport – six hour hold! ✈️\nA senior aide to President Mohamed Muizzu was denied entry at Chennai airport, held for six hours and then sent back to Maldives.\nThe incident has the MEA investigating possible links to China and could strain India‑Maldives ties, affecting travel and trade for Tamil Nadu’s coastal community.\nWhat do you think India should do? Reply YES or NO 👇\nSources: The Hindu, NDTV\n#trendwala #Chennai #Maldives #Diplomacy #IndiaNews #Breaking #Travel #SouthAsia #Politics #News",
+  "caption": "Maldives aide blocked at Chennai airport – six hour hold! ✈️\nA senior aide to President Mohamed Muizzu was denied entry at Chennai airport, held for six hours and then sent back to Maldives.\nThe incident has the MEA investigating the matter and could strain India‑Maldives ties, affecting travel and trade for Tamil Nadu’s coastal community.\nWhat do you think India should do? Reply YES or NO 👇\nSources: The Hindu, NDTV\n#trendwala #Chennai #Maldives #Diplomacy #IndiaNews #Breaking #Travel #SouthAsia #Politics #News",
   "image_prompt": "A wide-angle shot of Chennai International Airport terminal at dusk, with distant silhouettes of travelers and airport staff near the immigration counters. The focus is on a lone suitcase on the conveyor belt and a closed gate sign, illuminated by soft floodlights, conveying a halted journey without showing faces or logos.",
   "focus_y": 0.45,
   "mood": "news",
-  "voiceover": "Big news from Chennai – a senior aide to the Maldives president was stopped at the airport, questioned for six hours and turned back. Officials say the ministry is looking into possible China links. Follow Trendwala for more.",
+  "voiceover": "Big news from Chennai – a senior aide to the Maldives president was stopped at the airport, questioned for six hours and turned back. The MEA said it is looking into the incident.",
   "template": "standard",
   "score": {},
   "poster": {},
@@ -40,7 +40,7 @@
     ]
    },
    {
-    "fact": "ME​A is investigating the incident",
+    "fact": "MEA is investigating the incident",
     "outlets": [
      "The Print",
      "Hindustan Times"
@@ -51,13 +51,11 @@
  "reel": "docs/reels/20261230-1145-aba110.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The voiceover attributes the claim that officials say the ministry is looking into possible China links, but the evidence only shows that the aide was questioned/asked about China and that the MEA is looking into the matter generally, not that officials said the ministry is looking into China links."
-  ],
-  "by": "gemini"
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "Vartha Bharati",
