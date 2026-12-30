@@ -1,12 +1,5 @@
 [
  {
-  "id": "20261223-2101-a9ac07",
-  "title": "Tamil Nadu declares 24 districts drought-hit, allocates Rs 1,000 crore for relief",
-  "query": "declares districts relief drought allocates 000",
-  "category": "Tamil Nadu",
-  "created": "2026-12-23T21:01:06.709442+05:30"
- },
- {
   "id": "20261223-2215-99a5fe",
   "title": "Red, White and Blue – No room for Saffron. MAGA meltdown over Indian-American Heritage Month in July",
   "query": "july blue maga saffron american heritage",
@@ -558,5 +551,12 @@
   "query": "around tamil turn incredible 2026 cinema",
   "category": "Cinema",
   "created": "2026-12-30T19:45:59.956419+05:30"
+ },
+ {
+  "id": "20261230-2131-57de35",
+  "title": "India Women in South Africa Matches",
+  "query": "india women's national cricket team vs south africa women's national cricket team match scorecard",
+  "category": "Sports",
+  "created": "2026-12-30T21:31:08.489722+05:30"
  }
 ]

@@ -1,0 +1,210 @@
+{
+ "id": "20261230-2131-57de35",
+ "title": "India Women in South Africa Matches",
+ "category": "Sports",
+ "score": 104,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google Trends 50000+ searches",
+  "Google News sports: 5+ outlets, 6.9h old",
+  "Google News sports: 5+ outlets, 6.1h old"
+ ],
+ "caption": "Can India clinch the series in the final showdown? 🏏\nIndia Women face South Africa Women in the third T20I at Senwes Park, Potchefstroom. The series is tied 1‑1 after SA’s 29‑run win in the second match.\nA win would end 2026 on a high note for cricket fans across Tamil Nadu, boosting morale ahead of the men’s season.\nWho will lift the trophy? Reply with your pick! 🏆\nSources: Times of India, India Today\n#trendwala #cricket #womencricket #IndiaWomen #SouthAfrica #T20 #sports #TamilNadu #seriesdecider #cricketnews",
+ "image": "docs/cards/20261230-2131-57de35.png",
+ "card": {
+  "category": "Sports",
+  "sensitive": false,
+  "date": "30 Dec 2026",
+  "sticker_label": "Series decider",
+  "sticker_value": "1-1",
+  "headline": "India Women eye series win in [decider]",
+  "context": "The third T20I at Potchefstroom on 30 Dec sees the series tied 1‑1 after South Africa’s 29‑run win in the second match.",
+  "take": "A win will give India a perfect finish to 2026.",
+  "sources": "Times of India, India Today, Outlook India",
+  "caption": "Can India clinch the series in the final showdown? 🏏\nIndia Women face South Africa Women in the third T20I at Senwes Park, Potchefstroom. The series is tied 1‑1 after SA’s 29‑run win in the second match.\nA win would end 2026 on a high note for cricket fans across Tamil Nadu, boosting morale ahead of the men’s season.\nWho will lift the trophy? Reply with your pick! 🏆\nSources: Times of India, India Today\n#trendwala #cricket #womencricket #IndiaWomen #SouthAfrica #T20 #sports #TamilNadu #seriesdecider #cricketnews",
+  "image_prompt": "A night-time cricket stadium under floodlights, empty stands, the pitch illuminated. Distant silhouettes of players on the field, focus on the centre of the ground, no faces visible, realistic news‑photo style.",
+  "focus_y": 0.45,
+  "mood": "energetic",
+  "voiceover": "Big cricket news – India Women face South Africa in the series‑deciding T20I at Potchefstroom tonight. The series is tied 1‑1 after SA’s 29‑run win. India must chase hard to clinch. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Series tied 1-1 after South Africa’s 29-run win in second T20I",
+    "outlets": [
+     "Cricket World",
+     "Outlook India"
+    ]
+   },
+   {
+    "fact": "Third T20I scheduled for 30 Dec 2026 at Senwes Park, Potchefstroom",
+    "outlets": [
+     "Times of India",
+     "India Today"
+    ]
+   },
+   {
+    "fact": "South Africa won toss and elected to bowl first",
+    "outlets": [
+     "Times of India",
+     "Outlook India"
+    ]
+   },
+   {
+    "fact": "India Women captain is Smriti Mandhana",
+    "outlets": [
+     "India Today",
+     "Outlook India"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261230-2131-57de35.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The voiceover states that 'India must chase hard to clinch', but the evidence shows that South Africa won the toss and elected to bowl/field first, meaning India was sent in to bat first, not chase first."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "Cricbuzz",
+   "title": "England Cricket Team matches, scorecards, news and statistics",
+   "published": "Wed, 30 Dec 2026 13:19:24 GMT",
+   "snippet": "England Cricket Team matches, scorecards, news and statistics Cricbuzz"
+  },
+  {
+   "source": "Cricbuzz",
+   "title": "zimbabwe women",
+   "published": "Wed, 30 Dec 2026 13:17:01 GMT",
+   "snippet": "zimbabwe women Cricbuzz"
+  },
+  {
+   "source": "Cricbuzz",
+   "title": "england women",
+   "published": "Wed, 30 Dec 2026 13:01:13 GMT",
+   "snippet": "england women Cricbuzz"
+  },
+  {
+   "source": "Cricket World",
+   "title": "South Africa Women vs India Women – 3rd T20I match predictions, December 30, 2026",
+   "published": "Wed, 30 Dec 2026 09:51:37 GMT",
+   "snippet": "South Africa Women vs India Women – 3rd T20I match predictions, December 30, 2026 Cricket World"
+  },
+  {
+   "source": "The Times of India",
+   "title": "IND vs RSA 3rd WT20I Live Score: South Africa opt to field in the series decider against India",
+   "published": "Wed, 30 Dec 2026 07:36:00 GMT",
+   "snippet": "India Women will look to bounce back from their second-match defeat and clinch the T20I series when they take on S ...",
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/india-women-vs-south-africa-women-3rd-t20i-live-score-ind-w-sa-w-scorecard-when-and-where-to-watch-live-streaming-smriti-mandhana-senwes-park-potchefstroom/liveblog/137174346.cms"
+  },
+  {
+   "source": "India Today",
+   "title": "South Africa vs India Live score, 3rd Women's T20I: Can Smriti Mandhana's side end 2026 with a series win?",
+   "published": "Wed, 30 Dec 2026 07:36:00 GMT",
+   "snippet": "India head into the series decider with one final assignment for 2026. After winning the opening T20I, Smriti Mandhana's side stumbled in the second game as South Africa levelled the series with a ...",
+   "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-vs-india-3rd-womens-t20i-live-score-potchefstroom-smriti-mandhana-3072084-2026-12-30",
+   "article": "Advertisement\nSAW vs INDW\nSouth Africa vs India Live score, 3rd Women's T20I: Can Smriti Mandhana's side end 2026 with a series win?\nPotchefstroom,UPDATED: Dec 30, 2026 21:24 IST\nSouth Africa vs India Live score, 3rd Women's T20I: South Africa have won the toss and elected to bowl first in the series decider. India head into their final assignment of 2026 looking to bounce back after a 29-run defeat in the second T20I, which levelled the series. Can Smriti Mandhana's side clinch the series and sign off the year on a high? Shree Charani will also look to build on...Read More\nSouth Africa vs India Live score, 3rd Women's T20I. (PTI Photo)\nHello and welcome to our live coverage of the third women's T20I between South Africa and India from Potchefstroom.\n21:24 IST:\nIndia Women (Unchanged Playing XI) - Smriti Mandhana (C), Shafali Verma, Jemimah Rodrigues, Harmanpreet Kaur, Amanjot Kaur, Deepti Sharma, Richa Ghosh (WK), Prema Rawat, Sree Charani, Nandani Sharma, Renuka Singh.21:07 IST:\nSouth Africa Women (Playing XI) - Laura Wolvaardt (C), Tazmin Brits, Sune Luus, Marizanne Kapp, Anneke Bosch (In place of Faye Tunnicliffe), Annerie Dercksen, Chloe Tryon, Yasmeen Khan (WK), Caitlin Wyngaard, Seshnie Naidu, Tumi Sekhukhune (In place of Ayabonga Khaka).21:08 IST:\nThe captain of India Women - Smriti Mandhana says that they would have bowled first as well as a lot of dew comes later on. Adds that they were on track with the chase in the last game but lost their way. Mentions that it is"
+  },
+  {
+   "source": "Outlook India",
+   "title": "India Women Vs South Africa Women 3rd T20I Live Score: Wolvaardt Wins Toss, Invites Mandhana's IND To Bat First",
+   "published": "Tue, 29 Dec 2026 23:14:00 GMT",
+   "snippet": "Smriti Mandhana's India Women face Laura Wolvaardt's South Africa Women in the third T20I on Wednesday, 30 December, at Senwes Park in Potchefstroom. The three-match series is tied 1-1, with both ...",
+   "url": "https://www.outlookindia.com/sports/cricket/india-women-vs-south-africa-women-3rd-t20i-live-score-ind-w-vs-sa-w-liveblog-latest-commentary-runs-pitch-wicket-scorecard-december-30",
+   "article": "India Women vs South Africa Women Live Cricket Score: What The Skippers Said\nSmriti Mandhana (India): \"We would have fielded first as well. A lot of dew coming in later on, from what we saw yesterday,\" said Mandhana. Reflecting on India's previous defeat, she added, \"We definitely thought 180 was a target we could chase down, and we were really on track till the fifth over. But we kind of lost our way around the sixth over.\" She also confirmed that India will go in with the same playing XI.\nLaura Wolvaardt (South Africa): \"I think it's always quite a nice ground to chase on. I think there's quite a lot of dew last night as well,\" said Wolvaardt, explaining her decision to bowl first. Pleased with the team's response in the previous match, she said, \"Very pleased with the turnaround. I think that's the sort of cricket that we're used to playing and know that we can play.\" She confirmed two changes, with Bosch and Sekhukhune coming into the side.\nIndia Women vs South Africa Women Live Cricket Score: Playing XIs\nSouth Africa Women (Playing XI): Laura Wolvaardt(c), Tazmin Brits, Sune Luus, Marizanne Kapp, Anneke Bosch, Annerie Dercksen, Chloe Tryon, Yasmeen Khan(w), Caitlin Wyngaard, Seshnie Naidu, Tumi Sekhukhune\nIndia Women (Playing XI): Smriti Mandhana(c), Shafali Verma, Jemimah Rodrigues, Harmanpreet Kaur, Amanjot Kaur, Deepti Sharma, Richa Ghosh(w), Prema Rawat, Shree Charani, Nandani Sharma, Renuka Singh Thakur\nIndia Women vs South Africa Women Live Cricket Score: Toss Upda"
+  },
+  {
+   "source": "Outlook India",
+   "title": "India Women Vs South Africa Women 2nd T20I Highlights: Kapp's All-Round Game, Tryon's Fifer Helps Proteas Level Series",
+   "published": "Tue, 29 Dec 2026 17:05:00 GMT",
+   "snippet": "India Women are leading 1-0 in the series and will look to take an unassailable lead in the 2nd T20I. Check real-time updates of the IND-W vs SA-W 2nd T20I match with live updates, commentary at the ...",
+   "url": "https://www.outlookindia.com/sports/cricket/india-women-vs-south-africa-women-2nd-t20i-live-score-pitch-report-runs-wicket-ind-w-vs-sa-w-liveblog-latest-commentary-scorecard"
+  },
+  {
+   "source": "The Times of India",
+   "title": "India vs South Africa, 2nd T20I highlights: South Africa Women beat India Women by 29 runs",
+   "published": "Tue, 29 Dec 2026 16:56:00 GMT",
+   "snippet": "Please contact your administrator with the error code: 0.8fd02e17.1798571996.c12e6c97 ...",
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-south-africa-womens-second-cricket-t20i-live-score-smriti-mandhana-shafali-verma-laura-wolvaardt/liveblog/137144690.cms"
+  },
+  {
+   "source": "Cricket World",
+   "title": "South Africa Women vs India Women, 2nd T20I: Kapp guides South Africa to 29 run win to level series 1-1",
+   "published": "Tue, 29 Dec 2026 11:24:00 GMT",
+   "snippet": "Marizanne Kapp hit 71 off 39 balls and took 2/32 as South Africa Women beat India by 29 runs in Potchefstroom to level the T20I series at 1–1 ...",
+   "url": "https://www.cricketworld.com/south-africa-women-vs-india-women-2nd-t20i-kapp-guides-south-africa-to-29-run-win-to-level-series-1-1/115016.htm",
+   "article": "South Africa Women vs India Women, 2nd T20I: Kapp guides South Africa to 29 run win to level series 1-1\nA special all-round performance by Marizanne Kapp 71 (39) and 2/32, guided South Africa to a 29 run win over India in the 2nd T20I, at Senwes Park, Potchefstroom.\nMatch Analysis\nKapp’s all-round brilliance helps South Africa level T20I series\nMarizanne Kapp struck 71 from 39 balls and claimed 2/32 as South Africa Women defeated India Women by 29 runs in the second T20I at Senwes Park, Potchefstroom, levelling the series at 1–1.\nKapp’s attacking innings lifted the hosts to 179/6 before South Africa restricted India to 150/9 from their 20 overs.\nSouth Africa reached 46/2 at the end of the powerplay but lost another wicket before the halfway stage. At 84/3 after ten overs, Kapp was on 27 from 16 deliveries, alongside Faye Tunnicliffe on 16 from 11.\nKapp continued to drive the innings, completing her half-century from 29 balls with four fours and two sixes. The hosts passed 100 in 12.5 overs and reached 150 in 17.1 overs, with Kapp’s eventual 71 providing the foundation for a challenging total.\nIndia began their pursuit at a similar pace, scoring 48/2 in the opening six overs. However, South Africa made further breakthroughs to leave the visitors 81/4 at halfway, with Deepti Sharma on one and Amanjot Kaur on six.\nThe loss of wickets increased the pressure on India, who needed another 99 runs from the final ten overs. They reached 100 at the end of the 13th over but could not pr"
+  },
+  {
+   "source": "Female Cricket",
+   "title": "India Women vs South Africa Women 2026: Schedule & Results",
+   "published": "Tue, 29 Dec 2026 09:14:51 GMT",
+   "snippet": "India Women vs South Africa Women 2026: Schedule & Results Female Cricket"
+  },
+  {
+   "source": "News18 on MSN",
+   "title": "India Women Vs South Africa Women Live Score, 2nd T20I: Women In Blue Aim To Seal Series",
+   "published": "Tue, 29 Dec 2026 06:44:04 GMT",
+   "snippet": "India Women vs South Africa Women Live Score, 2nd T20I (India Women Cricket Team vs South Africa Women Cricket Team): The second T20I of the ongoing three-match series between the women’s cricket ...",
+   "url": "https://www.msn.com/en-in/news/other/india-women-vs-south-africa-women-live-score-2nd-t20i-women-in-blue-aim-to-seal-series/ar-AA2kxHS3"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "India vs South Africa Women 2nd T20I: Check playing XI, head to head, match time, live streaming, pitch report and weather forecast",
+   "published": "Tue, 29 Dec 2026 04:55:00 GMT",
+   "snippet": "India Women will take on South Africa Women in the second T20I in Potchefstroom on December 29, with the visitors looking to build on their five-wicket win in the series opener. India also hold a ...",
+   "url": "https://economictimes.indiatimes.com/news/sports/cricket/india-vs-south-africa-women-2nd-t20i-check-playing-xi-head-to-head-match-time-live-streaming-pitch-report-and-weather-forecast/articleshow/137140741.cms",
+   "article": "The match is scheduled to begin at 9:30 pm IST, with the toss expected at 9 pm. However, the weather could become a factor, with thunderstorms forecast earlier in the day and cloudy conditions expected during the evening.\nIND-W vs SA-W 2nd T20I: When and where will the match be played?\nThe second T20I between India and South Africa Women will be played on December 29 at NWC Oval, also known as Senwes Park, in Potchefstroom. The first ball is scheduled for 9:30 pm IST, while the toss is expected half an hour earlier.India won the first T20I in Benoni on December 26 by five wickets. The third and final match of the series will also take place in Potchefstroom on December 30.\nIndia Women vs South Africa Women probable playing XI\nThe following are the expected line-ups. The confirmed playing XIs will be announced at the toss.| India Women | South Africa Women |\n|---|---|\n| Smriti Mandhana (c) | Laura Wolvaardt (c) |\n| Shafali Verma | Tazmin Brits |\n| Jemimah Rodrigues | Faye Tunnicliffe |\n| Harmanpreet Kaur | Marizanne Kapp |\n| Deepti Sharma | Annerie Dercksen |\n| Amanjot Kaur | Chloe Tryon |\n| Richa Ghosh (wk) | Nadine de Klerk |\n| Sree Charani | Sinalo Jafta (wk) |\n| Prema Rawat | Caitlin Wyngaard |\n| Nandani Sharma | Ayabonga Khaka |\n| Renuka Singh Thakur | Nonkululeko Mlaba |\nIndia Women vs South Africa Women T20I head-to-head record\n| Matches played | 26 |\n| India Women wins | 12 |\n| South Africa Women wins | 11 |\n| No results | 3 |\nIND-W vs SA-W 2nd T20I live streaming: Whe"
+  },
+  {
+   "source": "Sportstar",
+   "title": "South Africa vs India LIVE streaming info: When and where to watch 2nd women’s T20I?",
+   "published": "Tue, 29 Dec 2026 01:27:00 GMT",
+   "snippet": "Read the live streaming and telecast details of the second T20I between South Africa Women and India Women, scheduled on December 29, 2026.",
+   "url": "https://sportstar.thehindu.com/cricket/womens-cricket/south-africa-vs-india-live-streaming-info-2nd-womens-t20i-sa-w-v-ind-w-tv-channel-where-to-watch/article71867850.ece"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Series tied 1-1 after South Africa’s 29-run win in second T20I",
+   "outlets": [
+    "Cricket World",
+    "Outlook India"
+   ]
+  },
+  {
+   "fact": "Third T20I scheduled for 30 Dec 2026 at Senwes Park, Potchefstroom",
+   "outlets": [
+    "Times of India",
+    "India Today"
+   ]
+  },
+  {
+   "fact": "South Africa won toss and elected to bowl first",
+   "outlets": [
+    "Times of India",
+    "Outlook India"
+   ]
+  },
+  {
+   "fact": "India Women captain is Smriti Mandhana",
+   "outlets": [
+    "India Today",
+    "Outlook India"
+   ]
+  }
+ ],
+ "created": "2026-12-30T21:31:08.489722+05:30"
+}
