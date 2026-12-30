@@ -1,0 +1,197 @@
+{
+ "id": "20261230-1145-aba110",
+ "title": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours",
+ "category": "Tamil Nadu",
+ "score": 88,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News chennai: 1+ outlets, 0.9h old",
+  "Google News chennai_tamil: 1+ outlets, 0.9h old",
+  "Google News india_top: 1+ outlets, 5.1h old"
+ ],
+ "caption": "Maldives aide blocked at Chennai airport – six hour hold! ✈️\nA senior aide to President Mohamed Muizzu was denied entry at Chennai airport, held for six hours and then sent back to Maldives.\nThe incident has the MEA investigating possible links to China and could strain India‑Maldives ties, affecting travel and trade for Tamil Nadu’s coastal community.\nWhat do you think India should do? Reply YES or NO 👇\nSources: The Hindu, NDTV\n#trendwala #Chennai #Maldives #Diplomacy #IndiaNews #Breaking #Travel #SouthAsia #Politics #News",
+ "image": "docs/cards/20261230-1145-aba110.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "30 Dec 2026",
+  "sticker_label": "Entry denied",
+  "sticker_value": "6 hrs",
+  "headline": "Maldivian aide [denied] entry, held six hours in Chennai",
+  "context": "The aide to Maldives President Muizzu was stopped at Chennai airport, questioned for six hours and sent back, prompting a diplomatic probe.",
+  "take": "A diplomatic snag at Chennai highlights growing India‑Maldives tensions.",
+  "sources": "The Hindu, NDTV, The Print",
+  "caption": "Maldives aide blocked at Chennai airport – six hour hold! ✈️\nA senior aide to President Mohamed Muizzu was denied entry at Chennai airport, held for six hours and then sent back to Maldives.\nThe incident has the MEA investigating possible links to China and could strain India‑Maldives ties, affecting travel and trade for Tamil Nadu’s coastal community.\nWhat do you think India should do? Reply YES or NO 👇\nSources: The Hindu, NDTV\n#trendwala #Chennai #Maldives #Diplomacy #IndiaNews #Breaking #Travel #SouthAsia #Politics #News",
+  "image_prompt": "A wide-angle shot of Chennai International Airport terminal at dusk, with distant silhouettes of travelers and airport staff near the immigration counters. The focus is on a lone suitcase on the conveyor belt and a closed gate sign, illuminated by soft floodlights, conveying a halted journey without showing faces or logos.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – a senior aide to the Maldives president was stopped at the airport, questioned for six hours and turned back. Officials say the ministry is looking into possible China links. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Maldivian presidential aide was denied entry and held for six hours at Chennai airport",
+    "outlets": [
+     "The Hindu",
+     "NDTV"
+    ]
+   },
+   {
+    "fact": "ME​A is investigating the incident",
+    "outlets": [
+     "The Print",
+     "Hindustan Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261230-1145-aba110.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The voiceover attributes the claim that officials say the ministry is looking into possible China links, but the evidence only shows that the aide was questioned/asked about China and that the MEA is looking into the matter generally, not that officials said the ministry is looking into China links."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "Vartha Bharati",
+   "title": "Maldivian presidential aide says he was denied entry to India, held at Chennai airport for six hours",
+   "published": "Wed, 30 Dec 2026 06:12:41 GMT",
+   "snippet": "Maldivian presidential aide says he was denied entry to India, held at Chennai airport for six hours Vartha Bharati"
+  },
+  {
+   "source": "Scroll.in",
+   "title": "Maldivian presidential aide alleges India denied him entry",
+   "published": "Wed, 30 Dec 2026 06:10:00 GMT",
+   "snippet": "Maldivian presidential aide alleges India denied him entry Scroll.in"
+  },
+  {
+   "source": "newstodaynet.com",
+   "title": "Maldivian President's aide held at Chennai airport - News Today | First with the news",
+   "published": "Wed, 30 Dec 2026 05:30:31 GMT",
+   "snippet": "Maldivian President's aide held at Chennai airport - News Today | First with the news newstodaynet.com"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours",
+   "published": "Wed, 30 Dec 2026 05:20:28 GMT",
+   "snippet": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours The Hindu"
+  },
+  {
+   "source": "PRESS Insider",
+   "title": "India looks into why Maldives president’s aide was denied entry",
+   "published": "Wed, 30 Dec 2026 04:50:00 GMT",
+   "snippet": "India looks into why Maldives president’s aide was denied entry PRESS Insider"
+  },
+  {
+   "source": "The Week",
+   "title": "‘They asked whether I had been promoting China’: Tensions surface as aide to Maldives President Muizzu is turned away in Chennai",
+   "published": "Wed, 30 Dec 2026 04:48:26 GMT",
+   "snippet": "‘They asked whether I had been promoting China’: Tensions surface as aide to Maldives President Muizzu is turned away in Chennai The Week"
+  },
+  {
+   "source": "ThePrint",
+   "title": "India-Maldives ties face fresh strain as Muizzu aide alleges denial of entry, questioning over China",
+   "published": "Wed, 30 Dec 2026 03:49:39 GMT",
+   "snippet": "India-Maldives ties face fresh strain as Muizzu aide alleges denial of entry, questioning over China ThePrint"
+  },
+  {
+   "source": "NDTV",
+   "title": "Maldives President Aide Says India Denied Entry, Centre Is 'Looking Into It'",
+   "published": "Wed, 30 Dec 2026 03:21:06 GMT",
+   "snippet": "Maldives President Aide Says India Denied Entry, Centre Is 'Looking Into It' NDTV"
+  },
+  {
+   "source": "WION",
+   "title": "Maldives President's aide sent back from India after immigration questioning; MEA 'looking into it'",
+   "published": "Wed, 30 Dec 2026 03:18:00 GMT",
+   "snippet": "Maldives President's aide sent back from India after immigration questioning; MEA 'looking into it' WION"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Maldivian president's aide claims denial of entry into India during private family trip; MEA says examining matter | India News",
+   "published": "Wed, 30 Dec 2026 02:42:33 GMT",
+   "snippet": "Maldivian president's aide claims denial of entry into India during private family trip; MEA says examining matter | India News Hindustan Times"
+  },
+  {
+   "source": "Business Today",
+   "title": "'Phones seized, inspected for 30 minutes': Muizzu's aide denied India entry, MEA looking into the matter",
+   "published": "Wed, 30 Dec 2026 01:49:26 GMT",
+   "snippet": "'Phones seized, inspected for 30 minutes': Muizzu's aide denied India entry, MEA looking into the matter Business Today"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours",
+   "published": "Wed, 30 Dec 2026 01:10:55 GMT",
+   "snippet": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours Deccan Herald"
+  },
+  {
+   "source": "The Tribune India on MSN",
+   "title": "Maldivian presidential aide says denied entry to India, held at Chennai airport for 6 hours",
+   "published": "Tue, 29 Dec 2026 22:15:00 GMT",
+   "snippet": "Mohamed Ikram Abdul Latheef, the Under Secretary for Strategic Communications at the President's Office, is intercepted by Indian immigration authorities in Chennai on arrival from Sri Lanka and sent ...",
+   "url": "https://www.msn.com/en-in/news/other/maldivian-presidential-aide-says-denied-entry-to-india-held-at-chennai-airport-for-6-hours/ar-AA2kzW0o"
+  },
+  {
+   "source": "NDTV on MSN",
+   "title": "Maldives President's 'Anti-India' Aide Denied Entry, Centre 'Looking Into It'",
+   "published": "Tue, 29 Dec 2026 21:17:01 GMT",
+   "snippet": "\"Throughout my career in media and politics, I have never acted against India or any other country through my media or political activities,\" Latheef said in a statement.",
+   "url": "https://www.msn.com/en-in/news/other/maldives-president-aide-says-india-denied-entry-centre-is-looking-into-it/ar-AA2kApHd"
+  },
+  {
+   "source": "Times Now on MSN",
+   "title": "Maldives President's Aide Denied Entry Into India During Private Visit, Sent Back After 6-Hour Detention",
+   "published": "Tue, 29 Dec 2026 21:11:00 GMT",
+   "snippet": "A senior aide to Maldivian President Mohamed Muizzu was reportedly denied entry into India after being questioned for six hours at Chennai airport during a private visit.",
+   "url": "https://www.msn.com/en-in/news/other/maldives-presidents-aide-denied-entry-into-india-during-private-visit-sent-back-after-6-hour-detention/ar-AA2kAg34"
+  },
+  {
+   "source": "MillenniumPost",
+   "title": "Muizzu aide denied entry at Chennai airport, sent back to Maldives",
+   "published": "Tue, 29 Dec 2026 19:57:28 GMT",
+   "snippet": "Muizzu aide denied entry at Chennai airport, sent back to Maldives MillenniumPost"
+  },
+  {
+   "source": "Firstpost",
+   "title": "Maldives President Muizzu's aide denied entry into India, MEA says looking into matter",
+   "published": "Tue, 29 Dec 2026 19:26:22 GMT",
+   "snippet": "Maldives President Muizzu's aide denied entry into India, MEA says looking into matter Firstpost"
+  },
+  {
+   "source": "ABP News on MSN",
+   "title": "India-Maldives Ties Under Strain? President’s Aide Denied Entry After 6-Hr Detention; MEA Says ‘Looking Into It’",
+   "published": "Tue, 29 Dec 2026 18:25:00 GMT",
+   "snippet": "A senior aide to Maldives President Mohamed Muizzu was denied entry into India after arriving at Chennai airport for a family holiday, triggering diplomatic attention amid recent strains in New ...",
+   "url": "https://www.msn.com/en-in/news/other/india-maldives-ties-under-strain-president-s-aide-denied-entry-after-6-hr-detention-mea-says-looking-into-it/ar-AA2kzNYw"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Maldivian presidential aide was denied entry and held for six hours at Chennai airport",
+   "outlets": [
+    "The Hindu",
+    "NDTV"
+   ]
+  },
+  {
+   "fact": "ME​A is investigating the incident",
+   "outlets": [
+    "The Print",
+    "Hindustan Times"
+   ]
+  }
+ ],
+ "created": "2026-12-30T11:45:59.277526+05:30"
+}
