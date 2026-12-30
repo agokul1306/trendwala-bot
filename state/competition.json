@@ -1,156 +1,152 @@
 {
- "updated": "2026-12-29T23:08:15.849015+05:30",
+ "updated": "2026-12-30T23:08:08.825510+05:30",
  "profiles": [
   {
    "username": "mokkaengineer_",
    "name": "Mokka Engineer",
-   "followers": 497239,
-   "posts_per_day": 9.5,
-   "avg_engagement": 1555,
-   "eng_rate_pct": 0.31,
+   "followers": 497178,
+   "posts_per_day": 11.8,
+   "avg_engagement": 2262,
+   "eng_rate_pct": 0.45,
    "formats": {
-    "Reel": {
-     "posts": 12,
-     "avg": 320
-    },
     "Image": {
-     "posts": 14,
-     "avg": 2275
+     "posts": 15,
+     "avg": 3490
+    },
+    "Reel": {
+     "posts": 11,
+     "avg": 540
     },
     "Carousel": {
      "posts": 4,
-     "avg": 2740
+     "avg": 2390
     }
    },
    "best_hours_ist": [
-    "15-18",
-    "18-21"
+    "12-15",
+    "06-09"
    ],
-   "avg_caption_len": 478,
-   "emoji_per_post": 2.3,
-   "hashtags_per_post": 2.2,
+   "avg_caption_len": 557,
+   "emoji_per_post": 2.4,
+   "hashtags_per_post": 1.9,
    "tamil_share_pct": 0,
    "top_posts": [
     {
-     "caption": "Director Ramkumar has revealed that he believes his best film is yet to be made. Despite earning appreciation for his work in Tamil cinema, the filmmaker remains focused on delivering something even better.",
-     "likes": 13124,
-     "comments": 17,
+     "caption": "Actor Dhanush has reportedly instructed members of his welfare movement to organise Pongal celebrations and distribute gift packages across Tamil Nadu from January 3, 2027. The packages are expected to include sarees, dh",
+     "likes": 8142,
+     "comments": 91,
      "format": "Image",
-     "permalink": "https://www.instagram.com/p/Dhc6rNjhCm5/",
-     "when": "27 Dec 17:52"
+     "permalink": "https://www.instagram.com/p/DhkG0VlPum5/",
+     "when": "30 Dec 12:53"
     },
     {
-     "caption": "Vaibhav Sooryavanshi produced a sensational batting display in Pune, reaching his half-century in just 17 balls against Srilanka. The young batter’s explosive innings has left cricket fans amazed.",
-     "likes": 7810,
-     "comments": 10,
+     "caption": "Greater Chennai Police has ordered hotels, clubs, bars and entertainment venues to end New Year’s Eve celebrations by 1 AM on January 1, 2027. The rules also include an 80% crowd limit, mandatory special permission, iden",
+     "likes": 7508,
+     "comments": 0,
      "format": "Image",
-     "permalink": "https://www.instagram.com/p/DhdGJuTBRyR/",
-     "when": "27 Dec 19:32"
+     "permalink": "https://www.instagram.com/p/DhjtuJeBHua/",
+     "when": "30 Dec 09:14"
     },
     {
-     "caption": "Drop here 👇",
-     "likes": 4271,
+     "caption": "Bollywood superstar Shah Rukh Khan and popular Tamil filmmaker Nelson are confirmed to collaborate on an upcoming film. The announcement has created excitement among cinema fans, as the project brings together one of Bol",
+     "likes": 6978,
      "comments": 20,
-     "format": "Carousel",
-     "permalink": "https://www.instagram.com/p/Dheeoz4GGRD/",
-     "when": "28 Dec 08:25"
-    },
-    {
-     "caption": "Both 🔥\n\naparna.das1",
-     "likes": 3557,
-     "comments": 4,
      "format": "Image",
-     "permalink": "https://www.instagram.com/p/DhgNHUbuC13/",
-     "when": "29 Dec 00:31"
+     "permalink": "https://www.instagram.com/p/DhkXeIItK3p/",
+     "when": "30 Dec 15:18"
     },
     {
-     "caption": "Hiphop 🔥🫡",
-     "likes": 3512,
-     "comments": 8,
-     "format": "Carousel",
-     "permalink": "https://www.instagram.com/p/Dha6RV7mNRD/",
-     "when": "26 Dec 23:10"
+     "caption": "Australian batter Steve Smith has responded to reports suggesting he could retire from Test cricket after the ongoing series against New Zealand. He says he has not discussed retirement with anyone and is enjoying his cr",
+     "likes": 6582,
+     "comments": 3,
+     "format": "Image",
+     "permalink": "https://www.instagram.com/p/DhjwF1Zt_YH/",
+     "when": "30 Dec 09:34"
+    },
+    {
+     "caption": "The trailer of GLADIATORS - A Real Film has sparked excitement among Ajith Kumar fans. Even in a documentary-style presentation, AK’s presence and aura are giving fans goosebumps.",
+     "likes": 5459,
+     "comments": 9,
+     "format": "Image",
+     "permalink": "https://www.instagram.com/p/DhkAhToN9c2/",
+     "when": "30 Dec 11:58"
     }
    ]
   },
   {
    "username": "itssarathhere",
    "name": "Sarath Kumar Baskaran",
-   "followers": 1145878,
-   "posts_per_day": 21.8,
-   "avg_engagement": 22951,
-   "eng_rate_pct": 2.0,
+   "followers": 1145807,
+   "posts_per_day": 27.3,
+   "avg_engagement": 13783,
+   "eng_rate_pct": 1.2,
    "formats": {
     "Image": {
-     "posts": 27,
-     "avg": 21869
+     "posts": 16,
+     "avg": 14039
     },
     "Carousel": {
-     "posts": 2,
-     "avg": 29630
-    },
-    "Reel": {
-     "posts": 1,
-     "avg": 38818
+     "posts": 14,
+     "avg": 13491
     }
    },
    "best_hours_ist": [
-    "15-18",
-    "18-21"
+    "18-21",
+    "12-15"
    ],
-   "avg_caption_len": 456,
-   "emoji_per_post": 0.2,
-   "hashtags_per_post": 0.4,
+   "avg_caption_len": 516,
+   "emoji_per_post": 0,
+   "hashtags_per_post": 2.5,
    "tamil_share_pct": 0,
    "top_posts": [
     {
-     "caption": "mamitha_baiju ♥️♥️♥️",
-     "likes": 70799,
-     "comments": 43,
-     "format": "Image",
-     "permalink": "https://www.instagram.com/p/Dhfk-OAypbZ/",
-     "when": "28 Dec 18:40"
+     "caption": "Note: Firecrackers aren't banned outright. As per reports, bursting crackers or using loudspeakers inside apartment complexes needs prior permission from your local police station, and crackers are allowed only between 1",
+     "likes": 52369,
+     "comments": 208,
+     "format": "Carousel",
+     "permalink": "https://www.instagram.com/p/DhiXOhKDJ57/",
+     "when": "29 Dec 20:41"
     },
     {
-     "caption": "Irandu Vaanam had a big Sunday at the box office: its India net collection jumped about 66%, from Rs 6.5 crore on Saturday to Rs 10.8 crore on Sunday, taking its worldwide gross to about Rs 23.6 crore in three days. Stro",
-     "likes": 43447,
-     "comments": 26,
+     "caption": "R Praggnanandhaa beat defending champion Magnus Carlsen in round 7 of the World Blitz Championship in Istanbul on Tuesday. The Chennai grandmaster won with the black pieces to reach 6 points from 7 rounds, half a point b",
+     "likes": 34054,
+     "comments": 27,
      "format": "Image",
-     "permalink": "https://www.instagram.com/p/DhfDCzwjIyo/",
-     "when": "28 Dec 13:43"
+     "permalink": "https://www.instagram.com/p/DhiV0C8DgSt/",
+     "when": "29 Dec 20:25"
     },
     {
-     "caption": "Irandu Vaanam, starring Vishnu Vishal and Mamitha Baiju, is growing strongly at the Tamil Nadu box office, collecting Rs 8.25 crore in the state on Day 3, up from Rs 5.50 crore on Day 2. Its 3-day Tamil Nadu total is abo",
-     "likes": 42606,
-     "comments": 30,
+     "caption": "Punch, the baby monkey who won hearts around the world by hugging his stuffed toy, will be remembered with a bronze statue in Japan. The macaque d*ed on December 11 at Ichikawa City Zoo, at 16 months old. Ichikawa Mayor ",
+     "likes": 28731,
+     "comments": 11,
      "format": "Image",
-     "permalink": "https://www.instagram.com/p/Dhe5xznDX7j/",
-     "when": "28 Dec 12:22"
+     "permalink": "https://www.instagram.com/p/DhiS3HdCIlj/",
+     "when": "29 Dec 19:59"
     },
     {
-     "caption": "A NOAA deep-sea expedition found a real-life SpongeBob and Patrick on the Atlantic seafloor: a bright yellow glass sponge and a pink sea star sitting side by side about 1,885 m (6,200 ft) down on Retriever Seamount, off ",
-     "likes": 41442,
-     "comments": 22,
+     "caption": "Puzhal lake is getting water again after a month. Rain on December 29 brought an inflow of 160 cubic feet a second into the lake, which supplies drinking water to Chennai. It now holds 1,841 million cubic feet, about 56%",
+     "likes": 20218,
+     "comments": 13,
      "format": "Image",
-     "permalink": "https://www.instagram.com/p/Dhe-dZVjAOr/",
-     "when": "28 Dec 13:03"
+     "permalink": "https://www.instagram.com/p/DhkD7QuiNWa/",
+     "when": "30 Dec 12:27"
     },
     {
-     "caption": "American YouTuber IShowSpeed visited the Murugan temple at Batu Caves in Malaysia today, December 29, during his livestream. He wore a flower garland and watched the priests dress Lord Murugan and offer the lamp. He also",
-     "likes": 38785,
-     "comments": 33,
-     "format": "Reel",
-     "permalink": "https://www.instagram.com/reel/Dhh9ga3xts0/",
-     "when": "29 Dec 16:53"
+     "caption": "Chennai police will use handheld dr*g test kits on New Year's Eve, along with the usual drunk-driving checks. An officer takes a saliva swab and the machine gives a result in about five minutes. It can detect cannabis an",
+     "likes": 18594,
+     "comments": 44,
+     "format": "Image",
+     "permalink": "https://www.instagram.com/p/Dhj2T8ECOhc/",
+     "when": "30 Dec 10:28"
     }
    ]
   }
  ],
  "lessons": [
-  "Post during the proven high‑engagement windows of 15:00‑18:00 and 18:00‑21:00 IST, mirroring competitors’ best hours to lift reach.",
-  "Add regular image and carousel posts alongside reels; competitors see 2‑3× higher likes on static visuals, so diversify formats to boost engagement.",
-  "Write captions around 150 characters, include 2‑3 emojis and 2 hashtags, and end with a clear prompt; this balances depth with the concise style that drives comments.",
-  "Blend hyper‑local Tamil news with viral national and tech stories—like box‑office hits or AI breakthroughs—to capture both regional loyalty and broader trends."
+  "Publish reels during the competitors’ top engagement windows (12‑15 IST and 18‑21 IST) and limit to 3‑4 high‑quality posts daily to boost reach.",
+  "Keep captions around 150‑200 characters, include 1‑2 emojis and 2 relevant hashtags to match high‑engagement rivals while staying concise for reel viewers.",
+  "Add 1‑2 carousel posts daily to summarize headlines; this boosts saves and comments like rivals, while reels stay for breaking news.",
+  "Post Tamil Nadu breaking news within the first hour, then add sports and cinema updates; reserve a weekly tech/viral roundup to broaden appeal."
  ],
- "caption_style": "Use a punchy, fact‑first line followed by a single emoji and 1‑2 relevant hashtags, ending with a call‑to‑action such as “Swipe up” or “Comment your thoughts.”"
+ "caption_style": "Use punchy, 150‑character captions with a hook, one emoji, and two niche hashtags placed at the end."
 }
