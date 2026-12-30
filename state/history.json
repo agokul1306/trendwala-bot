@@ -1,19 +1,5 @@
 [
  {
-  "id": "20261223-0715-514a23",
-  "title": "NIA raids 13 locations in Tamil Nadu over alleged bid to revive LTTE and TNLA",
-  "query": "bid nadu alleged revive nia tnla",
-  "category": "Tamil Nadu",
-  "created": "2026-12-23T07:15:50.127690+05:30"
- },
- {
-  "id": "20261223-0815-571ebe",
-  "title": "Special Report | Chennai | Water | அடியோடு ஏமாற்றிய பருவமழை.. | சென்னை ஏரிகளின் தற்போதைய நிலை?",
-  "query": "குடிநீர்",
-  "category": "Tamil Nadu",
-  "created": "2026-12-23T08:15:54.526963+05:30"
- },
- {
   "id": "20261223-0900-db5567",
   "title": "Gold Rate Today, December 23: Check Gold Prices In Bengaluru, Chennai, Vizag; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala",
   "query": "karnataka december check kerala rates andhra",
@@ -600,5 +586,12 @@
   "query": "day bollywood king office becomes worldwide",
   "category": "Cinema",
   "created": "2026-12-30T07:00:52.424089+05:30"
+ },
+ {
+  "id": "20261230-0846-9abfd8",
+  "title": "Arijit Singh gets stuck in traffic; rides scooty to Goa concert: ‘It's your love that made it possible’ –",
+  "query": "concert made goa arijit stuck gets",
+  "category": "Cinema",
+  "created": "2026-12-30T08:46:00.912924+05:30"
  }
 ]
