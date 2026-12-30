@@ -12,41 +12,41 @@
   "Google News kollywood: 1+ outlets, 7.5h old",
   "Google News kollywood: 1+ outlets, 4.5h old"
  ],
- "caption": "Tamil cinema shattered records in 2026! 🎬\nRajinikanth’s Jailer 2 topped ₹836 crore worldwide, making it the highest‑grossing Tamil film ever. Ten Tamil movies also crossed the ₹100 crore milestone this year.\nThe surge boosts local talent, creates jobs, and puts Tamil stories on the global stage, delighting fans across India.\nWhich film impressed you most? Comment below 👇\nSources: Pinkvilla, The Week\n#trendwala #TamilCinema #BoxOffice #Rajinikanth #Jailer2 #2026Hits #SouthFilms #CinemaBuzz #FilmIndustry",
+ "caption": "Tamil cinema shattered records in 2026! 🎬\nRajinikanth’s Jailer 2 topped over ₹800 crore worldwide, making it the highest‑grossing Tamil film ever. Several Tamil movies also crossed the ₹100 crore milestone this year.\nThe surge boosts local talent, creates jobs, and puts Tamil stories on the global stage, delighting fans across India.\nWhich film impressed you most? Comment below 👇\nSources: Pinkvilla, The Week\n#trendwala #TamilCinema #BoxOffice #Rajinikanth #Jailer2 #2026Hits #SouthFilms #CinemaBuzz #FilmIndustry",
  "image": "docs/cards/20261230-1945-0dd5e3.png",
  "card": {
   "category": "Cinema",
   "sensitive": false,
   "date": "30 Dec 2026",
   "sticker_label": "All-time grosser",
-  "sticker_value": "₹836 Cr",
-  "headline": "Tamil cinema [rebounds] with record‑breaking blockbusters",
-  "context": "Rajinikanth’s Jailer 2 earned ₹836 crore worldwide, the biggest Tamil hit ever, and ten Tamil films crossed the ₹100 crore mark in 2026.",
-  "take": "Blockbusters proved Tamil cinema’s comeback is real and roaring.",
+  "sticker_value": "₹800 Cr+",
+  "headline": "Tamil cinema rebounds with blockbuster hits",
+  "context": "Rajinikanth’s Jailer 2 earned over ₹800 crore worldwide, becoming the biggest Tamil hit, and several Tamil films crossed the ₹100 crore mark in 2026.",
+  "take": "Blockbusters show Tamil cinema’s strong comeback.",
   "sources": "Pinkvilla, The Week",
-  "caption": "Tamil cinema shattered records in 2026! 🎬\nRajinikanth’s Jailer 2 topped ₹836 crore worldwide, making it the highest‑grossing Tamil film ever. Ten Tamil movies also crossed the ₹100 crore milestone this year.\nThe surge boosts local talent, creates jobs, and puts Tamil stories on the global stage, delighting fans across India.\nWhich film impressed you most? Comment below 👇\nSources: Pinkvilla, The Week\n#trendwala #TamilCinema #BoxOffice #Rajinikanth #Jailer2 #2026Hits #SouthFilms #CinemaBuzz #FilmIndustry",
+  "caption": "Tamil cinema shattered records in 2026! 🎬\nRajinikanth’s Jailer 2 topped over ₹800 crore worldwide, making it the highest‑grossing Tamil film ever. Several Tamil movies also crossed the ₹100 crore milestone this year.\nThe surge boosts local talent, creates jobs, and puts Tamil stories on the global stage, delighting fans across India.\nWhich film impressed you most? Comment below 👇\nSources: Pinkvilla, The Week\n#trendwala #TamilCinema #BoxOffice #Rajinikanth #Jailer2 #2026Hits #SouthFilms #CinemaBuzz #FilmIndustry",
   "image_prompt": "A bustling film premiere red carpet at a Chennai theater at night, floodlights illuminating the marquee, silhouettes of attendees from behind, camera focused on the empty stage with a large screen showing the Jailer 2 logo, shallow depth of field, 35mm look",
   "focus_y": 0.45,
   "mood": "upbeat",
-  "voiceover": "Big news from Chennai – Tamil cinema roared back in 2026. Rajinikanth’s Jailer 2 earned eight hundred thirty‑six crore rupees worldwide, the biggest ever for a Tamil film. Ten movies crossed the hundred‑crore mark. Follow Trendwala for more.",
+  "voiceover": "Big news from Chennai – Tamil cinema roared back in 2026. Rajinikanth’s Jailer 2 earned over ₹800 crore worldwide, the biggest ever for a Tamil film. Several movies crossed the hundred‑crore mark. Follow Trendwala for more.",
   "template": "poster",
   "score": {},
   "poster": {
    "title": "Jailer 2",
-   "figure": "₹836 Cr",
+   "figure": "₹800 Cr+",
    "label": "worldwide gross"
   },
   "statement": {},
   "facts_checked": [
    {
-    "fact": "Jailer 2 worldwide gross ₹836 crore",
+    "fact": "Jailer 2 worldwide gross over ₹800 crore",
     "outlets": [
      "Pinkvilla",
      "The Week"
     ]
    },
    {
-    "fact": "Ten Tamil films crossed ₹100 crore in 2026",
+    "fact": "Several Tamil films crossed ₹100 crore in 2026",
     "outlets": [
      "Pinkvilla",
      "The Week"
@@ -57,14 +57,11 @@
  "reel": "docs/reels/20261230-1945-0dd5e3.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The claim that Jailer 2 earned ₹836 crore worldwide is unsupported by the evidence, which only states it grossed over Rs. 800 crore.",
-   "The claim that ten Tamil films crossed the ₹100 crore mark in 2026 is unsupported by the evidence."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "TeluguOne",
