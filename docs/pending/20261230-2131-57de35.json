@@ -18,7 +18,7 @@
   "date": "30 Dec 2026",
   "sticker_label": "Series decider",
   "sticker_value": "1-1",
-  "headline": "India Women eye series win in [decider]",
+  "headline": "India Women eye series win in decider",
   "context": "The third T20I at Potchefstroom on 30 Dec sees the series tied 1‑1 after South Africa’s 29‑run win in the second match.",
   "take": "A win will give India a perfect finish to 2026.",
   "sources": "Times of India, India Today, Outlook India",
@@ -26,7 +26,7 @@
   "image_prompt": "A night-time cricket stadium under floodlights, empty stands, the pitch illuminated. Distant silhouettes of players on the field, focus on the centre of the ground, no faces visible, realistic news‑photo style.",
   "focus_y": 0.45,
   "mood": "energetic",
-  "voiceover": "Big cricket news – India Women face South Africa in the series‑deciding T20I at Potchefstroom tonight. The series is tied 1‑1 after SA’s 29‑run win. India must chase hard to clinch. Follow Trendwala for more.",
+  "voiceover": "Big cricket news – India Women face South Africa in the series‑deciding T20I at Potchefstroom tonight. The series is tied 1‑1 after SA’s 29‑run win. India will bat first and look to clinch. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
@@ -65,13 +65,11 @@
  "reel": "docs/reels/20261230-2131-57de35.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The voiceover states that 'India must chase hard to clinch', but the evidence shows that South Africa won the toss and elected to bowl/field first, meaning India was sent in to bat first, not chase first."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "Cricbuzz",
