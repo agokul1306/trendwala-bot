@@ -1,0 +1,177 @@
+{
+ "id": "20261230-1800-6751bb",
+ "title": "Tamil Nadu moves Supreme Court against Madras HC verdict quashing reservation for several Christian communities",
+ "category": "Tamil Nadu",
+ "score": 115,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 2.1h old",
+  "Google News tamil_nadu: 1+ outlets, 0.2h old",
+  "Google News tamil_nadu: 1+ outlets, 4.4h old",
+  "Google News tn_hindu: 1+ outlets, 4.1h old",
+  "Google News india_top: 5+ outlets, 4.4h old"
+ ],
+ "caption": "TN takes reservation fight to the Supreme Court! ⚖️\nThe state government filed a petition in the Supreme Court challenging the Madras High Court’s Dec 22 order that struck down ten reservation entries for Christian communities, including fishing groups.\nIf the court upholds the HC ruling, thousands of Christian candidates could lose BC/MBC benefits, affecting job prospects across Tamil Nadu.\nShould the reservation be restored? Reply YES or NO 👇\nSources: The New Indian Express, Moneycontrol, The Hindu\n#trendwala #TamilNadu #Reservation #SC #MadrasHC #ChristianCommunities #Jobs #Policy #IndiaNews #LegalBattle",
+ "image": "docs/cards/20261230-1800-6751bb.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "30 Dec 2026",
+  "sticker_label": "Entries challenged",
+  "sticker_value": "10",
+  "headline": "Tamil Nadu files SC appeal over [Christian] reservation verdict",
+  "context": "The state challenged a Dec 22 Madras HC order that scrapped ten BC/MBC entries for Christian communities, including fishing groups.",
+  "take": "Reservation fight moves to the Supreme Court, keeping the debate alive.",
+  "sources": "The New Indian Express, Moneycontrol, The Hindu",
+  "caption": "TN takes reservation fight to the Supreme Court! ⚖️\nThe state government filed a petition in the Supreme Court challenging the Madras High Court’s Dec 22 order that struck down ten reservation entries for Christian communities, including fishing groups.\nIf the court upholds the HC ruling, thousands of Christian candidates could lose BC/MBC benefits, affecting job prospects across Tamil Nadu.\nShould the reservation be restored? Reply YES or NO 👇\nSources: The New Indian Express, Moneycontrol, The Hindu\n#trendwala #TamilNadu #Reservation #SC #MadrasHC #ChristianCommunities #Jobs #Policy #IndiaNews #LegalBattle",
+  "image_prompt": "A wide-angle shot of the Supreme Court building in New Delhi under overcast sky, with distant silhouettes of lawyers and officials standing near the steps, no faces visible, the iconic marble façade centered in the upper‑middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – Tamil Nadu has taken the reservation dispute to the Supreme Court. The state challenges a Madras High Court order that removed ten entries for Christian communities, including fishing groups. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Tamil Nadu government",
+   "point": "filed a Supreme Court petition challenging the Madras High Court order that struck down ten reservation entries for Christian communities"
+  },
+  "facts_checked": [
+   {
+    "fact": "Tamil Nadu filed a Supreme Court petition on 30 Dec 2026",
+    "outlets": [
+     "The New Indian Express",
+     "Moneycontrol"
+    ]
+   },
+   {
+    "fact": "Madras High Court order struck down ten reservation entries for Christian communities, including fishing groups",
+    "outlets": [
+     "The Hindu",
+     "Deccan Chronicle"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261230-1800-6751bb.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The New Indian Express",
+   "title": "Tamil Nadu moves SC against Madras HC order striking down quota for Christian converts",
+   "published": "Wed, 30 Dec 2026 12:18:27 GMT",
+   "snippet": "Tamil Nadu moves SC against Madras HC order striking down quota for Christian converts The New Indian Express"
+  },
+  {
+   "source": "Moneycontrol.com",
+   "title": "Tamil Nadu moves Supreme Court against Madras HC order striking down reservation for Christian fishing...",
+   "published": "Wed, 30 Dec 2026 12:05:38 GMT",
+   "snippet": "Tamil Nadu moves Supreme Court against Madras HC order striking down reservation for Christian fishing... Moneycontrol.com"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "Tamil Nadu Moves Supreme Court Against HC Verdict on Christian Converts' Quota",
+   "published": "Wed, 30 Dec 2026 11:36:01 GMT",
+   "snippet": "Tamil Nadu Moves Supreme Court Against HC Verdict on Christian Converts' Quota Deccan Chronicle"
+  },
+  {
+   "source": "Times Now",
+   "title": "Tamil Nadu Moves SC Against Madras HC Verdict Quashing Reservation For Several Christian Communities",
+   "published": "Wed, 30 Dec 2026 11:28:33 GMT",
+   "snippet": "Tamil Nadu Moves SC Against Madras HC Verdict Quashing Reservation For Several Christian Communities Times Now"
+  },
+  {
+   "source": "Bar and Bench",
+   "title": "Tamil Nadu moves Supreme Court against Madras HC verdict quashing reservation for several Christian communities",
+   "published": "Wed, 30 Dec 2026 10:25:07 GMT",
+   "snippet": "Tamil Nadu moves Supreme Court against Madras HC verdict quashing reservation for several Christian communities Bar and Bench"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Caste, conversion and Madras HC's ruling on Tamil Nadu reservation lists | HT Explainers",
+   "published": "Wed, 30 Dec 2026 09:43:01 GMT",
+   "snippet": "Caste, conversion and Madras HC's ruling on Tamil Nadu reservation lists | HT Explainers Hindustan Times"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Tamil Nadu moves Supreme Court against Madras High Court order scrapping BC quota for Christian communities, converts",
+   "published": "Wed, 30 Dec 2026 08:04:29 GMT",
+   "snippet": "Tamil Nadu moves Supreme Court against Madras High Court order scrapping BC quota for Christian communities, converts The Hindu"
+  },
+  {
+   "source": "Moneycontrol",
+   "title": "Tamil Nadu moves Supreme Court against Madras HC order striking down reservation for Christian fishing communities",
+   "published": "Wed, 30 Dec 2026 04:05:00 GMT",
+   "snippet": "The State government has challenged the December 22 judgment that invalidated 10 entries covering Backward Classes and Most Backward Classes in its reservation list, arguing that the ruling is ...",
+   "url": "https://www.moneycontrol.com/news/india/tamil-nadu-moves-supreme-court-against-madras-hc-order-striking-down-reservation-for-christian-fishing-communities-14113958.html"
+  },
+  {
+   "source": "Times Now on MSN",
+   "title": "Tamil Nadu Moves SC Against Madras HC Verdict Quashing Reservation For Several Christian Communities",
+   "published": "Wed, 30 Dec 2026 03:28:33 GMT",
+   "snippet": "Tamil Nadu has appealed to the Supreme Court against a recent Madras High Court ruling that annulled reservation for certain Christian communities in government jobs.",
+   "url": "https://www.msn.com/en-in/news/other/tamil-nadu-moves-sc-against-madras-hc-verdict-quashing-reservation-for-several-christian-communities/ar-AA2kBfp9"
+  },
+  {
+   "source": "HinduPost",
+   "title": "Periyarists Defend Christian Conversion and Demand Reservation for Converts, Attack Justice GR Swaminathan After Madras High Court Quashes Christian BC/MBC Entries",
+   "published": "Tue, 29 Dec 2026 21:18:00 GMT",
+   "snippet": "Periyarists attacked Justice GR Swaminathan and demanded reservation for converts after the Madras High Court quashed Christian BC and MBC entries.",
+   "url": "https://hindupost.in/dharma-religion/religious-conversion/periyarists-christian-conversion-reservation-madras-hc/",
+   "article": "Summary: Dravidian and Periyarist organisations gathered in Tamil Nadu on 24 December, the death anniversary of E.V. Ramasamy, to condemn the Madras High Court judgment that struck down 10 entries granting Backward Class and Most Backward Class benefits to Christian communities. Dressed in black shirts, speakers attacked Justice GR Swaminathan, said conversion to Christianity is about dignity rather than reservation, and demanded that the Tamil Nadu government appeal the ruling. The Commune reports that the atheist movement, which brands the judiciary and Hindu organisations as instruments of Brahminical domination, is in effect fronting for conversion.\nWhy it matters: The Periyarist camp that preaches atheism is now lobbying to keep reservation benefits for Christian converts, which shows where the Madras High Court's ruling hits hardest.\nSource: ““Brahminical Groups Using Courts To Strip Reservation Rights”: Atheist DMK-Supporting Periyarists Defend Christian Conversion, Demand Reservation For Converts”, The Commune · 25 Dec 2026\nDravidian and Periyarist organisations gathered in Tamil Nadu on 24 December 2026, to condemn the Madras High Court judgment striking down 10 entries granting Backward Class (BC) and Most Backward Class (MBC) reservation benefits to Christian communities. The protesters portrayed the ruling as an attack on social justice and minority rights, launched a series of attacks against Justice GR Swaminathan, and called for sustained protests and political"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "Tamil Nadu moves SC against Madras HC order striking down quota for Christian fishing communities",
+   "published": "Tue, 29 Dec 2026 19:36:00 GMT",
+   "snippet": "New Delhi, Dec 30 (PTI) The Tamil Nadu government moved the Supreme Court on Wednesday, challenging a recent Madras High Court judgment that has struck down several entries in the state's backward-cla ...",
+   "url": "https://www.msn.com/en-in/news/other/tamil-nadu-moves-sc-against-madras-hc-order-striking-down-quota-for-christian-fishing-communities/ar-AA2kBJog"
+  },
+  {
+   "source": "IndiaTomorrow",
+   "title": "Madras High Court strikes down 10 Christian communities from state reservation list",
+   "published": "Tue, 29 Dec 2026 11:28:20 GMT",
+   "snippet": "Madras High Court strikes down 10 Christian communities from state reservation list IndiaTomorrow"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "Plea in SC Challenges HC Verdict on Reservation for Christian Fishing Communities",
+   "published": "Tue, 29 Dec 2026 11:22:48 GMT",
+   "snippet": "Plea in SC Challenges HC Verdict on Reservation for Christian Fishing Communities Deccan Chronicle"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Lawyer appeals against Madras High Court order scrapping BC quota for Christian communities, converts",
+   "published": "Mon, 28 Dec 2026 17:50:05 GMT",
+   "snippet": "Lawyer appeals against Madras High Court order scrapping BC quota for Christian communities, converts The Hindu"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Tamil Nadu filed a Supreme Court petition on 30 Dec 2026",
+   "outlets": [
+    "The New Indian Express",
+    "Moneycontrol"
+   ]
+  },
+  {
+   "fact": "Madras High Court order struck down ten reservation entries for Christian communities, including fishing groups",
+   "outlets": [
+    "The Hindu",
+    "Deccan Chronicle"
+   ]
+  }
+ ],
+ "created": "2026-12-30T18:00:52.651364+05:30"
+}
