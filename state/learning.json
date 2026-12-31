@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:24:11.647635+05:30",
+ "updated": "2027-01-01T03:23:50.245347+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Politics (1 posts)",
@@ -13,9 +13,9 @@
  "category_weight": {
   "Cinema": 1.3,
   "Sports": 1.3,
-  "World": 1.13,
-  "Tamil Nadu": 0.91,
-  "Other": 0.84,
+  "World": 1.12,
+  "Tamil Nadu": 0.9,
+  "Other": 0.85,
   "Business": 0.8
  },
  "best_hours_ist": [
@@ -127,8 +127,8 @@
   {
    "name": "Other",
    "posts": 16,
-   "avg_reach": 50,
-   "avg_value": 50,
+   "avg_reach": 51,
+   "avg_value": 51,
    "shares": 0,
    "saves": 0
   },
@@ -153,8 +153,8 @@
   {
    "name": "21-24",
    "posts": 8,
-   "avg_reach": 71,
-   "avg_value": 71,
+   "avg_reach": 72,
+   "avg_value": 72,
    "shares": 0,
    "saves": 0
   },
@@ -169,7 +169,7 @@
   {
    "name": "09-12",
    "posts": 11,
-   "avg_reach": 54,
+   "avg_reach": 55,
    "avg_value": 55,
    "shares": 0,
    "saves": 1
@@ -177,8 +177,8 @@
   {
    "name": "18-21",
    "posts": 16,
-   "avg_reach": 45,
-   "avg_value": 45,
+   "avg_reach": 46,
+   "avg_value": 46,
    "shares": 0,
    "saves": 0
   },
@@ -195,8 +195,8 @@
   "Bhavani River Four Tamil Nadu youths drown in Kerala",
   "Misunderstood Vijay Deverakonda on Koffee backlash",
   "Tamil cinema shattered records in 2026! 🎬",
-  "Irandu Vaanam opens strong on Day 1",
-  "China AI chip Trump lets bill become law without signing"
+  "Irandu Vaanam smashes records on day 6! 🎬",
+  "Irandu Vaanam opens strong on Day 1"
  ],
  "weak_headlines": [
   "🔥 Tamil Nadu today in 5 stories (29 Dec 2026). Swipe ➜",
@@ -204,7 +204,7 @@
   "Tamil Nadu Chief Minister C Joseph Vijay chaired an all‑party meeting "
  ],
  "notes": [
-  "Breaking posts get 1.3x the response of others."
+  "Breaking posts get 1.2x the response of others."
  ],
  "competitor_lessons": [
   "Post reels between 03:00‑06:00 IST, the early‑morning window where mokkaengineer_ sees peak engagement, to capture users before they scroll.",
