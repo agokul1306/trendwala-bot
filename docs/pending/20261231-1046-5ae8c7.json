@@ -1,0 +1,120 @@
+{
+ "id": "20261231-1046-5ae8c7",
+ "title": "Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran",
+ "category": "Tamil Nadu",
+ "score": 90,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 1.1h old",
+  "Google News tn_districts: 1+ outlets, 1.1h old",
+  "Google News tn_politics: 1+ outlets, 1.1h old"
+ ],
+ "caption": "Madurai prison riot leaves staff hurt – a warning sign for the state 🚨\n\nInmates at Madurai Central Prison clashed with guards on Dec 30, injuring three jail staff after a protest over hospital transfers. Police fired warning shots and the Rapid Action Force was called in.\n\nThe incident puts the TVK‑led government under pressure, exposing gaps in prison health care and crisis management that affect public safety across Tamil Nadu.\n\nWill authorities act fast? Reply YES or NO 👇\nSources: The Hindu, Times of India\n#trendwala #Madurai #PrisonRiots #TNPolitics #BreakingNews #IndiaNews #PublicSafety #Government #TamilNadu",
+ "image": "docs/cards/20261231-1046-5ae8c7.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "30 Dec 2026",
+  "sticker_label": "Staff injured",
+  "sticker_value": "3",
+  "headline": "Madurai prison riots [expose] TVK government's failure",
+  "context": "Three jail staff injured as inmates protested hospital transfers; police fired warning shots and the Rapid Action Force was deployed.",
+  "take": "Riots highlight gaps in prison health care and admin oversight.",
+  "sources": "The Hindu, Times of India",
+  "caption": "Madurai prison riot leaves staff hurt – a warning sign for the state 🚨\n\nInmates at Madurai Central Prison clashed with guards on Dec 30, injuring three jail staff after a protest over hospital transfers. Police fired warning shots and the Rapid Action Force was called in.\n\nThe incident puts the TVK‑led government under pressure, exposing gaps in prison health care and crisis management that affect public safety across Tamil Nadu.\n\nWill authorities act fast? Reply YES or NO 👇\nSources: The Hindu, Times of India\n#trendwala #Madurai #PrisonRiots #TNPolitics #BreakingNews #IndiaNews #PublicSafety #Government #TamilNadu",
+  "image_prompt": "A dimly lit view of Madurai Central Prison's outer wall at dusk, with police barricades and silhouettes of officers, scattered broken stones, floodlights casting long shadows, no faces visible, shot like a press photographer with shallow depth of field.",
+  "focus_y": 0.5,
+  "mood": "news",
+  "voiceover": "Big news from Madurai – a prison riot erupted on Wednesday evening, injuring three staff members as inmates protested denied hospital transfers. Police fired warning shots and the Rapid Action Force moved in. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Riots occurred at Madurai Central Prison on 30 Dec 2026",
+    "outlets": [
+     "The Hindu",
+     "Times of India"
+    ]
+   },
+   {
+    "fact": "Three jail staff were injured",
+    "outlets": [
+     "The Hindu",
+     "Times of India"
+    ]
+   },
+   {
+    "fact": "Police fired warning shots",
+    "outlets": [
+     "The Hindu",
+     "Times of India"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261231-1046-5ae8c7.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The headline states that the riots expose the TVK government's failure as a matter of fact, whereas the evidence shows this is an allegation made by politician Nainar Nagenthran."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran",
+   "published": "Thu, 31 Dec 2026 04:08:49 GMT",
+   "snippet": "Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran The Hindu"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Madurai Central Prison riot: Prisoners leave three jail staff injured",
+   "published": "Wed, 30 Dec 2026 08:05:00 GMT",
+   "snippet": "Three jail staff injured as inmates riot at Madurai Central Prison; police fire in air, RSF deployed, tensions rise post-Theni jailbreak.",
+   "url": "https://www.thehindu.com/news/cities/Madurai/riot-by-prisoners-leaves-three-jail-staff-injured-in-madurai-central-prison/article71873699.ece",
+   "article": "Three jail staff were injured in a riot by inmates of the Madurai Central Prison on Wednesday evening (December 30, 2026). Jail authorities had to open fire in the air after a section of prisoners started pelting stones and hurling vessels at jail staff at around 6 p.m.\n“The situation is now under control,” Commissioner of Police S. Rajenthiran said at night. A strong posse of the Rapid Action Force was deployed on the prison premises as a precautionary measure.\nPolice sources said ever since the Theni jailbreak incident was reported on October 26, the prisoners in Madurai were frequently demanding that they be shifted to Government Rajaji Hospital for treatment, citing some ailments.\nIn one such incident on Wednesday (December 30), a group of prisoners in the remand prisoner block started pelting stones after the jail authorities refused to refer some of them to the GRH for treatment. Instead, they were treated in the jail hospital for minor discomfort.\nThe prisoners, who had not got into their cells after the dusk, started to collect bedsheets and other clothes and set them on fire to create a flutter on the prison premises.\nPrison guards on the watchtowers and on duty at the outer perimeter rushed to the spot. Meanwhile, they opened fire to quell the situation.\nA team of police personnel, led by Deputy Commissioner of Police (South), A.G. Inigo Thivyan, rushed to the jail to provide backup to the jail staff.\nArmed with lathis and helmets the police rounded up the problemat"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Violence erupts in Madurai Central Prison; inmates attack staffers",
+   "published": "Wed, 30 Dec 2026 05:58:00 GMT",
+   "snippet": "Three prison personnel were injured after a group of inmates allegedly attacked them during a riot in the Madurai Central Prison on Wednesday evening. Prison authorities reportedly fired three rounds ...",
+   "url": "https://timesofindia.indiatimes.com/city/madurai/violence-erupts-in-madurai-central-prison-inmates-attack-staffers/articleshow/137173310.cms"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.5
+ ],
+ "facts_checked": [
+  {
+   "fact": "Riots occurred at Madurai Central Prison on 30 Dec 2026",
+   "outlets": [
+    "The Hindu",
+    "Times of India"
+   ]
+  },
+  {
+   "fact": "Three jail staff were injured",
+   "outlets": [
+    "The Hindu",
+    "Times of India"
+   ]
+  },
+  {
+   "fact": "Police fired warning shots",
+   "outlets": [
+    "The Hindu",
+    "Times of India"
+   ]
+  }
+ ],
+ "created": "2026-12-31T10:46:11.081977+05:30"
+}
