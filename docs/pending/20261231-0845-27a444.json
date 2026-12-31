@@ -1,0 +1,198 @@
+{
+ "id": "20261231-0845-27a444",
+ "title": "Nathan Smith secretly hands something to Devon Conway, who pockets it after MCG Test; viral video leaves",
+ "category": "Sports",
+ "score": 106,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News sports: 5+ outlets, 1.6h old",
+  "Google News viral: 1+ outlets, 1.6h old",
+  "human/drama +10"
+ ],
+ "caption": "Mystery handoff at the MCG has fans buzzing! 🤔\nA video from the third Test between New Zealand and Australia shows bowler Nathan Smith slipping an unknown object to teammate Devon Conway as they walk off the field. The clip went viral, racking up over half a million views.\nCricket lovers in Tamil Nadu and across India are recalling the 2018 sand‑paper scandal, wondering if anything untoward happened, while officials say no evidence of wrongdoing.\nWhat do you think was passed? 🏏 Comment below\nSources: The Times of India, Outlook India\n#trendwala #cricket #MCG #NZvsAUS #viral #sportsnews #india #tamilnadu #cricketfans #viralvideo",
+ "image": "docs/cards/20261231-0845-27a444.png",
+ "card": {
+  "category": "Sports",
+  "sensitive": false,
+  "date": "30 Dec 2026",
+  "sticker_label": "Views",
+  "sticker_value": "500K",
+  "headline": "Nathan Smith [passes] mystery item to Devon Conway",
+  "context": "A clip from the third Test shows Smith handing an unidentified object to Conway, sparking online speculation.",
+  "take": "When a simple handoff fuels a cricket conspiracy, fans can't help but wonder.",
+  "sources": "The Times of India, Outlook India, NDTV Sports",
+  "caption": "Mystery handoff at the MCG has fans buzzing! 🤔\nA video from the third Test between New Zealand and Australia shows bowler Nathan Smith slipping an unknown object to teammate Devon Conway as they walk off the field. The clip went viral, racking up over half a million views.\nCricket lovers in Tamil Nadu and across India are recalling the 2018 sand‑paper scandal, wondering if anything untoward happened, while officials say no evidence of wrongdoing.\nWhat do you think was passed? 🏏 Comment below\nSources: The Times of India, Outlook India\n#trendwala #cricket #MCG #NZvsAUS #viral #sportsnews #india #tamilnadu #cricketfans #viralvideo",
+  "image_prompt": "Evening at Melbourne Cricket Ground under floodlights, empty pitch, distant silhouettes of two cricketers walking off, one hand reaching toward the other, focus on the exchange, no faces visible",
+  "focus_y": 0.4,
+  "mood": "energetic",
+  "voiceover": "Big buzz from the MCG – a video shows New Zealand bowler Nathan Smith slipping an unknown object to batsman Devon Conway as they leave the field. Fans are speculating wildly, but officials say there’s no proof of foul play. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Video shows Nathan Smith handing an object to Devon Conway",
+    "outlets": [
+     "The Times of India",
+     "Outlook India"
+    ]
+   },
+   {
+    "fact": "Clip has over 500,000 views",
+    "outlets": [
+     "懂球帝",
+     "Yahoo Australia"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261231-0845-27a444.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "ABP Live English",
+   "title": "Nathan Smiths Mysterious Exchange With Devon Conway Goes Viral: WATCH",
+   "published": "Thu, 31 Dec 2026 02:09:53 GMT",
+   "snippet": "Nathan Smiths Mysterious Exchange With Devon Conway Goes Viral: WATCH ABP Live English"
+  },
+  {
+   "source": "Yahoo News Australia",
+   "title": "New Zealand officials reveal truth behind MCG footage after cricket storm erupts",
+   "published": "Thu, 31 Dec 2026 02:08:00 GMT",
+   "snippet": "New Zealand officials reveal truth behind MCG footage after cricket storm erupts Yahoo News Australia"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Nathan Smith secretly hands something to Devon Conway, who pockets it after MCG Test; viral video leaves",
+   "published": "Thu, 31 Dec 2026 01:37:00 GMT",
+   "snippet": "Nathan Smith secretly hands something to Devon Conway, who pockets it after MCG Test; viral video leaves The Times of India"
+  },
+  {
+   "source": "Newcastle Herald",
+   "title": "'Low five': Kiwis play down viral interaction at MCG",
+   "published": "Thu, 31 Dec 2026 01:15:13 GMT",
+   "snippet": "'Low five': Kiwis play down viral interaction at MCG Newcastle Herald"
+  },
+  {
+   "source": "The Australian",
+   "title": "Nothing to see here: Kiwis brush off suspect on-field act",
+   "published": "Wed, 30 Dec 2026 23:07:02 GMT",
+   "snippet": "Nothing to see here: Kiwis brush off suspect on-field act The Australian"
+  },
+  {
+   "source": "7NEWS",
+   "title": "New Zealand respond after ‘strange’ act between Test stars Nathan Smith and Devon Conway goes viral",
+   "published": "Wed, 30 Dec 2026 23:04:00 GMT",
+   "snippet": "New Zealand respond after ‘strange’ act between Test stars Nathan Smith and Devon Conway goes viral 7NEWS"
+  },
+  {
+   "source": "懂球帝",
+   "title": "Nathan Smith handover clip hits 500,000 views as cricketers call it 'suspect'",
+   "published": "Wed, 30 Dec 2026 21:17:00 GMT",
+   "snippet": "Nathan Smith handover clip hits 500,000 views as cricketers call it 'suspect' 懂球帝"
+  },
+  {
+   "source": "News.com.au",
+   "title": "Clip of ‘suspect’ Kiwi act sparks storm",
+   "published": "Wed, 30 Dec 2026 20:28:16 GMT",
+   "snippet": "Clip of ‘suspect’ Kiwi act sparks storm News.com.au"
+  },
+  {
+   "source": "Yahoo Australia on MSN",
+   "title": "New Zealand officials reveal truth behind MCG incident as cricket storm erupts over footage",
+   "published": "Wed, 30 Dec 2026 18:08:12 GMT",
+   "snippet": "The images led to suggestions from viewers that something sinister had taken place. More here.",
+   "url": "https://www.msn.com/en-au/sport/cricket/new-zealand-officials-reveal-truth-behind-mcg-incident-as-cricket-storm-erupts-over-footage/ar-AA2kEcwQ"
+  },
+  {
+   "source": "NDTV Sports",
+   "title": "Nathan Smith Secretly Handed Something To Devon Conway? Viral Video Leaves Fans Guessing",
+   "published": "Wed, 30 Dec 2026 16:49:34 GMT",
+   "snippet": "Nathan Smith Secretly Handed Something To Devon Conway? Viral Video Leaves Fans Guessing NDTV Sports"
+  },
+  {
+   "source": "7NEWS Australia on MSN",
+   "title": "New Zealand respond after ‘strange’ act between Test stars Nathan Smith and Devon Conway goes viral",
+   "published": "Wed, 30 Dec 2026 16:11:24 GMT",
+   "snippet": "A clip of New Zealand Test stars Nathan Smith and Devon Conway — seemingly passing something to each other as they leave the field on Day 5 of the MCG Test — has gone viral and sparked an internet ...",
+   "url": "https://www.msn.com/en-au/sport/cricket/new-zealand-respond-after-strange-act-between-test-stars-nathan-smith-and-devon-conway-goes-viral/ar-AA2kDlmQ"
+  },
+  {
+   "source": "Nacionale",
+   "title": "What did Nathan Smith hand Devon Conway at the MCG? No one knows, and no official has alleged wrongdoing",
+   "published": "Wed, 30 Dec 2026 15:43:59 GMT",
+   "snippet": "What did Nathan Smith hand Devon Conway at the MCG? No one knows, and no official has alleged wrongdoing Nacionale"
+  },
+  {
+   "source": "news.com.au",
+   "title": "New Zealand team responds after viral footage of ‘suspect’ act sparks cricket storm",
+   "published": "Wed, 30 Dec 2026 15:05:00 GMT",
+   "snippet": "Footage of an item appearing to be passed to batsman Devon Conway has the cricket world in a spin with commentators asking the same question.",
+   "url": "https://www.news.com.au/sport/cricket/viral-footage-of-suspect-new-zealand-act-sparks-cricket-storm/news-story/7cddd266320a6eda76862da38c42b765"
+  },
+  {
+   "source": "News18 on MSN",
+   "title": "Nathan Smith's Mysterious Exchange With Devon Conway Caught On Camera, Video Goes Viral",
+   "published": "Wed, 30 Dec 2026 14:56:00 GMT",
+   "snippet": "Star New Zealand pacer Nathan Smith’s curious exchange with teammate Devon Conway was caught on camera on Wednesday, with netizens questioning what the duo exchanged, a month after the Sandpapergate ...",
+   "url": "https://www.msn.com/en-in/news/other/nathan-smiths-mysterious-exchange-with-devon-conway-caught-on-camera-video-goes-viral/ar-AA2kCAIb"
+  },
+  {
+   "source": "NDTV Profit",
+   "title": "What Did Nathan Smith Hand Devon Conway? MCG Video Sparks Sandpaper Talk",
+   "published": "Wed, 30 Dec 2026 14:41:56 GMT",
+   "snippet": "What Did Nathan Smith Hand Devon Conway? MCG Video Sparks Sandpaper Talk NDTV Profit"
+  },
+  {
+   "source": "Free Press Journal",
+   "title": "What Is That?: Netizens Left Baffled After Spotting Nathan Smith Pass Mysterious Object To Devon Conway",
+   "published": "Wed, 30 Dec 2026 10:41:39 GMT",
+   "snippet": "What Is That?: Netizens Left Baffled After Spotting Nathan Smith Pass Mysterious Object To Devon Conway Free Press Journal"
+  },
+  {
+   "source": "NDTV Sports on MSN",
+   "title": "Nathan Smith Secretly Handed Something To Devon Conway? Viral Video Leaves Fans Guessing",
+   "published": "Wed, 30 Dec 2026 09:38:00 GMT",
+   "snippet": "The incident took place at the end of Australia's second innings during the Blackcaps' third Test against Australia at the Melbourne Cricket Ground (MCG).",
+   "url": "https://www.msn.com/en-in/news/other/nathan-smith-secretly-handed-something-to-devon-conway-viral-video-leaves-fans-guessing/ar-AA2kD8Rg"
+  },
+  {
+   "source": "Outlook India",
+   "title": "'Sandpaper 2.0?' Nathan Smith-Devon Conway Viral Video Sparks Ball-Tampering Speculation | WATCH",
+   "published": "Wed, 30 Dec 2026 09:14:00 GMT",
+   "snippet": "Read the article to know why a viral Nathan Smith-Devon Conway video from the MCG Test has sparked Sandpapergate comparisons and left cricket fans guessing ...",
+   "url": "https://www.outlookindia.com/sports/cricket/nathan-smith-devon-conway-viral-video-sandpapergate-australia-vs-new-zealand-video",
+   "article": "Nathan Smith and Devon Conway's brief exchange at the MCG sparks social media speculation\nA viral clip leaves fans wondering what Smith handed to Conway\nThe incident draws comparisons with Australia's infamous Sandpapergate scandal, without any evidence of wrongdoing\nA brief interaction between New Zealand teammates Nathan Smith and Devon Conway has become an unexpected talking point after the third Test against Australia at the Melbourne Cricket Ground. A video circulating on social media appears to show Smith handing Conway an unidentified object as the players walk off the field, with the latter seemingly putting it into his pocket.\nThe moment has prompted some fans to draw comparisons with the infamous Sandpapergate scandal, although there is no evidence of any wrongdoing.\nNathan Smith-Devon Conway Exchange Sparks Sandpaper Speculation\nSharing the clip, one fan wrote, \"Nathan Smith allegedly handing something to Devon Conway secretly while going off the field after Bowl Out Australia in the Boxing Day Test. Is it another Sandpapergate Scandal?\"\nThe footage does not clearly reveal what was exchanged, and the brief interaction is not enough to establish that anything untoward happened. Nevertheless, it has sparked curiosity among cricket followers, with several users asking for clarification.\nThe timing has added to the chatter, with the 2018 ball-tampering controversy back in the headlines following fresh claims by former Australian opener Usman Khawaja about how widesprea"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Video shows Nathan Smith handing an object to Devon Conway",
+   "outlets": [
+    "The Times of India",
+    "Outlook India"
+   ]
+  },
+  {
+   "fact": "Clip has over 500,000 views",
+   "outlets": [
+    "懂球帝",
+    "Yahoo Australia"
+   ]
+  }
+ ],
+ "created": "2026-12-31T08:45:55.638566+05:30"
+}
