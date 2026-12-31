@@ -1,0 +1,176 @@
+{
+ "id": "20261231-1816-d46a23",
+ "title": "CM Vijay writes to Jaishankar seeking early release of 26 Tamil Nadu fishermen arrested by Sri Lankan Navy",
+ "category": "Tamil Nadu",
+ "score": 105,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 2.3h old",
+  "Google News tn_hindu: 1+ outlets, 0.1h old",
+  "Google News tn_hindu: 1+ outlets, 2.3h old",
+  "human/drama +10"
+ ],
+ "caption": "26 Tamil Nadu fishermen stuck in Sri Lanka – CM steps in! 🚤\nChief Minister C. Joseph Vijay has written to External Affairs Minister S. Jaishankar, asking the centre to use diplomatic channels for the early release of the 26 fishermen captured by the Sri Lankan Navy.\nThe fishermen’s families hope the move will bring them home quickly, highlighting the ongoing maritime disputes that affect coastal livelihoods across Tamil Nadu.\nWill they be freed soon? Reply YES or NO 👇\nSources: The Hindu, Hindustan Times\n#trendwala #TamilNadu #Fishermen #Diplomacy #SriLanka #Jaishankar #CMVijay #CoastalIndia #News",
+ "image": "docs/cards/20261231-1816-d46a23.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "31 Dec 2026",
+  "sticker_label": "Fishermen detained",
+  "sticker_value": "26",
+  "headline": "CM Vijay asks Jaishankar to free [26] fishermen",
+  "context": "Vijay wrote to External Affairs Minister S. Jaishankar seeking diplomatic intervention to release 26 Tamil Nadu fishermen held by the Sri Lankan Navy.",
+  "take": "A swift diplomatic push could bring the men home soon.",
+  "sources": "The Hindu, Hindustan Times, ETV Bharat",
+  "caption": "26 Tamil Nadu fishermen stuck in Sri Lanka – CM steps in! 🚤\nChief Minister C. Joseph Vijay has written to External Affairs Minister S. Jaishankar, asking the centre to use diplomatic channels for the early release of the 26 fishermen captured by the Sri Lankan Navy.\nThe fishermen’s families hope the move will bring them home quickly, highlighting the ongoing maritime disputes that affect coastal livelihoods across Tamil Nadu.\nWill they be freed soon? Reply YES or NO 👇\nSources: The Hindu, Hindustan Times\n#trendwala #TamilNadu #Fishermen #Diplomacy #SriLanka #Jaishankar #CMVijay #CoastalIndia #News",
+  "image_prompt": "A dusk harbor scene with fishing boats moored, a distant silhouette of a coast guard vessel, and a close‑up of a handwritten letter on a wooden desk; the letter is addressed to External Affairs Minister S. Jaishankar, the background shows faint lights of a coastal town, shot with shallow depth of field, natural light, 35mm style.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – Chief Minister C Joseph Vijay has sent a letter to External Affairs Minister S Jaishankar, urging the centre to secure the early release of twenty‑six Tamil Nadu fishermen held by the Sri Lankan Navy. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "C. Joseph Vijay",
+   "point": "asked External Affairs Minister S. Jaishankar to secure early release of 26 Tamil Nadu fishermen detained by Sri Lanka"
+  },
+  "facts_checked": [
+   {
+    "fact": "CM Vijay wrote to Jaishankar",
+    "outlets": [
+     "The Hindu",
+     "Hindustan Times"
+    ]
+   },
+   {
+    "fact": "26 fishermen detained",
+    "outlets": [
+     "The Hindu",
+     "Hindustan Times"
+    ]
+   },
+   {
+    "fact": "Detention by Sri Lankan Navy",
+    "outlets": [
+     "The Hindu",
+     "Hindustan Times"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261231-1816-d46a23.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "DT Next",
+   "title": "CM Vijay writes to EAM Jaishankar, seeks immediate release of 68 TN fishermen from Sri Lankan custody",
+   "published": "Thu, 31 Dec 2026 12:39:41 GMT",
+   "snippet": "CM Vijay writes to EAM Jaishankar, seeks immediate release of 68 TN fishermen from Sri Lankan custody DT Next"
+  },
+  {
+   "source": "ETV Bharat",
+   "title": "Tamil Nadu: CM Vijay Urges Jaishankar To Secure Release Of 26 Fishers Arrested By Sri Lankan Navy",
+   "published": "Thu, 31 Dec 2026 12:34:29 GMT",
+   "snippet": "Tamil Nadu: CM Vijay Urges Jaishankar To Secure Release Of 26 Fishers Arrested By Sri Lankan Navy ETV Bharat"
+  },
+  {
+   "source": "Free Press Journal",
+   "title": "Tamil Nadu: CM Vijay Writes To EAM S Jaishankar; Seeks Immediate Release Of 68 Fishermen From Sri Lankan",
+   "published": "Thu, 31 Dec 2026 12:19:39 GMT",
+   "snippet": "Tamil Nadu: CM Vijay Writes To EAM S Jaishankar; Seeks Immediate Release Of 68 Fishermen From Sri Lankan Free Press Journal"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "Vijay Urges Centre to Ensure Release of TN Fishermen Held in Sri Lanka",
+   "published": "Thu, 31 Dec 2026 11:17:07 GMT",
+   "snippet": "Vijay Urges Centre to Ensure Release of TN Fishermen Held in Sri Lanka Deccan Chronicle"
+  },
+  {
+   "source": "The Hindu",
+   "title": "CM Vijay writes to Jaishankar seeking early release of 26 Tamil Nadu fishermen arrested by Sri Lankan Navy",
+   "published": "Thu, 31 Dec 2026 10:26:24 GMT",
+   "snippet": "CM Vijay writes to Jaishankar seeking early release of 26 Tamil Nadu fishermen arrested by Sri Lankan Navy The Hindu"
+  },
+  {
+   "source": "Lokmat Times",
+   "title": "Tamil Nadu CM Vijay Urges EAM Jaishankar to Secure Release of 68 Detained Fishermen",
+   "published": "Thu, 31 Dec 2026 04:11:00 GMT",
+   "snippet": "Tamil Nadu CM Vijay Urges EAM Jaishankar to Secure Release of 68 Detained Fishermen - Chennai, Dec 31: Tamil Nadu Chief Minister C. Joseph Vijay on Thursday urged Union External Affairs Minister S.",
+   "url": "https://www.lokmattimes.com/national/tamil-nadu-cm-vijay-urges-eam-jaishankar-to-secure-release-of-68-detained-fishermen-a001-w02/",
+   "article": "Tamil Nadu CM Vijay Urges EAM Jaishankar to Secure Release of 68 Detained Fishermen\nBy IANS | Updated: December 31, 2026 17:41 IST2026-12-31T17:31:44+5:302026-12-31T17:41:03+5:30\nChennai, Dec 31: Tamil Nadu Chief Minister C. Joseph Vijay on Thursday urged Union External Affairs Minister S. Jaishankar ...\nChennai, Dec 31: Tamil Nadu Chief Minister C. Joseph Vijay on Thursday urged Union External Affairs Minister S. Jaishankar to intervene diplomatically and secure the immediate release of 68 Tamil Nadu fishermen currently in Sri Lankan custody, including 26 fishermen apprehended by the Sri Lankan Navy in two separate incidents a day prior.\nIn a letter to External Affairs Minister Jaishankar, the Chief Minister expressed deep concern over the increasing frequency of arrests of Indian fishermen and the seizure of their fishing vessels by Sri Lankan Naval authorities.\nAccording to a statement issued by the Tamil Nadu government, 10 Indian fishermen were apprehended by the Sri Lankan Navy during the early hours of December 30 while fishing aboard a mechanised boat bearing registration number IND-PY-PK-MM-1337.\nOf the ten fishermen, nine belonged to Nagapattinam district, while one hailed from Thoothukudi district.\nIn another incident later on the evening of December 30, the Sri Lankan Navy apprehended 16 Indian fishermen and seized two mechanised fishing boats bearing registration numbers IND-TN-10-MM-2616 and IND-TN-10-MM-135.\nAmong those arrested in the second incident, 14 were "
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "CM Vijay writes to S Jaishankar seeking release of 26 fishermen held by Sri Lanka",
+   "published": "Thu, 31 Dec 2026 03:47:19 GMT",
+   "snippet": "Tamil Nadu Chief Minister Vijay sought External Affairs Minister S Jaishankar's intervention to secure the release of 26 fishermen detained by the Sri Lankan Navy, flagging that 68 fishermen from the ...",
+   "url": "https://www.msn.com/en-in/news/other/cm-vijay-writes-to-s-jaishankar-seeking-release-of-26-fishermen-held-by-sri-lanka/ar-AA2kFE9Y"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Ensure early release of TN fishermen from Lanka, CM Vijay urges Centre",
+   "published": "Thu, 31 Dec 2026 02:46:00 GMT",
+   "snippet": "Chennai, Chief Minister C Joseph Vijay on Thursday urged the Centre to utilise its diplomatic channel and secure the early release of 26 Tamil Nadu fishermen and three mechanised boats apprehended by ...",
+   "url": "https://www.hindustantimes.com/india-news/ensure-early-release-of-tn-fishermen-from-lanka-cm-vijay-urges-centre-101798714017724.html",
+   "article": "Ensure early release of TN fishermen from Lanka, CM Vijay urges Centre\nEnsure early release of TN fishermen from Lanka, CM Vijay urges Centre\nChennai, Chief Minister C Joseph Vijay on Thursday urged the Centre to utilise its diplomatic channel and secure the early release of 26 Tamil Nadu fishermen and three mechanised boats apprehended by the Sri Lankan Navy.\nSeeking the personal intervention of External Affairs Minister S Jaishankar in this matter, the chief minister said the Union government should address the issue with the Sri Lankan government through appropriate diplomatic channels to secure the early release and safe repatriation of all the apprehended fishermen, along with their fishing boats.\nFurther, he said it was encouraging to note that India is making arrangements to convene both fishermen-level talks and Joint Working Group meetings between India and Sri Lanka in January 2027.\n\"Therefore, I believe that the deliberations in these meetings will pave the way for mutually acceptable measures to prevent such incidents and ensure the safety and livelihood security of fishermen on both sides,\" Vijay said in a letter addressed to Jaishankar.\nHe said 10 Indian fishermen, along with a mechanised fishing boat, owned by a fisherman from Nagapattinam district, were apprehended by the Lankan Navy early on December 30. Also, another 16 Indian fishermen, along with two mechanised fishing boats, were apprehended by them on the same day, taking the total to 26 men and three me"
+  },
+  {
+   "source": "Daijiworld",
+   "title": "Vijay seeks Centre's intervention to secure release of 26 Tamil Nadu fishermen",
+   "published": "Wed, 30 Dec 2026 19:40:00 GMT",
+   "snippet": "Tamil Nadu Chief Minister C Joseph Vijay on Thursday urged the Centre to use diplomatic channels to secure the early release and safe return of 26 fishermen from the state and their three mechanised ...",
+   "url": "https://www.daijiworld.com/news/newsDisplay?newsID=1340445",
+   "article": "Daijiworld Media Network - Chennai\nChennai, Dec 31: Tamil Nadu Chief Minister C Joseph Vijay on Thursday urged the Centre to use diplomatic channels to secure the early release and safe return of 26 fishermen from the state and their three mechanised fishing boats apprehended by the Sri Lankan Navy.\nIn a letter to External Affairs Minister S Jaishankar, Vijay sought his personal intervention and urged the Union government to take up the matter with Sri Lanka through appropriate diplomatic channels.\nVijay said it was encouraging that India was making arrangements to hold fishermen-level talks and meetings of the India-Sri Lanka Joint Working Group in January 2027.\nHe expressed hope that the discussions would lead to mutually acceptable measures to prevent such incidents and ensure the safety and livelihood security of fishermen on both sides.\nAccording to Vijay, the Sri Lankan Navy apprehended 10 Indian fishermen and seized a mechanised fishing boat owned by a fisherman from Nagapattinam district early on December 30. Nine of the fishermen belonged to Nagapattinam district, while one was from Tuticorin district.\nIn a separate incident on the same day, the Sri Lankan Navy apprehended 16 fishermen and seized two mechanised boats. Of them, 14 were from Ramanathapuram district, one from Sivaganga and another from Virudhunagar district.\nThe fishermen were allegedly apprehended for crossing the International Maritime Boundary Line while fishing.\n“The increasing frequency of such inc"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "Ensure early release of TN fishermen from Lanka, CM Vijay urges Centre",
+   "published": "Wed, 30 Dec 2026 19:17:00 GMT",
+   "snippet": "Chennai, Dec 31 (PTI) Chief Minister C Joseph Vijay on Thursday urged the Centre to utilise its diplomatic channel and secure the early release of 26 Tamil Nadu fishermen and three mechanised boats ap ...",
+   "url": "https://www.msn.com/en-in/news/other/ensure-early-release-of-tn-fishermen-from-lanka-cm-vijay-urges-centre/ar-AA2kFXwK"
+  },
+  {
+   "source": "Hiru News",
+   "title": "Vijay seeks India’s intervention to secure release of 68 Tamil Nadu fishermen held in Sri Lanka",
+   "published": "Wed, 30 Dec 2026 16:00:00 GMT",
+   "snippet": "Vijay seeks India’s intervention to secure release of 68 Tamil Nadu fishermen held in Sri Lanka. Most visited website in Sri Lanka.",
+   "url": "https://www.hirunews.lk/goldfmnews/510634/vijay-seeks-indias-intervention-to-secure-release-of-68-tamil-nadu-fishermen-held-in-sri-lanka"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "CM Vijay wrote to Jaishankar",
+   "outlets": [
+    "The Hindu",
+    "Hindustan Times"
+   ]
+  },
+  {
+   "fact": "26 fishermen detained",
+   "outlets": [
+    "The Hindu",
+    "Hindustan Times"
+   ]
+  },
+  {
+   "fact": "Detention by Sri Lankan Navy",
+   "outlets": [
+    "The Hindu",
+    "Hindustan Times"
+   ]
+  }
+ ],
+ "created": "2026-12-31T18:16:20.313321+05:30"
+}
