@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:24:04.739363+05:30",
+ "updated": "2026-12-31T23:08:24.400009+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Politics (1 posts)",
@@ -13,9 +13,9 @@
  "category_weight": {
   "Cinema": 1.3,
   "Sports": 1.3,
-  "World": 1.15,
-  "Tamil Nadu": 0.91,
-  "Other": 0.8,
+  "World": 1.14,
+  "Tamil Nadu": 0.92,
+  "Other": 0.81,
   "Business": 0.8
  },
  "best_hours_ist": [
@@ -28,7 +28,7 @@
    "name": "Reel",
    "posts": 54,
    "avg_reach": 65,
-   "avg_value": 65,
+   "avg_value": 66,
    "shares": 0,
    "saves": 2
   },
@@ -69,7 +69,7 @@
   {
    "name": "standard",
    "posts": 24,
-   "avg_reach": 65,
+   "avg_reach": 66,
    "avg_value": 66,
    "shares": 0,
    "saves": 2
@@ -95,8 +95,8 @@
   {
    "name": "Cinema",
    "posts": 4,
-   "avg_reach": 93,
-   "avg_value": 94,
+   "avg_reach": 94,
+   "avg_value": 95,
    "shares": 0,
    "saves": 1
   },
@@ -119,16 +119,16 @@
   {
    "name": "Tamil Nadu",
    "posts": 24,
-   "avg_reach": 53,
-   "avg_value": 53,
+   "avg_reach": 54,
+   "avg_value": 54,
    "shares": 0,
    "saves": 1
   },
   {
    "name": "Other",
    "posts": 16,
-   "avg_reach": 47,
-   "avg_value": 47,
+   "avg_reach": 48,
+   "avg_value": 48,
    "shares": 0,
    "saves": 0
   },
@@ -144,17 +144,17 @@
  "hours": [
   {
    "name": "06-09",
-   "posts": 12,
-   "avg_reach": 92,
-   "avg_value": 92,
+   "posts": 11,
+   "avg_reach": 90,
+   "avg_value": 90,
    "shares": 0,
    "saves": 1
   },
   {
    "name": "21-24",
-   "posts": 7,
-   "avg_reach": 66,
-   "avg_value": 66,
+   "posts": 8,
+   "avg_reach": 70,
+   "avg_value": 70,
    "shares": 0,
    "saves": 0
   },
@@ -169,24 +169,24 @@
   {
    "name": "09-12",
    "posts": 11,
-   "avg_reach": 53,
+   "avg_reach": 54,
    "avg_value": 54,
    "shares": 0,
    "saves": 1
   },
   {
-   "name": "12-15",
-   "posts": 10,
+   "name": "18-21",
+   "posts": 16,
    "avg_reach": 44,
    "avg_value": 44,
    "shares": 0,
    "saves": 0
   },
   {
-   "name": "18-21",
-   "posts": 16,
-   "avg_reach": 42,
-   "avg_value": 42,
+   "name": "12-15",
+   "posts": 10,
+   "avg_reach": 44,
+   "avg_value": 44,
    "shares": 0,
    "saves": 0
   }
@@ -207,23 +207,23 @@
   "Breaking posts get 1.3x the response of others."
  ],
  "competitor_lessons": [
-  "Publish reels during the competitors’ top engagement windows (12‑15 IST and 18‑21 IST) and limit to 3‑4 high‑quality posts daily to boost reach.",
-  "Keep captions around 150‑200 characters, include 1‑2 emojis and 2 relevant hashtags to match high‑engagement rivals while staying concise for reel viewers.",
-  "Add 1‑2 carousel posts daily to summarize headlines; this boosts saves and comments like rivals, while reels stay for breaking news.",
-  "Post Tamil Nadu breaking news within the first hour, then add sports and cinema updates; reserve a weekly tech/viral roundup to broaden appeal."
+  "Post reels between 03:00‑06:00 IST, the early‑morning window where mokkaengineer_ sees peak engagement, to capture users before they scroll.",
+  "Add 2‑3 emojis and keep captions under 150 characters, mirroring mokkaengineer_'s style, while using 2‑3 targeted hashtags to boost discoverability.",
+  "Introduce carousel posts for multi‑slide deep‑dive stories on cinema, politics or tech, as itssarathhere does, to lift average engagement per post.",
+  "Increase posting frequency to 8‑10 pieces daily, focusing on the 12‑15 IST and 18‑21 IST peaks identified by competitors, to expand reach beyond current 60‑post week."
  ],
- "caption_style": "Use punchy, 150‑character captions with a hook, one emoji, and two niche hashtags placed at the end.",
+ "caption_style": "Use a punchy Tamil‑English hook, sprinkle emojis, deliver a quick fact or news bite, and end with a clear call‑to‑action, all within 150 characters.",
  "post_review_changes": [
-  "Post carousel at 12‑15 IST and add 150‑char caption with 1 emoji, 2 hashtags",
-  "Post at 12-15 IST with concise caption, emojis, hashtags.",
-  "Post during 12‑15 IST, add emojis & 2 hashtags, keep caption 150‑200 chars.",
-  "Post during 12-15 IST to match top engagement windows.",
-  "Post during 12‑15 IST with emojis & 2 hashtags to boost engagement.",
-  "Post reel at 12-15 IST with a catchy hook, 1-2 emojis, and 2 hashtags to boost reach."
+  "Post between 03:00‑06:00 IST with emojis and 2‑3 hashtags",
+  "Add 2‑3 emojis and 2‑3 hashtags, keep caption <150 chars for next Reel",
+  "Post the reel at 03:00‑06:00 IST and add 2‑3 emojis with hashtags",
+  "Schedule reels for 04:30‑05:30 IST, add 2‑3 emojis and 2 hashtags in a <150‑char caption",
+  "Post similar reels at 03‑06 IST to capture early‑morning peak",
+  "Schedule reels at 5 AM and add 2‑3 emojis plus 2 hashtags"
  ],
  "next_steps": [
-  "Post 2 extra Politics Reels between 6-9 AM: that window and topic gave the highest reach this week, boosting early engagement.",
-  "Add a 1‑minute carousel summarizing the top 3 headlines of the day after each Reel: this increases saves and encourages comments.",
-  "Publish a breaking‑news Reel within the first hour of the event and tag local Chennai accounts: this aligns with competitor strategy and boosts discovery."
+  "Post a 15‑sec political Reel between 06:00‑08:00 IST with 2 emojis, 2 hashtags, caption <150 chars: that window and style boosted reach last week.",
+  "Create a 4‑slide carousel on Tamil cinema records, add 3 emojis, 3 hashtags, caption <150: competitor data shows carousels lift engagement.",
+  "Drop a Reel at 12:30‑13:30 IST on a breaking news headline, keep caption <150, use 2 emojis, 2 hashtags: early‑midday peak drives 1.3× response."
  ]
 }
