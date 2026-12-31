@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-31T18:24:14.252759+05:30",
+ "updated": "2026-12-31T21:24:04.739363+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Politics (1 posts)",
   "Cinema (4 posts)",
   "Sports (5 posts)",
-  "World (7 posts)",
-  "Tamil Nadu (25 posts)",
-  "Other (14 posts)",
+  "World (6 posts)",
+  "Tamil Nadu (24 posts)",
+  "Other (16 posts)",
   "Business (4 posts)"
  ],
  "category_weight": {
   "Cinema": 1.3,
   "Sports": 1.3,
-  "World": 1.0,
-  "Tamil Nadu": 0.93,
-  "Other": 0.83,
+  "World": 1.15,
+  "Tamil Nadu": 0.91,
+  "Other": 0.8,
   "Business": 0.8
  },
  "best_hours_ist": [
@@ -26,15 +26,15 @@
  "formats": [
   {
    "name": "Reel",
-   "posts": 55,
-   "avg_reach": 64,
-   "avg_value": 64,
+   "posts": 54,
+   "avg_reach": 65,
+   "avg_value": 65,
    "shares": 0,
-   "saves": 1
+   "saves": 2
   },
   {
    "name": "Carousel",
-   "posts": 3,
+   "posts": 4,
    "avg_reach": 0,
    "avg_value": 0,
    "shares": 0,
@@ -52,9 +52,9 @@
  "templates": [
   {
    "name": "poster",
-   "posts": 2,
-   "avg_reach": 114,
-   "avg_value": 114,
+   "posts": 1,
+   "avg_reach": 125,
+   "avg_value": 125,
    "shares": 0,
    "saves": 0
   },
@@ -68,11 +68,11 @@
   },
   {
    "name": "standard",
-   "posts": 25,
-   "avg_reach": 63,
-   "avg_value": 63,
+   "posts": 24,
+   "avg_reach": 65,
+   "avg_value": 66,
    "shares": 0,
-   "saves": 1
+   "saves": 2
   },
   {
    "name": "statement",
@@ -95,40 +95,40 @@
   {
    "name": "Cinema",
    "posts": 4,
-   "avg_reach": 92,
-   "avg_value": 93,
+   "avg_reach": 93,
+   "avg_value": 94,
    "shares": 0,
    "saves": 1
   },
   {
    "name": "Sports",
    "posts": 5,
-   "avg_reach": 81,
-   "avg_value": 81,
+   "avg_reach": 82,
+   "avg_value": 82,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "World",
-   "posts": 7,
-   "avg_reach": 59,
-   "avg_value": 59,
+   "posts": 6,
+   "avg_reach": 67,
+   "avg_value": 67,
    "shares": 0,
    "saves": 0
   },
   {
    "name": "Tamil Nadu",
-   "posts": 25,
-   "avg_reach": 55,
-   "avg_value": 55,
+   "posts": 24,
+   "avg_reach": 53,
+   "avg_value": 53,
    "shares": 0,
-   "saves": 0
+   "saves": 1
   },
   {
    "name": "Other",
-   "posts": 14,
-   "avg_reach": 49,
-   "avg_value": 49,
+   "posts": 16,
+   "avg_reach": 47,
+   "avg_value": 47,
    "shares": 0,
    "saves": 0
   },
@@ -145,7 +145,7 @@
   {
    "name": "06-09",
    "posts": 12,
-   "avg_reach": 91,
+   "avg_reach": 92,
    "avg_value": 92,
    "shares": 0,
    "saves": 1
@@ -170,23 +170,23 @@
    "name": "09-12",
    "posts": 11,
    "avg_reach": 53,
-   "avg_value": 53,
+   "avg_value": 54,
    "shares": 0,
-   "saves": 0
-  },
-  {
-   "name": "18-21",
-   "posts": 16,
-   "avg_reach": 45,
-   "avg_value": 45,
-   "shares": 0,
-   "saves": 0
+   "saves": 1
   },
   {
    "name": "12-15",
    "posts": 10,
    "avg_reach": 44,
    "avg_value": 44,
+   "shares": 0,
+   "saves": 0
+  },
+  {
+   "name": "18-21",
+   "posts": 16,
+   "avg_reach": 42,
+   "avg_value": 42,
    "shares": 0,
    "saves": 0
   }
