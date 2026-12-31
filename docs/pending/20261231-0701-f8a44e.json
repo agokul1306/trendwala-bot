@@ -1,0 +1,220 @@
+{
+ "id": "20261231-0701-f8a44e",
+ "title": "Tamil Nadu announces Rs 1,000 Pongal cash gift for 2.26 crore rice ration cardholders",
+ "category": "Tamil Nadu",
+ "score": 92,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 10.9h old",
+  "Google News tamil_nadu: 1+ outlets, 6.3h old",
+  "Google News tn_hindu: 1+ outlets, 6.3h old",
+  "Google News chennai_tamil: 1+ outlets, 9.5h old",
+  "human/drama +10"
+ ],
+ "caption": "🎉 Tamil Nadu rolls out a ₹1,000 Pongal gift for over 2 crore families!\nThe state government announced a cash handout of ₹1,000 plus rice, sugar and sugarcane for every rice‑ration card holder, covering 2.26 crore families.\nIt’s a ₹2,598 crore package aimed at brightening the festival season for millions of households across the state.\nHow will this help your Pongal celebrations? Reply YES or NO 👇\nSources: The Hindu, Times of India, India Today\n#trendwala #TamilNadu #Pongal2027 #CashGift #RationCard #TNNews #Festival #GovtWelfare #India #Breaking",
+ "image": "docs/cards/20261231-0701-f8a44e.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "30 Dec 2026",
+  "sticker_label": "Pongal cash gift",
+  "sticker_value": "₹1,000",
+  "headline": "TN govt gives [₹1,000] cash to 2.26 cr families",
+  "context": "The gift also bundles 1 kg rice, 1 kg sugar and a sugarcane, totalling about ₹2,598 crore for over 2.26 crore households.",
+  "take": "A festive boost that puts cash in millions of Tamil homes.",
+  "sources": "The Hindu, Times of India, India Today",
+  "caption": "🎉 Tamil Nadu rolls out a ₹1,000 Pongal gift for over 2 crore families!\nThe state government announced a cash handout of ₹1,000 plus rice, sugar and sugarcane for every rice‑ration card holder, covering 2.26 crore families.\nIt’s a ₹2,598 crore package aimed at brightening the festival season for millions of households across the state.\nHow will this help your Pongal celebrations? Reply YES or NO 👇\nSources: The Hindu, Times of India, India Today\n#trendwala #TamilNadu #Pongal2027 #CashGift #RationCard #TNNews #Festival #GovtWelfare #India #Breaking",
+  "image_prompt": "A bustling PDS shop in Chennai during Pongal, shelves stocked with rice bags, sugar packets and sugarcane stalks; a distant silhouette of a government official handing a cash envelope to a shopper, natural daylight, shallow depth of field, subject centered in upper‑middle of frame.",
+  "focus_y": 0.42,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – Tamil Nadu’s government just announced a Pongal gift of one thousand rupees cash plus rice, sugar and a sugarcane for over two point two six crore families. The package totals about two thousand five hundred ninety‑eight crore rupees and will be handed out through PDS shops. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Tamil Nadu CM C. Joseph Vijay",
+   "point": "announced a Pongal gift of ₹1,000 cash plus rice, sugar and sugarcane for over 2.26 crore ration‑card families"
+  },
+  "facts_checked": [
+   {
+    "fact": "₹1,000 cash gift announced",
+    "outlets": [
+     "The Hindu",
+     "Times of India"
+    ]
+   },
+   {
+    "fact": "Over 2.26 crore rice ration card holders eligible",
+    "outlets": [
+     "ABP Live",
+     "The Hindu BusinessLine"
+    ]
+   },
+   {
+    "fact": "Package includes rice, sugar, sugarcane",
+    "outlets": [
+     "The Hindu BusinessLine",
+     "PTI"
+    ]
+   },
+   {
+    "fact": "Total allocation ₹2,598 crore",
+    "outlets": [
+     "The Hindu BusinessLine",
+     "India Today"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20261231-0701-f8a44e.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders",
+   "published": "Wed, 30 Dec 2026 19:11:06 GMT",
+   "snippet": "Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders The Hindu"
+  },
+  {
+   "source": "Mathrubhumi English",
+   "title": "TN CM Vijay announces Pongal gift hamper with Rs 1,000 cash",
+   "published": "Wed, 30 Dec 2026 15:31:42 GMT",
+   "snippet": "TN CM Vijay announces Pongal gift hamper with Rs 1,000 cash Mathrubhumi English"
+  },
+  {
+   "source": "ABP Live English",
+   "title": "Pongal 2027: Vijay Government Announces Rs 1,000 Cash, Rice, Sugarcane For 2.26 Crore Ration Card Holders",
+   "published": "Wed, 30 Dec 2026 14:58:51 GMT",
+   "snippet": "Pongal 2027: Vijay Government Announces Rs 1,000 Cash, Rice, Sugarcane For 2.26 Crore Ration Card Holders ABP Live English"
+  },
+  {
+   "source": "The Daily Jagran",
+   "title": "Tamil Nadu Pongal Gift 2027: Vijay Govt To Provide Rs 1,000 Cash, Rice And Sugar; Check Eligibility And How To Receive",
+   "published": "Wed, 30 Dec 2026 14:40:00 GMT",
+   "snippet": "Tamil Nadu Pongal Gift 2027: Vijay Govt To Provide Rs 1,000 Cash, Rice And Sugar; Check Eligibility And How To Receive The Daily Jagran"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Tamil Nadu announces Rs 1,000 Pongal cash gift for 2.26 crore rice ration cardholders",
+   "published": "Wed, 30 Dec 2026 14:38:31 GMT",
+   "snippet": "Tamil Nadu announces Rs 1,000 Pongal cash gift for 2.26 crore rice ration cardholders The New Indian Express"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Rs 1,000, 1 kg rice and sugar, sugarcane: Vijay announces Pongal gifts for Tamil Nadu rice ration card holders",
+   "published": "Wed, 30 Dec 2026 14:17:00 GMT",
+   "snippet": "Rs 1,000, 1 kg rice and sugar, sugarcane: Vijay announces Pongal gifts for Tamil Nadu rice ration card holders The Times of India"
+  },
+  {
+   "source": "India Today",
+   "title": "Rs 1,000, rice-sugar hamper: CM Vijay's Pongal gift for 2 crore TN families",
+   "published": "Wed, 30 Dec 2026 13:35:29 GMT",
+   "snippet": "Rs 1,000, rice-sugar hamper: CM Vijay's Pongal gift for 2 crore TN families India Today"
+  },
+  {
+   "source": "Erithazhal News",
+   "title": "Tamil Nadu government announces Rs 1,000 Pongal cash gift for 2.26 crore rice ration cardholders statewide.",
+   "published": "Wed, 30 Dec 2026 13:02:38 GMT",
+   "snippet": "Tamil Nadu government announces Rs 1,000 Pongal cash gift for 2.26 crore rice ration cardholders statewide. Erithazhal News"
+  },
+  {
+   "source": "News Today",
+   "title": "Tamil Nadu govt announces Rs 1,000 Pongal cash gift for families",
+   "published": "Wed, 30 Dec 2026 13:00:55 GMT",
+   "snippet": "Tamil Nadu govt announces Rs 1,000 Pongal cash gift for families News Today"
+  },
+  {
+   "source": "DT Next",
+   "title": "Tamil Nadu announces Rs 1,000 Pongal cash gift for 2.26 crore ration cardholders",
+   "published": "Wed, 30 Dec 2026 12:51:12 GMT",
+   "snippet": "Tamil Nadu announces Rs 1,000 Pongal cash gift for 2.26 crore ration cardholders DT Next"
+  },
+  {
+   "source": "Press Trust of India on MSN",
+   "title": "TN CM Vijay announces Pongal gift hamper with Rs 1,000 cash for over 2.26 cr beneficiaries",
+   "published": "Wed, 30 Dec 2026 12:42:12 GMT",
+   "snippet": "Chennai, Dec 30 (PTI) Tamil Nadu Chief Minister C Joseph Vijay on Wednesday announced a Pongal gift hamper of rice, sugar and sugarcane, along with Rs 1,000 in cash, for over 2 ...",
+   "url": "https://www.msn.com/en-in/news/other/tn-cm-vijay-announces-pongal-gift-hamper-with-rs-1000-cash-for-over-226-cr-beneficiaries/ar-AA2kBXlB"
+  },
+  {
+   "source": "thedailyjagran.com",
+   "title": "Tamil Nadu Pongal Gift 2027: Vijay Govt To Provide Rs 1,000 Cash, Rice And Sugar; Check Eligibility And How To Receive",
+   "published": "Wed, 30 Dec 2026 12:10:00 GMT",
+   "snippet": "Tamil Nadu CM C Joseph Vijay announced a Pongal 2027 gift of Rs 1,000 cash, rice, sugar, and sugarcane for over 2.26 crore eligible families.The Rs 2,597.90 crore package will be distributed through ...",
+   "url": "https://www.thedailyjagran.com/india/news/pongal-gift-in-ration-shop-2027-tamil-nadu-vijay-tvk-government-pongal-gift-eligibility-how-to-apply-details-10341925",
+   "article": "- CM announced Rs 1,000 cash, rice, sugar for Pongal 2027.\n- Over 2.26 crore families to benefit from the scheme.\n- Gift package distributed via PDS shops across Tamil Nadu.\nTamil Nadu Chief Minister C Joseph Vijay has announced a Pongal gift package of Rs 1,000 in cash, 1 kg of rice, 1 kg of sugar and a full-length sugarcane for eligible ration cardholders ahead of the harvest festival in January 2027.\nThe announcement will benefit more than 2.26 crore families across the state. The gift hamper will be distributed through Public Distribution System (PDS) shops, the Tamil Nadu government said.\nThe scheme will cover 2,26,57,912 families, including 2,26,38,164 rice ration cardholder families and 19,748 families living in Sri Lankan Tamil rehabilitation camps. The government has earmarked Rs 2,597.90 crore for the distribution of the Pongal gift package, including the cash assistance.\nWho Is Eligible For Tamil Nadu's Pongal Gift 2027?\nThe Pongal gift is meant for families holding rice-category ration cards in Tamil Nadu. Families living in Sri Lankan Tamil rehabilitation camps are also included in the scheme.\nThe eligibility details announced so far are:\n- Rice ration cardholder families in Tamil Nadu.\n- Families residing in Sri Lankan Tamil rehabilitation camps.\nThe scheme covers more than 2.26 crore families in total. Sugar-category ration cardholders and other card categories have not been listed among the eligible beneficiaries in the announcement.\nWhat Will The Pongal Gift "
+  },
+  {
+   "source": "News18",
+   "title": "Rs 1,000, Rice, Sugar And Sugarcane: CM Vijay Unveils Rs 2,598 Crore Pongal Gift For 2.26 Crore Tamil Nadu Families",
+   "published": "Wed, 30 Dec 2026 07:30:00 GMT",
+   "snippet": "In Tamil Nadu politics, the annual Pongal package is far more than a festive gesture; it is a closely watched barometer of governance and welfare continuity ...",
+   "url": "https://www.news18.com/india/rs-1000-rice-sugar-and-sugarcane-cm-vijay-unveils-rs-2598-crore-pongal-gift-for-2-26-crore-tamil-nadu-families-ws-lrt-10489893.html"
+  },
+  {
+   "source": "ABP News on MSN",
+   "title": "Pongal 2027: Vijay government announces Rs 1,000 cash, rice, sugarcane for 2.26 crore ration card holders",
+   "published": "Wed, 30 Dec 2026 06:58:51 GMT",
+   "snippet": "Tamil Nadu Chief Minister C. Joseph Vijay on Wednesday (December 30, 2026) announced a special Pongal gift package for the state's ration card holders and families living in Sri Lankan Tamil ...",
+   "url": "https://www.msn.com/en-in/news/other/pongal-2027-vijay-government-announces-rs-1000-cash-rice-sugarcane-for-226-crore-ration-card-holders/ar-AA2kCEf4"
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "Rs 1,000, rice-sugar hamper: CM Vijay's Pongal gift for 2 crore TN families",
+   "published": "Wed, 30 Dec 2026 05:35:29 GMT",
+   "snippet": "TN announces Rs 1,000 Pongal gift, special hamper with rice, sugar for over 2 crore ration cardholder families ...",
+   "url": "https://www.msn.com/en-in/news/other/rs-1000-rice-sugar-hamper-cm-vijays-pongal-gift-for-2-crore-tn-families/ar-AA2kCrf6"
+  },
+  {
+   "source": "The Hindu BusinessLine",
+   "title": "Tamil Nadu announces ₹1,000 Pongal gift for ration card holders",
+   "published": "Wed, 30 Dec 2026 00:11:00 GMT",
+   "snippet": "Tamil Nadu announces a Pongal Gift Package: ₹1,000 cash plus rice, sugar, and sugarcane for over 2.25 crore ration card holders.",
+   "url": "https://www.thehindubusinessline.com/news/tamil-nadu-announces-1000-pongal-gift-for-ration-card-holders/article71873263.ece",
+   "article": "The Tamil Nadu government has announced a special Pongal Gift Package for the more than 2.25 crore ration card holders in the state which will include a ₹1,000 cash payment.\nThe package will also include one kilogram of raw rice, one kilogram of sugar and one full-length sugarcane. The package will be distributed to 2,26,38,164 rice ration cardholder families in Tamil Nadu and 19,748 families residing in Sri Lankan Tamil rehabilitation camps.\nThe new TVK-led state government, elected to power in May 2026, has allocated ₹2,598 crore to implement the programme. The previous DMK regime had distributed a cash gift of ₹3,000 per eligible family alongside a hamper of rice, sugar, and sugarcane.\nPublished on December 30, 2026\nComments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.\nWe have migrated to a new commenting platform. If you are already a registered user of TheHindu Businessline and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle."
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.42
+ ],
+ "facts_checked": [
+  {
+   "fact": "₹1,000 cash gift announced",
+   "outlets": [
+    "The Hindu",
+    "Times of India"
+   ]
+  },
+  {
+   "fact": "Over 2.26 crore rice ration card holders eligible",
+   "outlets": [
+    "ABP Live",
+    "The Hindu BusinessLine"
+   ]
+  },
+  {
+   "fact": "Package includes rice, sugar, sugarcane",
+   "outlets": [
+    "The Hindu BusinessLine",
+    "PTI"
+   ]
+  },
+  {
+   "fact": "Total allocation ₹2,598 crore",
+   "outlets": [
+    "The Hindu BusinessLine",
+    "India Today"
+   ]
+  }
+ ],
+ "created": "2026-12-31T07:01:21.422184+05:30"
+}

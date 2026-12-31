@@ -1,19 +1,5 @@
 [
  {
-  "id": "20261223-2215-99a5fe",
-  "title": "Red, White and Blue – No room for Saffron. MAGA meltdown over Indian-American Heritage Month in July",
-  "query": "july blue maga saffron american heritage",
-  "category": "World",
-  "created": "2026-12-23T22:15:58.389681+05:30"
- },
- {
-  "id": "20261223-2345-17026a",
-  "title": "T.N. to challenge HC order on Christian reservation: Minister",
-  "query": "order minister christian challenge reservation",
-  "category": "Tamil Nadu",
-  "created": "2026-12-23T23:45:56.344156+05:30"
- },
- {
   "id": "20261224-1016-038b1e",
   "title": "Land acquisition delays hold up highway projects in Tamil Nadu; Chennai Port–Maduravoyal corridor pushed to 2029",
   "query": "acquisition delays corridor nadu port 2029",
@@ -558,5 +544,12 @@
   "query": "india women's national cricket team vs south africa women's national cricket team match scorecard",
   "category": "Sports",
   "created": "2026-12-30T21:31:08.489722+05:30"
+ },
+ {
+  "id": "20261231-0701-f8a44e",
+  "title": "Tamil Nadu announces Rs 1,000 Pongal cash gift for 2.26 crore rice ration cardholders",
+  "query": "rice pongal crore cardholders cash ration",
+  "category": "Tamil Nadu",
+  "created": "2026-12-31T07:01:21.422184+05:30"
  }
 ]
