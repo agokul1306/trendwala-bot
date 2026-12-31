@@ -10,7 +10,7 @@
   "Google News tn_districts: 1+ outlets, 1.1h old",
   "Google News tn_politics: 1+ outlets, 1.1h old"
  ],
- "caption": "Madurai prison riot leaves staff hurt – a warning sign for the state 🚨\n\nInmates at Madurai Central Prison clashed with guards on Dec 30, injuring three jail staff after a protest over hospital transfers. Police fired warning shots and the Rapid Action Force was called in.\n\nThe incident puts the TVK‑led government under pressure, exposing gaps in prison health care and crisis management that affect public safety across Tamil Nadu.\n\nWill authorities act fast? Reply YES or NO 👇\nSources: The Hindu, Times of India\n#trendwala #Madurai #PrisonRiots #TNPolitics #BreakingNews #IndiaNews #PublicSafety #Government #TamilNadu",
+ "caption": "Madurai prison riot leaves staff hurt – a warning sign for the state 🚨\n\nInmates at Madurai Central Prison clashed with guards on Dec 30, injuring three jail staff after a protest over hospital transfers. Police fired warning shots and the Rapid Action Force was called in.\n\nThe incident puts the TVK‑led government under pressure, raising concerns about prison health care and crisis management that affect public safety across Tamil Nadu.\n\nWill authorities act fast? Reply YES or NO 👇\nSources: The Hindu, Times of India\n#trendwala #Madurai #PrisonRiots #TNPolitics #BreakingNews #IndiaNews #PublicSafety #Government #TamilNadu",
  "image": "docs/cards/20261231-1046-5ae8c7.png",
  "card": {
   "category": "Tamil Nadu",
@@ -18,11 +18,11 @@
   "date": "30 Dec 2026",
   "sticker_label": "Staff injured",
   "sticker_value": "3",
-  "headline": "Madurai prison riots [expose] TVK government's failure",
+  "headline": "Madurai prison riots raise concerns over TVK govt",
   "context": "Three jail staff injured as inmates protested hospital transfers; police fired warning shots and the Rapid Action Force was deployed.",
   "take": "Riots highlight gaps in prison health care and admin oversight.",
   "sources": "The Hindu, Times of India",
-  "caption": "Madurai prison riot leaves staff hurt – a warning sign for the state 🚨\n\nInmates at Madurai Central Prison clashed with guards on Dec 30, injuring three jail staff after a protest over hospital transfers. Police fired warning shots and the Rapid Action Force was called in.\n\nThe incident puts the TVK‑led government under pressure, exposing gaps in prison health care and crisis management that affect public safety across Tamil Nadu.\n\nWill authorities act fast? Reply YES or NO 👇\nSources: The Hindu, Times of India\n#trendwala #Madurai #PrisonRiots #TNPolitics #BreakingNews #IndiaNews #PublicSafety #Government #TamilNadu",
+  "caption": "Madurai prison riot leaves staff hurt – a warning sign for the state 🚨\n\nInmates at Madurai Central Prison clashed with guards on Dec 30, injuring three jail staff after a protest over hospital transfers. Police fired warning shots and the Rapid Action Force was called in.\n\nThe incident puts the TVK‑led government under pressure, raising concerns about prison health care and crisis management that affect public safety across Tamil Nadu.\n\nWill authorities act fast? Reply YES or NO 👇\nSources: The Hindu, Times of India\n#trendwala #Madurai #PrisonRiots #TNPolitics #BreakingNews #IndiaNews #PublicSafety #Government #TamilNadu",
   "image_prompt": "A dimly lit view of Madurai Central Prison's outer wall at dusk, with police barricades and silhouettes of officers, scattered broken stones, floodlights casting long shadows, no faces visible, shot like a press photographer with shallow depth of field.",
   "focus_y": 0.5,
   "mood": "news",
@@ -58,13 +58,11 @@
  "reel": "docs/reels/20261231-1046-5ae8c7.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The headline states that the riots expose the TVK government's failure as a matter of fact, whereas the evidence shows this is an allegation made by politician Nainar Nagenthran."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "The Hindu",
