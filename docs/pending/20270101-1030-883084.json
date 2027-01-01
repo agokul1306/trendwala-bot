@@ -1,0 +1,199 @@
+{
+ "id": "20270101-1030-883084",
+ "title": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate",
+ "category": "World",
+ "score": 97,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 2.7h old",
+  "Google News world: 5+ outlets, 2.7h old"
+ ],
+ "caption": "🚗 US slaps 35% tariff on Canadian cars – what’s next?\nThe United States announced a 35% tariff on Canadian cars and auto parts, reigniting a trade war. Canada’s Mark Carney warned of retaliation to protect its industry.\nFor India, tighter North‑American supply chains could push up prices of imported components, eventually affecting vehicle costs here.\nWill car prices rise in India? Comment YES or NO 👇\nSources: The Guardian, NDTV\n#trendwala #WorldNews #TradeWar #AutoIndustry #Tariffs #Canada #USA #Economy #India #TamilNadu #News",
+ "image": "docs/cards/20270101-1030-883084.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "01 Jan 2027",
+  "sticker_label": "Tariff hike",
+  "sticker_value": "35%",
+  "headline": "Trump raises [tariffs] on Canadian cars to 35%",
+  "context": "The US increased duties on Canadian passenger vehicles and parts to 35%, reviving a trade dispute. Canada’s finance chief Mark Carney says Ottawa will respond.",
+  "take": "Higher duties could disrupt North American auto supply chains and lift US car prices.",
+  "sources": "The Guardian, NDTV, The Hindu",
+  "caption": "🚗 US slaps 35% tariff on Canadian cars – what’s next?\nThe United States announced a 35% tariff on Canadian cars and auto parts, reigniting a trade war. Canada’s Mark Carney warned of retaliation to protect its industry.\nFor India, tighter North‑American supply chains could push up prices of imported components, eventually affecting vehicle costs here.\nWill car prices rise in India? Comment YES or NO 👇\nSources: The Guardian, NDTV\n#trendwala #WorldNews #TradeWar #AutoIndustry #Tariffs #Canada #USA #Economy #India #TamilNadu #News",
+  "image_prompt": "A large North American automobile assembly plant at dusk, rows of cars on the line, distant silhouettes of workers seen from behind, industrial lighting casting soft glow, no logos visible, focus on the production line in the upper middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the trade desk – the US has raised tariffs on Canadian cars to thirty‑five percent. Mark Carney says Canada will not sit idle and will take steps to protect its workers. This could ripple through the North American auto supply chain and affect vehicle prices worldwide. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "US raised tariffs on Canadian cars and auto parts to 35%",
+    "outlets": [
+     "The Guardian",
+     "NDTV"
+    ]
+   },
+   {
+    "fact": "Mark Carney said Canada will retaliate",
+    "outlets": [
+     "The Hindu",
+     "Al-Bawaba"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20270101-1030-883084.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The voiceover claims that the tariff increase could affect vehicle prices 'worldwide', but the evidence only supports disruption to North American auto supply chains and U.S. car prices."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The Guardian",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "published": "Fri, 01 Jan 2027 02:49:00 GMT",
+   "snippet": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war The Guardian"
+  },
+  {
+   "source": "NDTV",
+   "title": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate",
+   "published": "Fri, 01 Jan 2027 02:17:00 GMT",
+   "snippet": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate NDTV"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, escalating trade war; Carney reacts",
+   "published": "Fri, 01 Jan 2027 01:19:00 GMT",
+   "snippet": "Trump raises tariffs on Canadian cars and auto parts to 35%, escalating trade war; Carney reacts The Times of India"
+  },
+  {
+   "source": "KOTA Territory News",
+   "title": "Trump raises tariffs on Canadian autos from 25% to 35%",
+   "published": "Fri, 01 Jan 2027 01:05:41 GMT",
+   "snippet": "Trump raises tariffs on Canadian autos from 25% to 35% KOTA Territory News"
+  },
+  {
+   "source": "Al-Bawaba",
+   "title": "Carney denounces US auto tariffs, vows action to protect Canadian interests",
+   "published": "Fri, 01 Jan 2027 01:00:40 GMT",
+   "snippet": "Carney denounces US auto tariffs, vows action to protect Canadian interests Al-Bawaba"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+   "published": "Fri, 01 Jan 2027 00:27:38 GMT",
+   "snippet": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move The Hindu"
+  },
+  {
+   "source": "TRT World",
+   "title": "US raises tariffs on Canadian vehicles, car parts to 35%",
+   "published": "Fri, 01 Jan 2027 00:05:59 GMT",
+   "snippet": "US raises tariffs on Canadian vehicles, car parts to 35% TRT World"
+  },
+  {
+   "source": "Nacionale",
+   "title": "Will Canada retaliate against Trump's 35% car tariff? Carney says it will respond if the tariff takes effect",
+   "published": "Thu, 31 Dec 2026 23:40:33 GMT",
+   "snippet": "Will Canada retaliate against Trump's 35% car tariff? Carney says it will respond if the tariff takes effect Nacionale"
+  },
+  {
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+   "published": "Thu, 31 Dec 2026 23:29:38 GMT",
+   "snippet": "Trump raises tariffs on Canadian cars and auto parts to 35% ABC News - Breaking News, Latest News and Videos"
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
+   "published": "Thu, 31 Dec 2026 22:53:52 GMT",
+   "snippet": "US says tariffs on Canadian vehicles and auto parts to rise to 35% Yahoo Finance"
+  },
+  {
+   "source": "The National Desk",
+   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war",
+   "published": "Thu, 31 Dec 2026 22:38:27 GMT",
+   "snippet": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war The National Desk"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump hikes Canada auto tariffs to 35%",
+   "published": "Thu, 31 Dec 2026 22:06:02 GMT",
+   "snippet": "Trump hikes Canada auto tariffs to 35% CNBC"
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "Trump hikes tariffs on Canadian cars to 35%, Mark Carney calls move unjustified",
+   "published": "Thu, 31 Dec 2026 20:07:38 GMT",
+   "snippet": "Donald Trump raised tariffs on Canadian passenger vehicles and key automobile parts to 35 per cent. Mark Carney called the move unjustified and warned of disruption across North America's integrated ...",
+   "url": "https://www.msn.com/en-in/news/other/trump-hikes-tariffs-on-canadian-cars-to-35-mark-carney-calls-move-unjustified/ar-AA2kI2lU"
+  },
+  {
+   "source": "The Economic Times on MSN",
+   "title": "Trump boosts auto tariffs from Canada to 35%",
+   "published": "Thu, 31 Dec 2026 19:15:00 GMT",
+   "snippet": "President Donald Trump raised Canadian car and parts tariffs to 35 per cent, increasing tensions. The tariff will apply only to non-US content in cars qualifying for duty-free USMCA treatment.",
+   "url": "https://www.msn.com/en-in/news/other/trump-boosts-auto-tariffs-from-canada-to-35/ar-AA2kHUot"
+  },
+  {
+   "source": "Firstpost",
+   "title": "Carney slams Trump's 35% auto tariffs on Canada, calls move 'entirely unjustified'",
+   "published": "Thu, 31 Dec 2026 16:59:00 GMT",
+   "snippet": "Canadian PM warns Ottawa could retaliate against Washington's latest trade measures, accusing the US of violating the North American trade pact and threatening an integrated auto industry ...",
+   "url": "https://www.firstpost.com/world/carney-slams-trumps-35-auto-tariffs-on-canada-calls-move-entirely-unjustified-14070285.html"
+  },
+  {
+   "source": "The Independent on MSN",
+   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+   "published": "Thu, 31 Dec 2026 16:28:00 GMT",
+   "snippet": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move - President Donald Trump has raised tariffs on cars imported from Canada ...",
+   "url": "https://www.msn.com/en-ca/news/other/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/ar-AA2kI8r9"
+  },
+  {
+   "source": "ABC News on MSN",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+   "published": "Thu, 31 Dec 2026 16:09:20 GMT",
+   "snippet": "Earlier this week, Trump announced a 15% tariff on refined copper imports.",
+   "url": "https://www.msn.com/en-us/money/other/trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35/ar-AA2kIb2q"
+  },
+  {
+   "source": "Business Today",
+   "title": "'Canada will fight back': Mark Carney warns Trump over auto tariffs, cars may get costlier in US",
+   "published": "Thu, 31 Dec 2026 16:00:00 GMT",
+   "snippet": "Carney said his government was reviewing the measures and would act to protect Canadian workers and businesses if they were implemented.",
+   "url": "https://www.businesstoday.in/world/canada/story/canada-will-fight-back-mark-carney-warns-trump-over-auto-tariffs-cars-may-get-costlier-in-us-576723-2027-01-01",
+   "article": "Carney warns of Canadian response\n“Canada will not hesitate to take appropriate actions to protect Canadian workers and businesses,” Carney said.\nThe duties would be imposed under Section 232 of the US Trade Expansion Act. For cars and parts qualifying for duty-free treatment under CUSMA, the tariff would apply only to their non-US content. The duties would take effect a week after the US Commerce Department published a notice in the Federal Register.\nUS President Donald Trump had threatened in August to raise the tariff to 50 per cent by January 1 unless the countries negotiated a broader trade agreement. Talks in December at a Group of 20 summit in Florida made little progress.\nTrump said Canada had taken advantage of the US for years and claimed that the United States lost US$90 billion annually in trade with the country.\nTariffs could disrupt auto supply chains\nCarney said the measures would damage the integrated North American automobile industry, which directly employs about 125,000 workers in Canada, 800,000 in Mexico and one million in the United States.\n“These tariffs will disrupt supply chains, increase costs, and undermine competitiveness, ultimately hurting U.S. manufacturers, suppliers, workers, and families,” he said.\nUnder CUSMA, most automotive products can cross North American borders without duties. Parts and vehicles regularly move between Canada, Mexico and the United States through the region’s integrated manufacturing system.\nUS-Canada trade in new vehic"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "US raised tariffs on Canadian cars and auto parts to 35%",
+   "outlets": [
+    "The Guardian",
+    "NDTV"
+   ]
+  },
+  {
+   "fact": "Mark Carney said Canada will retaliate",
+   "outlets": [
+    "The Hindu",
+    "Al-Bawaba"
+   ]
+  }
+ ],
+ "created": "2027-01-01T10:30:57.515098+05:30"
+}
