@@ -1,0 +1,201 @@
+{
+ "id": "20270101-0701-be9f3f",
+ "title": "Fresh riots inside Madurai Central Prison; two prisoners injured as police open fire",
+ "category": "Tamil Nadu",
+ "score": 86,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tn_hindu: 1+ outlets, 9.7h old",
+  "Google News tn_districts: 1+ outlets, 11.0h old",
+  "Google News tn_districts: 1+ outlets, 10.4h old",
+  "human/drama +10"
+ ],
+ "caption": "🚨 Madurai jail erupts again – two inmates shot! 🚨\nFresh riots broke out at Madurai Central Prison on Dec 31. Guard fire in self‑defence left two convicts with bullet wounds and many staff injured.\nThe unrest stems from inmates demanding better medical care, raising safety concerns for prisons across the state.\nWhat should be done to improve jail safety? Reply YES or NO 👇\nSources: The Hindu, The Times of India\n#trendwala #Madurai #TamilNadu #prison #news #India",
+ "image": "docs/cards/20270101-0701-be9f3f.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "31 Dec 2026",
+  "sticker_label": "Prison unrest",
+  "sticker_value": "2 Inj",
+  "headline": "Madurai prison [riots] leave two inmates [injured]",
+  "context": "A guard opened fire in self‑defence during fresh unrest, injuring two convicts; dozens of staff also hurt.",
+  "take": "Prison turmoil highlights growing inmate grievances in Tamil Nadu.",
+  "sources": "The Hindu, The Times of India, DT Next",
+  "caption": "🚨 Madurai jail erupts again – two inmates shot! 🚨\nFresh riots broke out at Madurai Central Prison on Dec 31. Guard fire in self‑defence left two convicts with bullet wounds and many staff injured.\nThe unrest stems from inmates demanding better medical care, raising safety concerns for prisons across the state.\nWhat should be done to improve jail safety? Reply YES or NO 👇\nSources: The Hindu, The Times of India\n#trendwala #Madurai #TamilNadu #prison #news #India",
+  "image_prompt": "A dimly lit interior of Madurai Central Prison corridor, with distant silhouettes of guards and inmates, a guard's rifle visible on the floor, floodlights casting shadows, shot from a low angle, realistic news photo style.",
+  "focus_y": 0.45,
+  "mood": "news",
+  "voiceover": "Big news from Tamil Nadu – Madurai prison saw fresh riots on December thirty‑first. Guards fired in self‑defence, wounding two inmates and injuring several staff members. The clash follows protests over medical care. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Two inmates injured",
+    "outlets": [
+     "The Hindu",
+     "The Times of India",
+     "DT Next"
+    ]
+   },
+   {
+    "fact": "Guard fired in self‑defence",
+    "outlets": [
+     "The Hindu",
+     "DT Next"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20270101-0701-be9f3f.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Times of India",
+   "title": "Madurai prison violence enters second day: Guard shoots 2 inmates, 24 more personnel injured in fresh cla",
+   "published": "Thu, 31 Dec 2026 17:41:00 GMT",
+   "snippet": "Madurai prison violence enters second day: Guard shoots 2 inmates, 24 more personnel injured in fresh cla The Times of India"
+  },
+  {
+   "source": "Organiser",
+   "title": "Tamil Nadu: Madurai Central Prison witnesses second consecutive day of unrest, two inmates injured in firing",
+   "published": "Thu, 31 Dec 2026 17:35:17 GMT",
+   "snippet": "Tamil Nadu: Madurai Central Prison witnesses second consecutive day of unrest, two inmates injured in firing Organiser"
+  },
+  {
+   "source": "DT Next",
+   "title": "Madurai prison riot enters second day; two inmates injured in police firing, 26 personnel hurt",
+   "published": "Thu, 31 Dec 2026 16:43:05 GMT",
+   "snippet": "Madurai prison riot enters second day; two inmates injured in police firing, 26 personnel hurt DT Next"
+  },
+  {
+   "source": "Free Press Journal",
+   "title": "Tamil Nadu: Fresh Riots Break Out In Madurai Jail, 2 Inmates Injured As Police Open Fire",
+   "published": "Thu, 31 Dec 2026 16:42:01 GMT",
+   "snippet": "Tamil Nadu: Fresh Riots Break Out In Madurai Jail, 2 Inmates Injured As Police Open Fire Free Press Journal"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Two prisoners injured in police firing, four cops hurt in fresh Madurai prison riot",
+   "published": "Thu, 31 Dec 2026 15:22:05 GMT",
+   "snippet": "Two prisoners injured in police firing, four cops hurt in fresh Madurai prison riot The Hindu"
+  },
+  {
+   "source": "The South First",
+   "title": "Violence continues at Madurai Central Prison for second consecutive day; two inmates injured as guard opens fire",
+   "published": "Thu, 31 Dec 2026 15:07:27 GMT",
+   "snippet": "Violence continues at Madurai Central Prison for second consecutive day; two inmates injured as guard opens fire The South First"
+  },
+  {
+   "source": "Asianet Newsable",
+   "title": "Madurai Jail Violence: What Are Inmates Demanding After Guard Shoots Two In Self-Defence?",
+   "published": "Thu, 31 Dec 2026 15:01:12 GMT",
+   "snippet": "Madurai Jail Violence: What Are Inmates Demanding After Guard Shoots Two In Self-Defence? Asianet Newsable"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Two inmates shot as fresh violence leaves 24 injured in Madurai Central Prison",
+   "published": "Thu, 31 Dec 2026 14:30:39 GMT",
+   "snippet": "Two inmates shot as fresh violence leaves 24 injured in Madurai Central Prison The New Indian Express"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Top news of the day December 31 2026",
+   "published": "Thu, 31 Dec 2026 12:59:30 GMT",
+   "snippet": "Top news of the day December 31 2026 The Hindu"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "Fresh violence erupts at Madurai prison, two inmates shot",
+   "published": "Thu, 31 Dec 2026 12:57:37 GMT",
+   "snippet": "Fresh violence erupts at Madurai prison, two inmates shot Rediff.com"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Fresh riots inside Madurai Central Prison; two prisoners injured as police open fire",
+   "published": "Thu, 31 Dec 2026 11:55:48 GMT",
+   "snippet": "Fresh riots inside Madurai Central Prison; two prisoners injured as police open fire The Hindu"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Fresh unrest at Madurai Central Prison: Guards fire warning shots, RAF joins lathi charge as injured inma",
+   "published": "Thu, 31 Dec 2026 09:53:00 GMT",
+   "snippet": "Fresh unrest at Madurai Central Prison: Guards fire warning shots, RAF joins lathi charge as injured inma The Times of India"
+  },
+  {
+   "source": "DT Next",
+   "title": "Central prison inmates unleash violence for 2nd day; bullets hit 2",
+   "published": "Thu, 31 Dec 2026 08:42:00 GMT",
+   "snippet": "MADURAI: Tension prevailed in Madurai Central Prison for the second consecutive day on Thursday as inmates continued their rampage despite peace talks with pris ...",
+   "url": "https://www.dtnext.in/news/tamilnadu/madurai-prison-riot-enters-second-day-two-inmates-injured-in-police-firing-26-personnel-hurt",
+   "article": "MADURAI: Tension prevailed in Madurai Central Prison for the second consecutive day on Thursday as inmates continued their rampage despite peace talks with prison officials, forcing Armed Reserve Police personnel to open fire, which left two convicts injured. Around 26 police personnel sustained minor injuries while attempting to quell the violence.\nStating that demands for medical treatment were the primary reason behind the violence, Director General of Police (Prisons) K Shankar clarified that a prison guard had opened fire twice in self-defence after two inmates ran towards the main entrance and allegedly attempted to attack him.\nThe two injured inmates, Sivakumar and Ajith, were taken to Government Rajaji Hospital in Madurai. Sivakumar sustained a bullet injury near his left shoulder, while Ajith was hit in the right hand. Hospital sources said doctors removed the bullet from Ajith’s hand, and both inmates were stable. Around 26 police personnel were also treated in the hospital's inpatient ward.\nThe two inmates, who were serving life sentences in POCSO cases, allegedly tried to use the commotion as an opportunity to escape from the prison, said a police officer.\nAccording to prison sources, the same group of around 70 inmates — led by murder accused Naveen — that had picked up a quarrel with prison doctors around 5.30 pm on Wednesday, demanding hospital care for an inmate, staged a protest on Thursday morning with three demands: arrange bail for Naveen in a ganja case, "
+  },
+  {
+   "source": "Free Press Journal",
+   "title": "Pune: Murlidhar Mohol Follows Up with Railway Minister On Additional Pune-Lonavala Railway Lines",
+   "published": "Thu, 31 Dec 2026 07:17:17 GMT",
+   "snippet": "Pune: Murlidhar Mohol Follows Up with Railway Minister On Additional Pune-Lonavala Railway Lines Free Press Journal"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "Violence in Madurai Central Prison: 2 inmates hurt in firing, 50 prisoners to be shifted to other jails",
+   "published": "Thu, 31 Dec 2026 07:02:00 GMT",
+   "snippet": "DGP K Shankar says guard fired in self-defence after inmates pelted stones and set fires, injuring four policemen in Madurai.",
+   "url": "https://www.deccanherald.com/india/tamil-nadu/violence-in-madurai-central-prison-2-inmates-hurt-in-firing-50-prisoners-to-be-shifted-to-other-jails-4273712",
+   "article": "Representative image showing prison.\nCredit: iStock Photo\nChennai: Two prisoners lodged at the Madurai Central Prison sustained bullet injuries after a guard fired at protesting inmates, who were allegedly vandalising the jail premises for the second consecutive day on Thursday, prompting the Opposition to allege that the incidents have exposed the deteriorating state of prison administration.\nExperience a more refined e-paper today\nWhile the injured prisoners are being treated, with prison officials maintaining that their condition is stable, four policemen were also injured after inmates hurled stones and bricks at them. The back-to-back incidents on Wednesday and Thursday prompted authorities to shift about 50 inmates from the Central Prison to other prisons in the state.\nThe fresh incident took place on Thursday afternoon, after Naveen, a murder accused from Tirunelveli and currently lodged in the prison, got into an argument with a staff member at the prison hospital. Police said the inmate argued with a prison warden who intervened and tried to calm him down, and then began setting fires.\nAs police were called in to control the situation, other prisoners joined Naveen and began pelting stones at the men in khaki. Police, at first, resorted to a lathi charge to quell the protesting prisoners but had to use firearms, leaving two prisoners injured.\n“The guard fired in self-defence. He had no option but to use force as the two prisoners attacked the police. The prisoners su"
+  },
+  {
+   "source": "The Print",
+   "title": "Two inmates hurt in firing by prison guard as unrest rocks Madurai central jail for second day",
+   "published": "Thu, 31 Dec 2026 06:17:00 GMT",
+   "snippet": "Preferred Source Google Discover Madurai (TN), Dec 31 (PTI) Two inmates sustained non-life-threatening bullet injuries on Thursday after a prison guard opened fire in self-defence during fresh unrest ...",
+   "url": "https://theprint.in/india/two-inmates-hurt-in-firing-by-prison-guard-as-unrest-rocks-madurai-central-jail-for-second-day/3141351/",
+   "article": "Madurai (TN), Dec 31 (PTI) Two inmates sustained non-life-threatening bullet injuries on Thursday after a prison guard opened fire in self-defence during fresh unrest at the Madurai Central Prison — the second straight day of violence at the facility, Director General of Prisons and Correctional Services K Shankar said.\nAddressing reporters after visiting the prison, Shankar said the two injured inmates suffered wounds to their shoulders and arms and were undergoing treatment at a government hospital. There were no fatalities, he said.\nWhen asked about injuries to police personnel, Shankar said personnel had suffered minor injuries on Wednesday and none on Thursday.\nDetailing the sequence of events, Shankar said Wednesday evening’s disturbance, triggered by inmates raising certain demands, had been brought under control after prison and police officials pacified them and locked them back inside.\nThe situation remained normal on Thursday morning, but around noon some inmates moved to meet advocates regarding petitions and re-instigated the trouble, leading to damage to things in the prison hospital, he said.\nConvicted prisoners outside joined the commotion, and two inmates ran towards the main gate and attempted to attack a guard posted there, Shankar said. “The guard fired two rounds in self-defence, injuring the two,” he added.\nOn the second day of protests, inmates refused to return to their cells and gathered inside the prison premises, demanding the immediate transfer of "
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "Inmates clash with guards at Madurai jail over medical care, 3 officials injured",
+   "published": "Wed, 30 Dec 2026 10:19:03 GMT",
+   "snippet": "Chaos erupted at Madurai Central Prison after inmates staged a protest over alleged lack of proper medical care, with the unrest turning violent.",
+   "url": "https://www.msn.com/en-in/news/other/inmates-clash-with-guards-at-madurai-jail-over-medical-care-3-officials-injured/ar-AA2kDlWo"
+  },
+  {
+   "source": "NewsBreak: Local News & Alerts",
+   "title": "Teenage boy, semi driver hospitalized with 'severe' injuries after central Minnesota collision",
+   "published": "Wed, 30 Dec 2026 09:09:33 GMT",
+   "snippet": "Teenage boy, semi driver hospitalized with 'severe' injuries after central Minnesota collision NewsBreak: Local News & Alerts"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Two inmates injured",
+   "outlets": [
+    "The Hindu",
+    "The Times of India",
+    "DT Next"
+   ]
+  },
+  {
+   "fact": "Guard fired in self‑defence",
+   "outlets": [
+    "The Hindu",
+    "DT Next"
+   ]
+  }
+ ],
+ "created": "2027-01-01T07:01:00.416338+05:30"
+}
