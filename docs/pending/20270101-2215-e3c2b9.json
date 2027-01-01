@@ -1,0 +1,182 @@
+{
+ "id": "20270101-2215-e3c2b9",
+ "title": "After Rs 14 crore KKR deal, Ben Stokes backs PSL's big-money strategy to challenge IPL: 'Cash is king'",
+ "category": "Sports",
+ "score": 98,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News sports: 5+ outlets, 3.0h old",
+  "human/drama +10"
+ ],
+ "caption": "💰 Stokes says cash is king in PSL’s new spend spree!\nAfter being bought by KKR for ₹14 crore, England star Ben Stokes praised the Pakistan Super League’s big‑money signings, saying the cash‑heavy model can boost the league.\nFor Tamil Nadu cricket fans, a stronger PSL could mean more high‑profile matches and bigger TV revenues, impacting local viewership and sponsorships.\nDo you think PSL can outshine IPL? 🏏 Comment below\nSources: Times of India, India Today\n#trendwala #cricket #PSL #IPL #BenStokes #KKR #sportsnews #India #T20 #moneytalk",
+ "image": "docs/cards/20270101-2215-e3c2b9.png",
+ "card": {
+  "category": "Sports",
+  "sensitive": false,
+  "date": "01 Jan 2027",
+  "sticker_label": "KKR deal",
+  "sticker_value": "₹14 Cr",
+  "headline": "Ben Stokes [backs] PSL after ₹14 cr KKR deal",
+  "context": "KKR captain Ben Stokes said the PSL’s heavy spending on overseas stars makes sense, calling cash the key to challenge the IPL.",
+  "take": "Big money may tilt the T20 balance, but fans decide the winner.",
+  "sources": "Times of India, India Today, Sportstar",
+  "caption": "💰 Stokes says cash is king in PSL’s new spend spree!\nAfter being bought by KKR for ₹14 crore, England star Ben Stokes praised the Pakistan Super League’s big‑money signings, saying the cash‑heavy model can boost the league.\nFor Tamil Nadu cricket fans, a stronger PSL could mean more high‑profile matches and bigger TV revenues, impacting local viewership and sponsorships.\nDo you think PSL can outshine IPL? 🏏 Comment below\nSources: Times of India, India Today\n#trendwala #cricket #PSL #IPL #BenStokes #KKR #sportsnews #India #T20 #moneytalk",
+  "image_prompt": "A night cricket stadium under bright floodlights, empty stands with distant silhouettes of players on the field, the pitch centered, a lone scoreboard glowing, shot with shallow depth of field, no recognizable faces or logos, main view focused on the illuminated field in the upper middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "energetic",
+  "voiceover": "Big news from the cricket world – Ben Stokes, KKR captain after his fourteen crore deal, backs the Pakistan Super League’s big‑money approach, saying cash is king and could challenge the IPL. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Ben Stokes backs PSL's big‑money strategy",
+    "outlets": [
+     "Times of India",
+     "India Today"
+    ]
+   },
+   {
+    "fact": "Stokes signed by KKR for ₹14 crore",
+    "outlets": [
+     "Times of India",
+     "News18"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20270101-2215-e3c2b9.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Sportstar",
+   "title": "Ben Stokes: Pakistan players’ frustration over PSL splurging on overseas names is understandable",
+   "published": "Fri, 01 Jan 2027 14:12:00 GMT",
+   "snippet": "Ben Stokes: Pakistan players’ frustration over PSL splurging on overseas names is understandable Sportstar"
+  },
+  {
+   "source": "The Times of India",
+   "title": "After Rs 14 crore KKR deal, Ben Stokes backs PSL's big-money strategy to challenge IPL: 'Cash is king'",
+   "published": "Fri, 01 Jan 2027 13:48:00 GMT",
+   "snippet": "After Rs 14 crore KKR deal, Ben Stokes backs PSL's big-money strategy to challenge IPL: 'Cash is king' The Times of India"
+  },
+  {
+   "source": "India Today",
+   "title": "Ben Stokes backs PSL's big-money signings, says Pakistan players will benefit",
+   "published": "Fri, 01 Jan 2027 11:40:45 GMT",
+   "snippet": "Ben Stokes backs PSL's big-money signings, says Pakistan players will benefit India Today"
+  },
+  {
+   "source": "Times Now",
+   "title": "Ben Stokes Breaks Silence On PSL Signing IPL Talent, Says Pakistan Talent Can Benefit From It",
+   "published": "Fri, 01 Jan 2027 10:41:57 GMT",
+   "snippet": "Ben Stokes Breaks Silence On PSL Signing IPL Talent, Says Pakistan Talent Can Benefit From It Times Now"
+  },
+  {
+   "source": "https://www.cricketnews.com/",
+   "title": "'Cash is King': KKR captain Ben Stokes approves of PSL's new model of spending heavily on big names",
+   "published": "Fri, 01 Jan 2027 10:23:12 GMT",
+   "snippet": "'Cash is King': KKR captain Ben Stokes approves of PSL's new model of spending heavily on big names https://www.cricketnews.com/"
+  },
+  {
+   "source": "Dailyhunt",
+   "title": "Ben Stokes Backs PSL's Big-Money Strategy, Explains How Pakistan Players Could Benefit",
+   "published": "Fri, 01 Jan 2027 09:41:38 GMT",
+   "snippet": "Ben Stokes Backs PSL's Big-Money Strategy, Explains How Pakistan Players Could Benefit Dailyhunt"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Gurez avalanche: Omar Abdullah orders probe into rejected safety proposal as death toll rises to 47",
+   "published": "Fri, 01 Jan 2027 06:35:00 GMT",
+   "snippet": "Jammu and Kashmir chief minister Omar Abdullah on Friday said an inquiry had been ordered into the alleged rejection of a proposal to clear a forest area for installing avalanche-mitigation pit plates ...",
+   "url": "https://timesofindia.indiatimes.com/india/gurez-avalanche-omar-abdullah-orders-probe-into-rejected-safety-proposal-as-death-toll-rises-to-47/articleshow/137227018.cms"
+  },
+  {
+   "source": "Cricket Addictor",
+   "title": "Ben Stokes backs PSL's big-money overseas signings, reveals how Pakistani players could benefit",
+   "published": "Fri, 01 Jan 2027 04:49:28 GMT",
+   "snippet": "Ben Stokes backs PSL's big-money overseas signings, reveals how Pakistani players could benefit Cricket Addictor"
+  },
+  {
+   "source": "News18 on MSN",
+   "title": "KKR Captain Backs PSL's Strategy To Attract IPL Stars With High Salaries",
+   "published": "Fri, 01 Jan 2027 04:42:00 GMT",
+   "snippet": "Ben Stokes has backed the Pakistan Super League (PSL)’s decision to offer lucrative contracts to overseas cricketers, arguing that attracting global stars could eventually improve earnings for local ...",
+   "url": "https://www.msn.com/en-in/news/other/kkr-captain-backs-psls-strategy-to-attract-ipl-stars-with-high-salaries/ar-AA2kIs6z"
+  },
+  {
+   "source": "India Today on MSN",
+   "title": "Ben Stokes backs PSL's big-money signings, says Pakistan players will benefit",
+   "published": "Fri, 01 Jan 2027 03:40:45 GMT",
+   "snippet": "Ben Stokes has defended the PSL's big-money overseas signings, saying Pakistan's local players will eventually benefit from increased revenue. His comments come amid growing debate over pay disparity ...",
+   "url": "https://www.msn.com/en-in/sports/cricket/ben-stokes-backs-psl-s-big-money-signings-says-pakistan-players-will-benefit/ar-AA2kJ7Z7"
+  },
+  {
+   "source": "Times Now on MSN",
+   "title": "Ben Stokes Breaks Silence On PSL Signing IPL Talent, Says Pakistan Talent Can Benefit From It",
+   "published": "Fri, 01 Jan 2027 03:04:00 GMT",
+   "snippet": "Ben Stokes has broken his silence on PSL signing IPL talent and discussed how it can help Pakistani talent. Stokes is part of Kolkata Knight Riders in IPL.",
+   "url": "https://www.msn.com/en-in/news/other/ben-stokes-breaks-silence-on-psl-signing-ipl-talent-says-pakistan-talent-can-benefit-from-it/ar-AA2kIXNy"
+  },
+  {
+   "source": "cricketnews.com",
+   "title": "'Cash is King': KKR captain Ben Stokes approves of PSL's new model of spending heavily on big names",
+   "published": "Fri, 01 Jan 2027 02:23:00 GMT",
+   "snippet": "KKR's IPL 2027 captain Ben Stokes backed the PSL's big-money strategy on overseas stars, saying 'cash is king' and predicting local Pakistan players will benefit.",
+   "url": "https://www.cricketnews.com/en/cricket/news/kkr-captain-ben-stokes-approves-psl-model-spending-heavily-big-names/a69736f9f1bf69819b097ada",
+   "article": "KEY TAKEAWAYS:\n- KKR captain Ben Stokes feels PSL's heavy spending on overseas stars makes sense.\n- Stokes believes Pakistan's local players will eventually earn more if the plan succeeds.\n- Several leading Pakistan players are reportedly unhappy with the widening gap in pay.\nMORE: 'Fan following is only with RCB': Lalit Modi claims Bengaluru has better fans than CSK, KKR and MI\nSigned by KKR for ₹14 crore, defending PSL's millions! Inside Ben Stokes' brutally honest take on the franchise cricket war\nMoney talks in franchise cricket, and Ben Stokes believes the Pakistan Super League (PSL) has every reason to let it speak loudly as it tries to pull the game's biggest names its way.\nThe former England captain, who'll lead the Kolkata Knight Riders (KKR) in the Indian Premier League (IPL) 2027, has talked more than once about the spending model that has put Pakistan's premier T20 competition firmly in the spotlight.\nThe PSL's expensive deals for overseas stars such as Mitchell Marsh, Liam Livingstone and Steve Smith have reportedly left local cricketers feeling short-changed, and there are doubts about how long franchises can keep paying such sums.\nStokes sees it differently, although he has offered his view as a personal reading of the situation and not as a promise of how the finances will turn out.\nHead to the comments section to give us your views on this story and share your opinion with our Cricket News Community, or you can visit Facebook, Instagram, and X (Twitter) to sh"
+  },
+  {
+   "source": "NewsX",
+   "title": "Ben Stokes Backs PSL’s Big-Money Strategy, Explains How Pakistan Players Could Benefit",
+   "published": "Fri, 01 Jan 2027 01:33:00 GMT",
+   "snippet": "Ben Stokes has backed the PSL’s big-money approach to signing overseas stars, believing it could help the league compete with the IPL. The former England captain explained how attracting global names ...",
+   "url": "https://www.newsx.com/sports/ben-stokes-backs-psls-big-money-strategy-explains-how-pakistan-players-could-benefit-301916/",
+   "article": "Ben Stokes on PSL financial model: Ben Stokes has backed the Pakistan Super League’s decision to attract high-profile overseas cricketers through lucrative financial deals, arguing that the investment could eventually benefit Pakistan’s domestic stars. The former England captain believes the league needs international names to strengthen its profile and compete with established T20 competitions, particularly the Indian Premier League (IPL).\nStokes, who was bought by Kolkata Knight Riders for Rs 14 crore at the IPL 2027 auction, shared his views on the PSL’s changing financial structure during a conversation with England fast bowler Mark Wood on the That’s Not Cricket podcast.\nThe PSL has attracted considerable attention with franchises reportedly committing substantial sums to overseas recruits, including Mitchell Marsh, Liam Livingstone and Steve Smith. However, the growing difference between the financial rewards offered to foreign players and those available to Pakistani cricketers has also raised questions about the league’s approach.\nStokes, nevertheless, feels that attracting established international players is an important first step towards building a bigger tournament.\nStokes Explains Why PSL Needs International Superstars\nAccording to Stokes, the PSL’s ambition to establish itself among the leading T20 leagues requires investment in players who already have a strong reputation across international cricket. Their presence can bring greater attention to the competiti"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "‘To pull them away from IPL…’: Why Ben Stokes doesn’t mind PSL’s ‘poach’ approach",
+   "published": "Fri, 01 Jan 2027 01:01:00 GMT",
+   "snippet": "The Kolkata Knight Riders skipper feels Pakistan Super League is trying to attract top overseas players so as to grow, and the benefit could trickle down to domestic stars in two years ...",
+   "url": "https://indianexpress.com/article/sports/cricket/ben-stokes-backs-psl-overseas-player-salaries-compete-with-ipl-11029428/"
+  },
+  {
+   "source": "NDTV Sports on MSN",
+   "title": "Ben Stokes approves PSL financial model, has clear message for Pakistan stars",
+   "published": "Thu, 31 Dec 2026 23:18:00 GMT",
+   "snippet": "Ben Stokes gave his honest opinion on the Pakistan Super League financial model that has seen franchises spending millions of dollars on overseas players.",
+   "url": "https://www.msn.com/en-in/sports/cricket/ben-stokes-approves-psl-financial-model-has-clear-message-for-pakistan-stars/ar-AA2kIJIi"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Ben Stokes backs PSL's big‑money strategy",
+   "outlets": [
+    "Times of India",
+    "India Today"
+   ]
+  },
+  {
+   "fact": "Stokes signed by KKR for ₹14 crore",
+   "outlets": [
+    "Times of India",
+    "News18"
+   ]
+  }
+ ],
+ "created": "2027-01-01T22:15:55.730136+05:30"
+}
