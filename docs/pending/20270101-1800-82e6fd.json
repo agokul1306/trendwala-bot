@@ -1,0 +1,184 @@
+{
+ "id": "20270101-1800-82e6fd",
+ "title": "Madurai prison riots: 26 prisoners transferred to jails across Tamil Nadu",
+ "category": "Tamil Nadu",
+ "score": 90,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.6h old",
+  "Google News tn_hindu: 1+ outlets, 0.1h old",
+  "Google News tn_districts: 1+ outlets, 0.6h old"
+ ],
+ "caption": "Madurai prison unrest forces swift action 🚨\nAfter two days of violence at Madurai Central Prison, officials shifted 26 inmates to other jails across Tamil Nadu.\nThe move aims to restore order and ease security pressures, affecting families and local communities.\nDo you think the transfers will calm the jail? Reply YES or NO 👇\nSources: The Hindu, Deccan Chronicle\n#trendwala #Madurai #TamilNadu #PrisonNews #Breaking #IndiaNews #LawAndOrder #Safety #NewsUpdate",
+ "image": "docs/cards/20270101-1800-82e6fd.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "01 Jan 2027",
+  "sticker_label": "Inmate transfer",
+  "sticker_value": "26",
+  "headline": "Madurai prison riots lead to [26 inmates] shifted statewide",
+  "context": "After two days of unrest at Madurai Central Prison, authorities moved 26 inmates to other jails across Tamil Nadu to restore order.",
+  "take": "Quick transfers aim to curb further unrest.",
+  "sources": "The Hindu, Deccan Chronicle",
+  "caption": "Madurai prison unrest forces swift action 🚨\nAfter two days of violence at Madurai Central Prison, officials shifted 26 inmates to other jails across Tamil Nadu.\nThe move aims to restore order and ease security pressures, affecting families and local communities.\nDo you think the transfers will calm the jail? Reply YES or NO 👇\nSources: The Hindu, Deccan Chronicle\n#trendwala #Madurai #TamilNadu #PrisonNews #Breaking #IndiaNews #LawAndOrder #Safety #NewsUpdate",
+  "image_prompt": "A dimly lit corridor of Madurai Central Prison showing empty cell doors, a lone guard silhouette in the background, and police transport vans parked outside under early morning light, with the main focus on the empty hallway leading toward the exit.",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from Madurai… after two days of riots at the central jail, twenty‑six inmates have been moved to other prisons across Tamil Nadu to restore order. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "26 inmates transferred to other jails across Tamil Nadu",
+    "outlets": [
+     "The Hindu",
+     "Deccan Chronicle"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20270101-1800-82e6fd.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "The Hindu",
+   "title": "Madurai prison riots: 26 prisoners transferred to jails across Tamil Nadu",
+   "published": "Fri, 01 Jan 2027 11:53:48 GMT",
+   "snippet": "Madurai prison riots: 26 prisoners transferred to jails across Tamil Nadu The Hindu"
+  },
+  {
+   "source": "Deccan Chronicle",
+   "title": "Madurai Central Prison Normalcy Restored at; 26 Inmates Shifted: DGP",
+   "published": "Fri, 01 Jan 2027 11:29:28 GMT",
+   "snippet": "Madurai Central Prison Normalcy Restored at; 26 Inmates Shifted: DGP Deccan Chronicle"
+  },
+  {
+   "source": "News Today",
+   "title": "26 inmates shifted after Madurai prison violence",
+   "published": "Fri, 01 Jan 2027 08:20:15 GMT",
+   "snippet": "26 inmates shifted after Madurai prison violence News Today"
+  },
+  {
+   "source": "DT Next",
+   "title": "26 inmates including 'kingpin’ Naveen shifted after violence at Madurai Central Prison",
+   "published": "Fri, 01 Jan 2027 05:52:34 GMT",
+   "snippet": "26 inmates including 'kingpin’ Naveen shifted after violence at Madurai Central Prison DT Next"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Madurai jail chief among six booked in ration scam",
+   "published": "Fri, 01 Jan 2027 03:12:48 GMT",
+   "snippet": "Madurai jail chief among six booked in ration scam The New Indian Express"
+  },
+  {
+   "source": "Erithazhal News",
+   "title": "Authorities transfer 26 key inmates from Madurai Central Prison to other facilities following recent unrest",
+   "published": "Fri, 01 Jan 2027 01:33:54 GMT",
+   "snippet": "Authorities transfer 26 key inmates from Madurai Central Prison to other facilities following recent unrest Erithazhal News"
+  },
+  {
+   "source": "The Hans India",
+   "title": "Madurai prisoners protest move to cover ‘bullet hole’",
+   "published": "Thu, 31 Dec 2026 20:13:33 GMT",
+   "snippet": "Madurai prisoners protest move to cover ‘bullet hole’ The Hans India"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Two days of unrest, gunfire and a prison exodus: Trouble at Madurai Central Jail",
+   "published": "Thu, 31 Dec 2026 17:46:00 GMT",
+   "snippet": "Dispute over hospital treatment escalates into two days of violence, leaving two inmates injured in firing; at least 50 prisoners to be shifted to other jails amid suspected caste tensions ...",
+   "url": "https://indianexpress.com/article/india/tamil-nadu-madurai-central-jail-violence-11028815/"
+  },
+  {
+   "source": "Erithazhal News",
+   "title": "Madurai prison doctors halt medical services citing security concerns and death threats from inmates",
+   "published": "Thu, 31 Dec 2026 15:29:38 GMT",
+   "snippet": "Madurai prison doctors halt medical services citing security concerns and death threats from inmates Erithazhal News"
+  },
+  {
+   "source": "The New Indian Express",
+   "title": "Two inmates shot as fresh violence leaves 24 injured in Madurai Central Prison",
+   "published": "Thu, 31 Dec 2026 14:30:39 GMT",
+   "snippet": "Two inmates shot as fresh violence leaves 24 injured in Madurai Central Prison The New Indian Express"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Top news of the day December 31 2026",
+   "published": "Thu, 31 Dec 2026 12:59:30 GMT",
+   "snippet": "Top news of the day December 31 2026 The Hindu"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "Fresh violence erupts at Madurai prison, two inmates shot",
+   "published": "Thu, 31 Dec 2026 12:57:37 GMT",
+   "snippet": "Fresh violence erupts at Madurai prison, two inmates shot Rediff.com"
+  },
+  {
+   "source": "ThePrint",
+   "title": "How Madurai central jail descended into chaos, leaving 3 prison staffers with injuries",
+   "published": "Thu, 31 Dec 2026 12:05:37 GMT",
+   "snippet": "How Madurai central jail descended into chaos, leaving 3 prison staffers with injuries ThePrint"
+  },
+  {
+   "source": "Erithazhal News",
+   "title": "Police open fire at Madurai Central Prison following a violent riot that left several injured",
+   "published": "Thu, 31 Dec 2026 10:58:26 GMT",
+   "snippet": "Police open fire at Madurai Central Prison following a violent riot that left several injured Erithazhal News"
+  },
+  {
+   "source": "Organiser",
+   "title": "Tamil Nadu: Madurai Central Prison witnesses second consecutive day of unrest, two inmates injured in firing",
+   "published": "Thu, 31 Dec 2026 09:30:00 GMT",
+   "snippet": "Madurai Prison witnessed a second day of violence on Dec 31, leaving 24 injured amid allegations of security lapses under TVK government.",
+   "url": "https://organiser.org/2026/12/31/435687/bharat/tamil-nadu-madurai-central-prison-witnesses-second-consecutive-day-of-unrest-two-inmates-injured-in-firing/",
+   "article": "Showing chinks in the armour of the CM C Joseph Vijay-led TVK government, particularly in the administration of Minister C.T.R. Nirmal Kumar, who is handling the prison portfolio, inmates of Madurai Central Prison have indulged in riots, resulting in injuries to jail personnel for the second consecutive day today (December 31). Earlier, there were jailbreaks during its six-month rule.\nIt is learnt that these inmates were raising issues related to medical treatment. Prison authorities said, “We will discuss the same with hospital authorities and see what can be done about their queries.”\nA fresh bout of violence broke out at Madurai Central Prison on December 31 afternoon, the second consecutive day of unrest at the facility, leaving at least 24 people, including two inmates, injured. Prison police opened fire, injuring two inmates, after some prisoners allegedly attempted to escape by attacking the personnel near the main gate.\nThree policemen injured in #Madurai Central Prison riots being brought to Government Rajaji hospital in Madurai on Thursday. @THChennai #jail #riots #injury pic.twitter.com/jt630nyvAt\n— Sundar Subbiah (@SundarSubbiah) December 31, 2026\nTN BJP chief spokesperson Narayanan Thirupathi, taking to the X platform, strongly condemned the violent riot that erupted this evening inside Madurai Central Prison and the series of illegal activities and security collapses that have marked prison administration under the TVK government.\nThe Bharatiya Janata Party @BJP"
+  },
+  {
+   "source": "The Federal",
+   "title": "Madurai prison violence: Four named inmates, others booked for vandalism",
+   "published": "Thu, 31 Dec 2026 07:44:06 GMT",
+   "snippet": "Madurai prison violence: Four named inmates, others booked for vandalism The Federal"
+  },
+  {
+   "source": "Deccan Herald",
+   "title": "Violence in Madurai Central Prison: 2 inmates hurt in firing, 50 prisoners to be shifted to other jails",
+   "published": "Thu, 31 Dec 2026 07:02:00 GMT",
+   "snippet": "DGP K Shankar says guard fired in self-defence after inmates pelted stones and set fires, injuring four policemen in Madurai.",
+   "url": "https://www.deccanherald.com/india/tamil-nadu/violence-in-madurai-central-prison-2-inmates-hurt-in-firing-50-prisoners-to-be-shifted-to-other-jails-4273712",
+   "article": "Representative image showing prison.\nCredit: iStock Photo\nChennai: Two prisoners lodged at the Madurai Central Prison sustained bullet injuries after a guard fired at protesting inmates, who were allegedly vandalising the jail premises for the second consecutive day on Thursday, prompting the Opposition to allege that the incidents have exposed the deteriorating state of prison administration.\nExperience a more refined e-paper today\nWhile the injured prisoners are being treated, with prison officials maintaining that their condition is stable, four policemen were also injured after inmates hurled stones and bricks at them. The back-to-back incidents on Wednesday and Thursday prompted authorities to shift about 50 inmates from the Central Prison to other prisons in the state.\nThe fresh incident took place on Thursday afternoon, after Naveen, a murder accused from Tirunelveli and currently lodged in the prison, got into an argument with a staff member at the prison hospital. Police said the inmate argued with a prison warden who intervened and tried to calm him down, and then began setting fires.\nAs police were called in to control the situation, other prisoners joined Naveen and began pelting stones at the men in khaki. Police, at first, resorted to a lathi charge to quell the protesting prisoners but had to use firearms, leaving two prisoners injured.\n“The guard fired in self-defence. He had no option but to use force as the two prisoners attacked the police. The prisoners su"
+  },
+  {
+   "source": "ETV Bharat",
+   "title": "Tamil Nadu's Madurai Prison Unrest Continues For Second Day",
+   "published": "Thu, 31 Dec 2026 05:19:00 GMT",
+   "snippet": "Police personnel and vehicles have been deployed along New Jail Road, while traffic restrictions have been imposed between Karimedu Fish Market and Arasaradi junction.",
+   "url": "https://www.etvbharat.com/en/state/madurai-prison-unrest-continues-for-second-day-case-registered-against-four-inmates-under-eight-sections-enn26123105637",
+   "article": "Tamil Nadu's Madurai Central Prison Riot: Guard Fired Twice In Self-Defence; DGP Says Situation Under Control\nThe violence, which continued for a second consecutive day, left 16 prison guards and tactical force personnel and two inmates injured\nPublished : December 31, 2026 at 6:49 PM IST\n|Updated : December 31, 2026 at 9:51 PM IST\nMadurai: A prison guard opened fire twice in self-defence after two inmates allegedly attempted to attack him at the main gate during a riot at Madurai Central Prison, Director General of Prisons and Correctional Services (DGP) K Shankar said on Thursday.\nThe violence, which continued for a second consecutive day, left 16 prison guards and tactical force personnel and two inmates injured.\nExplaining the circumstances behind the firing, the DGP said the unrest was primarily triggered by inmates' demands for better medical treatment. Although the situation was normal in the morning, tensions resurfaced in the afternoon when a group of prisoners who had met their lawyers returned to the prison and reignited the protest.\nAccording to the DGP, some inmates entered the prison hospital and damaged property, while other prisoners joined the disturbance. Two inmates subsequently ran towards the main prison gate and attempted to attack a guard on duty. The guard fired twice in self-defence, injuring both prisoners.\nMadurai, Tamil Nadu: More than four prisoners, including an accused in the Tirunelveli murder case, booked under eight sections for rioting, assa"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "26 inmates transferred to other jails across Tamil Nadu",
+   "outlets": [
+    "The Hindu",
+    "Deccan Chronicle"
+   ]
+  }
+ ],
+ "created": "2027-01-01T18:00:55.182689+05:30"
+}

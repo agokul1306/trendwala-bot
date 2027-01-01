@@ -1,33 +1,5 @@
 [
  {
-  "id": "20261225-1230-1f82db",
-  "title": "'Contrary to Islamic faith': Maldives bans Christmas celebrations; warns businesses and tourists",
-  "query": "contrary islamic celebrations tourists bans faith",
-  "category": "World",
-  "created": "2026-12-25T12:30:49.335105+05:30"
- },
- {
-  "id": "20261225-1315-26005f",
-  "title": "Why did a Madras High Court judge warn of President’s rule in Tamil Nadu? | Explained",
-  "query": "why high rule judge tamil president",
-  "category": "Tamil Nadu",
-  "created": "2026-12-25T13:15:50.788313+05:30"
- },
- {
-  "id": "20261225-1645-236ff6",
-  "title": "Japan agrees record $10 bln in US troop hosting payment",
-  "query": "japan payment hosting record troop bln",
-  "category": "World",
-  "created": "2026-12-25T16:45:56.614848+05:30"
- },
- {
-  "id": "20261225-1745-19ac00",
-  "title": "Woman locked in toilet for 2 years by family in TN; rescued",
-  "query": "years locked family rescued woman toilet",
-  "category": "Tamil Nadu",
-  "created": "2026-12-25T17:45:49.441054+05:30"
- },
- {
   "id": "20261225-1900-39373b",
   "title": "‘Irandu Vaanam’ movie review: Mamitha Baiju delivers a terrific performance in Ram Kumar’s melodious love story",
   "query": "baiju vaanam story review irandu terrific",
@@ -481,5 +453,12 @@
   "query": "canadian tariffs raises vows retaliate cars",
   "category": "World",
   "created": "2027-01-01T10:30:57.515098+05:30"
+ },
+ {
+  "id": "20270101-1800-82e6fd",
+  "title": "Madurai prison riots: 26 prisoners transferred to jails across Tamil Nadu",
+  "query": "madurai transferred nadu tamil prisoners prison",
+  "category": "Tamil Nadu",
+  "created": "2027-01-01T18:00:55.182689+05:30"
  }
 ]
