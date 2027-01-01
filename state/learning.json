@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T21:23:54.601340+05:30",
+ "updated": "2027-01-01T23:08:09.266756+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Politics (1 posts)",
   "Cinema (3 posts)",
-  "Sports (5 posts)",
+  "Sports (6 posts)",
   "World (7 posts)",
-  "Other (17 posts)",
+  "Other (16 posts)",
   "Tamil Nadu (23 posts)",
   "Business (4 posts)"
  ],
@@ -14,9 +14,9 @@
   "Cinema": 1.3,
   "Sports": 1.3,
   "World": 1.06,
-  "Other": 0.92,
+  "Other": 0.96,
   "Tamil Nadu": 0.84,
-  "Business": 0.81
+  "Business": 0.8
  },
  "best_hours_ist": [
   "06-09",
@@ -60,9 +60,9 @@
   },
   {
    "name": "standard",
-   "posts": 24,
-   "avg_reach": 57,
-   "avg_value": 57,
+   "posts": 25,
+   "avg_reach": 56,
+   "avg_value": 56,
    "shares": 0,
    "saves": 2
   },
@@ -94,9 +94,9 @@
   },
   {
    "name": "Sports",
-   "posts": 5,
-   "avg_reach": 82,
-   "avg_value": 82,
+   "posts": 6,
+   "avg_reach": 72,
+   "avg_value": 72,
    "shares": 0,
    "saves": 0
   },
@@ -110,9 +110,9 @@
   },
   {
    "name": "Other",
-   "posts": 17,
-   "avg_reach": 50,
-   "avg_value": 50,
+   "posts": 16,
+   "avg_reach": 53,
+   "avg_value": 53,
    "shares": 0,
    "saves": 0
   },
@@ -144,9 +144,9 @@
   },
   {
    "name": "21-24",
-   "posts": 8,
-   "avg_reach": 72,
-   "avg_value": 72,
+   "posts": 9,
+   "avg_reach": 66,
+   "avg_value": 66,
    "shares": 0,
    "saves": 0
   },
@@ -176,9 +176,9 @@
   },
   {
    "name": "12-15",
-   "posts": 8,
-   "avg_reach": 28,
-   "avg_value": 28,
+   "posts": 7,
+   "avg_reach": 32,
+   "avg_value": 32,
    "shares": 0,
    "saves": 0
   }
@@ -196,26 +196,26 @@
   "Tamil Nadu Chief Minister C Joseph Vijay chaired an all‑party meeting "
  ],
  "notes": [
-  "Breaking posts get 1.1x the response of others."
+  "Breaking posts get 1.0x the response of others."
  ],
  "competitor_lessons": [
-  "Post reels between 03:00‑06:00 IST, the early‑morning window where mokkaengineer_ sees peak engagement, to capture users before they scroll.",
-  "Add 2‑3 emojis and keep captions under 150 characters, mirroring mokkaengineer_'s style, while using 2‑3 targeted hashtags to boost discoverability.",
-  "Introduce carousel posts for multi‑slide deep‑dive stories on cinema, politics or tech, as itssarathhere does, to lift average engagement per post.",
-  "Increase posting frequency to 8‑10 pieces daily, focusing on the 12‑15 IST and 18‑21 IST peaks identified by competitors, to expand reach beyond current 60‑post week."
+  "Post reels during the two high‑engagement windows seen in rivals—early morning (03‑06 IST) and evening (18‑21 IST)—to capture peak audience activity.",
+  "Adopt longer, story‑like captions (~120 chars) with 1‑2 emojis, mirroring competitors’ 500‑char average, to boost emotional connection and dwell time.",
+  "Introduce carousel posts alongside reels; competitors’ carousels earn 3‑5× higher likes, so a mix can raise overall engagement.",
+  "Add 2‑3 targeted hashtags per reel, as rivals do, to improve discoverability and algorithmic reach without cluttering the message."
  ],
- "caption_style": "Use a punchy Tamil‑English hook, sprinkle emojis, deliver a quick fact or news bite, and end with a clear call‑to‑action, all within 150 characters.",
+ "caption_style": "Start with a punchy fact or question, sprinkle 1‑2 emojis, keep it under 150 chars, and finish with 2‑3 niche hashtags.",
  "post_review_changes": [
-  "Post between 03:00‑06:00 IST with emojis and 2‑3 hashtags",
-  "Add 2‑3 emojis and 2‑3 hashtags, keep caption <150 chars for next Reel",
-  "Post the reel at 03:00‑06:00 IST and add 2‑3 emojis with hashtags",
-  "Schedule reels for 04:30‑05:30 IST, add 2‑3 emojis and 2 hashtags in a <150‑char caption",
-  "Post similar reels at 03‑06 IST to capture early‑morning peak",
-  "Schedule reels at 5 AM and add 2‑3 emojis plus 2 hashtags"
+  "Add 2‑3 targeted hashtags and a 120‑char story‑like caption to boost likes.",
+  "Post carousel at 05:00 IST, add 2‑3 hashtags, and use a 120‑char caption with 1 emoji.",
+  "Post the reel at 04‑06 IST with a hook question and 2‑3 hashtags",
+  "Schedule reels at 04:30 IST, add a hook and 2 targeted hashtags",
+  "Add 2‑3 hashtags and a ~120‑char caption with emojis",
+  "Post reels at 05:30 IST with 2‑3 hashtags and a 120‑char caption to boost reach."
  ],
  "next_steps": [
-  "Post a 15‑sec political Reel between 06:00‑08:00 IST with 2 emojis, 2 hashtags, caption <150 chars: that window and style boosted reach last week.",
-  "Create a 4‑slide carousel on Tamil cinema records, add 3 emojis, 3 hashtags, caption <150: competitor data shows carousels lift engagement.",
-  "Drop a Reel at 12:30‑13:30 IST on a breaking news headline, keep caption <150, use 2 emojis, 2 hashtags: early‑midday peak drives 1.3× response."
+  "Post 2 extra Politics Reels between 06-09 IST with 2-3 local Chennai hashtags: that window and topic had highest reach, boosting discovery.",
+  "Add a 3‑slide carousel on Tamil Nadu news today, caption 120 chars with 1 emoji, and 2 hashtags: carousels earn 3‑5× likes, increasing engagement.",
+  "Schedule a 5‑minute voice‑over Reel on a breaking political story at 18:30 IST, add 3 targeted hashtags, and use longer caption: peaks at 18‑21 IST."
  ]
 }
