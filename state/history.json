@@ -1,12 +1,5 @@
 [
  {
-  "id": "20261225-2030-af2320",
-  "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
-  "query": "global wars leo pope call christmas",
-  "category": "World",
-  "created": "2026-12-25T20:30:57.538283+05:30"
- },
- {
   "id": "20261225-2131-1462d3",
   "title": "दिल्ली-एनसीआर में 28 से 30 दिसंबर तक घने कोहरे का अलर्ट, ठंड और बारिश की भी संभावना",
   "query": "कल का मौसम",
@@ -453,5 +446,12 @@
   "query": "madurai transferred nadu tamil prisoners prison",
   "category": "Tamil Nadu",
   "created": "2027-01-01T18:00:55.182689+05:30"
+ },
+ {
+  "id": "20270101-2031-0f3c76",
+  "title": "Vijay Hazare Trophy quarterfinals to start at 8.30 AM",
+  "query": "hazare start quarterfinals trophy vijay",
+  "category": "Sports",
+  "created": "2027-01-01T20:31:02.942734+05:30"
  }
 ]

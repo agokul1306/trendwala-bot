@@ -1,0 +1,198 @@
+{
+ "id": "20270101-2031-0f3c76",
+ "title": "Vijay Hazare Trophy quarterfinals to start at 8.30 AM",
+ "category": "Sports",
+ "score": 117,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News sports: 5+ outlets, 6.9h old"
+ ],
+ "caption": "Quarterfinals at 8:30 AM! 🏏 BCCI shifted start to beat dusk. Watch knockouts early. Sunrise cricket? ⏰ Yes/No? Sources: Bhaskar, Cricbuzz #trendwala #VijayHazare #Cricket #TNsports #BCCI #Quarterfinals #EarlyStart #IndiaSports",
+ "image": "docs/cards/20270101-2031-0f3c76.png",
+ "card": {
+  "category": "Sports",
+  "sensitive": false,
+  "date": "02 Jan 2027",
+  "sticker_label": "Quarterfinal start",
+  "sticker_value": "8:30",
+  "headline": "Vijay Hazare Trophy quarterfinals [start] at 8:30 AM",
+  "context": "BCCI moved the kickoff half an hour earlier to avoid early dusk, with matches on Jan 2‑3 in Visakhapatnam and Vizianagaram.",
+  "take": "Early start, early thrills – catch the knockout action before sunrise!",
+  "sources": "Bhaskar English, Cricbuzz, Cricketwinner",
+  "caption": "Quarterfinals at 8:30 AM! 🏏 BCCI shifted start to beat dusk. Watch knockouts early. Sunrise cricket? ⏰ Yes/No? Sources: Bhaskar, Cricbuzz #trendwala #VijayHazare #Cricket #TNsports #BCCI #Quarterfinals #EarlyStart #IndiaSports",
+  "image_prompt": "A sunrise-lit cricket stadium in Andhra Pradesh, floodlights off, empty pitch with distant silhouettes of players warming up, the stadium lights dimmed, captured from a low angle showing the venue's architecture, natural light casting long shadows, no logos or faces visible.",
+  "focus_y": 0.45,
+  "mood": "energetic",
+  "voiceover": "Big news from Chennai – the Vijay Hazare Trophy quarter‑finals will now kick off at eight‑thirty in the morning. BCCI moved the start half an hour earlier to avoid early dusk, giving fans a fresh sunrise showdown. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Quarterfinals start at 8:30 AM",
+    "outlets": [
+     "Bhaskar English",
+     "Cricbuzz"
+    ]
+   },
+   {
+    "fact": "BCCI advanced start time by half an hour",
+    "outlets": [
+     "News18",
+     "CricTracker"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20270101-2031-0f3c76.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The voiceover states that the news is from Chennai, but the evidence shows the matches are taking place in Andhra Pradesh (Visakhapatnam and Vizianagaram)."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "The New Indian Express",
+   "title": "Vijay Hazare quarterfinals: Defending champions take on Chhattisgarh",
+   "published": "Fri, 01 Jan 2027 13:52:05 GMT",
+   "snippet": "Vijay Hazare quarterfinals: Defending champions take on Chhattisgarh The New Indian Express"
+  },
+  {
+   "source": "Sportstar",
+   "title": "Defending Vijay Hazare Trophy title tougher than winning it the first time: Vidarbha coach Usman Ghani",
+   "published": "Fri, 01 Jan 2027 13:44:52 GMT",
+   "snippet": "Defending Vijay Hazare Trophy title tougher than winning it the first time: Vidarbha coach Usman Ghani Sportstar"
+  },
+  {
+   "source": "Khel Now",
+   "title": "Vijay Hazare Trophy 2026-27 Playoffs: Full schedule, results, dates, timings, live streaming details & more",
+   "published": "Fri, 01 Jan 2027 13:08:00 GMT",
+   "snippet": "Vijay Hazare Trophy 2026-27 Playoffs: Full schedule, results, dates, timings, live streaming details & more Khel Now"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "Focus on Jaiswal as Mumbai prepare for UP knockout battle in Vijay Hazare Trophy",
+   "published": "Fri, 01 Jan 2027 12:44:32 GMT",
+   "snippet": "Focus on Jaiswal as Mumbai prepare for UP knockout battle in Vijay Hazare Trophy Rediff.com"
+  },
+  {
+   "source": "News18",
+   "title": "BCCI Advances Vijay Hazare Trophy Quarterfinal Start Times",
+   "published": "Fri, 01 Jan 2027 12:41:42 GMT",
+   "snippet": "BCCI Advances Vijay Hazare Trophy Quarterfinal Start Times News18"
+  },
+  {
+   "source": "CricTracker",
+   "title": "VHT quarterfinals start time advanced by half an hour",
+   "published": "Fri, 01 Jan 2027 11:44:00 GMT",
+   "snippet": "VHT quarterfinals start time advanced by half an hour CricTracker"
+  },
+  {
+   "source": "Sportstar",
+   "title": "VHT 2026/27, LIVE streaming info: When, where to watch the quarterfinals?",
+   "published": "Fri, 01 Jan 2027 11:21:21 GMT",
+   "snippet": "VHT 2026/27, LIVE streaming info: When, where to watch the quarterfinals? Sportstar"
+  },
+  {
+   "source": "Sportstar",
+   "title": "Vijay Hazare Trophy quarterfinals — Schedule, timings, venues",
+   "published": "Fri, 01 Jan 2027 09:57:38 GMT",
+   "snippet": "Vijay Hazare Trophy quarterfinals — Schedule, timings, venues Sportstar"
+  },
+  {
+   "source": "Cricbuzz",
+   "title": "VHT quarterfinals start time advanced by half an hour",
+   "published": "Fri, 01 Jan 2027 09:39:04 GMT",
+   "snippet": "VHT quarterfinals start time advanced by half an hour Cricbuzz"
+  },
+  {
+   "source": "Bhaskar English",
+   "title": "Vijay Hazare Trophy match timings preponed by one hour: Quarter-finals to start at 8:30 AM from 2 January",
+   "published": "Fri, 01 Jan 2027 08:55:26 GMT",
+   "snippet": "Vijay Hazare Trophy match timings preponed by one hour: Quarter-finals to start at 8:30 AM from 2 January Bhaskar English"
+  },
+  {
+   "source": "RevSportz",
+   "title": "Vijay Hazare Trophy 2026-27: Vidarbha Look to March Past Chhattisgarh, Mumbai Face a Tough UP Hurdle",
+   "published": "Fri, 01 Jan 2027 06:27:00 GMT",
+   "snippet": "After weeks of league-stage battles, the Vijay Hazare Trophy 2026-27 is down to its final eight contenders. Seven knockout matches will determine which teams keep their title ambitions alive and which ...",
+   "url": "https://revsportz.in/vijay-hazare-trophy-2026-27-vidarbha-look-to-march-past-chhattisgarh-mumbai-face-a-tough-up-hurdle/",
+   "article": "After weeks of league-stage battles, the Vijay Hazare Trophy 2026-27 is down to its final eight contenders. Seven knockout matches will determine which teams keep their title ambitions alive and which bow out, as Andhra Pradesh prepares to host five days of decisive cricket across Visakhapatnam and Vizianagaram. The quarter-final phase gets underway with four matches spread across January 2-3.\nDefending champions Vidarbha will kick off their title defence against Chhattisgarh in the first quarter-final at the ACA-VDCA Stadium in Visakhapatnam. The second clash will see another high-stakes contest between Mumbai and Uttar Pradesh at the Dr PVG Raju Sports Complex in neighbouring Vizianagaram. Both fixtures are scheduled for January 2.\nThere has also been a change to the match schedule. The quarter-finals, initially slated to begin at 9:00 am IST, will now get underway half an hour earlier, at 8:30 am IST, following a directive from the BCCI. The revised start time has been introduced in view of the early onset of dusk in the region.\nWith both contests set to be played as day matches, the focus will be on how the teams adapt to the conditions and handle the pressure of knockout cricket. Here’s a closer look at what to expect from the first two quarter-final encounters.\nVidarbha vs Chhattisgarh\nVidarbha will start as hot favourites against Chhattisgarh at a high-scoring venue. There is a gulf in class between the two teams. The defeat against Andhra, by just one run, remains the"
+  },
+  {
+   "source": "Times Now",
+   "title": "Vijay Hazare Trophy: Quarter Final Schedule, Match Time, Telecast And Streaming",
+   "published": "Fri, 01 Jan 2027 05:35:00 GMT",
+   "snippet": "The Vijay Hazare Trophy is nearing its business end and the eight teams will lock horns in the quarter-finals with an eye on the semi-final. Yashasvi Jaiswal will play the knockout game for Mumbai., ...",
+   "url": "https://www.timesnownews.com/sports/cricket/vijay-hazare-trophy-quarter-final-schedule-match-time-telecast-and-streaming-article-156747622",
+   "article": "India's domestic white-ball season is nearing its ends and the eight teams will compete in the second round of the Vijay Hazare Trophy from January 2 to 8. Mumbai, Uttar Pradesh, Vidarbha, Chattisgarh, Punjab, Andhra Pradesh, Karnataka and Gujarat are eight teams which have reached the quarter-finals of the domestic tournament. Only four of them will reach the semi-finals and two will square off in the final on January 8. The second will kick off with Vidarbhabha facing Chattisgarh in the first quarter-final. Mumbai will face Uttar Pradesh in the second quarter-final. Both games will be played on Saturday (January 2).\nYashavsi Jaiswal will be part of the knockout game for Mumbai before he leaves to join India's Test camp. They will be without the services of Suryakumar Yadav and Shardul Thakur.\nPunjab will face Andhra Pradesh in the third quarter-final while Karnataka will take on Gujarat in the fourth quarter-final. Both matches will take place on Sunday (January 3).\nWhile it isn't confirmed, Abhishek Sharma and Prabhsimran Singh could turn up for Punjab as they aren't part of the ODI team. Both were part of the T20I squad for the series against Sri Lanka.\nDevdutt Padikkal will not play second round of Vijay Hazare Trophy. Photo: BCCI\nKarnataka will be without the services of Devdutt Padikkal and Prasidh Krishna. Padikkal will be part of India's Test squad while Prasidh is part of the ODI team for the home series against Zimbabwe. He is also likely to be part of the Test tea"
+  },
+  {
+   "source": "cricketwinner",
+   "title": "Vijay Hazare Trophy 2026-27: BCCI changes quarter-final start time",
+   "published": "Fri, 01 Jan 2027 02:25:00 GMT",
+   "snippet": "BCCI changes the Vijay Hazare Trophy 2026-27 quarter-final start time. Check the new timing, all four fixtures and the in-form players to watch → ...",
+   "url": "https://www.cricketwinner.com/cricket-news/vijay-hazare-trophy-2026-27-quarter-final-start-time-change/",
+   "article": "The Board of Control for Cricket in India (BCCI) has ordered an early start to the quarterfinals of the Vijay Hazare Trophy 2026/27, which will be played at two centres in Andhra Pradesh on January 02. The board issued the new updates to the umpires and the match referees.\nAll four quarterfinals will now begin at 8:30 in the morning as there will be no changes to the timings of the semifinals and the final, which will be played under the lights as the reports have claimed. The four fixtures will be played at the ACA-VDCA Stadium in Visakhapatnam and the Dr PVG Raju Sports Complex in neighbouring Vizianagaram.\nBCCI’s timing change: When will the quarter-finals start now?\nAll the games will now begin at 8:30 am in the morning instead of the usual 9 in the morning, when the event’s day matches in India will start. The board also specified the playing hours, with the encounters scheduled to run from 8.30 AM to 12 PM and then from 12.45 PM to 4.15 PM, with the innings break from 12 PM to 12.45 PM.\nThe change of timings is in view due to the early dusk in this part of the country. The match officials felt that the light fades early in the evening, making it tough to complete the 100 overs. The timings have been revised on the recommendation of the match officials.\nSee Also: Vijay Hazare Trophy QF: All 8 teams, dates and live streaming\nDuring the league stage, the toss took place at 8:30 AM, while now, under the revised schedule, it will be held at 8 in the morning. Over-rates and o"
+  },
+  {
+   "source": "Cricbuzz",
+   "title": "VHT quarterfinals start time advanced to 8.30 AM",
+   "published": "Thu, 31 Dec 2026 16:06:00 GMT",
+   "snippet": "The matches will begin half an hour earlier than usual, while the start time for the semifinals and final remains unchanged ...",
+   "url": "https://www.cricbuzz.com/cricket-news/141490/vht-quarterfinals-start-time-advanced-to-830-am"
+  },
+  {
+   "source": "The Sentinel - of this Land, for its People",
+   "title": "Yashasvi Jaiswal to Play Vijay Hazare Trophy Quarterfinal for Mumbai",
+   "published": "Thu, 31 Dec 2026 07:18:36 GMT",
+   "snippet": "Yashasvi Jaiswal to Play Vijay Hazare Trophy Quarterfinal for Mumbai The Sentinel - of this Land, for its People"
+  },
+  {
+   "source": "The Rahnuma Daily",
+   "title": "Vijay Hazare Trophy: Jaiswal matches Shaw’s record as eight teams seal quarter-final spots",
+   "published": "Wed, 30 Dec 2026 22:04:26 GMT",
+   "snippet": "Vijay Hazare Trophy: Jaiswal matches Shaw’s record as eight teams seal quarter-final spots The Rahnuma Daily"
+  },
+  {
+   "source": "Outlook India",
+   "title": "Suryakumar Yadav, Shardul Thakur Ruled Out: Who Will Replace Them In Mumbai's VHT Quarterfinal Squad?",
+   "published": "Wed, 30 Dec 2026 18:33:39 GMT",
+   "snippet": "Suryakumar Yadav, Shardul Thakur Ruled Out: Who Will Replace Them In Mumbai's VHT Quarterfinal Squad? Outlook India"
+  },
+  {
+   "source": "The Tribune",
+   "title": "Suryakumar, Shardul sidelined by injuries; Jaiswal to feature in Vijay Hazare Trophy quarterfinal",
+   "published": "Wed, 30 Dec 2026 17:47:37 GMT",
+   "snippet": "Suryakumar, Shardul sidelined by injuries; Jaiswal to feature in Vijay Hazare Trophy quarterfinal The Tribune"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Quarterfinals start at 8:30 AM",
+   "outlets": [
+    "Bhaskar English",
+    "Cricbuzz"
+   ]
+  },
+  {
+   "fact": "BCCI advanced start time by half an hour",
+   "outlets": [
+    "News18",
+    "CricTracker"
+   ]
+  }
+ ],
+ "created": "2027-01-01T20:31:02.942734+05:30"
+}
