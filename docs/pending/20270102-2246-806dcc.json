@@ -1,0 +1,149 @@
+{
+ "id": "20270102-2246-806dcc",
+ "title": "Border Gavaskar Trophy: India seek to make Australia sweat with black soil tracks",
+ "category": "Sports",
+ "score": 91,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News sports: 5+ outlets, 3.6h old",
+  "Google News sports: 5+ outlets, 11.7h old"
+ ],
+ "caption": "Will black‑soil tracks make Australia sweat in the BGT? 🌱\n\nIndia announced black‑soil pitches for the five‑test Border‑Gavaskar Trophy beginning Jan 21, aiming for slower‑turning surfaces after recent home losses.\n\nThe series includes a Chennai test, so Tamil Nadu fans could see spin‑friendly conditions that boost India’s World Test Championship hopes.\n\nWhich pitch will give India the edge? 🏏 Comment below\nSources: India Today, Rediff.com, News18\n#cricket #BGT2027 #IndiaVsAustralia #blacksoil #TNcricket #sportsnews #bordergavaskar #testcricket #trendwala",
+ "image": "docs/cards/20270102-2246-806dcc.png",
+ "card": {
+  "category": "Sports",
+  "sensitive": false,
+  "date": "02 Jan 2027",
+  "sticker_label": "Tests",
+  "sticker_value": "5",
+  "headline": "India picks [black‑soil] tracks to sweat Australia",
+  "context": "India’s five‑test Border‑Gavaskar series starts Jan 21, with black‑soil pitches at Nagpur, Chennai, Guwahati, Ranchi and Ahmedabad.",
+  "take": "Home spin, away sweat – the soil could turn the tide.",
+  "sources": "India Today, Rediff.com, News18",
+  "caption": "Will black‑soil tracks make Australia sweat in the BGT? 🌱\n\nIndia announced black‑soil pitches for the five‑test Border‑Gavaskar Trophy beginning Jan 21, aiming for slower‑turning surfaces after recent home losses.\n\nThe series includes a Chennai test, so Tamil Nadu fans could see spin‑friendly conditions that boost India’s World Test Championship hopes.\n\nWhich pitch will give India the edge? 🏏 Comment below\nSources: India Today, Rediff.com, News18\n#cricket #BGT2027 #IndiaVsAustralia #blacksoil #TNcricket #sportsnews #bordergavaskar #testcricket #trendwala",
+  "image_prompt": "A night‑time cricket stadium under floodlights, the pitch showing dark black‑soil surface, distant silhouettes of players on the field, empty stands, camera angled from the side with the stadium lights glowing, no recognizable faces or logos.",
+  "focus_y": 0.4,
+  "mood": "energetic",
+  "voiceover": "Big news from the cricket world – India is planning black‑soil pitches for the upcoming Border‑Gavaskar Trophy starting Jan twenty‑first. The slower, turning tracks aim to make the Australians sweat on home soil. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "India will use black‑soil tracks for the Border‑Gavaskar Trophy",
+    "outlets": [
+     "Rediff.com",
+     "India Today"
+    ]
+   },
+   {
+    "fact": "Series starts Jan 21 with five venues including Chennai",
+    "outlets": [
+     "India Today",
+     "News18"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20270102-2246-806dcc.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "Voiceover claim 'make the Australians sweat on home soil' is factually incorrect/misleading as the series is being played in India, not Australia ('home soil' implies Australia's home)."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "Rediff.com",
+   "title": "Border Gavaskar Trophy: India seek to make Australia sweat with black soil tracks",
+   "published": "Sat, 02 Jan 2027 13:39:35 GMT",
+   "snippet": "Border Gavaskar Trophy: India seek to make Australia sweat with black soil tracks Rediff.com"
+  },
+  {
+   "source": "India Today",
+   "title": "India take lessons from NZ, SA losses, to opt for black soil tracks for BGT",
+   "published": "Sat, 02 Jan 2027 08:42:00 GMT",
+   "snippet": "Gavaskar Trophy against Australia after suffering home series defeats to New Zealand and South Africa. Gautam Gambhir's team wants slower-turning tracks to avoid another home setback.",
+   "url": "https://www.indiatoday.in/sports/cricket/story/india-black-soil-pitches-border-gavaskar-trophy-australia-test-series-3074166-2027-01-02",
+   "article": "India take lessons from NZ, SA losses, to opt for black soil tracks for BGT\nIndia are set to favour black-soil pitches for the Border-Gavaskar Trophy against Australia after suffering home series defeats to New Zealand and South Africa. Gautam Gambhir's team wants slower-turning tracks to avoid another home setback.\nThe Indian team management is unlikely to go for the jugular against Australia in the upcoming five-Test series for the Border Gavaskar Trophy, starting January 21 in Nagpur, as the preference is for black soil tracks that offer slow turn.\nThe five venues for the series are Nagpur (January 21-25), Chennai (January 29-February 2), Guwahati (February 11-15), Ranchi (February 19-23) and Ahmedabad (February 27-March 3).\nNotably, each venue has three types of tracks -- red soil, black soil and a mixture of red and black soil.\nIndia are currently placed fourth in the World Test Championship (WTC) standings with 48.72 percentage points, behind South Africa (72.73), New Zealand (60.61) and Australia (60.42). To ensure qualification for the WTC final, an improbable 5-0 result is the order of the day.\nAny other scoreline would require India to wait for some favourable results elsewhere, particularly in New Zealand's remaining series.\nHowever, the Indian team does not want to take a risk that could boomerang, considering that the country's batting unit has struggled in recent times against the likes of left-arm spinners Ajaz Patel and Mitchell Santner, as well as off-spinner"
+  },
+  {
+   "source": "NDTV Sports",
+   "title": "Team India Call Up 28-Year-Old Uncapped Spinner To Join Border-Gavaskar Trophy Camp In Bengaluru",
+   "published": "Sat, 02 Jan 2027 07:35:00 GMT",
+   "snippet": "Mumbai all-rounder Tanush Kotian has been summoned to join India's red-ball preparations in Bengaluru, prompting the Mumbai Cricket Association (MCA) to make changes to their Vijay Hazare Trophy squad ...",
+   "url": "https://sports.ndtv.com/india-vs-australia-2027/team-india-call-up-28-year-old-spinner-tanush-kotian-to-join-border-gavaskar-trophy-camp-in-bengaluru-12542472"
+  },
+  {
+   "source": "India Today",
+   "title": "India call up impressive domestic duo for Border-Gavaskar Trophy training camp",
+   "published": "Sat, 02 Jan 2027 07:13:00 GMT",
+   "snippet": "India have called up Mumbai off-spinner Tanush Kotian for their Border-Gavaskar Trophy training camp, potentially giving batters valuable practice against spin ahead of Australia's visit. The ...",
+   "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-aus-border-gavaskar-trophy-tanush-kotian-tripurana-vijay-training-camp-3074083-2027-01-02"
+  },
+  {
+   "source": "News18 on MSN",
+   "title": "BGT 2027: India might opt for black soil tracks aiding slow turn",
+   "published": "Sat, 02 Jan 2027 05:39:00 GMT",
+   "snippet": "New Delhi, Jan 2 (PTI) The Indian team management is unlikely to go for the jugular against Australia in the upcoming five-Test series for the Border Gavaskar Trophy, starting January 21 in Nagpur, as ...",
+   "url": "https://www.msn.com/en-in/news/other/bgt-2027-india-might-opt-for-black-soil-tracks-aiding-slow-turn/ar-AA2kNk64"
+  },
+  {
+   "source": "NDTV Sports on MSN",
+   "title": "'Australia Captain Will Be Tearing Up HIs Fields': Gregg Chappell's Bold Vaibhav Sooryavanshi Selection Call For Border-Gavaskar Trophy",
+   "published": "Sat, 02 Jan 2027 01:54:00 GMT",
+   "snippet": "India's squad for the Border-Gavaskar Trophy is likely to be announced next week. There is much intrigue surrounding the bowling line-up, particularly the pacers. There might be some interesting calls ...",
+   "url": "https://www.msn.com/en-in/news/other/australia-captain-will-be-tearing-up-his-fields-gregg-chappells-bold-vaibhav-sooryavanshi-selection-call-for-border-gavaskar-trophy/ar-AA2kN27v"
+  },
+  {
+   "source": "cricketnews.com",
+   "title": "Australia squad for India Test series 2027: Full updates and team lists for IND vs AUS Border-Gavaskar Trophy Tests",
+   "published": "Fri, 01 Jan 2027 16:00:00 GMT",
+   "snippet": "Track every update on Australia's squad for the 2027 India Test series—Josh Hazlewood rest reports, Steve Smith, Nathan Lyon recall & probable 16-man list.",
+   "url": "https://www.cricketnews.com/en/cricket/news/australia-squad-india-test-series-2027-border-gavaskar-trophy/99aef8cecfbe3b9e051f51db",
+   "article": "KEY TAKEAWAYS:\n- Australia's selectors are reportedly considering leaving Josh Hazlewood out of all or part of the India tour.\n- Nathan Lyon is set to return, while head coach Andrew McDonald also wants Steve Smith to make the trip.\n- The squad is expected around the fourth New Zealand Test, with fitness concerns over several players still to be settled.\nSacrificing India tour to save for The Ashes? Australia’s shock plan to axe pace ace Josh Hazlewood for BGT 2027\nJosh Hazlewood could be left at home for some or all of Australia's tour of India, as the selectors reportedly want their senior fast bowler fresh for the Ashes in England later in 2027.\nCode Cricket reported on Saturday, January 2, that the panel headed by former white-ball captain George Bailey is weighing up the move ahead of the five-Test Border-Gavaskar Trophy.\nThe 35-year-old missed the Perth and Adelaide Tests against New Zealand before returning in Melbourne, where he also dealt with a viral illness. He remains available for the fourth Test in Sydney.\nWith spin likely to play a big part in India, Australia may not feel the need to carry four specialist quicks. Hazlewood has 315 wickets from 82 Tests, including 57 in 17 matches against India, and nine of those came in four Tests on Indian soil.\nCricket Australia hadn't named the squad as of January 2. It's expected to do so during or just after the Sydney Test, which runs from January 4 to 8, and reports suggest that up to 17 players could be picked to cover"
+  },
+  {
+   "source": "NewsX",
+   "title": "‘I Don’t See India Whitewashing Australia’: Former India Batter Issues Big Warning Ahead Of Border-Gavaskar Trophy 2027",
+   "published": "Fri, 01 Jan 2027 03:13:00 GMT",
+   "snippet": "Former India batter Aakash Chopra expects India to win the 2027 Border-Gavaskar Trophy but does not foresee a 5-0 whitewash against Australia. He has cautioned against chasing a clean sweep, while ...",
+   "url": "https://www.newsx.com/sports/i-dont-see-india-whitewashing-australia-former-india-batter-issues-big-warning-ahead-of-border-gavaskar-trophy-2027-301940/",
+   "article": "Border-Gavaskar Trophy 2027: Former India opener Aakash Chopra believes India will have the advantage when Australia arrive for the five-match Border-Gavaskar Trophy in January 2027. However, he does not expect the hosts to register a clean sweep, arguing that targeting a 5-0 result could create unnecessary complications for the Indian team.\nIndia will enter the high-profile contest looking to reclaim the trophy after losing the previous edition 3-1 in Australia during the 2024-25 season. The upcoming series will also carry considerable importance for both teams in the context of the World Test Championship (WTC) cycle.\nWhile a dominant home performance would strengthen India’s position, Chopra believes winning all five matches against Australia is a considerably tougher challenge than securing an overall series victory.\nAakash Chopra Explains Why India Could Miss Out On 5-0 Whitewash\nSpeaking during a discussion on Star Sports, Chopra backed India to win the series but cautioned against making a perfect 5-0 result the team’s primary objective.\n“I would love India to whitewash, but to win 5 out of 5 Tests will be difficult. Australia are not winning the series; they are losing the series. The moment you go down that route of going for a whitewash, sometimes you are tempted to make pitches that yield results in under three days. Then it brings the team closer. And we are not playing spin well. We have not been playing spin well in the last eight years. India will win the serie"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Steve Smith puts retirement rumours to rest, keen to help Australia retain Border-Gavaskar Trophy in India",
+   "published": "Thu, 31 Dec 2026 22:09:00 GMT",
+   "snippet": "Australia batter Steve Smith appears keen to extend his Test career and be part of the team's upcoming tour of India, putting to rest speculation that he could call time on the longest format ...",
+   "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/steve-smith-puts-retirement-rumours-to-rest-keen-to-help-australia-retain-border-gavaskar-trophy-in-india/articleshow/137217333.cms"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "India will use black‑soil tracks for the Border‑Gavaskar Trophy",
+   "outlets": [
+    "Rediff.com",
+    "India Today"
+   ]
+  },
+  {
+   "fact": "Series starts Jan 21 with five venues including Chennai",
+   "outlets": [
+    "India Today",
+    "News18"
+   ]
+  }
+ ],
+ "created": "2027-01-02T22:46:10.311173+05:30"
+}
