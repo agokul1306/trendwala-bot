@@ -1,0 +1,195 @@
+{
+ "id": "20270102-1030-0d9dd6",
+ "title": "Mysaa box office collection day 1: Rashmika Mandanna’s film surpasses The Girlfriend, gets a decent start with ₹3 crore | Hindustan Times",
+ "category": "Cinema",
+ "score": 101,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News kollywood: 1+ outlets, 11.9h old",
+  "Google News entertainment: 5+ outlets, 8.8h old",
+  "human/drama +10"
+ ],
+ "caption": "Rashmika’s Mysaa rakes in nearly ₹4 crore on day 1! 🎬\n\nThe new action thriller opened across India with a ₹3.9 crore net collection, beating The Girlfriend’s opening.\n\nFor Tamil Nadu movie‑goers it’s a sign that big‑budget Telugu releases can still dominate the box office.\n\nDid you catch the film? Reply YES or NO 👇\nSources: News18, Indian Express, NDTV\n#trendwala #Mysaa #RashmikaMandanna #BoxOffice #TamilCinema #TeluguFilm #DayOne #IndiaMovies #CinemaNews",
+ "image": "docs/cards/20270102-1030-0d9dd6.png",
+ "card": {
+  "category": "Cinema",
+  "sensitive": false,
+  "date": "01 Jan 2027",
+  "sticker_label": "Day‑1 debut",
+  "sticker_value": "₹3.9 Cr",
+  "headline": "Rashmika's Mysaa posts [₹3.9 crore] debut, beats The Girlfriend",
+  "context": "The action thriller opened across India earning ₹3.9 crore net on day 1, outpacing The Girlfriend’s opening.",
+  "take": "A strong start shows Rashmika’s star power still pulls crowds.",
+  "sources": "News18, Indian Express, NDTV",
+  "caption": "Rashmika’s Mysaa rakes in nearly ₹4 crore on day 1! 🎬\n\nThe new action thriller opened across India with a ₹3.9 crore net collection, beating The Girlfriend’s opening.\n\nFor Tamil Nadu movie‑goers it’s a sign that big‑budget Telugu releases can still dominate the box office.\n\nDid you catch the film? Reply YES or NO 👇\nSources: News18, Indian Express, NDTV\n#trendwala #Mysaa #RashmikaMandanna #BoxOffice #TamilCinema #TeluguFilm #DayOne #IndiaMovies #CinemaNews",
+  "image_prompt": "A bustling city cinema exterior at night, marquee lights displaying the title \"Mysaa\" in bold letters, a crowd of silhouettes waiting outside, street lamps casting soft glow, the scene captured from a low angle with shallow depth of field, focusing on the marquee in the upper middle of the frame.",
+  "focus_y": 0.45,
+  "mood": "upbeat",
+  "voiceover": "Big news from the film world: Rashmika Mandanna’s new action thriller Mysaa earned three point nine crore rupees on its first day, beating The Girlfriend’s opening. The strong start highlights her star pull. Follow Trendwala for more.",
+  "template": "poster",
+  "score": {},
+  "poster": {
+   "title": "Mysaa",
+   "figure": "₹3.9 Cr",
+   "label": "Day‑1 net collection"
+  },
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Mysaa day‑1 net collection ₹3.9 crore",
+    "outlets": [
+     "News18",
+     "Indian Express"
+    ]
+   },
+   {
+    "fact": "Mysaa beats The Girlfriend opening",
+    "outlets": [
+     "News18",
+     "NDTV"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20270102-1030-0d9dd6.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "NDTV",
+   "title": "Mysaa Box Office Collection Day 1: Rashmika Mandanna's Film Opens 3 Times Higher Than The Girlfriend",
+   "published": "Sat, 02 Jan 2027 03:52:58 GMT",
+   "snippet": "Mysaa Box Office Collection Day 1: Rashmika Mandanna's Film Opens 3 Times Higher Than The Girlfriend NDTV"
+  },
+  {
+   "source": "News18",
+   "title": "Mysaa box office collection day 1: Rashmika Mandanna's film opens at ₹3.90 crore, beats The Girlfriend",
+   "published": "Sat, 02 Jan 2027 03:45:22 GMT",
+   "snippet": "Mysaa box office collection day 1: Rashmika Mandanna's film opens at ₹3.90 crore, beats The Girlfriend News18"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Nitesh Tiwari thanks Ramayana’s ‘extraordinary’ cast and crew in emotional New Year’s Day post, says film’s place in fans’ hearts is permanent | Bollywood",
+   "published": "Sat, 02 Jan 2027 01:33:52 GMT",
+   "snippet": "Nitesh Tiwari thanks Ramayana’s ‘extraordinary’ cast and crew in emotional New Year’s Day post, says film’s place in fans’ hearts is permanent | Bollywood Hindustan Times"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Mysaa day 1 box office: Rashmika’s film opens better than The Girlfriend, earns Rs 4.5 cr",
+   "published": "Fri, 01 Jan 2027 20:07:00 GMT",
+   "snippet": "Rashmika Mandanna's action thriller Mysaa collected Rs 3.90 crore net on Day 1, performing better than The Girlfriend.",
+   "url": "https://indianexpress.com/article/entertainment/telugu/mysaa-day-1-box-office-collection-rashmika-mandanna-better-than-the-girlfriend-earns-rs-4-crore-11030220/"
+  },
+  {
+   "source": "News18 on MSN",
+   "title": "Mysaa box office collection day 1: Rashmika Mandanna's film opens at ₹3.90 crore, beats The Girlfriend",
+   "published": "Fri, 01 Jan 2027 19:45:22 GMT",
+   "snippet": "Rashmika Mandanna takes on a new action avatar in Mysaa, a film that sees her play a woman from the Gond tribal community. The period thriller has arrived in theatres with plenty of expectations, ...",
+   "url": "https://www.msn.com/en-in/news/other/mysaa-box-office-collection-day-1-rashmika-mandannas-film-opens-at-390-crore-beats-the-girlfriend/ar-AA2kMgKp"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Mysaa movie review: Rashmika Mandanna’s action film is a snoozefest",
+   "published": "Fri, 01 Jan 2027 18:50:00 GMT",
+   "snippet": "For a film that promised to redefine both Rashmika Mandanna's screen image and female-centric cinema in the Telugu film industry, Mysaa ends up being little more than a missed opportunity.",
+   "url": "https://indianexpress.com/article/entertainment/movie-review/mysaa-review-rashmika-mandanna-film-is-a-snoozefest-11029423/"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Jumanji Open World box office collection day 2: Dwayne Johnson and Kevin Hart's adventure film crosses ₹16 crore in India | Hollywood",
+   "published": "Fri, 01 Jan 2027 17:07:52 GMT",
+   "snippet": "Jumanji Open World box office collection day 2: Dwayne Johnson and Kevin Hart's adventure film crosses ₹16 crore in India | Hollywood Hindustan Times"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Mysaa box office collection day 1: Rashmika Mandanna’s film surpasses The Girlfriend, gets a decent start with ₹3 crore | Hindustan Times",
+   "published": "Fri, 01 Jan 2027 17:05:45 GMT",
+   "snippet": "Mysaa box office collection day 1: Rashmika Mandanna’s film surpasses The Girlfriend, gets a decent start with ₹3 crore | Hindustan Times Hindustan Times"
+  },
+  {
+   "source": "Flickonclick",
+   "title": "Mysaa Review: The Brutal Truth About Rashmika's Big Gamble",
+   "published": "Fri, 01 Jan 2027 10:30:00 GMT",
+   "snippet": "Mysaa Review: The Brutal Truth About Rashmika's Big Gamble Flickonclick"
+  },
+  {
+   "source": "Koimoi",
+   "title": "Mysaa X Review: Rashmika Mandanna Shines, Clueless Storytelling & Missed Opportunity- Tollywood's First Film Of 2027 Gets Mixed Response!",
+   "published": "Fri, 01 Jan 2027 09:27:59 GMT",
+   "snippet": "Mysaa X Review: Rashmika Mandanna Shines, Clueless Storytelling & Missed Opportunity- Tollywood's First Film Of 2027 Gets Mixed Response! Koimoi"
+  },
+  {
+   "source": "Tupaki English",
+   "title": "'Mysaa' Movie Review",
+   "published": "Fri, 01 Jan 2027 09:20:04 GMT",
+   "snippet": "'Mysaa' Movie Review Tupaki English"
+  },
+  {
+   "source": "Free Press Journal",
+   "title": "Mysaa Review: Rashmika Mandanna Not Only Delivers A Performance But Also Packs A Punch In This Jungle-Lore!",
+   "published": "Fri, 01 Jan 2027 06:26:00 GMT",
+   "snippet": "Rashmika Mandanna's Mysaa showcases her acting and action skills, particularly in impressive underwater fight sequences. However, Rawindra Pulle's direction, a weak screenplay and underdeveloped ...",
+   "url": "https://www.freepressjournal.in/entertainment/mysaa-review-rashmika-mandanna-not-only-delivers-a-performance-but-also-packs-a-punch-in-this-jungle-lore",
+   "article": "Director: Rawindra Pulle\nCast: Rashmika Mandanna, Eshwari Rao, Rahul Ravindran, Samuthirakani, Rao Ramesh, Tarak Ponnappa, Nidhi Singh, Shiva Kandukuri, Karthik Ranjini\nWhere: In theatres\nRating: 2*\nIt's January 1- the start of a brand New Year 2027. Like every year, this year too starts on many promises, hopes and resolutions. Kickstarting this grand year is the Rashmika Mandanna starrer Mysaa, which is being released simultaneously in Telugu and Hindi. Will the film shine at the box office or will it spell doom for its makers? That is what we will analyze.\nThe film starts with the introduction of baby Mysaa Meshraam (Rashmika Mandanna), who is born under challenging circumstances in a jungle tribe. Even though her grandmother wants the mother to ‘delay’ the birth, the child enters the world without a cry. The child cries the very moment Mysaa’s father holds her in his hands. This forms the inseparable bond between Mysaa and her father.\nJust as things are going smoothly, one day her father does not return from his daily work, and an extremely worried Mysaa starts pasting posters of her missing father. As years pass by, Mysaa joins the police force as a Sub Inspector (SI). Eventually, she gets to know that the man behind her father’s disappearance is the evil Linga.\nDoes she become successful in finding her father, is she able to get the whereabouts of her father from Linga are the many aspects which gets unveiled as the film progresses.\nActors' performance\nRashmika Mandanna "
+  },
+  {
+   "source": "The Week",
+   "title": "'Mysaa' review: Rashmika Mandanna puts in the effort, but weak writing turns this action thriller into a damp squib",
+   "published": "Fri, 01 Jan 2027 02:17:00 GMT",
+   "snippet": "Despite a promising premise involving tribal exploitation and political clashes, Rawindra Pulle’s 'Mysaa' suffers from incoherent storytelling, awkward editing, and one-note characters that waste Rash ...",
+   "url": "https://www.theweek.in/review/movies/2027/01/01/mysaa-movie-review.html",
+   "article": "It's become so predictable, isn't it? The way a film's posters and promos give you a whiff of what to expect before you've even seen it. With those of “Mysaa”, one can already form in the mind's eye a story where, at some point, a sexual assault occurs. There are two. Thankfully, the makers had the sense to keep everything off-screen. At least, that's the most sensible creative choice they have made here.\nThe same cannot be said of the rest of this Rashmika Mandanna-starrer, which keeps oscillating between one thing and another, without wholeheartedly committing to either.\nI don't mind old-fashioned, melodramatic storytelling — with any film, mind you — as long as the emotions reach the heart. For a while there, in the very early portions of “Mysaa”, we find a glimmer of promise.\nConsider these scenarios: a girl looking for her missing father; an origin story of a human monster whose path crosses with the girl’s; a clash centred on two political parties interfering with the two characters; the exploitation of certain tribes to serve vested interests.\nSounds interesting, right? Sounds big-scale, epic, no?\nUnfortunately, everything devolves into something closer to the ambitions and mood of a low-budget, low-effort undertaking — a damp squib.\nRashmika Mandanna sports a baleful stare for most of the film, as if the events already explained to us aren't enough to convey the seriousness of the horrible events. You can chalk it up to the fact that this girl, who grew up to be a pol"
+  },
+  {
+   "source": "Times Now",
+   "title": "Mysaa X Review: Rashmika Mandanna's Performance Wins Praise, But Netizens Call Film 'Clueless Mess'",
+   "published": "Thu, 31 Dec 2026 20:54:00 GMT",
+   "snippet": "Rashmika Mandanna's action thriller Mysaa has got contrasting reactions on social media. While her performance and Jakes Bejoy's background score has won appreciation, some fans have expressed ...",
+   "url": "https://www.timesnownews.com/entertainment-news/south/mysaa-x-review-rashmika-mandannas-performance-wins-praise-but-netizens-call-film-clueless-mess-article-156746525",
+   "article": "Rashmika Mandanna's action-drama thriller Mysaa arrived in theatres on January 1, 2027, with select preview screenings hours ahead. Directed by Rawindra Pulle, who co-wrote the screenplay with Raj Kumar Kandamudi, the film features Rashmika in a powerful action-oriented role. Audience reactions have started pouring in on X, formerly Twitter, with opinions indicating mixed reviews over the film. While some netizens have praised the actor's performance, visuals and background score, others have criticised its screenplay, pacing and excessive violence. A few viewers have also pointed out issues with the second half. Read on to know more about it.\nMysaa X Review: Rashmika Mandanna's Performance Gets Praise\nEarly reactions to Mysaa have been mixed, with several users appreciating Rashmika Mandanna's performance while questioning the film's storytelling. One netizen was critical of the screenplay, mentioning that the emotional point gets lost amid the film's political views and violence.\nMysaa Twitter Review: Some viewers call it a blockbuster\nThe post read: \"#Mysaa Review: A Clueless Mess. A father-daughter story gets buried under politics, excessive violence and disconnected threads.\" The user further criticised the director's handling of the characters and story, adding that the film felt like it was made mainly to give Rashmika a few elevation blocks.\nMysaa Twitter Review: Film has engaging story\nHowever, another fan offered a more balanced review , praising the lead actor and "
+  },
+  {
+   "source": "The Times of India",
+   "title": "'Mysaa' X review: Rashmika Mandanna starrer gets mixed reactions; netizens praise BGM, flag 'excessive violence' and rushed ending",
+   "published": "Thu, 31 Dec 2026 18:47:00 GMT",
+   "snippet": "They praised the lead actor and the music while noting pacing issues near the end.The X user shared: \"#Mysaa review. Good movie and last 20mins would have been trimmed or established better. Bgm is ...",
+   "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mysaa-x-review-rashmika-mandanna-starrer-gets-mixed-reactions-netizens-praise-bgm-flag-excessive-violence-and-rushed-ending/articleshow/137214412.cms"
+  },
+  {
+   "source": "India.com",
+   "title": "Mysaa Twitter review: Rashmika Mandanna’s fierce performance wins praise, netizens criticise second half and climax",
+   "published": "Thu, 31 Dec 2026 12:53:00 GMT",
+   "snippet": "Rashmika Mandanna's Mysaa released in theatres on. Take a look at the early audience reactions and what viewers have to say about Mysaa.",
+   "url": "https://www.india.com/entertainment/regional/mysaa-twitter-review-rashmika-mandanna-fierce-performance-wins-praise-netizens-criticise-second-half-and-climax-check-reactions-8558733/",
+   "article": "Rashmika Mandanna has started 2027 with a film that puts her in a completely different light. Known for her romantic roles and family entertainers, the actress has stepped into a fierce action avatar with Mysaa. The film released in cinemas on January 1, 2027, and the first reactions from moviegoers are now coming in. Several viewers have taken to X (formerly Twitter) to share their opinions, and the early verdict suggests that the film has its share of highs and lows. Here’s what viewers are saying about Mysaa on X.\nRashmika Mandanna’s Mysaa has opened to mixed reactions on social media. Soon after watching the first-day shows, moviegoers took to X to share their reviews, with many praising the actress for carrying the film with her intense performance.\nOne X user praised Rashmika’s acting, the background score, and the antagonist. However, the user felt that the second half was rushed and the climax could have been established better.\nAnother viewer appreciated the first half, calling Rashmika’s performance impressive and highlighting the action sequences, father-daughter emotions and music. The interval sequence also received appreciation.\nHowever, not everyone was impressed. Some viewers criticised the screenplay, editing and storytelling, with a section of the audience finding the second half difficult to follow.\nJakes Bejoy’s background score has emerged as one of the biggest highlights in the early reactions. Rashmika’s transformation into an action heroine and the fil"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Mysaa day‑1 net collection ₹3.9 crore",
+   "outlets": [
+    "News18",
+    "Indian Express"
+   ]
+  },
+  {
+   "fact": "Mysaa beats The Girlfriend opening",
+   "outlets": [
+    "News18",
+    "NDTV"
+   ]
+  }
+ ],
+ "created": "2027-01-02T10:30:54.124524+05:30"
+}

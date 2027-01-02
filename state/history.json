@@ -1,19 +1,5 @@
 [
  {
-  "id": "20261226-0846-1895d0",
-  "title": "Stalin taunts CM Joseph Vijay, says no need to wait for auspicious time to act on key issues",
-  "query": "time taunts issues auspicious act wait",
-  "category": "Tamil Nadu",
-  "created": "2026-12-26T08:46:05.903965+05:30"
- },
- {
-  "id": "20261226-1000-fc5ad9",
-  "title": "Irandu Vaanam Box Office Collection Day 1",
-  "query": "collection office vaanam box day irandu",
-  "category": "Cinema",
-  "created": "2026-12-26T10:00:59.023518+05:30"
- },
- {
   "id": "20261226-1216-34d566",
   "title": "U.S. national arrested in fake passport case escapes T.N. police custody, nabbed in Cuddalore district",
   "query": "national escapes district custody arrested cuddalore",
@@ -453,5 +439,12 @@
   "query": "education regional directorates approves four medical",
   "category": "Tamil Nadu",
   "created": "2027-01-02T08:45:56.532580+05:30"
+ },
+ {
+  "id": "20270102-1030-0d9dd6",
+  "title": "Mysaa box office collection day 1: Rashmika Mandanna’s film surpasses The Girlfriend, gets a decent start with ₹3 crore | Hindustan Times",
+  "query": "decent girlfriend rashmika mysaa mandanna gets",
+  "category": "Cinema",
+  "created": "2027-01-02T10:30:54.124524+05:30"
  }
 ]
