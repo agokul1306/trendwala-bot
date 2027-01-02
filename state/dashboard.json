@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T21:23:26.928341+05:30",
+ "updated": "2027-01-02T23:07:36.084781+05:30",
  "account": {
   "followers": 12,
-  "media_count": 142,
-  "reach": 459,
-  "views": 537,
+  "media_count": 143,
+  "reach": 576,
+  "views": 674,
   "profile_views": 0,
   "accounts_engaged": 3,
   "total_interactions": 3
@@ -53,26 +53,18 @@
     "saves": 0
    },
    {
-    "name": "Sports",
-    "posts": 7,
-    "avg_reach": 88,
-    "avg_value": 88,
-    "shares": 0,
-    "saves": 0
-   },
-   {
     "name": "Cinema",
     "posts": 4,
-    "avg_reach": 64,
-    "avg_value": 64,
+    "avg_reach": 92,
+    "avg_value": 92,
     "shares": 0,
     "saves": 1
    },
    {
-    "name": "World",
+    "name": "Sports",
     "posts": 8,
-    "avg_reach": 52,
-    "avg_value": 52,
+    "avg_reach": 77,
+    "avg_value": 77,
     "shares": 0,
     "saves": 0
    },
@@ -91,6 +83,14 @@
     "avg_value": 50,
     "shares": 0,
     "saves": 0
+   },
+   {
+    "name": "Tamil Nadu",
+    "posts": 20,
+    "avg_reach": 48,
+    "avg_value": 48,
+    "shares": 0,
+    "saves": 1
    }
   ],
   "templates": [
@@ -105,16 +105,16 @@
    {
     "name": "standard",
     "posts": 25,
-    "avg_reach": 61,
-    "avg_value": 61,
+    "avg_reach": 57,
+    "avg_value": 58,
     "shares": 0,
     "saves": 2
    },
    {
     "name": "statement",
     "posts": 17,
-    "avg_reach": 51,
-    "avg_value": 51,
+    "avg_reach": 58,
+    "avg_value": 58,
     "shares": 0,
     "saves": 0
    }
@@ -130,10 +130,10 @@
    "Breaking posts get 1.2x the response of others."
   ],
   "competitor_lessons": [
-   "Post reels during the two high‑engagement windows seen in rivals—early morning (03‑06 IST) and evening (18‑21 IST)—to capture peak audience activity.",
-   "Adopt longer, story‑like captions (~120 chars) with 1‑2 emojis, mirroring competitors’ 500‑char average, to boost emotional connection and dwell time.",
-   "Introduce carousel posts alongside reels; competitors’ carousels earn 3‑5× higher likes, so a mix can raise overall engagement.",
-   "Add 2‑3 targeted hashtags per reel, as rivals do, to improve discoverability and algorithmic reach without cluttering the message."
+   "Use shorter, punchier captions (70-160 chars) with 1-2 emojis and 1-2 hashtags, like mokkaengineer_, to boost engagement.",
+   "Post during the two peak windows (09-12 IST & 12-15 IST) identified by mokkaengineer_ and also 15-18 IST from itssarathhere for maximum reach.",
+   "Mix high‑performing image posts with reels; allocate ~30% of daily content to static images or carousels to capture the higher avg likes seen in competitors.",
+   "Cover trending regional news plus national tech/politics, mirroring itssarathhere’s diverse topics, and tag relevant local keywords to attract Tamil‑share audience."
   ]
  },
  "days": [
@@ -275,9 +275,9 @@
   {
    "date": "2027-01-02",
    "followers": 12,
-   "media_count": 142,
-   "reach": 459,
-   "views": 537,
+   "media_count": 143,
+   "reach": 576,
+   "views": 674,
    "profile_views": 0,
    "accounts_engaged": 3,
    "total_interactions": 3
@@ -285,19 +285,40 @@
  ],
  "posts": [
   {
+   "media_id": "18453702604182788",
+   "permalink": "https://www.instagram.com/reel/Dhs6TPBhRYH/",
+   "posted": "2027-01-02T22:57:02+05:30",
+   "hour": 22,
+   "age_h": 0.2,
+   "format": "Reel",
+   "card_id": "20270102-2246-806dcc",
+   "category": "Sports",
+   "breaking": true,
+   "template": "standard",
+   "headline": "India picks black‑soil tracks to sweat Australia",
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "review": null
+  },
+  {
    "media_id": "18142937875633808",
    "permalink": "https://www.instagram.com/reel/DhsrtA1HHim/",
    "posted": "2027-01-02T20:49:53+05:30",
    "hour": 20,
-   "age_h": 0.6,
+   "age_h": 2.3,
    "format": "Reel",
    "card_id": "20270102-2045-08efcc",
    "category": "Cinema",
    "breaking": true,
    "template": "statement",
    "headline": "Karan Johar backs Shah Rukh's silence – media loss",
-   "reach": 0,
-   "views": 68,
+   "reach": 111,
+   "views": 136,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -310,7 +331,7 @@
    "permalink": "https://www.instagram.com/p/DhsmA1lDbMV/",
    "posted": "2027-01-02T19:59:34+05:30",
    "hour": 19,
-   "age_h": 1.4,
+   "age_h": 3.1,
    "format": "Carousel",
    "headline": "🔥 Tamil Nadu today in 4 stories (2 Jan 2027). Swipe ➜",
    "reach": 0,
@@ -327,15 +348,15 @@
    "permalink": "https://www.instagram.com/reel/DhscB1ChUci/",
    "posted": "2027-01-02T18:33:14+05:30",
    "hour": 18,
-   "age_h": 2.8,
+   "age_h": 4.6,
    "format": "Reel",
    "card_id": "20270102-1830-16373d",
    "category": "Sports",
    "breaking": true,
    "template": "standard",
    "headline": "Shreyas Iyer confirms Ishan Kishan to open vs Zimbabwe",
-   "reach": 108,
-   "views": 136,
+   "reach": 110,
+   "views": 138,
    "likes": 2,
    "comments": 0,
    "shares": 0,
@@ -348,7 +369,7 @@
    "permalink": "https://www.instagram.com/reel/DhrlHemyaKa/",
    "posted": "2027-01-02T10:33:18+05:30",
    "hour": 10,
-   "age_h": 10.8,
+   "age_h": 12.6,
    "format": "Reel",
    "headline": "Rashmika’s Mysaa rakes in nearly ₹4 crore on day 1! 🎬",
    "reach": 105,
@@ -365,15 +386,15 @@
    "permalink": "https://www.instagram.com/reel/DhrZyYFuYbG/",
    "posted": "2027-01-02T08:54:32+05:30",
    "hour": 8,
-   "age_h": 12.5,
+   "age_h": 14.2,
    "format": "Reel",
    "card_id": "20270102-0845-111ee2",
    "category": "Tamil Nadu",
    "breaking": true,
    "template": "statement",
    "headline": "TN creates four regional medical directorates",
-   "reach": 18,
-   "views": 19,
+   "reach": 20,
+   "views": 22,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -386,7 +407,7 @@
    "permalink": "https://www.instagram.com/reel/DhrNHjIqkdD/",
    "posted": "2027-01-02T07:03:06+05:30",
    "hour": 7,
-   "age_h": 14.3,
+   "age_h": 16.1,
    "format": "Reel",
    "card_id": "20270102-0701-dd83b1",
    "category": "World",
@@ -407,7 +428,7 @@
    "permalink": "https://www.instagram.com/reel/DhqRJFqQaSc/",
    "posted": "2027-01-01T22:18:50+05:30",
    "hour": 22,
-   "age_h": 23.1,
+   "age_h": 24.8,
    "format": "Reel",
    "card_id": "20270101-2215-e3c2b9",
    "category": "Sports",
@@ -421,14 +442,21 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "ok",
+    "worked": "Breaking sports news drove high reach despite off‑peak timing.",
+    "change": "Post reels in peak windows (09‑12 IST) and add 1‑2 emojis + hashtags to boost likes.",
+    "reach": 96,
+    "headline": "Ben Stokes backs PSL after ₹14 cr KKR deal",
+    "reviewed": "2027-01-02T23:08:07.982377+05:30"
+   }
   },
   {
    "media_id": "18356839192267188",
    "permalink": "https://www.instagram.com/p/DhqBNiIjfuq/",
    "posted": "2027-01-01T19:59:27+05:30",
    "hour": 19,
-   "age_h": 25.4,
+   "age_h": 27.1,
    "format": "Carousel",
    "headline": "🔥 Tamil Nadu today in 4 stories (1 Jan 2027). Swipe ➜",
    "reach": 0,
@@ -438,14 +466,21 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "weak",
+    "worked": "Used an emoji and carousel format",
+    "change": "Post at 12‑15 IST with a 70‑char caption + 1‑2 emojis and hashtags",
+    "reach": 0,
+    "headline": "🔥 Tamil Nadu today in 4 stories (1 Jan 2027). Swipe ➜",
+    "reviewed": "2027-01-02T23:08:08.988761+05:30"
+   }
   },
   {
    "media_id": "18474471520186276",
    "permalink": "https://www.instagram.com/reel/Dhpz8L6Cgkh/",
    "posted": "2027-01-01T18:03:49+05:30",
    "hour": 18,
-   "age_h": 27.3,
+   "age_h": 29.1,
    "format": "Reel",
    "card_id": "20270101-1800-82e6fd",
    "category": "Tamil Nadu",
@@ -459,14 +494,21 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "ok",
+    "worked": "High reach due to breaking news and Reel format.",
+    "change": "Post reels at 15-18 IST and add a punchy caption (70-160 chars) with 1-2 emojis and hashtags.",
+    "reach": 91,
+    "headline": "Madurai prison riots lead to 26 inmates shifted statewide",
+    "reviewed": "2027-01-02T23:08:09.808943+05:30"
+   }
   },
   {
    "media_id": "18000481362117535",
    "permalink": "https://www.instagram.com/reel/DhpBLgjyUKT/",
    "posted": "2027-01-01T10:40:41+05:30",
    "hour": 10,
-   "age_h": 34.7,
+   "age_h": 36.4,
    "format": "Reel",
    "card_id": "20270101-1030-883084",
    "category": "World",
@@ -480,14 +522,21 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "weak",
+    "worked": "Reel format posted during peak window",
+    "change": "Focus on Tamil‑regional news, add 1‑2 emojis and hashtags, keep caption <160 chars, post 14 IST",
+    "reach": 15,
+    "headline": "Trump raises tariffs on Canadian cars to 35%",
+    "reviewed": "2027-01-02T23:08:10.491958+05:30"
+   }
   },
   {
    "media_id": "17975858525965057",
    "permalink": "https://www.instagram.com/reel/Dho0TTUz54d/",
    "posted": "2027-01-01T08:48:01+05:30",
    "hour": 8,
-   "age_h": 36.6,
+   "age_h": 38.3,
    "format": "Reel",
    "headline": "🚀 Irandu Vaanam breaks ₹65 crore in just a week!",
    "reach": 132,
@@ -497,14 +546,21 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "strong",
+    "worked": "Headline hook and emoji drove high reach despite early hour",
+    "change": "Post reels at 9‑12 IST with a punchy 70‑160 char caption + 1‑2 emojis & hashtags",
+    "reach": 132,
+    "headline": "🚀 Irandu Vaanam breaks ₹65 crore in just a week!",
+    "reviewed": "2027-01-02T23:08:11.267077+05:30"
+   }
   },
   {
    "media_id": "18136036840698790",
    "permalink": "https://www.instagram.com/reel/Dhoobv1hTHT/",
    "posted": "2027-01-01T07:04:16+05:30",
    "hour": 7,
-   "age_h": 38.3,
+   "age_h": 40.1,
    "format": "Reel",
    "card_id": "20270101-0701-be9f3f",
    "category": "Tamil Nadu",
@@ -518,14 +574,21 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "review": null
+   "review": {
+    "verdict": "ok",
+    "worked": "Breaking news drove higher reach despite early hour.",
+    "change": "Schedule reels for 9‑12 IST and use a punchy caption with 1‑2 emojis and hashtags.",
+    "reach": 82,
+    "headline": "Madurai prison riots leave two inmates injured",
+    "reviewed": "2027-01-02T23:08:11.899193+05:30"
+   }
   },
   {
    "media_id": "18097231622238117",
    "permalink": "https://www.instagram.com/reel/DhnpHlyBj2j/",
    "posted": "2026-12-31T21:51:04+05:30",
    "hour": 21,
-   "age_h": 47.5,
+   "age_h": 49.3,
    "format": "Reel",
    "headline": "Rajinikanth’s Jailer 2 just broke the ₹860 cr barrier! 🎬",
    "reach": 111,
@@ -549,7 +612,7 @@
    "permalink": "https://www.instagram.com/reel/Dhncu49BhHO/",
    "posted": "2026-12-31T20:02:34+05:30",
    "hour": 20,
-   "age_h": 49.3,
+   "age_h": 51.1,
    "format": "Reel",
    "headline": "Irandu Vaanam smashes records on day 6! 🎬",
    "reach": 129,
@@ -573,7 +636,7 @@
    "permalink": "https://www.instagram.com/p/DhncmvbD2_m/",
    "posted": "2026-12-31T20:01:09+05:30",
    "hour": 20,
-   "age_h": 49.4,
+   "age_h": 51.1,
    "format": "Carousel",
    "headline": "🔥 Tamil Nadu today in 4 stories (31 Dec 2026). Swipe ➜",
    "reach": 0,
@@ -597,7 +660,7 @@
    "permalink": "https://www.instagram.com/reel/DhnQxUbgyRp/",
    "posted": "2026-12-31T18:18:14+05:30",
    "hour": 18,
-   "age_h": 51.1,
+   "age_h": 52.8,
    "format": "Reel",
    "card_id": "20261231-1816-d46a23",
    "category": "Tamil Nadu",
@@ -625,7 +688,7 @@
    "permalink": "https://www.instagram.com/reel/Dhmd4I2TwCV/",
    "posted": "2026-12-31T10:53:38+05:30",
    "hour": 10,
-   "age_h": 58.5,
+   "age_h": 60.2,
    "format": "Reel",
    "card_id": "20261231-1046-5ae8c7",
    "category": "Tamil Nadu",
@@ -653,7 +716,7 @@
    "permalink": "https://www.instagram.com/reel/DhmPtp4IN-s/",
    "posted": "2026-12-31T08:50:42+05:30",
    "hour": 8,
-   "age_h": 60.5,
+   "age_h": 62.3,
    "format": "Reel",
    "card_id": "20261231-0845-27a444",
    "category": "Sports",
@@ -681,7 +744,7 @@
    "permalink": "https://www.instagram.com/reel/DhmDtrXKP_W/",
    "posted": "2026-12-31T07:04:53+05:30",
    "hour": 7,
-   "age_h": 62.3,
+   "age_h": 64.0,
    "format": "Reel",
    "headline": "🎉 Tamil Nadu rolls out a ₹1,000 Pongal gift for over 2 crore families!",
    "reach": 11,
@@ -705,7 +768,7 @@
    "permalink": "https://www.instagram.com/reel/DhlDXsfHiPr/",
    "posted": "2026-12-30T21:42:39+05:30",
    "hour": 21,
-   "age_h": 71.7,
+   "age_h": 73.4,
    "format": "Reel",
    "card_id": "20261230-2131-57de35",
    "category": "Sports",
@@ -733,7 +796,7 @@
    "permalink": "https://www.instagram.com/p/Dhk3sPTDwmM/",
    "posted": "2026-12-30T20:00:07+05:30",
    "hour": 20,
-   "age_h": 73.4,
+   "age_h": 75.1,
    "format": "Carousel",
    "headline": "🔥 Tamil Nadu today in 5 stories (30 Dec 2026). Swipe ➜",
    "reach": 0,
@@ -757,7 +820,7 @@
    "permalink": "https://www.instagram.com/reel/Dhk3MSltSTH/",
    "posted": "2026-12-30T19:56:20+05:30",
    "hour": 19,
-   "age_h": 73.5,
+   "age_h": 75.2,
    "format": "Reel",
    "headline": "Tamil cinema shattered records in 2026! 🎬",
    "reach": 135,
@@ -781,7 +844,7 @@
    "permalink": "https://www.instagram.com/reel/DhkqZF5BEau/",
    "posted": "2026-12-30T18:04:28+05:30",
    "hour": 18,
-   "age_h": 75.3,
+   "age_h": 77.1,
    "format": "Reel",
    "card_id": "20261230-1800-6751bb",
    "category": "Tamil Nadu",
@@ -809,7 +872,7 @@
    "permalink": "https://www.instagram.com/reel/DhkAbY-QHKB/",
    "posted": "2026-12-30T11:57:33+05:30",
    "hour": 11,
-   "age_h": 81.4,
+   "age_h": 83.2,
    "format": "Reel",
    "card_id": "20261230-1145-aba110",
    "category": "Tamil Nadu",
@@ -837,7 +900,7 @@
    "permalink": "https://www.instagram.com/reel/DhjrBm2OJk7/",
    "posted": "2026-12-30T08:50:37+05:30",
    "hour": 8,
-   "age_h": 84.5,
+   "age_h": 86.3,
    "format": "Reel",
    "card_id": "20261230-0846-9abfd8",
    "category": "Cinema",
@@ -865,7 +928,7 @@
    "permalink": "https://www.instagram.com/reel/DhjeuoKhWNX/",
    "posted": "2026-12-30T07:03:23+05:30",
    "hour": 7,
-   "age_h": 86.3,
+   "age_h": 88.1,
    "format": "Reel",
    "headline": "King storms past ₹350 crore worldwide! 🎬",
    "reach": 95,
@@ -889,7 +952,7 @@
    "permalink": "https://www.instagram.com/p/DhiS4Llnlgv/",
    "posted": "2026-12-29T19:59:54+05:30",
    "hour": 19,
-   "age_h": 97.4,
+   "age_h": 99.1,
    "format": "Carousel",
    "headline": "🔥 Tamil Nadu today in 5 stories (29 Dec 2026). Swipe ➜",
    "reach": 0,
@@ -913,7 +976,7 @@
    "permalink": "https://www.instagram.com/reel/DhiFeKiuSsG/",
    "posted": "2026-12-29T18:03:24+05:30",
    "hour": 18,
-   "age_h": 99.3,
+   "age_h": 101.1,
    "format": "Reel",
    "card_id": "20261229-1800-2af3d6",
    "category": "Tamil Nadu",
@@ -941,7 +1004,7 @@
    "permalink": "https://www.instagram.com/p/DhhbLZNjBAq/",
    "posted": "2026-12-29T11:53:11+05:30",
    "hour": 11,
-   "age_h": 105.5,
+   "age_h": 107.2,
    "format": "Carousel",
    "headline": "🚨 Tamil Nadu declares every district drought‑hit, rolls out ₹6,000 cr ",
    "reach": 0,
@@ -965,7 +1028,7 @@
    "permalink": "https://www.instagram.com/reel/DhhVWHgB-33/",
    "posted": "2026-12-29T11:02:52+05:30",
    "hour": 11,
-   "age_h": 106.3,
+   "age_h": 108.1,
    "format": "Reel",
    "headline": "Chief Minister C. Joseph Vijay declared all 38 districts of Tamil Nadu",
    "reach": 12,
@@ -989,7 +1052,7 @@
    "permalink": "https://www.instagram.com/reel/DhhQmRPJ7KP/",
    "posted": "2026-12-29T10:21:23+05:30",
    "hour": 10,
-   "age_h": 107.0,
+   "age_h": 108.8,
    "format": "Reel",
    "card_id": "20261229-1016-153090",
    "category": "World",
@@ -1017,7 +1080,7 @@
    "permalink": "https://www.instagram.com/reel/DhhLRSPvO_j/",
    "posted": "2026-12-29T09:34:59+05:30",
    "hour": 9,
-   "age_h": 107.8,
+   "age_h": 109.5,
    "format": "Reel",
    "card_id": "20261229-0931-d7f1e1",
    "category": "Tamil Nadu",
@@ -1045,7 +1108,7 @@
    "permalink": "https://www.instagram.com/reel/DhhEN3ZA8dE/",
    "posted": "2026-12-29T08:33:11+05:30",
    "hour": 8,
-   "age_h": 108.8,
+   "age_h": 110.6,
    "format": "Reel",
    "card_id": "20261229-0831-985ee9",
    "category": "Cinema",
@@ -1073,7 +1136,7 @@
    "permalink": "https://www.instagram.com/reel/Dhg6IULhEb3/",
    "posted": "2026-12-29T07:04:58+05:30",
    "hour": 7,
-   "age_h": 110.3,
+   "age_h": 112.0,
    "format": "Reel",
    "card_id": "20261229-0701-020c81",
    "category": "Tamil Nadu",
@@ -1101,7 +1164,7 @@
    "permalink": "https://www.instagram.com/reel/DhgGf6qpKPk/",
    "posted": "2026-12-28T23:33:37+05:30",
    "hour": 23,
-   "age_h": 117.8,
+   "age_h": 119.6,
    "format": "Reel",
    "card_id": "20261228-2331-ab7ac9",
    "category": "Business",
@@ -1129,7 +1192,7 @@
    "permalink": "https://www.instagram.com/reel/DhgBVQmhWEg/",
    "posted": "2026-12-28T22:48:30+05:30",
    "hour": 22,
-   "age_h": 118.6,
+   "age_h": 120.3,
    "format": "Reel",
    "card_id": "20261228-2246-e36c3a",
    "category": "World",
@@ -1157,7 +1220,7 @@
    "permalink": "https://www.instagram.com/reel/Dhf5nevv8iR/",
    "posted": "2026-12-28T21:41:26+05:30",
    "hour": 21,
-   "age_h": 119.7,
+   "age_h": 121.4,
    "format": "Reel",
    "card_id": "20261228-2131-6918e2",
    "category": "Tamil Nadu",
@@ -1185,7 +1248,7 @@
    "permalink": "https://www.instagram.com/reel/DhfzwBJIheG/",
    "posted": "2026-12-28T20:50:02+05:30",
    "hour": 20,
-   "age_h": 120.6,
+   "age_h": 122.3,
    "format": "Reel",
    "card_id": "20261228-2045-504194",
    "category": "Tamil Nadu",
@@ -1213,7 +1276,7 @@
    "permalink": "https://www.instagram.com/reel/DhfugoINrMT/",
    "posted": "2026-12-28T20:04:16+05:30",
    "hour": 20,
-   "age_h": 121.3,
+   "age_h": 123.1,
    "format": "Reel",
    "card_id": "20261228-2000-df6c9c",
    "category": "Tamil Nadu",
@@ -1235,151 +1298,119 @@
     "headline": "ASF outbreak hits Nilgiris wild boars",
     "reviewed": "2026-12-29T23:08:22.194442+05:30"
    }
-  },
-  {
-   "media_id": "18176775268466085",
-   "permalink": "https://www.instagram.com/reel/DhfoWrWBpRp/",
-   "posted": "2026-12-28T19:10:33+05:30",
-   "hour": 19,
-   "age_h": 122.2,
-   "format": "Reel",
-   "card_id": "20261228-1901-c4d978",
-   "category": "Business",
-   "breaking": true,
-   "template": "standard",
-   "headline": "Chip worries US strike on Cuba lifts dollar, stocks dip",
-   "reach": 9,
-   "views": 11,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "saved": 0,
-   "total_interactions": 0,
-   "review": {
-    "verdict": "weak",
-    "worked": "Posting at 19 hit the high‑engagement window but Reel format underperformed",
-    "change": "Use a static carousel with a Tamil hook, add emojis/hashtags, and post 18:30",
-    "reach": 9,
-    "headline": "Chip worries US strike on Cuba lifts dollar, stocks dip",
-    "reviewed": "2026-12-29T23:08:22.827803+05:30"
-   }
   }
  ],
  "competition": {
-  "updated": "2027-01-01T23:08:10.994263+05:30",
+  "updated": "2027-01-02T23:08:05.879555+05:30",
   "lessons": [
-   "Post reels during the two high‑engagement windows seen in rivals—early morning (03‑06 IST) and evening (18‑21 IST)—to capture peak audience activity.",
-   "Adopt longer, story‑like captions (~120 chars) with 1‑2 emojis, mirroring competitors’ 500‑char average, to boost emotional connection and dwell time.",
-   "Introduce carousel posts alongside reels; competitors’ carousels earn 3‑5× higher likes, so a mix can raise overall engagement.",
-   "Add 2‑3 targeted hashtags per reel, as rivals do, to improve discoverability and algorithmic reach without cluttering the message."
+   "Use shorter, punchier captions (70-160 chars) with 1-2 emojis and 1-2 hashtags, like mokkaengineer_, to boost engagement.",
+   "Post during the two peak windows (09-12 IST & 12-15 IST) identified by mokkaengineer_ and also 15-18 IST from itssarathhere for maximum reach.",
+   "Mix high‑performing image posts with reels; allocate ~30% of daily content to static images or carousels to capture the higher avg likes seen in competitors.",
+   "Cover trending regional news plus national tech/politics, mirroring itssarathhere’s diverse topics, and tag relevant local keywords to attract Tamil‑share audience."
   ],
-  "caption_style": "Start with a punchy fact or question, sprinkle 1‑2 emojis, keep it under 150 chars, and finish with 2‑3 niche hashtags.",
+  "caption_style": "Conversational, fact‑driven tone with a hook, a single emoji, and 1‑2 concise hashtags at the end.",
   "profiles": [
    {
     "username": "mokkaengineer_",
     "name": "Mokka Engineer",
-    "followers": 497042,
-    "posts_per_day": 12.9,
-    "avg_engagement": 2076,
-    "eng_rate_pct": 0.42,
+    "followers": 496900,
+    "posts_per_day": 27.9,
+    "avg_engagement": 3437,
+    "eng_rate_pct": 0.69,
     "formats": {
-     "Image": {
-      "posts": 16,
-      "avg": 2779
-     },
      "Reel": {
-      "posts": 12,
-      "avg": 654
+      "posts": 10,
+      "avg": 590
      },
-     "Carousel": {
-      "posts": 2,
-      "avg": 4978
+     "Image": {
+      "posts": 20,
+      "avg": 4861
      }
     },
     "best_hours_ist": [
-     "03-06",
-     "21-24"
+     "09-12",
+     "12-15"
     ],
-    "avg_caption_len": 560,
-    "emoji_per_post": 1.9,
-    "hashtags_per_post": 2.4,
+    "avg_caption_len": 373,
+    "emoji_per_post": 1.3,
+    "hashtags_per_post": 1.6,
     "tamil_share_pct": 0,
     "top_posts": [
      {
-      "caption": "Unforgettable ❤️🔥 Forever grateful 2026 🙏",
-      "likes": 22298,
-      "comments": 89,
+      "caption": "Peak writing ✍️ 💯",
+      "likes": 12012,
+      "comments": 26,
       "format": "Image",
-      "permalink": "https://www.instagram.com/p/DhlKtb8tTsS/",
-      "when": "30 Dec 22:47"
+      "permalink": "https://www.instagram.com/p/DhrjjSFMTLE/",
+      "when": "02 Jan 10:18"
      },
      {
-      "caption": "Bollywood superstar Shah Rukh Khan and popular Tamil filmmaker Nelson are confirmed to collaborate on an upcoming film. The announcement has created excitement among cinema fans, as the project brings together one of Bol",
-      "likes": 9022,
-      "comments": 35,
+      "caption": "Irandu Vaanam is reportedly approaching the ₹150 crore worldwide milestone, with live estimates placing its collection around that mark on its ninth day. The film has also reportedly registered the biggest second-Friday ",
+      "likes": 10368,
+      "comments": 25,
       "format": "Image",
-      "permalink": "https://www.instagram.com/p/DhkXeIItK3p/",
-      "when": "30 Dec 15:18"
+      "permalink": "https://www.instagram.com/p/Dhr_dbmO1m2/",
+      "when": "02 Jan 14:22"
      },
      {
-      "caption": "Good 🫡",
-      "likes": 6909,
-      "comments": 48,
-      "format": "Carousel",
-      "permalink": "https://www.instagram.com/p/DhlqIcjGIyd/",
-      "when": "31 Dec 03:20"
+      "caption": "The BCCI reportedly wants Rohit Sharma and Virat Kohli to become more involved in India’s leadership group ahead of the 2027 ODI World Cup. Their experience as former captains is expected to help current skipper Shubman ",
+      "likes": 10327,
+      "comments": 10,
+      "format": "Image",
+      "permalink": "https://www.instagram.com/p/Dhr2DwyRW2F/",
+      "when": "02 Jan 13:00"
      }
     ]
    },
    {
     "username": "itssarathhere",
     "name": "Sarath Kumar Baskaran",
-    "followers": 1145863,
-    "posts_per_day": 68.1,
-    "avg_engagement": 11196,
-    "eng_rate_pct": 0.98,
+    "followers": 1145212,
+    "posts_per_day": 31.2,
+    "avg_engagement": 9612,
+    "eng_rate_pct": 0.84,
     "formats": {
      "Carousel": {
-      "posts": 6,
-      "avg": 17946
+      "posts": 15,
+      "avg": 9342
      },
      "Image": {
-      "posts": 24,
-      "avg": 9508
+      "posts": 15,
+      "avg": 9881
      }
     },
     "best_hours_ist": [
-     "18-21",
-     "12-15"
+     "15-18",
+     "06-09"
     ],
-    "avg_caption_len": 489,
+    "avg_caption_len": 457,
     "emoji_per_post": 0,
-    "hashtags_per_post": 1.2,
+    "hashtags_per_post": 0.2,
     "tamil_share_pct": 0,
     "top_posts": [
      {
-      "caption": "Irandu Vaanam has the second biggest 7th day ever for a Tamil film, says film trade site Sacnilk. It collected about Rs 12.10 crore net from its Tamil version on Thursday, December 31, ahead of Varisu at Rs 11.75 crore a",
-      "likes": 41626,
-      "comments": 21,
+      "caption": "What do you think of this title? Suriya's 48th film is called Government Doctor! Hombale Films announced it today with a title video. TJ Gnanavel is the director, and this is his second film with Suriya after Jai Bhim. T",
+      "likes": 24290,
+      "comments": 27,
       "format": "Image",
-      "permalink": "https://www.instagram.com/p/Dhpd4jljMJ-/",
-      "when": "01 Jan 14:50"
+      "permalink": "https://www.instagram.com/p/Dhr4RSBCpbS/",
+      "when": "02 Jan 13:19"
      },
      {
-      "caption": "A love story has given Vishnu Vishal the biggest hit of his career.\n\nIrandu Vaanam has made over Rs 101 crore worldwide, its makers Sathya Jyothi Films announced on New Year's Day. It released on December 25 with Rs 3.05",
-      "likes": 39788,
-      "comments": 23,
-      "format": "Carousel",
-      "permalink": "https://www.instagram.com/p/Dhp50qlkUxR/",
-      "when": "01 Jan 18:54"
+      "caption": "Do you wash your bike or car with drinking water? The Tamil Nadu Municipal Administration Department has asked people to use drinking water only for essential needs, because the northeast monsoon did not bring enough rai",
+      "likes": 21559,
+      "comments": 50,
+      "format": "Image",
+      "permalink": "https://www.instagram.com/p/DhsJFlPDQPU/",
+      "when": "02 Jan 15:46"
      },
      {
-      "caption": "Five films, one year, and a number that most big stars never see.\n\nMamitha Baiju's five films of 2026 have made about Rs 1,012 crore worldwide in total, film trade site Sacnilk says. Bethlehem Kudumba Unit made the most ",
-      "likes": 36632,
-      "comments": 38,
-      "format": "Carousel",
-      "permalink": "https://www.instagram.com/p/DhqROapiDuZ/",
-      "when": "01 Jan 22:19"
+      "caption": "How big is a 10,000 kg b*mb? The US military has confirmed that it dropped one, known as the \"Mother of All B*mbs\", on an Iranian island in the Strait of Hormuz. The US says Iran's Revolutionary Guards used the island to",
+      "likes": 18281,
+      "comments": 36,
+      "format": "Image",
+      "permalink": "https://www.instagram.com/p/DhsESFRDlN_/",
+      "when": "02 Jan 15:04"
      }
     ]
    }
@@ -1390,7 +1421,7 @@
   "permalink": "https://www.instagram.com/reel/DhhEN3ZA8dE/",
   "posted": "2026-12-29T08:33:11+05:30",
   "hour": 8,
-  "age_h": 108.8,
+  "age_h": 110.6,
   "format": "Reel",
   "card_id": "20261229-0831-985ee9",
   "category": "Cinema",
@@ -1406,29 +1437,29 @@
   "total_interactions": 2
  },
  "learning": {
-  "updated": "2027-01-02T21:24:05.441297+05:30",
+  "updated": "2027-01-02T23:08:04.508592+05:30",
   "posts_analysed": 60,
   "category_rank": [
    "Politics (1 posts)",
-   "Sports (7 posts)",
    "Cinema (4 posts)",
-   "World (8 posts)",
+   "Sports (8 posts)",
    "Business (3 posts)",
    "Other (17 posts)",
-   "Tamil Nadu (20 posts)"
+   "Tamil Nadu (20 posts)",
+   "World (7 posts)"
   ],
   "category_weight": {
+   "Cinema": 1.3,
    "Sports": 1.3,
-   "Cinema": 1.14,
-   "World": 0.93,
-   "Business": 0.91,
+   "Business": 0.9,
    "Other": 0.89,
-   "Tamil Nadu": 0.85
+   "Tamil Nadu": 0.85,
+   "World": 0.8
   },
   "best_hours_ist": [
    "06-09",
-   "21-24",
-   "15-18"
+   "15-18",
+   "21-24"
   ],
   "formats": [
    {
@@ -1468,16 +1499,16 @@
    {
     "name": "standard",
     "posts": 25,
-    "avg_reach": 61,
-    "avg_value": 61,
+    "avg_reach": 57,
+    "avg_value": 58,
     "shares": 0,
     "saves": 2
    },
    {
     "name": "statement",
     "posts": 17,
-    "avg_reach": 51,
-    "avg_value": 51,
+    "avg_reach": 58,
+    "avg_value": 58,
     "shares": 0,
     "saves": 0
    }
@@ -1492,26 +1523,18 @@
     "saves": 0
    },
    {
-    "name": "Sports",
-    "posts": 7,
-    "avg_reach": 88,
-    "avg_value": 88,
-    "shares": 0,
-    "saves": 0
-   },
-   {
     "name": "Cinema",
     "posts": 4,
-    "avg_reach": 64,
-    "avg_value": 64,
+    "avg_reach": 92,
+    "avg_value": 92,
     "shares": 0,
     "saves": 1
    },
    {
-    "name": "World",
+    "name": "Sports",
     "posts": 8,
-    "avg_reach": 52,
-    "avg_value": 52,
+    "avg_reach": 77,
+    "avg_value": 77,
     "shares": 0,
     "saves": 0
    },
@@ -1538,6 +1561,14 @@
     "avg_value": 48,
     "shares": 0,
     "saves": 1
+   },
+   {
+    "name": "World",
+    "posts": 7,
+    "avg_reach": 45,
+    "avg_value": 45,
+    "shares": 0,
+    "saves": 0
    }
   ],
   "hours": [
@@ -1550,14 +1581,6 @@
     "saves": 1
    },
    {
-    "name": "21-24",
-    "posts": 9,
-    "avg_reach": 74,
-    "avg_value": 74,
-    "shares": 0,
-    "saves": 0
-   },
-   {
     "name": "15-18",
     "posts": 3,
     "avg_reach": 72,
@@ -1566,20 +1589,28 @@
     "saves": 0
    },
    {
-    "name": "09-12",
-    "posts": 11,
-    "avg_reach": 53,
-    "avg_value": 54,
+    "name": "21-24",
+    "posts": 10,
+    "avg_reach": 67,
+    "avg_value": 67,
     "shares": 0,
-    "saves": 1
+    "saves": 0
    },
    {
     "name": "18-21",
     "posts": 19,
-    "avg_reach": 45,
-    "avg_value": 45,
+    "avg_reach": 51,
+    "avg_value": 51,
     "shares": 0,
     "saves": 0
+   },
+   {
+    "name": "09-12",
+    "posts": 10,
+    "avg_reach": 49,
+    "avg_value": 49,
+    "shares": 0,
+    "saves": 1
    },
    {
     "name": "12-15",
@@ -1606,25 +1637,25 @@
    "Breaking posts get 1.2x the response of others."
   ],
   "competitor_lessons": [
-   "Post reels during the two high‑engagement windows seen in rivals—early morning (03‑06 IST) and evening (18‑21 IST)—to capture peak audience activity.",
-   "Adopt longer, story‑like captions (~120 chars) with 1‑2 emojis, mirroring competitors’ 500‑char average, to boost emotional connection and dwell time.",
-   "Introduce carousel posts alongside reels; competitors’ carousels earn 3‑5× higher likes, so a mix can raise overall engagement.",
-   "Add 2‑3 targeted hashtags per reel, as rivals do, to improve discoverability and algorithmic reach without cluttering the message."
+   "Use shorter, punchier captions (70-160 chars) with 1-2 emojis and 1-2 hashtags, like mokkaengineer_, to boost engagement.",
+   "Post during the two peak windows (09-12 IST & 12-15 IST) identified by mokkaengineer_ and also 15-18 IST from itssarathhere for maximum reach.",
+   "Mix high‑performing image posts with reels; allocate ~30% of daily content to static images or carousels to capture the higher avg likes seen in competitors.",
+   "Cover trending regional news plus national tech/politics, mirroring itssarathhere’s diverse topics, and tag relevant local keywords to attract Tamil‑share audience."
   ],
-  "caption_style": "Start with a punchy fact or question, sprinkle 1‑2 emojis, keep it under 150 chars, and finish with 2‑3 niche hashtags.",
+  "caption_style": "Conversational, fact‑driven tone with a hook, a single emoji, and 1‑2 concise hashtags at the end.",
   "post_review_changes": [
-   "Add 2‑3 targeted hashtags and a 120‑char story‑like caption to boost likes.",
-   "Post carousel at 05:00 IST, add 2‑3 hashtags, and use a 120‑char caption with 1 emoji.",
-   "Post the reel at 04‑06 IST with a hook question and 2‑3 hashtags",
-   "Schedule reels at 04:30 IST, add a hook and 2 targeted hashtags",
-   "Add 2‑3 hashtags and a ~120‑char caption with emojis",
-   "Post reels at 05:30 IST with 2‑3 hashtags and a 120‑char caption to boost reach."
+   "Post reels in peak windows (09‑12 IST) and add 1‑2 emojis + hashtags to boost likes.",
+   "Post at 12‑15 IST with a 70‑char caption + 1‑2 emojis and hashtags",
+   "Post reels at 15-18 IST and add a punchy caption (70-160 chars) with 1-2 emojis and hashtags.",
+   "Focus on Tamil‑regional news, add 1‑2 emojis and hashtags, keep caption <160 chars, post 14 IST",
+   "Post reels at 9‑12 IST with a punchy 70‑160 char caption + 1‑2 emojis & hashtags",
+   "Schedule reels for 9‑12 IST and use a punchy caption with 1‑2 emojis and hashtags."
   ],
   "next_steps": [
-   "Post 2 extra Politics Reels between 06-09 IST with 2-3 local Chennai hashtags: that window and topic had highest reach, boosting discovery.",
-   "Add a 3‑slide carousel on Tamil Nadu news today, caption 120 chars with 1 emoji, and 2 hashtags: carousels earn 3‑5× likes, increasing engagement.",
-   "Schedule a 5‑minute voice‑over Reel on a breaking political story at 18:30 IST, add 3 targeted hashtags, and use longer caption: peaks at 18‑21 IST."
+   "Post 2 extra Politics Reels between 6-9 AM: that window and topic got the highest reach, and adding trending local news boosts discovery.",
+   "Add a Tamil Nadu carousel on a local event today; carousels have higher saves and can attract new followers via image previews.",
+   "Collaborate with a Chennai-based influencer for a joint Reel; cross‑promote to tap their audience and boost reach in the 6‑9 AM slot."
   ]
  },
- "cards_made_today": 5
+ "cards_made_today": 6
 }
