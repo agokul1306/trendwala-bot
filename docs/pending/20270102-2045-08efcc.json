@@ -1,0 +1,197 @@
+{
+ "id": "20270102-2045-08efcc",
+ "title": "Karan Johar fully supports Shah Rukh Khan's silence, saying it's a loss for media; adds, 'Everything we h",
+ "category": "Cinema",
+ "score": 88,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News entertainment: 5+ outlets, 2.4h old"
+ ],
+ "caption": "Why is Shah Rukh Khan staying silent? 🤔\nKaran Johar publicly backed the star’s decision to avoid interviews, calling it a loss for media and noting how comments are now weaponised.\nFor fans across Tamil Nadu, SRK’s silence means fewer exclusive insights and a shift in how Bollywood news reaches us.\nDo you miss his interviews? Comment YES or NO 👇\nSources: Times of India, News18, Hindustan Times\n#trendwala #Bollywood #ShahRukhKhan #KaranJohar #Media #Cinema #India #TamilNadu #Entertainment #FilmNews",
+ "image": "docs/cards/20270102-2045-08efcc.png",
+ "card": {
+  "category": "Cinema",
+  "sensitive": false,
+  "date": "02 Jan 2027",
+  "sticker_label": "Media silence",
+  "sticker_value": "",
+  "headline": "Karan Johar backs Shah Rukh's [silence] – media [loss]",
+  "context": "Karan Johar said Shah Rukh Khan's choice to skip interviews hurts the press, highlighting a changed media landscape.",
+  "take": "When legends go quiet, the press feels the echo.",
+  "sources": "Times of India, News18, Hindustan Times",
+  "caption": "Why is Shah Rukh Khan staying silent? 🤔\nKaran Johar publicly backed the star’s decision to avoid interviews, calling it a loss for media and noting how comments are now weaponised.\nFor fans across Tamil Nadu, SRK’s silence means fewer exclusive insights and a shift in how Bollywood news reaches us.\nDo you miss his interviews? Comment YES or NO 👇\nSources: Times of India, News18, Hindustan Times\n#trendwala #Bollywood #ShahRukhKhan #KaranJohar #Media #Cinema #India #TamilNadu #Entertainment #FilmNews",
+  "image_prompt": "A dimly lit press conference room with a lone microphone on a stand, a director's chair slightly turned, and a backdrop with faint studio lights; no faces visible, only silhouettes and equipment, shot from a slight angle with shallow depth of field, the empty podium centered in the upper middle of the frame.",
+  "focus_y": 0.4,
+  "mood": "upbeat",
+  "voiceover": "Big news from Bollywood – Karan Johar has backed Shah Rukh Khan’s decision to stay away from interviews, calling it a loss for the media and pointing to the new era of digital scrutiny. He says the star’s silence reflects a shift in how press interactions are handled. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Karan Johar",
+   "point": "supports Shah Rukh Khan's decision to avoid media interviews, calling it a loss for the press"
+  },
+  "facts_checked": [
+   {
+    "fact": "Karan Johar publicly supported Shah Rukh Khan's media silence",
+    "outlets": [
+     "Times of India",
+     "News18"
+    ]
+   },
+   {
+    "fact": "He said the silence is a loss for the media",
+    "outlets": [
+     "Hindustan Times",
+     "iDiva"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20270102-2045-08efcc.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "News18",
+   "title": "Karan Johar Calls Out Bollywood Actors Over Entourage Costs: ‘Why Am I Exactly Paying For Your Food?’",
+   "published": "Sat, 02 Jan 2027 14:43:02 GMT",
+   "snippet": "Karan Johar Calls Out Bollywood Actors Over Entourage Costs: ‘Why Am I Exactly Paying For Your Food?’ News18"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Mysaa producer slams use of bad language in criticism of Rashmika Mandanna-starrer, says film should be allowed to reach the audience | Hindustan Times",
+   "published": "Sat, 02 Jan 2027 14:36:12 GMT",
+   "snippet": "Mysaa producer slams use of bad language in criticism of Rashmika Mandanna-starrer, says film should be allowed to reach the audience | Hindustan Times Hindustan Times"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Veteran actress Manju Bansal, wife of late 'Sholay' actor Asrani passes away; manager says she 'suddenly",
+   "published": "Sat, 02 Jan 2027 14:18:00 GMT",
+   "snippet": "Veteran actress Manju Bansal, wife of late 'Sholay' actor Asrani passes away; manager says she 'suddenly The Times of India"
+  },
+  {
+   "source": "The Times of India",
+   "title": "'We are not sure if the flights will be operating or not': Ishq Vishk' actor Vishal Malhotra stranded in",
+   "published": "Sat, 02 Jan 2027 14:02:00 GMT",
+   "snippet": "'We are not sure if the flights will be operating or not': Ishq Vishk' actor Vishal Malhotra stranded in The Times of India"
+  },
+  {
+   "source": "News18",
+   "title": "Karan Johar Reacts To Shah Rukh Khan Not Giving Interviews To Indian Press: ‘It’s A Loss To The Media’",
+   "published": "Sat, 02 Jan 2027 14:01:27 GMT",
+   "snippet": "Karan Johar Reacts To Shah Rukh Khan Not Giving Interviews To Indian Press: ‘It’s A Loss To The Media’ News18"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Karan Johar questions actors’ rising entourage costs: ‘Why am I exactly paying for your food?’",
+   "published": "Sat, 02 Jan 2027 13:00:01 GMT",
+   "snippet": "Karan Johar questions actors’ rising entourage costs: ‘Why am I exactly paying for your food?’ The Indian Express"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Karan Johar fully supports Shah Rukh Khan's silence, saying it's a loss for media; adds, 'Everything we h",
+   "published": "Sat, 02 Jan 2027 12:49:00 GMT",
+   "snippet": "Karan Johar fully supports Shah Rukh Khan's silence, saying it's a loss for media; adds, 'Everything we h The Times of India"
+  },
+  {
+   "source": "iDiva",
+   "title": "Karan Johar Backs Shah Rukh Khan’s Decision To Stay Away From Interviews: ‘It’s A Loss To The Media’",
+   "published": "Sat, 02 Jan 2027 12:38:54 GMT",
+   "snippet": "Karan Johar Backs Shah Rukh Khan’s Decision To Stay Away From Interviews: ‘It’s A Loss To The Media’ iDiva"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Fitness expert reveals the best treadmill setting for cardio: ‘3 mph, 4 mph or a 12% incline’",
+   "published": "Sat, 02 Jan 2027 12:30:33 GMT",
+   "snippet": "Fitness expert reveals the best treadmill setting for cardio: ‘3 mph, 4 mph or a 12% incline’ The Indian Express"
+  },
+  {
+   "source": "The Indian Express",
+   "title": "Salman Khan’s eye injury reportedly sustained during Monster rehearsals; shoot may be delayed",
+   "published": "Sat, 02 Jan 2027 12:30:15 GMT",
+   "snippet": "Salman Khan’s eye injury reportedly sustained during Monster rehearsals; shoot may be delayed The Indian Express"
+  },
+  {
+   "source": "Telegraph India",
+   "title": "Why Shah Rukh Khan prefers staying away from the media, Karan Johar explains",
+   "published": "Sat, 02 Jan 2027 11:26:42 GMT",
+   "snippet": "Why Shah Rukh Khan prefers staying away from the media, Karan Johar explains Telegraph India"
+  },
+  {
+   "source": "NewsBytes",
+   "title": "'Media has...changed': Karan Johar explains why SRK doesn't do interviews",
+   "published": "Sat, 02 Jan 2027 10:45:50 GMT",
+   "snippet": "'Media has...changed': Karan Johar explains why SRK doesn't do interviews NewsBytes"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Karan Johar calls Suhana Khan ‘intrinsically an exceptional talent’, says her work gets overshadowed for being Shah Rukh Khan’s daughter | Bollywood",
+   "published": "Sat, 02 Jan 2027 10:34:44 GMT",
+   "snippet": "Karan Johar calls Suhana Khan ‘intrinsically an exceptional talent’, says her work gets overshadowed for being Shah Rukh Khan’s daughter | Bollywood Hindustan Times"
+  },
+  {
+   "source": "Hindustan Times",
+   "title": "Shah Rukh Khan's silence is a loss for media but Karan Johar says he supports it; every remark risks becoming a clickbait headline | Bollywood",
+   "published": "Sat, 02 Jan 2027 09:30:39 GMT",
+   "snippet": "Shah Rukh Khan's silence is a loss for media but Karan Johar says he supports it; every remark risks becoming a clickbait headline | Bollywood Hindustan Times"
+  },
+  {
+   "source": "Zoom TV",
+   "title": "Karan Johar Defends Shah Rukh Khan’s Media Silence Amid Changing Industry Landscape",
+   "published": "Sat, 02 Jan 2027 06:03:00 GMT",
+   "snippet": "Filmmaker Karan Johar explains why Shah Rukh Khan has stepped back from media interactions, citing the evolution of digital journalism and the risk of his comments being misinterpreted for clickbait., ...",
+   "url": "https://www.zoomtventertainment.com/bollywood/karan-johar-defends-shah-rukh-khan-media-silence-article-156750187",
+   "article": "Filmmaker\nAccording to Johar, the decision is not merely a reaction to specific events but a reflection of how the media landscape has fundamentally transformed. In a recent interview, the director noted that the era of casual, candid conversations has been replaced by a digital environment where even lighthearted remarks are frequently scrutinized, decontextualized, and repurposed into sensationalist headlines.\nThe Evolution of Media and Public Scrutiny\nJohar reflected on the shift in journalism, noting that he and his contemporaries once operated in a more innocent time where they could speak freely without fear of their words being weaponized. He explained that today, every statement is chronicled for maximum impact, often leading to unintended repercussions. For a veteran performer like Khan, who has spent decades in the public eye, Johar believes there is no longer a necessity to constantly explain his thoughts or state of mind to the world.\nThe filmmaker emphasized that Khan has reached a point in his career where his body of work and his legacy in\nA Shift in Priorities\nDespite acknowledging that Khan remains one of the most amiable and affable people in the industry, Johar stated that he would not encourage the actor to return to the traditional press conference format. He suggested that Khan is likely happier operating outside of the constant glare of media scrutiny, having realized that the texture of public discourse has changed irrevocably.\nShah Rukh Khan’s recent "
+  },
+  {
+   "source": "News18 on MSN",
+   "title": "Karan Johar Reacts To Shah Rukh Khan Not Giving Interviews To Indian Press: ‘It’s A Loss To The Media’",
+   "published": "Sat, 02 Jan 2027 06:01:27 GMT",
+   "snippet": "Shah Rukh Khan has not given even a single interview to the Indian press in almost eight years now. Zero was the actor’s last film after which he did not sit down for a one-on-one chat with the media.",
+   "url": "https://www.msn.com/en-in/news/other/karan-johar-reacts-to-shah-rukh-khan-not-giving-interviews-to-indian-press-its-a-loss-to-the-media/ar-AA2kNzWM"
+  },
+  {
+   "source": "Zoom TV on MSN",
+   "title": "Karan Johar Defends Suhana Khan’s Acting Ability Amid Ongoing Nepotism Discourse",
+   "published": "Sat, 02 Jan 2027 05:00:00 GMT",
+   "snippet": "Filmmaker Karan Johar has publicly praised Suhana Khan’s acting skills, arguing that her talent is frequently obscured by the intense public scrutiny surrounding her famous family background and the ...",
+   "url": "https://www.msn.com/en-in/news/other/karan-johar-defends-suhana-khan-s-acting-ability-amid-ongoing-nepotism-discourse/ar-AA2kNpd2"
+  },
+  {
+   "source": "Hindustan Times on MSN",
+   "title": "Karan Johar calls Suhana Khan ‘intrinsically an exceptional talent’, says her work gets overshadowed for being Shah Rukh Khan’s daughter",
+   "published": "Sat, 02 Jan 2027 02:34:44 GMT",
+   "snippet": "Karan Johar praised Suhana Khan’s acting, and said her talent is often overshadowed by debate about nepotism, and her being Shah Rukh Khan's daughter.",
+   "url": "https://www.msn.com/en-in/news/other/karan-johar-calls-suhana-khan-intrinsically-an-exceptional-talent-says-her-work-gets-overshadowed-for-being-shah-rukh-khans-daughter/ar-AA2kNefl"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "Karan Johar publicly supported Shah Rukh Khan's media silence",
+   "outlets": [
+    "Times of India",
+    "News18"
+   ]
+  },
+  {
+   "fact": "He said the silence is a loss for the media",
+   "outlets": [
+    "Hindustan Times",
+    "iDiva"
+   ]
+  }
+ ],
+ "created": "2027-01-02T20:45:57.085801+05:30"
+}
