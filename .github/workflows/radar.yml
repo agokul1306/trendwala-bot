@@ -28,7 +28,8 @@ jobs:
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       AUTO_POST: ${{ vars.AUTO_POST || 'all' }}
       BREAKING_SCORE: ${{ vars.BREAKING_SCORE || '85' }}
-      MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '6' }}
+      MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '4' }}   # plus the evening carousel = 5 posts a day (test from 3 January, check followers on 9 January)
+      DAYTIME_CAP: "2"
       POSTS_PER_RUN: "1"
     steps:
       - uses: actions/checkout@v4
