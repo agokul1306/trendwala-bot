@@ -25,7 +25,7 @@
   "image_prompt": "A night‑time cricket stadium under floodlights, the pitch showing dark black‑soil surface, distant silhouettes of players on the field, empty stands, camera angled from the side with the stadium lights glowing, no recognizable faces or logos.",
   "focus_y": 0.4,
   "mood": "energetic",
-  "voiceover": "Big news from the cricket world – India is planning black‑soil pitches for the upcoming Border‑Gavaskar Trophy starting Jan twenty‑first. The slower, turning tracks aim to make the Australians sweat on home soil. Follow Trendwala for more.",
+  "voiceover": "Big news from the cricket world – India is planning black‑soil pitches for the upcoming Border‑Gavaskar Trophy starting Jan twenty‑first. The slower, turning tracks aim to make the Australians sweat in India. Follow Trendwala for more.",
   "template": "standard",
   "score": {},
   "poster": {},
@@ -50,13 +50,11 @@
  "reel": "docs/reels/20270102-2246-806dcc.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "Voiceover claim 'make the Australians sweat on home soil' is factually incorrect/misleading as the series is being played in India, not Australia ('home soil' implies Australia's home)."
-  ],
-  "by": "gemini"
+  "ok": true,
+  "problems": [],
+  "by": "cloudflare"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "Rediff.com",
