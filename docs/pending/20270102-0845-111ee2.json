@@ -17,8 +17,8 @@
   "sensitive": true,
   "date": "01 Jan 2027",
   "sticker_label": "New directorates",
-  "sticker_value": "44",
-  "headline": "TN government creates [four] regional medical education directorates",
+  "sticker_value": "4",
+  "headline": "TN creates four regional medical directorates",
   "context": "The state will set up directorates in Chennai, Coimbatore, Tiruchirappalli and Madurai, adding 44 posts to strengthen medical college oversight.",
   "take": "Decentralising med education could boost college quality across Tamil Nadu.",
   "sources": "The Hindu, ETV Bharat",
@@ -54,13 +54,11 @@
  "reel": "docs/reels/20270102-0845-111ee2.mp4",
  "own_photo": false,
  "verify": {
-  "ok": false,
-  "problems": [
-   "The sticker label 'New directorates' with value '44' is incorrect; Tamil Nadu approved 4 new regional directorates and created 44 new posts."
-  ],
+  "ok": true,
+  "problems": [],
   "by": "gemini"
  },
- "needs_review": true,
+ "needs_review": false,
  "evidence": [
   {
    "source": "NYOOOZ",
