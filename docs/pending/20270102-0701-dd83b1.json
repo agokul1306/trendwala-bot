@@ -1,0 +1,208 @@
+{
+ "id": "20270102-0701-dd83b1",
+ "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's armed forces 'firing at targets'",
+ "category": "World",
+ "score": 94,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News india_top: 5+ outlets, 0.1h old",
+  "Google News world: 5+ outlets, 0.1h old"
+ ],
+ "caption": "US & Israel hit Iran with missile, aerial & drone strike 🚀\nPresident Trump said the coordinated strike hit key Iranian sites, calling it the most extensive aerial‑drone attack in recent history.\nIran’s forces responded, firing at targets and raising tensions that could affect trade routes and energy supplies vital for India.\nWill this spark wider conflict? Reply YES or NO 👇\nSources: The Times of India, The Economic Times, PBS\n#trendwala #worldnews #USIsrael #Iran #MiddleEast #India #Geopolitics #Breaking #News #Asia",
+ "image": "docs/cards/20270102-0701-dd83b1.png",
+ "card": {
+  "category": "World",
+  "sensitive": true,
+  "date": "02 Jan 2027",
+  "sticker_label": "Joint strike",
+  "sticker_value": "",
+  "headline": "US and Israel [launch] joint missile strike on Iran",
+  "context": "Trump announced a missile, aerial and drone attack on Iran; Iran's armed forces fired back at targets.",
+  "take": "The region braces as US‑Israel raid meets Iranian retaliation.",
+  "sources": "The Times of India, The Economic Times, PBS",
+  "caption": "US & Israel hit Iran with missile, aerial & drone strike 🚀\nPresident Trump said the coordinated strike hit key Iranian sites, calling it the most extensive aerial‑drone attack in recent history.\nIran’s forces responded, firing at targets and raising tensions that could affect trade routes and energy supplies vital for India.\nWill this spark wider conflict? Reply YES or NO 👇\nSources: The Times of India, The Economic Times, PBS\n#trendwala #worldnews #USIsrael #Iran #MiddleEast #India #Geopolitics #Breaking #News #Asia",
+  "image_prompt": "A night‑time desert landscape with distant silhouettes of missile launch tubes and fighter jets illuminated by orange flares, clouds of smoke rising, foreground showing a blurred military command tent with maps, no recognizable faces, shot in natural light with shallow depth of field, main action centered in upper‑middle of frame",
+  "focus_y": 0.4,
+  "mood": "news",
+  "voiceover": "Big news from the world stage: the United States and Israel have launched a coordinated missile, aerial and drone strike on Iran, President Trump announced it as a historic attack. Iran’s armed forces have fired back at the targets, heightening regional tension. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "US and Israel launched missile, aerial and drone strikes on Iran",
+    "outlets": [
+     "The Times of India",
+     "The Economic Times"
+    ]
+   },
+   {
+    "fact": "President Trump announced the strike",
+    "outlets": [
+     "The Times of India",
+     "PBS"
+    ]
+   },
+   {
+    "fact": "Iran's armed forces fired at targets",
+    "outlets": [
+     "The Hindu",
+     "The Times of India"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20270102-0701-dd83b1.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "Gephardt Daily",
+   "title": "U.S., Israel launch wave of attacks against Iran; Tehran fires back",
+   "published": "Sat, 02 Jan 2027 01:16:32 GMT",
+   "snippet": "U.S., Israel launch wave of attacks against Iran; Tehran fires back Gephardt Daily"
+  },
+  {
+   "source": "The Times of India",
+   "title": "Iran war escalates: Eisenkot joins US in fresh strikes, Supreme Leader Mojtaba 'targeted' - top developme",
+   "published": "Sat, 02 Jan 2027 01:02:00 GMT",
+   "snippet": "Iran war escalates: Eisenkot joins US in fresh strikes, Supreme Leader Mojtaba 'targeted' - top developme The Times of India"
+  },
+  {
+   "source": "Facebook",
+   "title": "US and Israel struck targets in Iran on Friday in a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Tehran's nuclear program.\n\n\"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" US President Donald Trump announced in a social media post.\n\nREAD: https://www.gmanetwork.com/news/topstories/world/1014348/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/story/",
+   "published": "Sat, 02 Jan 2027 01:00:01 GMT",
+   "snippet": "US and Israel struck targets in Iran on Friday in a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Tehran's nuclear program. \"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" US President Donald Trump announced "
+  },
+  {
+   "source": "Philadelphia Jewish Exponent",
+   "title": "US, Israel Launch Joint Attack on Iran, Which Launched Missiles at Israel in Retaliation",
+   "published": "Sat, 02 Jan 2027 00:51:17 GMT",
+   "snippet": "US, Israel Launch Joint Attack on Iran, Which Launched Missiles at Israel in Retaliation Philadelphia Jewish Exponent"
+  },
+  {
+   "source": "The Economic Times",
+   "title": "US and Israel launch missile and drone strikes in Iran, Trump says",
+   "published": "Sat, 02 Jan 2027 00:42:19 GMT",
+   "snippet": "US and Israel launch missile and drone strikes in Iran, Trump says The Economic Times"
+  },
+  {
+   "source": "Middle East Eye",
+   "title": "Explosions heard in Tel Aviv as Eisenkot claims strikes to yield 'long-term gains'",
+   "published": "Sat, 02 Jan 2027 00:35:00 GMT",
+   "snippet": "Explosions heard in Tel Aviv as Eisenkot claims strikes to yield 'long-term gains' Middle East Eye"
+  },
+  {
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "title": "President Trump says US and Israel have launched joint campaign against Iran",
+   "published": "Sat, 02 Jan 2027 00:29:53 GMT",
+   "snippet": "President Trump says US and Israel have launched joint campaign against Iran ABC News - Breaking News, Latest News and Videos"
+  },
+  {
+   "source": "Oregon Public Broadcasting - OPB",
+   "title": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news",
+   "published": "Sat, 02 Jan 2027 00:15:22 GMT",
+   "snippet": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news Oregon Public Broadcasting - OPB"
+  },
+  {
+   "source": "Facebook",
+   "title": "NBC 6. . Reports of widespread U.S.-Israeli airstrikes across Iran.\n\nIranian media report widespread air and missile strikes targeting several cities, including Tehran and Mashhad. Air defense systems have reportedly been activated, while unconfirmed reports suggest targeted killings. Iranian retaliation is anticipated.\n\n#Iran #EEUU #Israel",
+   "published": "Sat, 02 Jan 2027 00:10:25 GMT",
+   "snippet": "NBC 6. . Reports of widespread U.S.-Israeli airstrikes across Iran. Iranian media report widespread air and missile strikes targeting several cities, including Tehran and Mashhad. Air defense systems have reportedly been activated, while unconfirmed reports suggest targeted killings. Iranian retaliation is anticipated. #Iran #EEUU #Israel Facebook"
+  },
+  {
+   "source": "PBS",
+   "title": "Live updates: U.S., Israel launch new strikes against Iran",
+   "published": "Sat, 02 Jan 2027 00:00:21 GMT",
+   "snippet": "Live updates: U.S., Israel launch new strikes against Iran PBS"
+  },
+  {
+   "source": "NPR",
+   "title": "The U.S. and Israel have launched new strikes against Iran",
+   "published": "Fri, 01 Jan 2027 23:48:46 GMT",
+   "snippet": "The U.S. and Israel have launched new strikes against Iran NPR"
+  },
+  {
+   "source": "TRT World",
+   "title": "US, Israel launch new strikes on Iran",
+   "published": "Fri, 01 Jan 2027 23:45:59 GMT",
+   "snippet": "US, Israel launch new strikes on Iran TRT World"
+  },
+  {
+   "source": "The Hill",
+   "title": "US resumes major attacks against Iran",
+   "published": "Fri, 01 Jan 2027 23:26:00 GMT",
+   "snippet": "US resumes major attacks against Iran The Hill"
+  },
+  {
+   "source": "ClashReport",
+   "title": "Trump Warns Iran Over Regional Energy Attacks as Strikes Continue",
+   "published": "Fri, 01 Jan 2027 23:23:00 GMT",
+   "snippet": "Trump Warns Iran Over Regional Energy Attacks as Strikes Continue ClashReport"
+  },
+  {
+   "source": "The Business Times",
+   "title": "Trump says US struck Iran in missile, aerial and drone attack",
+   "published": "Fri, 01 Jan 2027 23:21:00 GMT",
+   "snippet": "Trump says US struck Iran in missile, aerial and drone attack The Business Times"
+  },
+  {
+   "source": "The New York Times",
+   "title": "Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes",
+   "published": "Fri, 01 Jan 2027 17:20:00 GMT",
+   "snippet": "Sen. Chuck Schumer of New York, the Senate Democratic leader, and Senator Mark Warner of Virginia, the top Democrat on the Senate Intelligence Committee, both members of the so-called congressional ...",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities"
+  },
+  {
+   "source": "The Financial Express on MSN",
+   "title": "Iran-US war LIVE updates: Blasts reported in Dubai, explosions rock 16 Iranian cities; Israel closes airspace",
+   "published": "Fri, 01 Jan 2027 17:16:00 GMT",
+   "snippet": "US President Donald Trump confirmed the renewed military offensive, claiming that Iran's growing military activities, alleged assassination attempts against American officials and attacks on ...",
+   "url": "https://www.msn.com/en-in/news/world/iran-us-war-live-updates-blasts-reported-in-dubai-explosions-rock-16-iranian-cities-israel-closes-airspace/ar-AA2kMdfv"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Iranian state media reports explosions in Tehran and other cities",
+   "published": "Fri, 01 Jan 2027 17:14:00 GMT",
+   "snippet": "Saturday’s (January 2, 2027) reported strikes reached across Iran, and if confirmed would mark the widest attacks since at least July. The apparent attacks come after months of relative quiet in the ...",
+   "url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+   "article": "- January 02, 2027 06:57U.S. allies, including Saudi Arabia, urged restraint before renewed strikes on Iran\n- January 02, 2027 06:53Any attack from Lebanon will be met with 'severe response': Israeli military official\nIsrael will respond severely to any attack from fighters in Lebanon, a military official said today, as the U.S. and Israel launched a fresh round of joint strikes on Iran.\n“The IDF continues to implement the security agreement with Lebanon,” an Israeli military official told journalists, adding that “any violation of the agreement will be met with a severe response from our troops”.\n“We are prepared for a multi-front scenario,” the official said.\n- AFP\n- January 02, 2027 06:52Israel fires missile interceptors, loud blasts heard\nIsrael launched missile interceptors early today over the skies of Jerusalem, Tel Aviv and other cities after sending out alerts for missiles fired by Iran, AFP journalists said.\nAt least six explosions were heard by AFP reporters in Jerusalem, with major blasts also heard in Tel Aviv, Haifa and other parts of Israel.\nIsrael said it was intercepting missiles launched as the United States and Israel resumed war on Iran.\nIsrael’s Magen David Adom rescue service said it had no reports of injuries from impact of missiles but that 17 people were taken to hospital for minor injuries sustained while heading to shelters.\n- AFP\n- January 02, 2027 06:47Iran Guards say launching missile, drone attacks against U.S., Israeli targets\nIran’s Islamic Re"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "facts_checked": [
+  {
+   "fact": "US and Israel launched missile, aerial and drone strikes on Iran",
+   "outlets": [
+    "The Times of India",
+    "The Economic Times"
+   ]
+  },
+  {
+   "fact": "President Trump announced the strike",
+   "outlets": [
+    "The Times of India",
+    "PBS"
+   ]
+  },
+  {
+   "fact": "Iran's armed forces fired at targets",
+   "outlets": [
+    "The Hindu",
+    "The Times of India"
+   ]
+  }
+ ],
+ "created": "2027-01-02T07:01:17.478700+05:30"
+}
