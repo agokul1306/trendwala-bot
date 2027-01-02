@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:23:55.268826+05:30",
+ "updated": "2027-01-02T15:24:19.816691+05:30",
  "posts_analysed": 60,
  "category_rank": [
   "Politics (1 posts)",
@@ -13,9 +13,9 @@
  "category_weight": {
   "Cinema": 1.3,
   "Sports": 1.3,
-  "Other": 0.99,
-  "World": 0.93,
-  "Tamil Nadu": 0.81,
+  "Other": 1.0,
+  "World": 0.92,
+  "Tamil Nadu": 0.82,
   "Business": 0.8
  },
  "best_hours_ist": [
@@ -27,8 +27,8 @@
   {
    "name": "Reel",
    "posts": 53,
-   "avg_reach": 63,
-   "avg_value": 63,
+   "avg_reach": 64,
+   "avg_value": 64,
    "shares": 0,
    "saves": 2
   },
@@ -61,8 +61,8 @@
   {
    "name": "standard",
    "posts": 25,
-   "avg_reach": 57,
-   "avg_value": 57,
+   "avg_reach": 58,
+   "avg_value": 58,
    "shares": 0,
    "saves": 2
   },
@@ -103,8 +103,8 @@
   {
    "name": "Other",
    "posts": 17,
-   "avg_reach": 55,
-   "avg_value": 55,
+   "avg_reach": 56,
+   "avg_value": 56,
    "shares": 0,
    "saves": 0
   },
@@ -119,8 +119,8 @@
   {
    "name": "Tamil Nadu",
    "posts": 21,
-   "avg_reach": 45,
-   "avg_value": 45,
+   "avg_reach": 46,
+   "avg_value": 46,
    "shares": 0,
    "saves": 1
   },
@@ -137,7 +137,7 @@
   {
    "name": "06-09",
    "posts": 13,
-   "avg_reach": 78,
+   "avg_reach": 79,
    "avg_value": 79,
    "shares": 0,
    "saves": 1
@@ -161,16 +161,16 @@
   {
    "name": "09-12",
    "posts": 12,
-   "avg_reach": 48,
-   "avg_value": 48,
+   "avg_reach": 49,
+   "avg_value": 49,
    "shares": 0,
    "saves": 1
   },
   {
    "name": "18-21",
    "posts": 17,
-   "avg_reach": 44,
-   "avg_value": 44,
+   "avg_reach": 45,
+   "avg_value": 45,
    "shares": 0,
    "saves": 0
   },
