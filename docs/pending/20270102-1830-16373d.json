@@ -1,0 +1,193 @@
+{
+ "id": "20270102-1830-16373d",
+ "title": "Zimbabwe tour of Sri Lanka 1st ODI Ishan Kishan to open in Kolkata ODI, confirms Shreyas Iyer",
+ "category": "Sports",
+ "score": 88,
+ "sensitive": false,
+ "breaking": true,
+ "signals": [
+  "Google News sports: 5+ outlets, 1.6h old"
+ ],
+ "caption": "Who will set the tone for India's chase? 🏏\nShreyas Iyer confirmed Ishan Kishan will open with Rohit Sharma for the first ODI against Zimbabwe in Kolkata on 3 January.\nA new opening pair adds fire to India's World Cup prep, exciting fans across Tamil Nadu and India.\nWho's your pick for the opening slot? Reply below 👇\nSources: Cricbuzz, ICC\n#cricket #IndiaVsZimbabwe #ODI #Kolkata #IshanKishan #RohitSharma #SportsNews #trendwala #TamilNadu #India",
+ "image": "docs/cards/20270102-1830-16373d.png",
+ "card": {
+  "category": "Sports",
+  "sensitive": false,
+  "date": "3 Jan 2027",
+  "sticker_label": "Opening Pair",
+  "sticker_value": "1",
+  "headline": "Shreyas Iyer [confirms] Ishan Kishan to open vs Zimbabwe",
+  "context": "Iyer, stand‑in captain, announced Kishan will open with Rohit Sharma in Kolkata on 3 Jan, the series opener.",
+  "take": "A fresh opening duo could give India a dynamic start against Zimbabwe.",
+  "sources": "Cricbuzz, ICC, Dailyhunt",
+  "caption": "Who will set the tone for India's chase? 🏏\nShreyas Iyer confirmed Ishan Kishan will open with Rohit Sharma for the first ODI against Zimbabwe in Kolkata on 3 January.\nA new opening pair adds fire to India's World Cup prep, exciting fans across Tamil Nadu and India.\nWho's your pick for the opening slot? Reply below 👇\nSources: Cricbuzz, ICC\n#cricket #IndiaVsZimbabwe #ODI #Kolkata #IshanKishan #RohitSharma #SportsNews #trendwala #TamilNadu #India",
+  "image_prompt": "A night-time cricket stadium in Kolkata under floodlights, the pitch illuminated, distant silhouettes of players walking onto the field, empty stands, focus on the center of the ground.",
+  "focus_y": 0.45,
+  "mood": "energetic",
+  "voiceover": "Big news from Kolkata—India’s stand‑in captain Shreyas Iyer has named Ishan Kishan to open with Rohit Sharma for the first ODI against Zimbabwe on 3 January. The move adds a left‑handed spark at the top. Follow Trendwala for more.",
+  "template": "standard",
+  "score": {},
+  "poster": {},
+  "statement": {},
+  "facts_checked": [
+   {
+    "fact": "Ishan Kishan will open with Rohit Sharma in the first ODI against Zimbabwe",
+    "outlets": [
+     "Cricbuzz",
+     "ICC"
+    ]
+   },
+   {
+    "fact": "Series opener takes place in Kolkata on 3 January 2027",
+    "outlets": [
+     "ICC",
+     "Asianet Newsable"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20270102-1830-16373d.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": true,
+  "problems": [],
+  "by": "gemini"
+ },
+ "needs_review": false,
+ "evidence": [
+  {
+   "source": "ICC",
+   "title": "Iyer confirms Kishan's batting position in first Zimbabwe ODI",
+   "published": "Sat, 02 Jan 2027 12:15:02 GMT",
+   "snippet": "Iyer confirms Kishan's batting position in first Zimbabwe ODI ICC"
+  },
+  {
+   "source": "Asianet Newsable",
+   "title": "Shreyas Iyer Confirms Ishan Kishan to Open Against Zimbabwe in ODI",
+   "published": "Sat, 02 Jan 2027 12:00:12 GMT",
+   "snippet": "Shreyas Iyer Confirms Ishan Kishan to Open Against Zimbabwe in ODI Asianet Newsable"
+  },
+  {
+   "source": "Dailyhunt",
+   "title": "Shreyas Iyer confirms Ishan Kishan as Rohit's opening partner for Zimbabwe ODIs",
+   "published": "Sat, 02 Jan 2027 11:43:13 GMT",
+   "snippet": "Shreyas Iyer confirms Ishan Kishan as Rohit's opening partner for Zimbabwe ODIs Dailyhunt"
+  },
+  {
+   "source": "CricTracker",
+   "title": "Ishan Kishan to open in Kolkata ODI against Zimbabwe: Shreyas Iyer",
+   "published": "Sat, 02 Jan 2027 11:42:00 GMT",
+   "snippet": "Ishan Kishan to open in Kolkata ODI against Zimbabwe: Shreyas Iyer CricTracker"
+  },
+  {
+   "source": "myKhel",
+   "title": "'Ishan Kishan Is Going To Open’: Shreyas Iyer Confirms India’s Opening Pair For First ODI Against Zim",
+   "published": "Sat, 02 Jan 2027 11:25:56 GMT",
+   "snippet": "'Ishan Kishan Is Going To Open’: Shreyas Iyer Confirms India’s Opening Pair For First ODI Against Zim myKhel"
+  },
+  {
+   "source": "ETV Bharat",
+   "title": "IND vs ZIM | ‘Ishan Is Going To Open Tomorrow’: Shreyas Iyer Confirms Ahead Of 1st ODI",
+   "published": "Sat, 02 Jan 2027 11:24:08 GMT",
+   "snippet": "IND vs ZIM | ‘Ishan Is Going To Open Tomorrow’: Shreyas Iyer Confirms Ahead Of 1st ODI ETV Bharat"
+  },
+  {
+   "source": "Cricbuzz",
+   "title": "Zimbabwe tour of Sri Lanka 1st ODI Ishan Kishan to open in Kolkata ODI, confirms Shreyas Iyer",
+   "published": "Sat, 02 Jan 2027 11:23:49 GMT",
+   "snippet": "Zimbabwe tour of Sri Lanka 1st ODI Ishan Kishan to open in Kolkata ODI, confirms Shreyas Iyer Cricbuzz"
+  },
+  {
+   "source": "Moneycontrol.com",
+   "title": "Shreyas Iyer confirms Ishan Kishan-Rohit Sharma opening pair for Zimbabwe ODI",
+   "published": "Sat, 02 Jan 2027 10:53:18 GMT",
+   "snippet": "Shreyas Iyer confirms Ishan Kishan-Rohit Sharma opening pair for Zimbabwe ODI Moneycontrol.com"
+  },
+  {
+   "source": "Rediff.com",
+   "title": "Shreyas Iyer Confirms Ishan Kishan To Open Against Zimbabwe",
+   "published": "Sat, 02 Jan 2027 10:45:04 GMT",
+   "snippet": "Shreyas Iyer Confirms Ishan Kishan To Open Against Zimbabwe Rediff.com"
+  },
+  {
+   "source": "Sportskeeda",
+   "title": "Shreyas Iyer confirms who will open with Rohit Sharma in IND vs ZIM 2027 1st ODI",
+   "published": "Sat, 02 Jan 2027 10:28:59 GMT",
+   "snippet": "Shreyas Iyer confirms who will open with Rohit Sharma in IND vs ZIM 2027 1st ODI Sportskeeda"
+  },
+  {
+   "source": "Outlook India",
+   "title": "Ishan Kishan To Open With Rohit Sharma? Shreyas Iyer Reveals India's Batting Plans For Zimbabwe ODI",
+   "published": "Sat, 02 Jan 2027 10:17:58 GMT",
+   "snippet": "Ishan Kishan To Open With Rohit Sharma? Shreyas Iyer Reveals India's Batting Plans For Zimbabwe ODI Outlook India"
+  },
+  {
+   "source": "NDTV Sports",
+   "title": "Shreyas Iyer Confirms Rohit Sharma's Opening Partner For 1st ODI Against Zimbabwe",
+   "published": "Sat, 02 Jan 2027 10:17:57 GMT",
+   "snippet": "Shreyas Iyer Confirms Rohit Sharma's Opening Partner For 1st ODI Against Zimbabwe NDTV Sports"
+  },
+  {
+   "source": "SportsTak",
+   "title": "Shreyas Iyer confirms Rohit Sharma's opening partner for Zimbabwe ODIs, opens up on losing vice-captaincy",
+   "published": "Sat, 02 Jan 2027 10:13:08 GMT",
+   "snippet": "Shreyas Iyer confirms Rohit Sharma's opening partner for Zimbabwe ODIs, opens up on losing vice-captaincy SportsTak"
+  },
+  {
+   "source": "Khel Now",
+   "title": "Not Ruturaj Gaikwad! Ishan Kishan to open with Rohit Sharma in first IND vs ZIM ODI",
+   "published": "Sat, 02 Jan 2027 09:41:00 GMT",
+   "snippet": "Not Ruturaj Gaikwad! Ishan Kishan to open with Rohit Sharma in first IND vs ZIM ODI Khel Now"
+  },
+  {
+   "source": "India Today",
+   "title": "Ishan Kishan to open, Shreyas Iyer to bat at No. 4 in series opener vs Zimbabwe",
+   "published": "Sat, 02 Jan 2027 09:20:36 GMT",
+   "snippet": "Ishan Kishan to open, Shreyas Iyer to bat at No. 4 in series opener vs Zimbabwe India Today"
+  },
+  {
+   "source": "Asianet Newsable on MSN",
+   "title": "Shreyas Iyer Confirms Ishan Kishan Will Open With Rohit Sharma In First Zimbabwe ODI",
+   "published": "Sat, 02 Jan 2027 04:36:32 GMT",
+   "snippet": "Captain Shreyas Iyer cleared the air on India's opening combination for the first ODI against Zimbabwe. Ishan Kishan will partner Rohit Sharma at the top, while Iyer confirmed he will bat at number ...",
+   "url": "https://www.msn.com/en-in/news/other/shreyas-iyer-confirms-ishan-kishan-will-open-with-rohit-sharma-in-first-zimbabwe-odi/ar-AA2kNH2J"
+  },
+  {
+   "source": "NDTV Sports on MSN",
+   "title": "Shreyas Iyer Confirms Rohit Sharma's Opening Partner For 1st ODI Against Zimbabwe",
+   "published": "Sat, 02 Jan 2027 04:31:00 GMT",
+   "snippet": "There was a lot of speculation regarding Shreyas Iyer's role in the Indian team for the Zimbabwe ODI series, starting Sunday. He did not play in the previous Sri Lanka series at home ...",
+   "url": "https://www.msn.com/en-in/news/other/shreyas-iyer-confirms-rohit-sharmas-opening-partner-for-1st-odi-against-zimbabwe/ar-AA2kNSXT"
+  },
+  {
+   "source": "International Cricket Council",
+   "title": "Iyer confirms Kishan's batting position in first Zimbabwe ODI",
+   "published": "Sat, 02 Jan 2027 04:12:00 GMT",
+   "snippet": "Returning as stand-in ODI captain for the Zimbabwe series, Shreyas Iyer opens up on having to abide by team management’s call to try a left-hander at No. 4 against Sri Lanka.",
+   "url": "https://www.icc-cricket.com/news/iyer-confirms-kishan-s-batting-position-in-first-zimbabwe-odi",
+   "article": "Iyer confirms Kishan's batting position in first Zimbabwe ODI\nReturning as stand-in ODI captain for the Zimbabwe series, Shreyas Iyer opens up on having to abide by team management’s call to try a left-hander at No. 4 against Sri Lanka.\nAfter sitting out during the home ODI series against Sri Lanka, Shreyas Iyer is back in India’s playing XI, stepping in as stand-in captain for the three-match series against Zimbabwe starting 3 January.\nAhead of the series opener, Iyer confirmed that Ishan Kishan will move up to partner Rohit Sharma at the top.\n“Kishan is going to open tomorrow and then I will be coming at no. 4,” Iyer told reporters in Kolkata.\nKishan had played at the no.4 position during the Sri Lanka series, which was a team management decision.\n“I interacted with them (management) and they were pretty much clear about what they wanted. They wanted to try left-handed batter at No. 4 and see how it goes,” Iyer said.\n\"When you're representing India, it's a proud moment, irrespective of if you're sitting out or if you're participating in the team.\n“I had to abide by their decision because it was the captain and coach’s decision. And that is something that they want. And they also want the best for the team.”\nWith regular ODI skipper Shubman Gill and vice-captain KL Rahul unavailable, the No. 5 position is up for grabs, likely setting up a contest between Ruturaj Gaikwad and Tilak Varma.\nWith the Men's ODI World Cup in South Africa fast approaching, Iyer emphasized how valuab"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "facts_checked": [
+  {
+   "fact": "Ishan Kishan will open with Rohit Sharma in the first ODI against Zimbabwe",
+   "outlets": [
+    "Cricbuzz",
+    "ICC"
+   ]
+  },
+  {
+   "fact": "Series opener takes place in Kolkata on 3 January 2027",
+   "outlets": [
+    "ICC",
+    "Asianet Newsable"
+   ]
+  }
+ ],
+ "created": "2027-01-02T18:30:54.755425+05:30"
+}
