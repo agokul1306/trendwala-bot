@@ -1,0 +1,120 @@
+{
+ "id": "20270102-0845-111ee2",
+ "title": "Tamil Nadu approves four regional medical education directorates",
+ "category": "Tamil Nadu",
+ "score": 71,
+ "sensitive": true,
+ "breaking": true,
+ "signals": [
+  "Google News tamil_nadu: 1+ outlets, 0.9h old",
+  "Google News tamil_nadu: 1+ outlets, 5.5h old",
+  "Google News tn_hindu: 1+ outlets, 9.5h old"
+ ],
+ "caption": "Did you know TN is adding [four] new medical directorates? 📚\n\nThe state government approved four regional directorates of medical education and research in Chennai, Coimbatore, Tiruchirappalli and Madurai.\n\nWith 44 new posts, the move aims to decentralise oversight of 36 government medical colleges, improving supervision and quality of healthcare training.\n\nWill this improve medical education? Reply YES or NO 👇\nSources: The Hindu, ETV Bharat\n#trendwala #TamilNadu #MedicalEducation #HealthPolicy #TNNews #GovtDecisions #Healthcare #EducationReform #Chennai #Madurai",
+ "image": "docs/cards/20270102-0845-111ee2.png",
+ "card": {
+  "category": "Tamil Nadu",
+  "sensitive": true,
+  "date": "01 Jan 2027",
+  "sticker_label": "New directorates",
+  "sticker_value": "44",
+  "headline": "TN government creates [four] regional medical education directorates",
+  "context": "The state will set up directorates in Chennai, Coimbatore, Tiruchirappalli and Madurai, adding 44 posts to strengthen medical college oversight.",
+  "take": "Decentralising med education could boost college quality across Tamil Nadu.",
+  "sources": "The Hindu, ETV Bharat",
+  "caption": "Did you know TN is adding [four] new medical directorates? 📚\n\nThe state government approved four regional directorates of medical education and research in Chennai, Coimbatore, Tiruchirappalli and Madurai.\n\nWith 44 new posts, the move aims to decentralise oversight of 36 government medical colleges, improving supervision and quality of healthcare training.\n\nWill this improve medical education? Reply YES or NO 👇\nSources: The Hindu, ETV Bharat\n#trendwala #TamilNadu #MedicalEducation #HealthPolicy #TNNews #GovtDecisions #Healthcare #EducationReform #Chennai #Madurai",
+  "image_prompt": "A press‑photographer style shot of a modern government office building in Chennai, early morning light, with distant silhouettes of officials entering through glass doors; a banner on the wall reads \"Directorate of Medical Education\" blurred, focusing on the building's facade in the upper‑middle of the frame.",
+  "focus_y": 0.42,
+  "mood": "news",
+  "voiceover": "Big news from Chennai – Tamil Nadu has approved four regional directorates of medical education and research. They’ll be set up in Chennai, Coimbatore, Tiruchirappalli and Madurai, creating forty‑four new posts to strengthen oversight of government medical colleges. Follow Trendwala for more.",
+  "template": "statement",
+  "score": {},
+  "poster": {},
+  "statement": {
+   "who": "Tamil Nadu government",
+   "point": "approved four regional directorates of medical education and research, creating 44 new posts to decentralise oversight of state medical colleges"
+  },
+  "facts_checked": [
+   {
+    "fact": "Four regional directorates of medical education approved",
+    "outlets": [
+     "The Hindu",
+     "ETV Bharat"
+    ]
+   },
+   {
+    "fact": "44 new posts created",
+    "outlets": [
+     "The Hindu",
+     "ETV Bharat"
+    ]
+   }
+  ]
+ },
+ "reel": "docs/reels/20270102-0845-111ee2.mp4",
+ "own_photo": false,
+ "verify": {
+  "ok": false,
+  "problems": [
+   "The sticker label 'New directorates' with value '44' is incorrect; Tamil Nadu approved 4 new regional directorates and created 44 new posts."
+  ],
+  "by": "gemini"
+ },
+ "needs_review": true,
+ "evidence": [
+  {
+   "source": "NYOOOZ",
+   "title": "Tamil Nadu approves four regional medical education directorates",
+   "published": "Sat, 02 Jan 2027 02:18:47 GMT",
+   "snippet": "Tamil Nadu approves four regional medical education directorates NYOOOZ"
+  },
+  {
+   "source": "NYOOOZ",
+   "title": "Chennai region’s 108 service responds to 937 emergencies over New Year",
+   "published": "Sat, 02 Jan 2027 02:18:47 GMT",
+   "snippet": "Chennai region’s 108 service responds to 937 emergencies over New Year NYOOOZ"
+  },
+  {
+   "source": "NYOOOZ",
+   "title": "Police recover New Perungalathur resident from Adyar river",
+   "published": "Sat, 02 Jan 2027 02:18:47 GMT",
+   "snippet": "Police recover New Perungalathur resident from Adyar river NYOOOZ"
+  },
+  {
+   "source": "ETV Bharat",
+   "title": "Tamil Nadu Approves 4 Zonal Medical Education Directorates, 44 New Posts",
+   "published": "Fri, 01 Jan 2027 21:47:29 GMT",
+   "snippet": "Tamil Nadu Approves 4 Zonal Medical Education Directorates, 44 New Posts ETV Bharat"
+  },
+  {
+   "source": "The Hindu",
+   "title": "State government sanctions establishment of four Regional Directorates of Medical Education across Tamil Nadu",
+   "published": "Fri, 01 Jan 2027 09:42:00 GMT",
+   "snippet": "The State government has sanctioned the creation of four Regional Directorates of Medical Education and Research at Chennai, Coimbatore, Tiruchi, and Madurai, with the headquarters at Chennai, to ...",
+   "url": "https://www.thehindu.com/news/cities/chennai/state-government-sanctions-establishment-of-four-regional-directorates-of-medical-education-across-tamil-nadu/article71880383.ece",
+   "article": "The State government has sanctioned the creation of four Regional Directorates of Medical Education and Research at Chennai, Coimbatore, Tiruchi, and Madurai, with the headquarters at Chennai, to decentralise the administration and strengthen the supervision of government medical colleges and their attached teaching hospitals across the State.\nAccording to an order, the government has given the nod for creation of 44 posts, comprising 28 regular and 16 contract posts, by surrendering 74 non-essential posts of equivalent financial value. These are the four Regional Director of Medical Education and Research posts and 40 supporting posts.\nThe Director of Medical Education and Research had proposed the restructuring of the directorate by establishing four regional directorates, with all four regional directors stationed at Chennai. It said the government medical education network has expanded substantially since the directorate was constituted in 1966.\nDecentralisation plan\nCurrently, the directorate oversees 36 government medical colleges, about 5,200 MBBS seats, over 3,000 postgraduate and super speciality seats, and more than 50 attached teaching hospitals.\nThe establishment of Regional Directorates was proposed to decentralise administrative and supervisory functions, strengthening institutional monitoring, and ensuring the effective administration of government medical colleges and their attached teaching hospitals. It will facilitate closer supervision of the government me"
+  }
+ ],
+ "credit": "AI illustration",
+ "focus": [
+  0.5,
+  0.42
+ ],
+ "facts_checked": [
+  {
+   "fact": "Four regional directorates of medical education approved",
+   "outlets": [
+    "The Hindu",
+    "ETV Bharat"
+   ]
+  },
+  {
+   "fact": "44 new posts created",
+   "outlets": [
+    "The Hindu",
+    "ETV Bharat"
+   ]
+  }
+ ],
+ "created": "2027-01-02T08:45:56.532580+05:30"
+}

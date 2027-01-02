@@ -1,19 +1,5 @@
 [
  {
-  "id": "20261226-0715-ab55aa",
-  "title": "Southern Railway to speed up 74 trains across Tamil Nadu from January 1",
-  "query": "nadu january tamil speed railway southern",
-  "category": "Tamil Nadu",
-  "created": "2026-12-26T07:15:51.959190+05:30"
- },
- {
-  "id": "20261226-0801-afb8fd",
-  "title": "Tamil Nadu-based food chain Junior Kuppanna raises ₹50 crore",
-  "query": "food junior ₹50 crore tamil kuppanna",
-  "category": "Tamil Nadu",
-  "created": "2026-12-26T08:01:09.522942+05:30"
- },
- {
   "id": "20261226-0846-1895d0",
   "title": "Stalin taunts CM Joseph Vijay, says no need to wait for auspicious time to act on key issues",
   "query": "time taunts issues auspicious act wait",
@@ -460,5 +446,12 @@
   "query": "aerial iran firing attack strikes armed",
   "category": "World",
   "created": "2027-01-02T07:01:17.478700+05:30"
+ },
+ {
+  "id": "20270102-0845-111ee2",
+  "title": "Tamil Nadu approves four regional medical education directorates",
+  "query": "education regional directorates approves four medical",
+  "category": "Tamil Nadu",
+  "created": "2027-01-02T08:45:56.532580+05:30"
  }
 ]
